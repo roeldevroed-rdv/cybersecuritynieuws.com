@@ -84,8 +84,6 @@ Nederlandse bronnen (NU.nl, NOS, Tweakers, NCSC, Computable; AG Connect en Data 
 - Thema-attribuut heet `data-mode` (niet data-theme: botst met de Claude-artifactviewer).
 
 - AI-redacteur **Milou Kristensen** (28 nov 2026, akkoord eigenaar): fictieve persona voor de AI-geschreven artikelen, als AI vermeld via de AI-regel onder elk artikel en /redactie/ (byline 'Door Milou Kristensen' zonder label: besluit eigenaar 28 nov 2026, na advies om het label te houden; /redactie/ met AI-badge en uitleg 'geen echt persoon', beeld = HeyGen-stockavatar "Maren" (vanaf 28 nov 2026): static/img/milou-kristensen.jpg). Config redactie.ai_redacteur. JSON-LD author = Organization (geen nep-Person). Nooit presenteren als menselijke redacteur of medeoprichter.
-- Tweede AI-persona **Henk de Groot** (28 nov 2026): AI-redacteur gidsen & uitleg; byline bij type "gids" (config redactie.ai_gidsen), op /redactie/ met uitleg "geen echt persoon". Eigenaar wilde hem eerst als verzonnen partnerships-contactpersoon: geweigerd (misleidend voor adverteerders).
-- Redactiehond (mascotte, eigen hond eigenaar, 28 nov 2026): config redactie.redactiehond, foto static/img/redactiehond.jpg, op /redactie/; naam nog invullen.
 - Eigenaar wil een eigen AI-avatar (presenteert nieuws in studio), bijv. HeyGen/Synthesia (betaald); altijd AI-label, nooit andermans gezicht/stem.
 
 ## Eventueel later
