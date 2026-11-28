@@ -25,17 +25,17 @@
     </div>
   </section>
 
-  {% set air = redactie.ai_redacteur %}
-  {% if air %}
+  {% for air in [redactie.ai_redacteur, redactie.ai_gidsen] if air %}
   <section class="person">
-    <img class="person__photo" src="{{ air.foto }}?v={{ asset_v }}" alt="{{ air.naam }}, AI-redacteur (met AI gemaakte afbeelding)" width="160" height="160">
+    {% if air.foto %}<img class="person__photo" src="{{ air.foto }}?v={{ asset_v }}" alt="{{ air.naam }}, {{ air.rol }}" width="160" height="160">
+    {% else %}<div class="person__avatar" aria-hidden="true">{{ air.naam[:1] }}</div>{% endif %}
     <div>
       <h2>{{ air.naam }}</h2>
       <p class="muted">{{ air.rol }}</p>
       <p>{{ air.bio }}</p>
     </div>
   </section>
-  {% endif %}
+  {% endfor %}
 
   <div class="prose">
     <h2>Onze uitgangspunten</h2>
