@@ -162,6 +162,10 @@ redactie:
     rol: "AI-redacteur gidsen & uitleg"
     foto: ""                      # bijv. /static/img/henk-de-groot.jpg (vierkant); leeg = initiaal
     bio: "Henk de Groot is de AI-redacteur voor gidsen en uitleg bij CyberSecurityNieuws.com. Hij schrijft de praktische gidsen, achtergronden en bedrijfsprofielen: wat is ransomware, hoe herken je phishing, wie zijn de grote securitybedrijven. Henk is geen echt persoon: zijn naam en gezicht zijn met AI gemaakt. Hij werkt volgens de richtlijnen van hoofdredacteur Roel de Vroed, die eindverantwoordelijk is voor alle inhoud."
+  redactiehond:                   # mascotte (eigen hond van de eigenaar)
+    naam: ""                      # naam invullen zodra bekend
+    foto: "/static/img/redactiehond.jpg"
+    tekst: "Onze redactiehond houdt de redactie scherp. Hij blaft bij elke phishingmail, slaapt dwars door Patch Tuesday heen en is officieel verantwoordelijk voor de koffiepauzes."
   email: "redactie@cybersecuritynieuws.com"   # tips en correcties
   info_email: "info@cybersecuritynieuws.com"  # algemene vragen, privacy, nieuwsbrief
   adverteren_email: "adverteren@cybersecuritynieuws.com"

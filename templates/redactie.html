@@ -37,6 +37,17 @@
   </section>
   {% endfor %}
 
+  {% set hond = redactie.redactiehond %}{% if hond %}
+  <section class="person">
+    <img class="person__photo" src="{{ hond.foto }}?v={{ asset_v }}" alt="Onze redactiehond{% if hond.naam %} {{ hond.naam }}{% endif %}" width="160" height="160">
+    <div>
+      <h2>{{ hond.naam or 'Onze redactiehond' }}</h2>
+      <p class="muted">Redactiehond &amp; mascotte</p>
+      <p>{{ hond.tekst }}</p>
+    </div>
+  </section>
+  {% endif %}
+
   <div class="prose">
     <h2>Onze uitgangspunten</h2>
     <ul>
