@@ -49,7 +49,15 @@
     "gaming"
   ],
   "image_query": "gaming keyboard password",
-  "image": null,
+  "image": {
+    "id": 8922413,
+    "file": "runescape-maker-jagex-gehackt-wijzig-je-wachtwoord.jpg",
+    "alt": "RuneScape-maker Jagex gehackt: wachtwoordgegevens buitgemaakt, wijzig je wachtwoord",
+    "credit": "Setupx3D",
+    "credit_url": "https://pixabay.com/users/Setupx3D-20380274/",
+    "page_url": "https://pixabay.com/photos/interior-design-home-office-8922413/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
