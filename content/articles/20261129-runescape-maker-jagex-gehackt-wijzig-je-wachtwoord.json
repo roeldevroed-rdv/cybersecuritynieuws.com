@@ -1,0 +1,75 @@
+{
+  "id": "20261129-runescape-maker-jagex-gehackt-wijzig-je-wachtwoord",
+  "slug": "runescape-maker-jagex-gehackt-wijzig-je-wachtwoord",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "RuneScape-maker Jagex gehackt: wachtwoordgegevens buitgemaakt, wijzig je wachtwoord",
+  "tldr": "Jagex, de maker van RuneScape en Old School RuneScape, is gehackt. Aanvallers kregen mogelijk toegang tot e-mailadressen of gebruikersnamen, versleutelde (gehashte) wachtwoorden en gegevens van de authenticator. Jagex haalde de inlogsystemen tijdelijk offline en zette de tweestapsverificatie van alle spelers terug. Spelers moeten hun wachtwoord wijzigen.",
+  "meta_description": "Jagex, maker van RuneScape, is gehackt. Gehashte wachtwoorden en authenticatorgegevens zijn mogelijk buitgemaakt. Speel je RuneScape? Wijzig je wachtwoord.",
+  "body": "De Britse gamemaker Jagex, bekend van RuneScape en Old School RuneScape, is getroffen door een hack. Het bedrijf haalde zaterdag uit voorzorg de inlogsystemen offline, waardoor de games korte tijd niet speelbaar waren, [meldt Tweakers](https://tweakers.net/nieuws/255036/runescape-was-korte-tijd-niet-toegankelijk-na-hack.html). Inmiddels werken alle systemen weer.\n\n## Welke gegevens zijn buitgemaakt?\n\nVolgens Jagex hebben de aanvallers mogelijk toegang gehad tot gebruikersnamen of e-mailadressen, gehashte wachtwoorden en gegevens van de authenticator die spelers gebruiken voor tweestapsverificatie. Over de precieze gegevens verschillen de berichten iets: Tweakers spreekt van gebruikersnamen, andere media van e-mailadressen. Betaalgegevens en spelgegevens zijn volgens de eerste onderzoeken niet geraakt, [schrijft VGTimes](https://vgtimes.com/gaming-news/176120-runescape-players-urged-to-change-passwords-after-jagex-confirms-data-breach.html).\n\nGehashte wachtwoorden zijn niet direct leesbaar, maar zwakke wachtwoorden kunnen aanvallers soms toch achterhalen. Hoeveel accounts zijn getroffen, hoe de aanvallers binnenkwamen en welke beveiliging de wachtwoorden precies hebben, heeft Jagex nog niet bekendgemaakt.\n\n## Wat heeft Jagex gedaan?\n\nJagex heeft de authenticatorgegevens van alle spelers teruggezet. Spelers moeten tweestapsverificatie dus opnieuw instellen. Het bedrijf raadt aan het wachtwoord te wijzigen, ook op andere sites waar hetzelfde wachtwoord wordt gebruikt, en waarschuwt voor phishing. Criminelen sturen na zo'n hack vaak nepmails die zogenaamd van het getroffen bedrijf komen.\n\n## Waarom zijn game-accounts een doelwit?\n\nGame-accounts lijken onschuldig, maar ze zijn geld waard. In RuneScape kunnen spelers jarenlang verzamelde voorwerpen en in-game goud hebben, die criminelen doorverkopen. Daarnaast gebruiken veel spelers, vaak ook kinderen en tieners, hetzelfde wachtwoord voor hun e-mail of andere accounts. Met buitgemaakte inloggegevens proberen criminelen daarom ook in te loggen bij andere diensten. Dat heet credential stuffing.\n\nGebruik je overal hetzelfde wachtwoord? Dan is dit een goed moment om over te stappen op een [wachtwoordmanager](/artikel/wachtwoordmanager/) en [tweestapsverificatie](/artikel/tweestapsverificatie/) overal aan te zetten.",
+  "actions": [
+    "Speel je RuneScape of Old School RuneScape? Wijzig je wachtwoord via de officiële website van Jagex.",
+    "Gebruik je hetzelfde wachtwoord ook ergens anders? Wijzig het daar ook, te beginnen met je e-mail.",
+    "Stel tweestapsverificatie opnieuw in, want Jagex heeft de authenticator van alle spelers teruggezet.",
+    "Klik niet op links in mails over de hack; ga zelf naar de website of open de game.",
+    "Helpt je kind met RuneScape? Help hem of haar met een nieuw, uniek wachtwoord."
+  ],
+  "faq": [
+    {
+      "q": "Zijn mijn betaalgegevens gestolen?",
+      "a": "Volgens de eerste onderzoeken van Jagex niet. Het gaat om inloggegevens: gebruikersnamen of e-mailadressen, gehashte wachtwoorden en authenticatorgegevens."
+    },
+    {
+      "q": "Wat betekent een gehasht wachtwoord?",
+      "a": "Het wachtwoord is omgezet in een code die niet direct leesbaar is. Eenvoudige wachtwoorden kunnen aanvallers soms toch kraken, daarom is wijzigen verstandig."
+    },
+    {
+      "q": "Waarom moet ik tweestapsverificatie opnieuw instellen?",
+      "a": "Jagex heeft de authenticatorgegevens van alle spelers teruggezet, omdat die mogelijk ook zijn ingezien. Zonder nieuwe koppeling is je account minder goed beschermd."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "RuneScape",
+    "Jagex",
+    "hack",
+    "datalek",
+    "wachtwoord",
+    "tweestapsverificatie",
+    "gaming"
+  ],
+  "image_query": "gaming keyboard password",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Tweakers",
+      "title": "RuneScape was korte tijd niet toegankelijk na hack",
+      "url": "https://tweakers.net/nieuws/255036/runescape-was-korte-tijd-niet-toegankelijk-na-hack.html"
+    },
+    {
+      "name": "VGTimes",
+      "title": "Jagex Confirms RuneScape Breach Just 11 Days After Making Its New Accounts Mandatory",
+      "url": "https://vgtimes.com/gaming-news/176120-runescape-players-urged-to-change-passwords-after-jagex-confirms-data-breach.html"
+    }
+  ],
+  "published": "2026-11-29T12:25:03+00:00",
+  "model": "redactie",
+  "ig_title": "RuneScape-maker gehackt: wijzig je wachtwoord",
+  "ig_highlight": "RuneScape-maker gehackt:"
+}
