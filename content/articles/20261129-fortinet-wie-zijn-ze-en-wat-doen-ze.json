@@ -51,7 +51,15 @@
     "VPN"
   ],
   "image_query": "network firewall rack",
-  "image": null,
+  "image": {
+    "id": 265130,
+    "file": "fortinet-wie-zijn-ze-en-wat-doen-ze.jpg",
+    "alt": "Fortinet: wie zijn ze en wat doen ze?",
+    "credit": "pixelcreatures",
+    "credit_url": "https://pixabay.com/users/pixelcreatures-127599/",
+    "page_url": "https://pixabay.com/photos/security-protection-antivirus-265130/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
