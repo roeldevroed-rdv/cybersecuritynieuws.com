@@ -1,0 +1,85 @@
+{
+  "id": "20261129-fortinet-wie-zijn-ze-en-wat-doen-ze",
+  "slug": "fortinet-wie-zijn-ze-en-wat-doen-ze",
+  "type": "gids",
+  "topic_id": null,
+  "title": "Fortinet: wie zijn ze en wat doen ze?",
+  "tldr": "Fortinet is een Amerikaans securitybedrijf dat bekend is van de FortiGate-firewall, een van de meest gebruikte firewalls ter wereld, ook bij veel Nederlandse bedrijven. Het levert daarnaast SASE, switches, wifi en endpointbeveiliging vanuit één platform. In 2025 was de omzet ongeveer 6,8 miljard dollar.",
+  "meta_description": "Fortinet uitgelegd: de FortiGate-firewall, het eigen FortiOS, SASE en waarom Fortinet-apparaten vaak doelwit zijn. Een neutraal profiel van de firewallmaker.",
+  "body": "Fortinet is een Amerikaans cybersecuritybedrijf met het hoofdkantoor in Sunnyvale, Californië. Het werd in 2000 opgericht door de broers Ken en Michael Xie, [aldus het bedrijf](https://investor.fortinet.com/news-releases/news-release-details/fortinet-celebrates-10-years-innovation-and-leadership-security). Ken Xie is topman en voorzitter, Michael Xie is president en technisch directeur. De naam komt van 'Fortified Networks'. Sinds november 2009 staat Fortinet genoteerd aan de Nasdaq, [blijkt uit de beleggersinformatie](https://investor.fortinet.com/investor-faqs).\n\nIn 2025 kwam de omzet uit op ongeveer 6,8 miljard dollar, zo'n 14 procent meer dan een jaar eerder, en het bedrijf maakte winst, [blijkt uit het jaarverslag](https://www.stocktitan.net/sec-filings/FTNT/10-k-fortinet-inc-files-annual-report-8f9f11a1d662.html).\n\n## Wat doet Fortinet precies?\n\nHet bekendste product is de **FortiGate**, een firewall die in 2002 op de markt kwam, [volgens Wikipedia](https://en.wikipedia.org/wiki/Fortinet). Wat Fortinet onderscheidt, is dat het eigen chips ontwikkelt en alle producten op één besturingssysteem laat draaien, **FortiOS**. Rond de firewall is een breed aanbod gegroeid:\n\n- **netwerkbeveiliging**: firewalls voor kleine kantoren tot datacenters, plus VPN;\n- **SASE**: beveiligde toegang voor thuiswerkers en vestigingen via de cloud, een van de snelst groeiende onderdelen;\n- **netwerk**: switches en wifi-accesspoints die je vanuit de firewall beheert;\n- **endpoint- en e-mailbeveiliging** en een centraal beheer- en analyseplatform.\n\n## Waarom staat Fortinet zo vaak in het nieuws?\n\nFortiGate-firewalls zijn wijdverbreid en hangen per definitie aan het internet. Daardoor zijn lekken in FortiOS en de VPN-functie een geliefd doelwit van criminelen en statelijke hackers. Fortinet staat geregeld op de lijst van actief misbruikte lekken van de Amerikaanse cyberdienst CISA. Dat zegt niet per se iets over de kwaliteit, wel over hoe belangrijk snel updaten is. Kijk voor actuele lekken op [onze pagina met actief misbruikte kwetsbaarheden](/actief-misbruikt/).\n\n## Voor wie is Fortinet interessant?\n\nFortinet levert aan organisaties van elke omvang en is via partners en IT-dienstverleners erg populair in het mkb, omdat firewall, switches en wifi in één beheeromgeving zitten. Belangrijke concurrenten zijn onder meer [Palo Alto Networks](/artikel/palo-alto-networks-wie-zijn-ze-en-wat-doen-ze/), Check Point, Cisco en Sophos.",
+  "actions": [
+    "Gebruik je een FortiGate? Zet meldingen aan voor Fortinet-beveiligingsadviezen en installeer FortiOS-updates zo snel mogelijk.",
+    "Maak de beheerinterface en, als het kan, de SSL-VPN nooit direct bereikbaar vanaf het internet.",
+    "Zet tweestapsverificatie aan voor beheer en VPN-gebruikers.",
+    "Vergelijk bij een keuze niet alleen de prijs, maar ook hoe snel leveranciers lekken dichten en hoe het beheer werkt."
+  ],
+  "faq": [
+    {
+      "q": "Wat is een FortiGate?",
+      "a": "De firewall van Fortinet. Hij beschermt het netwerk tegen aanvallen van buiten en biedt vaak ook VPN, webfilter en virusscanning in één apparaat."
+    },
+    {
+      "q": "Wat is FortiOS?",
+      "a": "Het besturingssysteem van Fortinet waarop de firewalls en veel andere producten draaien. Updates van FortiOS dichten beveiligingslekken."
+    },
+    {
+      "q": "Zijn Fortinet-firewalls onveilig, omdat ze zo vaak in het nieuws zijn?",
+      "a": "Niet per se. Ze worden veel gebruikt en hangen aan het internet, daardoor zoeken aanvallers er gericht naar lekken. Snel updaten en de beheerinterface afschermen is cruciaal."
+    }
+  ],
+  "category": "markt",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Firewalls & VPN"
+    ]
+  },
+  "keywords": [
+    "Fortinet",
+    "FortiGate",
+    "FortiOS",
+    "firewall",
+    "SASE",
+    "VPN"
+  ],
+  "image_query": "network firewall rack",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Fortinet",
+      "title": "Fortinet Celebrates 10 Years of Innovation and Leadership in Security",
+      "url": "https://investor.fortinet.com/news-releases/news-release-details/fortinet-celebrates-10-years-innovation-and-leadership-security"
+    },
+    {
+      "name": "Fortinet",
+      "title": "Investor FAQs",
+      "url": "https://investor.fortinet.com/investor-faqs"
+    },
+    {
+      "name": "StockTitan (SEC 10-K)",
+      "title": "Fortinet details 2025 results and risk outlook",
+      "url": "https://www.stocktitan.net/sec-filings/FTNT/10-k-fortinet-inc-files-annual-report-8f9f11a1d662.html"
+    },
+    {
+      "name": "Wikipedia",
+      "title": "Fortinet",
+      "url": "https://en.wikipedia.org/wiki/Fortinet"
+    }
+  ],
+  "published": "2026-11-29T06:24:49+00:00",
+  "model": "redactie"
+}
