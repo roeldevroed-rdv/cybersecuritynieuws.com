@@ -94,7 +94,10 @@ GEEL = (255, 214, 0)
 
 
 def subtitle_png(text: str, path: Path, big: bool = False) -> None:
-    """Ondertitel wit op merkblauw; woorden tussen *sterretjes* worden geel (kernwoorden)."""
+    """Ondertitel wit op merkblauw; in de social-versie (big) worden woorden tussen *sterretjes* geel
+    (kernwoorden, Instagram/TikTok). Zonder big (LinkedIn-versie) alles wit."""
+    if not big:
+        text = text.replace("*", "")
     f = _font("Carlito-Bold.ttf", 66 if big else 58)
     lh = 94 if big else 84
     probe = ImageDraw.Draw(Image.new("L", (1, 1)))
