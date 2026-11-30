@@ -52,7 +52,15 @@
     "watchTowr"
   ],
   "image_query": "network server rack",
-  "image": null,
+  "image": {
+    "id": 1587673,
+    "file": "cacti-lek-4http2shell-nu-actief-misbruikt-update-beschikbaar.jpg",
+    "alt": "Cacti-lek 4HTTP2SHELL nu actief misbruikt, update is beschikbaar",
+    "credit": "heladodementa",
+    "credit_url": "https://pixabay.com/users/heladodementa-3086023/",
+    "page_url": "https://pixabay.com/photos/technology-servers-server-1587673/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,

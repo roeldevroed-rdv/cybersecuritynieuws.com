@@ -50,7 +50,15 @@
     "hoofdwachtwoord"
   ],
   "image_query": "password security lock",
-  "image": null,
+  "image": {
+    "id": 3658577,
+    "file": "pcloud-hackers-kopieerden-versleutelde-kluizen-pcloud-pass.jpg",
+    "alt": "pCloud: hackers kopieerden versleutelde kluizen van wachtwoordmanager pCloud Pass",
+    "credit": "qimono",
+    "credit_url": "https://pixabay.com/users/qimono-1962238/",
+    "page_url": "https://pixabay.com/photos/padlock-key-lock-security-safety-3658577/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
