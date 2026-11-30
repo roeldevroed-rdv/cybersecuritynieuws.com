@@ -455,15 +455,23 @@ def broll_frames(spec: dict, secs: float, seed: int = 1):
         layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         dl = ImageDraw.Draw(layer)
         if spec.get("type") == "getal":
-            m = re.match(r"([\d.,]+)(.*)", spec["tekst"])
-            num, rest = (m.group(1), m.group(2)) if m else ("", spec["tekst"])
+            m = re.match(r"([^\d]*)([\d.,]+)(.*)", spec["tekst"])
             p = _ease(min(1, t / 1.1))
-            if num:
-                val = float(num.replace(",", "."))
-                shown = (f"{val * p:.0f}" if val >= 10 or val == int(val) else f"{val * p:.1f}".replace(".", ",")) + rest
+            if m:
+                pre, num, rest = m.groups()
+                duizend = bool(re.fullmatch(r"\d{1,3}(\.\d{3})+", num))
+                val = float(num.replace(".", "")) if duizend else float(num.replace(",", "."))
+                cur_v = val * p
+                if duizend:
+                    txt_n = f"{int(round(cur_v)):,}".replace(",", ".")
+                elif val >= 10 or val == int(val):
+                    txt_n = f"{cur_v:.0f}"
+                else:
+                    txt_n = f"{cur_v:.1f}".replace(".", ",")
+                shown = pre + txt_n + rest
             else:
-                shown = rest
-            f = _font("Caladea-Bold.ttf", 230)
+                shown = spec["tekst"]
+            f = _font("Caladea-Bold.ttf", 230 if len(spec["tekst"]) <= 6 else 190)
             tw = dl.textlength(shown, font=f)
             sc = 0.9 + 0.1 * _ease(min(1, t / 0.5))
             dl.text(((W - tw) / 2, 560), shown, font=f, fill=WIT + (int(255 * _ease(min(1, t / 0.3))),))
