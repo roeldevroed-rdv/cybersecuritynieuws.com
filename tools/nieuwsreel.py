@@ -1,6 +1,9 @@
 """Maakt van een presentatorvideo (bijv. HeyGen-avatar) een nieuwsreel in huisstijl.
 
-  python -m tools.nieuwsreel <video.mp4> <slug> <script.txt> [--uit pad.mp4]
+  python -m tools.nieuwsreel <video.mp4> <slug> <script.txt> [--uit pad.mp4] [--social --haak "Korte haak?"]
+
+--social (Instagram/TikTok): geen opener, begroeting ("Hoi, ik ben ...") eruit geknipt, grote haak-tekst
+de eerste 2,8 s, zoom-in bij de start en punch-ins per zin, ondertitels hoger in beeld; afsluiter blijft.
 
 - Opener (±4 s): logo, rubriek, korte kop met blauw gemarkeerde woorden, eigen nieuwstune (tikkende puls + akkoordslagen).
 - Ondertiteling in huisstijl (wit op merkblauw), getimed op de pauzes in de spraak: elke zin uit
@@ -347,7 +350,30 @@ def tune_close(path: Path, secs: float) -> None:
 
 # ---------- samenstellen ----------
 
-def build(video: Path, slug: str, script: str, out: Path) -> None:
+def haak_png(text: str, path: Path) -> None:
+    """Grote haak-tekst (social-opening): wit op merkblauw, gecentreerd, max. 3 regels."""
+    f = _font("Caladea-Bold.ttf", 92)
+    probe = ImageDraw.Draw(Image.new("L", (1, 1)))
+    words, lines, cur = text.split(), [], ""
+    for w in words:
+        if cur and probe.textlength(cur + " " + w, font=f) > W - 160:
+            lines.append(cur); cur = w
+        else:
+            cur = (cur + " " + w).strip()
+    lines.append(cur)
+    img = Image.new("RGBA", (W, 130 * len(lines) + 40), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    y = 20
+    for l in lines:
+        tw = probe.textlength(l, font=f)
+        x = (W - tw) / 2
+        d.rounded_rectangle([x - 26, y, x + tw + 26, y + 116], radius=14, fill=BLUE + (245,))
+        d.text((x, y + 6), l, font=f, fill=WIT)
+        y += 130
+    img.save(path)
+
+
+def build(video: Path, slug: str, script: str, out: Path, social: bool = False, haak: str = "") -> None:
     from tools.instagram import _article
     a = _article(slug)
     a.setdefault("exploited", bool(a.get("kev")))
@@ -377,6 +403,14 @@ def build(video: Path, slug: str, script: str, out: Path) -> None:
         for p in parts:
             d = (e - s) * len(p) / tot
             cues.append((t, t + d + 0.15, p)); t += d
+    trim = 0.0
+    if social:  # begroeting ("Hoi, ik ben ...") eruit: video start bij het eerste nieuws
+        groet = [e for s0, e, t in aligned if re.match(r"(hoi|ik ben)\b", t.strip(), re.I)]
+        if groet:
+            nxt = [s0 for s0, e, t in aligned if s0 > max(groet)]
+            trim = max(0.0, (nxt[0] if nxt else max(groet)) - 0.12)
+        cues = [(a0 - trim, b0 - trim, t) for a0, b0, t in cues if a0 >= trim - 0.05]
+        starts = [a0 - trim for a0, b0, t in aligned if a0 >= trim - 0.05]
     # geen overlap: een ondertitel stopt zodra de volgende begint
     cues = [(s0, min(e0, cues[i + 1][0] - 0.02) if i + 1 < len(cues) else e0, txt) for i, (s0, e0, txt) in enumerate(cues)]
     with tempfile.TemporaryDirectory() as tmp:
@@ -392,22 +426,42 @@ def build(video: Path, slug: str, script: str, out: Path) -> None:
             (tune_open if kind == "open" else tune_close)(tmp / f"{kind}.wav", secs)
         label_png(tmp / "label.png")
         naambalk_png(tmp / "naam.png")
-        inputs, filt = ["-i", str(video), "-i", str(tmp / "label.png")], []
-        filt.append(f"[0:v]scale={W}:{H}:flags=lanczos,fps={FPS},setsar=1[v0]")
+        inputs, filt = (["-ss", f"{trim:.2f}"] if trim else []) + ["-i", str(video), "-i", str(tmp / "label.png")], []
+        if social:  # punch-in: bij elke nieuwe zin om en om 100% / 112% (plus zoom-in op de eerste 0,6 s)
+            z = "+".join(f"0.12*between(t,{a0:.2f},{(starts[i + 1] if i + 1 < len(starts) else 999):.2f})"
+                         for i, a0 in enumerate(starts) if i % 2 == 1) or "0"
+            filt.append(f"[0:v]scale={W}:{H}:flags=lanczos,fps={FPS},setsar=1,"
+                        f"scale=w='{W}*(1+{z}+0.15*max(0,1-t/0.6))':h='{H}*(1+{z}+0.15*max(0,1-t/0.6))':eval=frame,"
+                        f"crop={W}:{H},setsar=1[v0]")
+        else:
+            filt.append(f"[0:v]scale={W}:{H}:flags=lanczos,fps={FPS},setsar=1[v0]")
         filt.append("[v0][1:v]overlay=0:0[v1]")
         inputs += ["-i", str(tmp / "naam.png")]
-        filt.append("[v1][2:v]overlay=0:1080:enable='between(t,0.4,4.4)'[v2]")
+        filt.append(f"[v1][2:v]overlay=0:{1560 if social else 1080}:enable='between(t,0.4,4.4)'[v2]")
         last = "v2"
         for i, (s, e, txt) in enumerate(cues):
             png = tmp / f"sub{i}.png"
             subtitle_png(txt, png)
             inputs += ["-i", str(png)]
-            filt.append(f"[{last}][{i + 3}:v]overlay=0:1290:enable='between(t,{s:.2f},{e:.2f})'[s{i}]")
+            filt.append(f"[{last}][{i + 3}:v]overlay=0:{1120 if social else 1290}:enable='between(t,{s:.2f},{e:.2f})'[s{i}]")
             last = f"s{i}"
+        if social and haak:
+            haak_png(haak, tmp / "haak.png")
+            inputs += ["-i", str(tmp / "haak.png")]
+            filt.append(f"[{last}][{len(cues) + 3}:v]overlay=0:700:enable='between(t,0,2.8)'[hk]")
+            last = "hk"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", ";".join(filt),
                         "-map", f"[{last}]", "-map", "0:a", "-c:v", "libx264", "-crf", "19", "-pix_fmt", "yuv420p",
                         "-c:a", "pcm_s16le", "-ar", str(SR), "-ac", "2", str(tmp / "midden.mkv")], check=True)
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error",
+        if social:
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(tmp / "midden.mkv"),
+                            "-i", str(tmp / "dicht.mp4"), "-i", str(tmp / "dicht.wav"), "-filter_complex",
+                            "[0:v][0:a][1:v][2:a]concat=n=2:v=1:a=1[v][a];[a]loudnorm=I=-16:TP=-1.5:LRA=11[an]",
+                            "-map", "[v]", "-map", "[an]", "-c:v", "libx264", "-crf", "20", "-preset", "medium",
+                            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "44100",
+                            "-movflags", "+faststart", str(out)], check=True)
+        else:
+          subprocess.run(["ffmpeg", "-y", "-loglevel", "error",
                         "-i", str(tmp / "open.mp4"), "-i", str(tmp / "open.wav"),
                         "-i", str(tmp / "midden.mkv"),
                         "-i", str(tmp / "dicht.mp4"), "-i", str(tmp / "dicht.wav"),
@@ -431,7 +485,9 @@ def main() -> None:
     video, slug, script = Path(args[0]), args[1], Path(args[2]).read_text(encoding="utf-8")
     out = Path(sys.argv[sys.argv.index("--uit") + 1]) if "--uit" in sys.argv else ROOT / "content" / "instagram" / slug / "reel.mp4"
     out.parent.mkdir(parents=True, exist_ok=True)
-    build(video, slug, script, out)
+    haak = sys.argv[sys.argv.index("--haak") + 1] if "--haak" in sys.argv else ""
+    args = [a for a in args if a != haak]
+    build(video, slug, script, out, social="--social" in sys.argv, haak=haak)
 
 
 if __name__ == "__main__":
