@@ -52,7 +52,15 @@
     "phishing"
   ],
   "image_query": "university students laptop",
-  "image": null,
+  "image": {
+    "id": 10206633,
+    "file": "turnitin-hackers-hadden-ruim-anderhalve-maand-toegang-namen-en-e-mailadressen-gelekt.jpg",
+    "alt": "Turnitin: hackers hadden ruim anderhalve maand toegang, namen en e-mailadressen gelekt",
+    "credit": "geralt",
+    "credit_url": "https://pixabay.com/users/geralt-9301/",
+    "page_url": "https://pixabay.com/photos/students-park-campus-studying-10206633/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

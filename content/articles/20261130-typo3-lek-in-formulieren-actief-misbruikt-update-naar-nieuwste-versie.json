@@ -52,7 +52,15 @@
     "CMS"
   ],
   "image_query": "website code screen",
-  "image": null,
+  "image": {
+    "id": 944499,
+    "file": "typo3-lek-in-formulieren-actief-misbruikt-update-naar-nieuwste-versie.jpg",
+    "alt": "Lek in TYPO3-formulieren actief misbruikt: update naar 14.3.12, 13.4.40 of 12.4.52",
+    "credit": "lawrence_monk",
+    "credit_url": "https://pixabay.com/users/lawrence_monk-731125/",
+    "page_url": "https://pixabay.com/photos/code-coding-web-development-944499/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,
