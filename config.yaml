@@ -6,7 +6,7 @@ site:
   tagline: "Al het belangrijke cybersecuritynieuws op één plek"
   social:                         # sociale kanalen (footer + sameAs in JSON-LD); leeg = niet tonen
     instagram: "https://www.instagram.com/cybersecuritynieuws/"
-    linkedin: ""                  # LinkedIn-bedrijfspagina van CyberSecurityNieuws
+    linkedin: "https://www.linkedin.com/company/cybersecuritynieuws/"
   description: "Cybersecurity nieuws in het Nederlands: elke dag het laatste nieuws over hacks, datalekken, ransomware, phishing en kwetsbaarheden, met wat je moet doen."
   home_title: "Cybersecurity nieuws: hacks, datalekken en ransomware | CyberSecurityNieuws"
   home_h1: "Cybersecurity nieuws: het laatste nieuws over hacks, datalekken en ransomware"
