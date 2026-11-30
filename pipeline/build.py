@@ -188,8 +188,10 @@ class Site:
     def page(self, path: str, template: str, **ctx) -> None:
         out = DIST / path.strip("/") / "index.html" if not path.endswith(".html") else DIST / path.strip("/")
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(self.env.get_template(template).render(path=path, **ctx), encoding="utf-8")
-        if path.endswith("/"):
+        html = self.env.get_template(template).render(path=path, **ctx)
+        out.write_text(html, encoding="utf-8")
+        # alleen indexeerbare pagina's in de sitemap (geen noindex: paginering, zoeken, privacy enz.)
+        if path.endswith("/") and not re.search(r'<meta name="robots" content="[^"]*noindex', html):
             self.urls.append(path)
 
     def listing(self, base: str, title: str, items: list[dict], intro: str = "", **ctx) -> None:
