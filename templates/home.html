@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% block title %}{{ site.home_title or (site.name ~ " – " ~ site.tagline) }}{% endblock %}
 {% from "_macros.html" import card, badges %}
 
 {% block meta %}<meta property="og:type" content="website"><meta property="og:title" content="{{ site.name }} – {{ site.tagline }}"><meta property="og:description" content="{{ site.description }}">
@@ -18,7 +19,7 @@
 
 {% block main %}
 <div class="wrap">
-  <h1 class="visually-hidden">{{ site.name }} – {{ site.tagline }}</h1>
+  <h1 class="visually-hidden">{{ site.home_h1 or (site.name ~ " – " ~ site.tagline) }}</h1>
 
   {% if hero %}
   <section class="lead-grid">

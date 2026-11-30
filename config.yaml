@@ -7,7 +7,9 @@ site:
   social:                         # sociale kanalen (footer + sameAs in JSON-LD); leeg = niet tonen
     instagram: "https://www.instagram.com/cybersecuritynieuws/"
     linkedin: ""                  # LinkedIn-bedrijfspagina van CyberSecurityNieuws
-  description: "Al het belangrijke cybersecuritynieuws op één plek: elke dag het laatste nieuws over kwetsbaarheden, cyberaanvallen, ransomware, datalekken en AI-security."
+  description: "Cybersecurity nieuws in het Nederlands: elke dag het laatste nieuws over hacks, datalekken, ransomware, phishing en kwetsbaarheden, met wat je moet doen."
+  home_title: "Cybersecurity nieuws: hacks, datalekken en ransomware | CyberSecurityNieuws"
+  home_h1: "Cybersecurity nieuws: het laatste nieuws over hacks, datalekken en ransomware"
   language: "nl"
   # Laat leeg om het nieuwsbriefformulier te verbergen. Bijv. een Buttondown/Mailchimp form-action URL.
   newsletter_action: "https://73bd2c81.sibforms.com/serve/MUIFAN05maWbqZNpzmwcm_nnqMzVOj08MapRV0k_r5PUHISXfUcO6tcibfGRU3zBDuo2ktEUHAygjkNMitRLEQiH7ejjCgqptAEOG0Yel5xNWxuYQpkEkLSxvyfkXHuIGBgfGoFCyeMI0NFlzllPhl8m3rVmmrn0B96rbOc_QlOrMJZm1q92B3IFMm2POyOU22ZV_EhWWK60GMMtMA=="  # Brevo-formulier "Website"
