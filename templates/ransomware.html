@@ -2,6 +2,16 @@
 {% from "_macros.html" import card %}
 {% block title %}Ransomware-tracker – {{ site.name }}{% endblock %}
 {% block description %}Overzicht van ransomware-aanvallen en -incidenten, met de nadruk op Nederland en België, en wat je ervan kunt leren.{% endblock %}
+{% block jsonld %}<script type="application/ld+json">{{ {
+  "@context": "https://schema.org", "@type": "Article",
+  "headline": "Ransomware-tracker: alle ransomware-aanvallen op een rij",
+  "description": self.description()|striptags|trim,
+  "url": site.url ~ "/ransomware-tracker/", "inLanguage": "nl",
+  "datePublished": (rw[-1].published if rw else none), "dateModified": (rw[0].published if rw else none),
+  "author": {"@type": "Organization", "name": site.name, "url": site.url ~ "/"},
+  "publisher": {"@type": "NewsMediaOrganization", "name": site.name, "url": site.url ~ "/", "logo": {"@type": "ImageObject", "url": site.url ~ "/static/logo-512.png"}},
+  "mainEntity": {"@type": "ItemList", "numberOfItems": rw|length, "itemListElement": items_ld(rw)}
+}|tojson }}</script>{% endblock %}
 {% block main %}
 <div class="wrap">
   <header class="page-head"><p class="eyebrow">Tracker</p><h1>Ransomware-tracker</h1>
