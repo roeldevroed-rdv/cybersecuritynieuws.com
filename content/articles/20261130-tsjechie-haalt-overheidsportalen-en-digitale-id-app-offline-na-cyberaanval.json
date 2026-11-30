@@ -1,0 +1,68 @@
+{
+  "id": "20261130-tsjechie-haalt-overheidsportalen-en-digitale-id-app-offline-na-cyberaanval",
+  "slug": "tsjechie-haalt-overheidsportalen-en-digitale-id-app-offline-na-cyberaanval",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Tsjechië haalt overheidsportalen en digitale ID-app offline na cyberaanval",
+  "tldr": "Tsjechië heeft drie belangrijke digitale overheidsdiensten offline gehaald na een poging tot een cyberaanval, waaronder het burgerportaal en de app voor de digitale identiteitskaart. Er is volgens de autoriteiten geen bewijs van een datalek. Op het portaal verscheen de tekst 'Hacked by Gothic Panda', dezelfde boodschap als bij recente aanvallen in Andorra en Portugal.",
+  "meta_description": "Tsjechië haalde het burgerportaal en de digitale ID-app eDoklady offline na een cyberaanval. Dezelfde 'Gothic Panda'-tekst dook op in Andorra en Portugal.",
+  "body": "De Tsjechische overheid heeft afgelopen weekend drie grote digitale diensten offline gehaald na een poging tot een cyberaanval, [meldt The Record](https://therecord.media/czechia-cyberattack-europe-hackers). Het gaat om het burgerportaal, het portaal van de publieke dienstverlening en de app eDoklady, waarmee Tsjechen zich met hun telefoon kunnen identificeren in plaats van met hun identiteitskaart.\n\n## Wat is er gebeurd?\n\nHet Tsjechische Digitale en Informatieagentschap (DIA) zag zaterdagochtend een poging tot een aanval op het burgerportaal. Uit voorzorg gingen dat portaal en de twee andere diensten offline. Via het burgerportaal kunnen inwoners onder meer hun overheidspost lezen, aanvragen doen en documenten zoals hun rijbewijs verlengen. Maandagochtend werkten de drie diensten nog steeds niet.\n\nVolgens de autoriteiten is er bij een eerste onderzoek geen bewijs gevonden van een datalek. Het agentschap weet inmiddels hoe de aanval is uitgevoerd. De diensten zijn technisch klaar om weer online te gaan, maar eerst worden extra beveiligingsmaatregelen genomen. De nationale cyberbeveiligingsdienst NÚKIB geeft om veiligheidsredenen geen verdere details.\n\n## Wie zit erachter?\n\nDat is onduidelijk. Op de website van het burgerportaal verscheen de tekst 'Hacked by Gothic Panda enterprises'. Gothic Panda is een andere naam voor APT3, een Chinese spionagegroep. Maar die groep staat bekend om stille spionage, niet om het bekladden van websites. De Tsjechische autoriteiten hebben de aanval niet aan China of een andere groep toegeschreven, en er is geen bewijs dat APT3 erachter zit. Iedereen kan zo'n naam immers op een website zetten.\n\n## Zijn er meer aanvallen in Europa?\n\nJa. Zaterdag werd de website van de politie van Andorra beklad met dezelfde boodschap, en ook een grote Andorrese krant werd getroffen. Eerder deze maand gebeurde hetzelfde bij de gemeente Porto en het Openbaar Ministerie van Portugal. Of het om dezelfde aanvallers gaat, is niet bekend. In alle gevallen was volgens de betrokken instanties alleen de openbare website geraakt.\n\nMeer over aanvallen op overheden lees je in [de rubriek Overheid & wetgeving](/thema/overheid/).",
+  "actions": [
+    "Beheer je websites van een overheid of organisatie? Controleer of het contentmanagementsysteem en alle plug-ins up-to-date zijn.",
+    "Zorg voor monitoring die meldt als de inhoud van je website onverwacht verandert, zodat je een bekladding snel ziet.",
+    "Houd een draaiboek klaar om diensten uit voorzorg offline te halen en daarna gecontroleerd weer op te starten.",
+    "Neem claims in hackersberichten niet zomaar over: een groepsnaam op een website is geen bewijs van wie er echt achter zit."
+  ],
+  "faq": [
+    {
+      "q": "Zijn er gegevens van Tsjechische burgers gestolen?",
+      "a": "Volgens de Tsjechische autoriteiten is er bij een eerste onderzoek geen bewijs gevonden van een datalek."
+    },
+    {
+      "q": "Zit China achter de aanval?",
+      "a": "Dat is niet bevestigd. Op de website stond 'Hacked by Gothic Panda', een naam van een Chinese spionagegroep, maar de autoriteiten hebben de aanval aan niemand toegeschreven."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Europa"
+    ],
+    "doelgroep": [
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Tsjechië",
+    "cyberaanval",
+    "eDoklady",
+    "burgerportaal",
+    "Gothic Panda",
+    "APT3",
+    "Andorra",
+    "defacement"
+  ],
+  "image_query": "prague city",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Record",
+      "title": "Czechia suspends government portals, digital ID service after cyberattack",
+      "url": "https://therecord.media/czechia-cyberattack-europe-hackers"
+    }
+  ],
+  "published": "2026-11-30T14:25:39+00:00",
+  "model": "redactie",
+  "ig_title": "Tsjechië haalt overheidsportalen offline na cyberaanval",
+  "ig_highlight": "Tsjechië"
+}

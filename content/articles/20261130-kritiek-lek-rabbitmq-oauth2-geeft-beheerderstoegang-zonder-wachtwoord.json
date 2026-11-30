@@ -1,0 +1,73 @@
+{
+  "id": "20261130-kritiek-lek-rabbitmq-oauth2-geeft-beheerderstoegang-zonder-wachtwoord",
+  "slug": "kritiek-lek-rabbitmq-oauth2-geeft-beheerderstoegang-zonder-wachtwoord",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Kritiek lek in RabbitMQ geeft aanvallers beheerderstoegang zonder wachtwoord",
+  "tldr": "Een kritiek lek in de beheerplug-in van berichtenbroker RabbitMQ laat iedereen die de beheerpoort kan bereiken een beheerderstoken aanmaken, zonder in te loggen. Het gaat alleen om installaties die de beheeromgeving via OAuth2 laten inloggen met een client secret. Updates naar 4.4.1 of 4.3.8 dichten het lek.",
+  "meta_description": "Kritiek RabbitMQ-lek (CVSS 9.1) geeft zonder inloggen beheerdersrechten bij OAuth2-installaties. Update naar 4.4.1 of 4.3.8 en scherm de beheerpoort af.",
+  "body": "In RabbitMQ, een veelgebruikte open source berichtenbroker waarmee applicaties berichten uitwisselen, zit een kritiek lek, [meldt The Hacker News](https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html). Iedereen die de beheerpoort kan bereiken, kan zonder inloggegevens een token met beheerdersrechten aanmaken. Het lek heeft het kenmerk GHSA-cfvg-5q96-8mhm en een CVSS-score van 9.1 uit 10. Een CVE-nummer is nog niet toegekend.\n\n## Wie loopt risico?\n\nNiet elke RabbitMQ-installatie is kwetsbaar. Het gaat om omgevingen die de beheeromgeving laten inloggen via OAuth2, volgens de officiële handleiding: met de management-plug-in en de OAuth2-plug-in aan en een ingesteld client secret. De beheerplug-in heeft dan een onderdeel dat tokens doorgeeft, maar dat niet controleert wie de aanvraag doet. Volgens [GBHackers](https://gbhackers.com/critical-rabbitmq-vulnerability/) heeft een onderzoeker het lek gedemonstreerd op het officiële Docker-image van versie 4.4.0.\n\nMet beheerdersrechten kan een aanvaller berichten lezen, wachtrijen wissen, gebruikers aanmaken en de instellingen van de broker aanpassen. Omdat RabbitMQ vaak midden in bedrijfsprocessen zit, zoals bestellingen, betalingen en koppelingen tussen systemen, kan de schade groot zijn.\n\n## Is er een update?\n\nJa. Sinds 16 november zijn de versies 4.4.1 en 4.3.8 beschikbaar waarin het lek is gedicht. Voor de 4.2-reeks noemt GBHackers versie 4.2.13. Er zijn nog geen meldingen van actief misbruik, maar de technische details zijn openbaar, dus misbruik kan snel volgen. Het NCSC waarschuwde vandaag nog dat de tijd tussen bekendmaking en misbruik soms nog maar twee dagen is.\n\nLet op: een update verwijdert geen accounts die een aanvaller al heeft aangemaakt. Controleer dus ook of er onbekende gebruikers zijn. Meer kritieke lekken vind je in [de rubriek Kwetsbaarheden](/thema/kwetsbaarheden/).",
+  "actions": [
+    "Controleer of je RabbitMQ gebruikt met de management- en OAuth2-plug-in en een ingesteld client secret.",
+    "Update naar RabbitMQ 4.4.1 of 4.3.8 (of 4.2.13 voor de 4.2-reeks).",
+    "Zorg dat de beheerpoort (standaard 15672) niet vanaf internet bereikbaar is, maar alleen via een beheernetwerk of VPN.",
+    "Controleer na de update of er onbekende gebruikers of gewijzigde rechten zijn: de update verwijdert die niet.",
+    "Vernieuw het OAuth2-client secret en tokens als je vermoedt dat de beheerpoort open stond."
+  ],
+  "faq": [
+    {
+      "q": "Is elke RabbitMQ-server kwetsbaar?",
+      "a": "Nee. Alleen installaties waarbij de beheeromgeving via OAuth2 inlogt met een ingesteld client secret, zoals in de officiële handleiding beschreven."
+    },
+    {
+      "q": "Wordt het lek al misbruikt?",
+      "a": "Er zijn nog geen meldingen van actief misbruik, maar de details zijn openbaar. Update daarom zo snel mogelijk."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Open source"
+    ]
+  },
+  "keywords": [
+    "RabbitMQ",
+    "OAuth2",
+    "kwetsbaarheid",
+    "management plugin",
+    "GHSA-cfvg-5q96-8mhm",
+    "beheerdersrechten",
+    "update"
+  ],
+  "image_query": "server rack network",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Hacker News",
+      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html"
+    },
+    {
+      "name": "GBHackers",
+      "title": "Critical RabbitMQ Vulnerability Lets Hackers Gain Admin Access Without Authentication",
+      "url": "https://gbhackers.com/critical-rabbitmq-vulnerability/"
+    }
+  ],
+  "published": "2026-11-30T14:25:39+00:00",
+  "model": "redactie",
+  "ig_title": "Kritiek lek in RabbitMQ geeft beheerderstoegang",
+  "ig_highlight": "RabbitMQ"
+}
