@@ -34,9 +34,10 @@
     while (move.firstChild) half1.appendChild(move.firstChild);
     while (copy.firstChild) half2.appendChild(copy.firstChild);
     wrapper.appendChild(half1); wrapper.appendChild(half2);
-    var speed = Math.max(30, track.textContent.length / 6); // langere tekst = langzamer
-    wrapper.style.animationDuration = speed + "s";
     track.appendChild(wrapper);
+    // Vaste leessnelheid in pixels per seconde (onafhankelijk van schermbreedte en aantal berichten)
+    var PX_PER_SEC = 25;
+    wrapper.style.animationDuration = Math.max(30, half1.offsetWidth / PX_PER_SEC) + "s";
   }
 
   // ---- Relatieve tijden ("3 uur geleden") actueel houden; de site wordt alleen bij nieuwe content gebouwd ----
