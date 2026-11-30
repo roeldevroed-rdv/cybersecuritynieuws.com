@@ -1,0 +1,12 @@
+Ransomwaregroep DireWolf claimt 18 terabyte aan data gestolen bij Wolters Kluwer
+
+De ransomwaregroep DireWolf beweert zo'n 18 terabyte aan data te hebben gestolen bij het Nederlandse informatie- en softwarebedrijf Wolters Kluwer. Het bedrijf bevestigt dat het een cybersecurity-incident onderzoekt, maar zegt dat de bedrijfsvoering en de systemen van klanten gewoon werken.
+
+Wat moet je doen?
+- Ben je klant van Wolters Kluwer? Houd de berichten van het bedrijf in de gaten en wacht op bevestiging voordat je conclusies trekt.
+- Wees extra alert op mails over facturen, betaalgegevens of gewijzigde rekeningnummers die zogenaamd van Wolters Kluwer komen. Bel bij twijfel via een bekend nummer.
+- Gebruik je dezelfde inloggegevens bij Wolters Kluwer-diensten als elders? Wijzig ze en zet tweestapsverificatie aan.
+
+Lees het hele artikel via de link in onze bio (cybersecuritynieuws.com).
+
+#cybersecurity #cyberveiligheid #onlineveiligheid #ransomware #WoltersKluwer #DireWolf #nederland

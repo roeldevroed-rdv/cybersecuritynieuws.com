@@ -1,0 +1,12 @@
+Brits ministerie voor uitkeringen DWP bevestigt cyberaanval: systemen offline gehaald
+
+Het Britse Department for Work and Pensions (DWP), dat pensioenen en uitkeringen uitbetaalt aan miljoenen mensen, bevestigt een bewuste cyberaanval. Diensten zijn uit voorzorg offline gehaald.
+
+Wat moet je doen?
+- Ontvang je een uitkering of pensioen in het Verenigd Koninkrijk? Wees alert op mails, sms'jes en telefoontjes die naar de aanval verwijzen en vraag om gegevens of betalingen.
+- Zorg als organisatie voor een incidentresponsplan waarin staat welke systemen je bij een aanval offline haalt en wie dat besluit.
+- Oefen het herstel: test of je kritieke systemen na een noodstop veilig en snel weer kunt opstarten.
+
+Lees het hele artikel via de link in onze bio (cybersecuritynieuws.com).
+
+#cybersecurity #cyberveiligheid #onlineveiligheid #hackers #malware #DWP #DepartmentforWorkandPensions #cyberaanval
