@@ -47,7 +47,15 @@
     "defacement"
   ],
   "image_query": "prague city",
-  "image": null,
+  "image": {
+    "id": 3010407,
+    "file": "tsjechie-haalt-overheidsportalen-en-digitale-id-app-offline-na-cyberaanval.jpg",
+    "alt": "Tsjechië haalt overheidsportalen en digitale ID-app offline na cyberaanval",
+    "credit": "Julius_Silver",
+    "credit_url": "https://pixabay.com/users/Julius_Silver-4371822/",
+    "page_url": "https://pixabay.com/photos/prague-praha-winter-night-3010407/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

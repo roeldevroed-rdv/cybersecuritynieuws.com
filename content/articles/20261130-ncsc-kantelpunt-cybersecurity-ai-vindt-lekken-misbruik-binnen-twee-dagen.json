@@ -51,7 +51,15 @@
     "legacycode"
   ],
   "image_query": "computer code screen",
-  "image": null,
+  "image": {
+    "id": 924920,
+    "file": "ncsc-kantelpunt-cybersecurity-ai-vindt-lekken-misbruik-binnen-twee-dagen.jpg",
+    "alt": "NCSC: 'kantelpunt in cybersecurity', lekken worden nu binnen twee dagen misbruikt",
+    "credit": "StockSnap",
+    "credit_url": "https://pixabay.com/users/StockSnap-894430/",
+    "page_url": "https://pixabay.com/photos/coding-programming-working-macbook-924920/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,

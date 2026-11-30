@@ -47,7 +47,15 @@
     "update"
   ],
   "image_query": "server rack network",
-  "image": null,
+  "image": {
+    "id": 838384,
+    "file": "kritiek-lek-rabbitmq-oauth2-geeft-beheerderstoegang-zonder-wachtwoord.jpg",
+    "alt": "Kritiek lek in RabbitMQ geeft aanvallers beheerderstoegang zonder wachtwoord",
+    "credit": "blickpixel",
+    "credit_url": "https://pixabay.com/users/blickpixel-52945/",
+    "page_url": "https://pixabay.com/photos/it-server-server-cabinet-network-838384/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,
