@@ -1,0 +1,77 @@
+{
+  "id": "20261130-botnet-greedyrat-kaapt-goedkope-android-tv-boxen-en-verkoopt-je-internetverbinding",
+  "slug": "botnet-greedyrat-kaapt-goedkope-android-tv-boxen-en-verkoopt-je-internetverbinding",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Botnet GreedyRat kaapt goedkope Android tv-boxen en verkoopt je internetverbinding",
+  "tldr": "Het botnet GreedyRat heeft al jaren goedkope Android tv-boxen in handen en verkoopt ongemerkt de internetverbinding van de eigenaren door. Op een besmette box draaien zes tot acht apps die betaald krijgen voor het doorsturen van verkeer van anderen. De criminelen kunnen de boxen ook gebruiken voor DDoS-aanvallen. Bekende modellen zijn T95MAX, MXQ PRO en HK1 RBOX.",
+  "meta_description": "Botnet GreedyRat misbruikt goedkope Android tv-boxen om je internetverbinding te verkopen en DDoS-aanvallen uit te voeren. Zo check je of jouw box besmet is.",
+  "body": "Een botnet genaamd GreedyRat heeft al jaren grote aantallen goedkope Android tv-boxen in handen, [meldt The Hacker News](https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html) op basis van onderzoek van XLab, het onderzoeksteam van het Chinese beveiligingsbedrijf QiAnXin. De criminelen verdienen geld door de internetverbinding van de eigenaren door te verkopen, zonder dat die daar iets van merken.\n\n## Hoe werkt het?\n\nOp een besmette box draaien meestal zes tot acht programma's van bestaande 'bandbreedte-deel'-diensten, zoals Pawns.app, Honeygain en Repocket. Zulke diensten betalen gebruikers normaal gesproken om vrijwillig hun internetverbinding te delen. Bij GreedyRat gaat dat geld naar de criminelen, en weet de eigenaar van niets. XLab vond in totaal 15 van zulke programma's.\n\nHet verkeer van anderen loopt dan via jouw internetaansluiting. Als iemand daarmee iets strafbaars doet, lijkt het van jouw adres te komen. Daarnaast kunnen de criminelen via de box DDoS-aanvallen uitvoeren, apps installeren of verwijderen en de box op afstand besturen. Ze verhuren de boxen ook als 'cloudtelefoons' en verkopen kant-en-klaar besmette boxen via een eigen webwinkel.\n\n## Om welke apparaten gaat het?\n\nHet gaat om goedkope tv-boxen die vaak via webwinkels en marktplaatsen worden verkocht, onder meer de modellen **T95MAX, T95N, MXQ PRO, A95X F3 en HK1 RBOX**, en HY320-beamers met TXCZ-firmware. De oudste besmette software die XLab vond, dateert van augustus 2023.\n\n## Hoe groot is het?\n\nDat is niet precies bekend. Volgens de berichtgeving waren er meer dan 100.000 actieve apparaten per dag. Eén account bij een bandbreedte-dienst had op 28 september zelfs meer dan 450.000 actieve apparaten. Het totale aantal besmette boxen is onzeker.\n\nAndroid-apparaten zonder goede updates zijn vaker doelwit van malware. Lees ook hoe criminelen Android-telefoons aanvallen in ons bericht over [de bankmalware Godfather](/artikel/android-malware-godfather-tech-doet-zich-voor-als-182-banken/).",
+  "actions": [
+    "Heb je een goedkope Android tv-box van een onbekend merk, zoals T95MAX, MXQ PRO of HK1 RBOX? Haal hem van het netwerk als je twijfelt.",
+    "Kijk in de lijst met geïnstalleerde apps of er apps als Pawns, Honeygain of Repocket staan die je zelf niet hebt geïnstalleerd.",
+    "Een fabrieksreset helpt niet altijd: sommige boxen worden al besmet verkocht. Vervang de box bij twijfel door een bekend merk met updates.",
+    "Zet slimme apparaten zoals tv-boxen en beamers op een apart gastnetwerk, gescheiden van je computers en telefoons.",
+    "Koop streamingapparaten bij voorkeur van bekende merken die regelmatig beveiligingsupdates uitbrengen."
+  ],
+  "faq": [
+    {
+      "q": "Hoe weet ik of mijn tv-box besmet is?",
+      "a": "Dat is lastig te zien. Let op onbekende apps zoals Pawns, Honeygain of Repocket, een trage internetverbinding of veel netwerkverkeer terwijl de box niets doet."
+    },
+    {
+      "q": "Is het gevaarlijk als mijn internetverbinding wordt gedeeld?",
+      "a": "Ja. Verkeer van onbekenden loopt dan via jouw aansluiting, ook als het voor criminele doeleinden is. Bovendien kunnen de aanvallers de box op afstand besturen."
+    },
+    {
+      "q": "Zijn alle Android tv-boxen kwetsbaar?",
+      "a": "Nee. Het gaat vooral om goedkope boxen van onbekende merken. Apparaten van bekende merken met Google-certificering en updates lopen veel minder risico."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": [
+      "Android"
+    ]
+  },
+  "keywords": [
+    "GreedyRat",
+    "botnet",
+    "Android tv-box",
+    "bandbreedte",
+    "malware",
+    "XLab",
+    "DDoS"
+  ],
+  "image_query": "tv remote living room",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Hacker News",
+      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+      "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
+    },
+    {
+      "name": "CyberInsider",
+      "title": "GreedyRat botnet hijacks Android TV boxes to sell home internet bandwidth",
+      "url": "https://cyberinsider.com/greedyrat-android-tv-box-botnet/"
+    }
+  ],
+  "published": "2026-11-30T18:25:35+00:00",
+  "model": "redactie",
+  "ig_title": "Botnet kaapt goedkope Android tv-boxen",
+  "ig_highlight": "Android tv-boxen"
+}

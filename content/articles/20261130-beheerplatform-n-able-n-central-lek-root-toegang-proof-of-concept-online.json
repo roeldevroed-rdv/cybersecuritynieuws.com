@@ -1,0 +1,75 @@
+{
+  "id": "20261130-beheerplatform-n-able-n-central-lek-root-toegang-proof-of-concept-online",
+  "slug": "beheerplatform-n-able-n-central-lek-root-toegang-proof-of-concept-online",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Lek in beheerplatform N-able N-central geeft root-toegang, aanvalscode staat online",
+  "tldr": "Rapid7 heeft een derde lek in N-able N-central openbaar gemaakt, het beheerplatform waarmee veel IT-dienstverleners de computers van hun klanten beheren. Samen met twee eerder gedichte lekken kan een aanvaller zonder in te loggen de hele server overnemen. Er is aanvalscode online. Of er al een oplossing is voor het nieuwe lek, heeft N-able nog niet bevestigd.",
+  "meta_description": "Rapid7 publiceert aanvalscode voor een keten van drie lekken in N-able N-central. Installeer minimaal 2026.3 Hotfix 3 en schakel de beheerinterface af van internet.",
+  "body": "Beveiligingsbedrijf Rapid7 heeft een nieuw lek in N-able N-central openbaar gemaakt, [meldt het bedrijf in een blog](https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages/). N-central is een platform voor beheer op afstand (RMM). IT-dienstverleners (MSP's) en IT-afdelingen gebruiken het om updates, software en instellingen op duizenden computers tegelijk te beheren. Wie zo'n server overneemt, kan dus mogelijk ook bij alle aangesloten klanten komen.\n\n## Wat is het probleem?\n\nHet nieuwe lek, CVE-2026-125958, zit in de manier waarop N-central updates installeert. Het systeem controleert niet of een updatepakket echt van N-able komt: er is geen digitale handtekening nodig. Een beheerder kan daardoor een eigen pakket uploaden dat als root, de hoogste rechten, op de server wordt uitgevoerd. Rapid7 geeft het lek de score 7,5 op 10 (hoog).\n\nOp zichzelf is daarvoor een beheerdersaccount nodig. Maar Rapid7 koppelde het aan twee lekken die het eerder dit jaar vond, CVE-2026-86206 en CVE-2026-86207. Met die keten kan een aanvaller **zonder in te loggen** eigen code als root uitvoeren op een kwetsbare server. Rapid7 heeft een werkende proof-of-concept getoond tegen versie 2026.3.1.10.\n\n## Is er een update?\n\nDeels. De eerste twee lekken zijn op 8 september gedicht in **N-central 2026.3 Hotfix 3**. Zonder die twee werkt de volledige keten zonder inlog niet meer. Voor het derde lek heeft N-able wel een advies gepubliceerd, maar volgens Rapid7 heeft het bedrijf niet bevestigd of er al een oplossing beschikbaar is.\n\nEr zijn nog geen meldingen dat de lekken al worden misbruikt. Nu de technische details en aanvalscode openbaar zijn, kan dat snel veranderen. Het NCSC waarschuwde onlangs nog dat lekken steeds sneller worden misbruikt na publicatie ([lees meer](/artikel/ncsc-kantelpunt-cybersecurity-ai-vindt-lekken-misbruik-binnen-twee-dagen/)).\n\n## Waarom is dit belangrijk voor het mkb?\n\nVeel kleine bedrijven hebben geen eigen IT-afdeling en besteden het beheer uit aan een IT-dienstverlener. Aanvallers richten zich daarom graag op beheersoftware van MSP's: met één inbraak bereiken ze tientallen klanten tegelijk, bijvoorbeeld voor ransomware ([wat is ransomware?](/artikel/wat-is-ransomware/)).",
+  "actions": [
+    "Gebruik je N-central zelf: installeer minimaal versie 2026.3 Hotfix 3, of nieuwer, zodat de keten zonder inlog niet meer werkt.",
+    "Volg het advies van N-able over CVE-2026-125958 en installeer een update zodra die er is.",
+    "Maak de beheerinterface van N-central niet direct bereikbaar vanaf internet, maar alleen via VPN of een beperkte lijst IP-adressen.",
+    "Controleer beheerdersaccounts en logbestanden op onbekende accounts en vreemde updatepakketten.",
+    "Besteed je IT-beheer uit? Vraag je IT-dienstverlener of ze N-central gebruiken en of de updates zijn geïnstalleerd."
+  ],
+  "faq": [
+    {
+      "q": "Wat is N-able N-central?",
+      "a": "N-central is software voor beheer op afstand (RMM). IT-dienstverleners en IT-afdelingen beheren er de computers, servers en updates van hun klanten of organisatie mee."
+    },
+    {
+      "q": "Wordt het lek al misbruikt?",
+      "a": "Er zijn nog geen meldingen van misbruik. Wel staat er aanvalscode online, waardoor het risico groter wordt."
+    },
+    {
+      "q": "Ben ik als klant van een IT-dienstverlener kwetsbaar?",
+      "a": "Alleen als jouw dienstverlener N-central gebruikt en de updates nog niet heeft geïnstalleerd. Vraag het je dienstverlener na."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "MKB",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "N-able",
+    "N-central",
+    "RMM",
+    "MSP",
+    "CVE-2026-125958",
+    "Rapid7",
+    "kwetsbaarheid"
+  ],
+  "image_query": "server room network",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-125958",
+    "CVE-2026-86206",
+    "CVE-2026-86207"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Rapid7",
+      "title": "CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages",
+      "url": "https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages"
+    }
+  ],
+  "published": "2026-11-30T18:25:35+00:00",
+  "model": "redactie",
+  "ig_title": "Lek in IT-beheersoftware N-central geeft root-toegang",
+  "ig_highlight": "root-toegang"
+}
