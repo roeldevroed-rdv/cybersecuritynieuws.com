@@ -1,0 +1,12 @@
+NCSC: 'kantelpunt in cybersecurity', lekken worden nu binnen twee dagen misbruikt
+
+Het Nationaal Cyber Security Centrum (NCSC) ziet een kantelpunt in de cybersecurity. Door AI worden veel meer kwetsbaarheden gevonden: dit jaar zijn er al meer dan 100.000 CVE-nummers uitgegeven.
+
+Wat moet je doen?
+- Maak een actueel overzicht van alle software en systemen in je organisatie, inclusief versies, zodat je bij een nieuw lek direct weet of je geraakt bent.
+- Patch kritieke en actief misbruikte lekken in systemen die aan internet hangen binnen 24 tot 48 uur, niet pas bij het volgende onderhoudsvenster.
+- Volg de vaste updatemomenten van je leveranciers, zoals Patch Tuesday van Microsoft, en plan daar capaciteit voor in.
+
+Lees het hele artikel via de link in onze bio (cybersecuritynieuws.com).
+
+#cybersecurity #cyberveiligheid #onlineveiligheid #beveiligingsupdate #updaten #NCSC #CVE #kwetsbaarheden #nederland

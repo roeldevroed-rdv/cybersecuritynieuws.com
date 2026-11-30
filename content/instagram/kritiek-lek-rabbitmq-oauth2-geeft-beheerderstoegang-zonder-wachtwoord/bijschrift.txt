@@ -1,0 +1,12 @@
+Kritiek lek in RabbitMQ geeft aanvallers beheerderstoegang zonder wachtwoord
+
+Een kritiek lek in de beheerplug-in van berichtenbroker RabbitMQ laat iedereen die de beheerpoort kan bereiken een beheerderstoken aanmaken, zonder in te loggen. Het gaat alleen om installaties die de beheeromgeving via OAuth2 laten inloggen met een client secret.
+
+Wat moet je doen?
+- Controleer of je RabbitMQ gebruikt met de management- en OAuth2-plug-in en een ingesteld client secret.
+- Update naar RabbitMQ 4.4.1 of 4.3.8 (of 4.2.13 voor de 4.2-reeks).
+- Zorg dat de beheerpoort (standaard 15672) niet vanaf internet bereikbaar is, maar alleen via een beheernetwerk of VPN.
+
+Lees het hele artikel via de link in onze bio (cybersecuritynieuws.com).
+
+#cybersecurity #cyberveiligheid #onlineveiligheid #beveiligingsupdate #updaten #RabbitMQ #OAuth2 #kwetsbaarheid

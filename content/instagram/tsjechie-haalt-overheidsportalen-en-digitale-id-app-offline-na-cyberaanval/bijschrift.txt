@@ -1,0 +1,12 @@
+Tsjechië haalt overheidsportalen en digitale ID-app offline na cyberaanval
+
+Tsjechië heeft drie belangrijke digitale overheidsdiensten offline gehaald na een poging tot een cyberaanval, waaronder het burgerportaal en de app voor de digitale identiteitskaart. Er is volgens de autoriteiten geen bewijs van een datalek.
+
+Wat moet je doen?
+- Beheer je websites van een overheid of organisatie? Controleer of het contentmanagementsysteem en alle plug-ins up-to-date zijn.
+- Zorg voor monitoring die meldt als de inhoud van je website onverwacht verandert, zodat je een bekladding snel ziet.
+- Houd een draaiboek klaar om diensten uit voorzorg offline te halen en daarna gecontroleerd weer op te starten.
+
+Lees het hele artikel via de link in onze bio (cybersecuritynieuws.com).
+
+#cybersecurity #cyberveiligheid #onlineveiligheid #hackers #malware #Tsjechië #cyberaanval #eDoklady
