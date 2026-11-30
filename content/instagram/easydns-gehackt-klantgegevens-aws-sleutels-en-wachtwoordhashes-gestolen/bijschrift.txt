@@ -1,0 +1,12 @@
+Domeinregistrar easyDNS gehackt: klantgegevens, AWS-sleutels en wachtwoordhashes gestolen
+
+Bij de Canadese domeinregistrar easyDNS hebben aanvallers klantgegevens, AWS-sleutels van klanten en wachtwoordhashes van bijna 29.000 mailboxen buitgemaakt. De hashes waren niet gezouten en dus makkelijker te kraken.
+
+Wat moet je doen?
+- Ben je klant van easyDNS? Vervang direct alle AWS-sleutels die je in het configuratiescherm had opgeslagen en controleer AWS CloudTrail op onbekende activiteit.
+- Gebruik je easyMail? Wijzig je mailwachtwoord, en ook elders als je hetzelfde wachtwoord gebruikt.
+- Stel bij de volgende login een nieuw wachtwoord in voor het configuratiescherm; easyDNS dwingt dat af.
+
+Lees het hele artikel via de link in onze bio (cybersecuritynieuws.com).
+
+#cybersecurity #cyberveiligheid #onlineveiligheid #datalek #privacy #easyDNS #AWS
