@@ -1,0 +1,66 @@
+{
+  "id": "20261130-brits-ministerie-dwp-bevestigt-cyberaanval-systemen-offline",
+  "slug": "brits-ministerie-dwp-bevestigt-cyberaanval-systemen-offline",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Brits ministerie voor uitkeringen DWP bevestigt cyberaanval: systemen offline gehaald",
+  "tldr": "Het Britse Department for Work and Pensions (DWP), dat pensioenen en uitkeringen uitbetaalt aan miljoenen mensen, bevestigt een bewuste cyberaanval. Diensten zijn uit voorzorg offline gehaald. Volgens het ministerie is er geen bewijs dat persoonsgegevens zijn gestolen en worden betalingen gewoon gedaan.",
+  "meta_description": "Het Britse uitkeringsministerie DWP haalde systemen offline na een bewuste cyberaanval. Geen bewijs van gestolen gegevens; uitkeringen worden gewoon betaald.",
+  "body": "Het Britse Department for Work and Pensions (DWP) is getroffen door een bewuste cyberaanval, [meldt SecurityWeek](https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/). Het DWP is het ministerie met het grootste budget van het Verenigd Koninkrijk en betaalt pensioenen en uitkeringen uit aan miljoenen mensen.\n\n## Wat is er gebeurd?\n\nHet incident werd donderdagavond ontdekt. Daarna haalde het ministerie uit voorzorg een reeks diensten offline, waarvan er zaterdag nog verschillende niet werkten. Op zaterdag bevestigde het DWP dat het ging om \"een poging om ongeautoriseerde toegang te krijgen tot onze systemen\". Wie erachter zit en hoe de aanvallers binnenkwamen, heeft het ministerie niet bekendgemaakt.\n\nHet DWP onderzoekt de aanval samen met externe specialisten, het Britse National Cyber Security Centre (NCSC) en het Government Cyber Coordination Centre.\n\n## Zijn er gegevens gestolen?\n\nVolgens het ministerie is er geen bewijs dat persoonsgegevens zijn buitgemaakt. Pensioenen en uitkeringen worden gewoon uitbetaald. Het onderzoek loopt nog, dus dat beeld kan veranderen: bij veel aanvallen blijkt pas later dat er toch data is gestolen.\n\n## Waarom is dit belangrijk?\n\nOverheidsdiensten die uitkeringen en pensioenen regelen, beheren gevoelige gegevens van bijna de hele bevolking. Dat maakt ze een aantrekkelijk doelwit voor criminelen en statelijke hackers. Het snel offline halen van systemen, zoals het DWP deed, kan voorkomen dat een aanval zich verder verspreidt, maar zorgt wel voor hinder voor burgers. Het is een les voor elke organisatie: zorg dat je weet welke systemen je kunt afsluiten en hoe je daarna veilig weer opstart.\n\nMeer over aanvallen op overheden lees je in [de rubriek Overheid & wetgeving](/thema/overheid/). Wil je weten hoe criminelen vaak binnenkomen, lees dan [wat phishing is](/artikel/wat-is-phishing/).",
+  "actions": [
+    "Ontvang je een uitkering of pensioen in het Verenigd Koninkrijk? Wees alert op mails, sms'jes en telefoontjes die naar de aanval verwijzen en vraag om gegevens of betalingen.",
+    "Zorg als organisatie voor een incidentresponsplan waarin staat welke systemen je bij een aanval offline haalt en wie dat besluit.",
+    "Oefen het herstel: test of je kritieke systemen na een noodstop veilig en snel weer kunt opstarten.",
+    "Leg vooraf contact met je nationale CERT, zoals het NCSC in Nederland of het CCB in België, zodat je bij een incident snel hulp krijgt."
+  ],
+  "faq": [
+    {
+      "q": "Zijn gegevens van Britse uitkeringsgerechtigden gestolen?",
+      "a": "Volgens het DWP is daar geen bewijs voor. Het onderzoek loopt nog."
+    },
+    {
+      "q": "Worden uitkeringen en pensioenen nog betaald?",
+      "a": "Ja. Volgens het ministerie gaan de betalingen gewoon door, ook al zijn sommige diensten tijdelijk offline."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Europa"
+    ],
+    "doelgroep": [
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "DWP",
+    "Department for Work and Pensions",
+    "cyberaanval",
+    "Verenigd Koninkrijk",
+    "overheid",
+    "NCSC"
+  ],
+  "image_query": "london government building",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "SecurityWeek",
+      "title": "UK's Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+      "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/"
+    }
+  ],
+  "published": "2026-11-30T12:26:02+00:00",
+  "model": "redactie",
+  "ig_title": "Brits uitkeringsministerie getroffen door cyberaanval",
+  "ig_highlight": "cyberaanval"
+}

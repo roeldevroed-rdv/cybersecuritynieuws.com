@@ -1,0 +1,68 @@
+{
+  "id": "20261130-ransomwaregroep-direwolf-claimt-datadiefstal-bij-wolters-kluwer",
+  "slug": "ransomwaregroep-direwolf-claimt-datadiefstal-bij-wolters-kluwer",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Ransomwaregroep DireWolf claimt 18 terabyte aan data gestolen bij Wolters Kluwer",
+  "tldr": "De ransomwaregroep DireWolf beweert zo'n 18 terabyte aan data te hebben gestolen bij het Nederlandse informatie- en softwarebedrijf Wolters Kluwer. Het bedrijf bevestigt dat het een cybersecurity-incident onderzoekt, maar zegt dat de bedrijfsvoering en de systemen van klanten gewoon werken. De claim zelf is nog niet bevestigd.",
+  "meta_description": "DireWolf claimt 18 TB aan data van Wolters Kluwer, met klantgegevens en broncode. Het bedrijf onderzoekt een incident; de claim is nog niet bevestigd.",
+  "body": "De ransomwaregroep DireWolf zegt dat het terabytes aan data heeft gestolen bij Wolters Kluwer, [meldt Security.NL](https://www.security.nl/posting/963636/Ransomwaregroep+claimt+grote+datadiefstal+bij+Wolters+Kluwer). Wolters Kluwer, met het hoofdkantoor in Alphen aan den Rijn, levert software en informatiediensten aan onder meer accountants, juristen, zorgverleners en het onderwijs. Het bedrijf bevestigt dat het een cybersecurity-incident onderzoekt.\n\n## Wat beweren de criminelen?\n\nOp hun eigen website beweren de criminelen zo'n achttien terabyte aan data te hebben buitgemaakt. Volgens hun claim gaat het om onder meer:\n\n- miljoenen accounts van studenten en docenten;\n- 17.000 Git-repositories met broncode;\n- facturen, bankinformatie en financiële gegevens van klanten;\n- productiedatabases en gegevens over abonnementen;\n- persoonlijke gegevens van medewerkers, contracten en juridische documenten.\n\nDit is niet bevestigd. Ransomwaregroepen overdrijven de omvang van hun buit regelmatig om de druk op een slachtoffer op te voeren.\n\n## Wat zegt Wolters Kluwer?\n\nHet bedrijf meldt op zijn website dat het onderzoekt wat er precies is gebeurd en welke informatie mogelijk is getroffen. Volgens Wolters Kluwer werken de bedrijfsvoering, de eigen systemen en die van klanten gewoon. Meer details heeft het bedrijf nog niet gegeven.\n\nHet is niet de eerste keer dat Wolters Kluwer met een aanval te maken heeft. In 2019 moest het bedrijf systemen offline halen na een ransomware-infectie, waardoor klanten van onder meer de belastingsoftware CCH dagenlang hinder hadden.\n\n## Wat betekent dit voor klanten?\n\nZolang niet duidelijk is welke gegevens zijn gestolen, is extra voorzichtigheid verstandig. Als de claim klopt, kunnen criminelen gegevens over facturen en contracten gebruiken voor geloofwaardige phishing of factuurfraude. Lees meer over [hoe ransomware werkt](/artikel/wat-is-ransomware/) en [wat je doet na een datalek](/artikel/datalek-wat-nu/).",
+  "actions": [
+    "Ben je klant van Wolters Kluwer? Houd de berichten van het bedrijf in de gaten en wacht op bevestiging voordat je conclusies trekt.",
+    "Wees extra alert op mails over facturen, betaalgegevens of gewijzigde rekeningnummers die zogenaamd van Wolters Kluwer komen. Bel bij twijfel via een bekend nummer.",
+    "Gebruik je dezelfde inloggegevens bij Wolters Kluwer-diensten als elders? Wijzig ze en zet tweestapsverificatie aan.",
+    "Beheer je koppelingen of API-sleutels met Wolters Kluwer-software? Overweeg die te vernieuwen als het bedrijf meer details geeft."
+  ],
+  "faq": [
+    {
+      "q": "Is bevestigd dat er data is gestolen bij Wolters Kluwer?",
+      "a": "Nee. Wolters Kluwer bevestigt alleen dat het een cybersecurity-incident onderzoekt. De claim van 18 terabyte aan gestolen data komt van de ransomwaregroep zelf."
+    },
+    {
+      "q": "Werken de diensten van Wolters Kluwer nog?",
+      "a": "Volgens het bedrijf wel: de bedrijfsvoering en de systemen van klanten zijn operationeel."
+    }
+  ],
+  "category": "ransomware",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Onderwijs",
+      "Financieel"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Wolters Kluwer",
+    "DireWolf",
+    "ransomware",
+    "datadiefstal",
+    "datalek",
+    "Alphen aan den Rijn"
+  ],
+  "image_query": "data center server",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Ransomwaregroep claimt grote datadiefstal bij Wolters Kluwer",
+      "url": "https://www.security.nl/posting/963636/Ransomwaregroep+claimt+grote+datadiefstal+bij+Wolters+Kluwer"
+    }
+  ],
+  "published": "2026-11-30T12:26:02+00:00",
+  "model": "redactie",
+  "ig_title": "Ransomwaregroep claimt datadiefstal bij Wolters Kluwer",
+  "ig_highlight": "Wolters Kluwer"
+}

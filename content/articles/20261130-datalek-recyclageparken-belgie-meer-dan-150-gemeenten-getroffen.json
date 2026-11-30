@@ -1,0 +1,83 @@
+{
+  "id": "20261130-datalek-recyclageparken-belgie-meer-dan-150-gemeenten-getroffen",
+  "slug": "datalek-recyclageparken-belgie-meer-dan-150-gemeenten-getroffen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalek bij recyclageparken groeit: meer dan 150 Belgische gemeenten getroffen",
+  "tldr": "Een hacker heeft gegevens buitgemaakt bij TWS, de softwareleverancier achter de toegangssystemen van veel Vlaamse recyclageparken. Volgens het Centrum voor Cybersecurity België (CCB) zijn er nu al meer dan 150 gemeenten getroffen. Het gaat onder meer om namen, adressen, geboortedata en rijksregisternummers. Bewoners moeten rekening houden met gerichte phishing.",
+  "meta_description": "Hack bij TWS, leverancier van recyclageparken, treft al meer dan 150 Belgische gemeenten. Rijksregisternummers gestolen. Zo herken je de phishing die volgt.",
+  "body": "Het datalek bij de Belgische recyclageparken is groter dan eerst gedacht. Volgens het Centrum voor Cybersecurity België (CCB) zijn inmiddels meer dan 150 gemeenten getroffen, [meldt VRT NWS](https://www.vrt.be/vrtnws/nl/2026/11/30/ccb-over-datalek-containerparken/). Eerder ging het nog om 82 en daarna om minstens 120 gemeenten. CCB-directeur Miguel De Bruycker geeft toe dat de volledige omvang nog niet duidelijk is.\n\n## Wat is er gebeurd?\n\nHet lek zit niet bij de gemeenten zelf, maar bij TWS, een softwareleverancier die voor gemeenten en afvalintercommunales de gegevens van bezoekers van recyclageparken beheert. Een hacker kreeg toegang tot een centrale server van het bedrijf. Op 25 november werd de aanval bekend. Het parket Oost-Vlaanderen is een onderzoek gestart en het CCB onderzoekt welke gegevens precies zijn gestolen. Volgens [VRT NWS](https://www.vrt.be/vrtnws/nl/2026/11/27/hack-bij-recyclageparken-secutec-maakt-lijst-van-betrokken-geme/) gaat het om gegevens van meer dan een miljoen Vlamingen.\n\n## Welke gegevens zijn gestolen?\n\nVolgens de [Stad Oostende](https://www.oostende.be/datalektws) gaat het mogelijk om naam, adres, geboortedatum, rijksregisternummer en andere gegevens van de identiteitskaart. In sommige gemeenten zijn ook rekeningnummers of nummerplaten buitgemaakt. De identiteitskaart zelf en de pincode zijn niet gelekt. De recyclageparken blijven gewoon open.\n\nEr circuleren lijsten met getroffen gemeenten, maar die zijn niet allemaal bevestigd. De Vereniging van Vlaamse Steden en Gemeenten (VVSG) vraagt daarom om gemeenten snel en rechtstreeks te informeren. Gemeenten moeten hun inwoners op de hoogte brengen zodra zij zelf zijn ingelicht.\n\n## Waarom is dit gevaarlijk?\n\nDe Bruycker raadt aan ervan uit te gaan dat de gegevens al op het darkweb staan. Met een naam, adres en rijksregisternummer kunnen oplichters heel geloofwaardige berichten sturen, bijvoorbeeld een nep-GAS-boete voor je nummerplaat of een telefoontje van 'je bank'. Lees ook [hoe je phishing herkent](/artikel/wat-is-phishing/) en [wat je doet na een datalek](/artikel/datalek-wat-nu/).",
+  "actions": [
+    "Ga ervan uit dat je gegevens gelekt zijn als je de afgelopen jaren een recyclagepark in Vlaanderen hebt bezocht, ook als je nog geen bericht van je gemeente hebt.",
+    "Geef nooit je rijksregisternummer, bankgegevens of wachtwoorden via mail, sms of telefoon, ook niet als de afzender je naam en adres kent.",
+    "Deel nooit een code van itsme of je identiteitskaart, ook niet als iemand zegt dat dit nodig is om je gegevens te beschermen.",
+    "Stuur verdachte berichten door naar verdacht@safeonweb.be en kijk op [Safeonweb](https://www.safeonweb.be/nl) voor actuele waarschuwingen.",
+    "Controleer je bankafschriften extra goed op onbekende afschrijvingen of domiciliëringen."
+  ],
+  "faq": [
+    {
+      "q": "Hoe weet ik of mijn gemeente getroffen is?",
+      "a": "Gemeenten moeten hun inwoners informeren zodra zij zijn ingelicht. De lijsten die rondgaan zijn niet allemaal bevestigd, dus volg de website van je eigen gemeente of afvalintercommunale."
+    },
+    {
+      "q": "Is mijn identiteitskaart nu onveilig?",
+      "a": "De kaart zelf en de pincode zijn niet gelekt, alleen gegevens zoals je rijksregisternummer en identiteitskaartnummer. Je hoeft je kaart dus niet te vervangen, maar wees alert op phishing."
+    },
+    {
+      "q": "Wie heeft de hack gepleegd?",
+      "a": "Dat is nog niet bekend. Het parket Oost-Vlaanderen en het CCB onderzoeken de aanval."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "datalek",
+    "recyclageparken",
+    "containerparken",
+    "TWS",
+    "CCB",
+    "rijksregisternummer",
+    "phishing",
+    "Vlaanderen"
+  ],
+  "image_query": "recycling center containers",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "VRT NWS",
+      "title": "Impact van datalek recyclageparken blijft groeien: nu al meer dan 150 gemeenten getroffen",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/ccb-over-datalek-containerparken/"
+    },
+    {
+      "name": "VRT NWS",
+      "title": "Hackers stalen gegevens van meer dan 1 miljoen Vlamingen via recyclageparken",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/11/27/hack-bij-recyclageparken-secutec-maakt-lijst-van-betrokken-geme/"
+    },
+    {
+      "name": "Stad Oostende",
+      "title": "Datalek van TWS systeem in de recyclageparken",
+      "url": "https://www.oostende.be/datalektws"
+    }
+  ],
+  "published": "2026-11-30T12:26:02+00:00",
+  "model": "redactie",
+  "ig_title": "Datalek recyclageparken treft 150 gemeenten",
+  "ig_highlight": "150 gemeenten"
+}
