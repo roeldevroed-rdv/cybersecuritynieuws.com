@@ -1,0 +1,72 @@
+{
+  "id": "20261130-cyber-security-raad-kabinet-moet-internet-ongemerkt-veilig-maken-voor-burgers",
+  "slug": "cyber-security-raad-kabinet-moet-internet-ongemerkt-veilig-maken-voor-burgers",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Cyber Security Raad: kabinet moet internet 'ongemerkt veilig' maken, met standaard phishingfilter",
+  "tldr": "De Cyber Security Raad vindt dat het kabinet burgers online niet langer aan hun lot mag overlaten. In het adviesrapport 'Ongemerkt veilig' pleit de raad voor minder voorlichting en meer technische bescherming, zoals een phishingfilter dat standaard aanstaat, één centraal loket voor hulp en hogere boetes voor slordige omgang met persoonsgegevens.",
+  "meta_description": "De Cyber Security Raad wil dat het kabinet internet ongemerkt veilig maakt: standaard phishingfilter, één loket voor slachtoffers en hogere boetes bij datalekken.",
+  "body": "Het kabinet moet het internet veiliger maken voor alle burgers en hen niet langer aan hun lot overlaten. Dat staat in het adviesrapport [Ongemerkt veilig](https://www.cybersecurityraad.nl/actueel/nieuws/2026/11/29/adviesrapport-ongemerkt-veilig) van de Cyber Security Raad (CSR), een onafhankelijk adviesorgaan van het kabinet. Volgens de raad moet de overheid minder inzetten op voorlichting en meer op een online omgeving die vanzelf veilig is, [meldt Security.NL](https://www.security.nl/posting/963579/CSR%3A+het+kabinet+moet+internet+voor+alle+burgers+veiliger+maken).\n\n## Waarom vindt de CSR dat het anders moet?\n\nJaarlijks worden volgens de raad zo'n 2,5 miljoen Nederlanders slachtoffer van cybercrime. Na een incident ligt de last vrijwel volledig bij het slachtoffer: die moet zelf de schade aantonen, aangifte doen en uitzoeken hoe hij accounts en apparaten terugkrijgt. Hulp bij technisch herstel is nergens geregeld. In de fysieke wereld is veiligheid een klassieke taak van de overheid, maar online ontbreekt die duidelijke verdeling van verantwoordelijkheden, stelt de CSR.\n\n## Wat stelt de raad voor?\n\n- **Eén centrale voordeur** voor meldingen, hulp en advies bij cybercrime.\n- **Een phishingfilter dat standaard aanstaat** voor alle internetgebruikers. Zo'n filter op basis van DNS waarschuwt als iemand een bekende phishingsite bezoekt. Nu werkt het alleen als je je zelf aanmeldt, vanwege Europese regels voor netneutraliteit. Daarvoor is een wetswijziging nodig. Eerder schreven we al dat [Nederland mogelijk zo'n standaardfilter krijgt](/artikel/nederland-krijgt-mogelijk-standaard-phishingfilter-via-internetprovider/).\n- **Meer verantwoordelijkheid voor organisaties bij datalekken**: maak concreet wat een organisatie na een ernstig datalek voor slachtoffers moet doen, met scherper toezicht en hogere boetes voor slordige omgang met persoonsgegevens.\n\nDat laatste sluit aan bij de [massaclaim tegen Odido](/artikel/stichting-sleept-odido-voor-rechter-om-datalek-minimaal-500-euro-per-persoon/), waarin gedupeerden nu zelf via de rechter een vergoeding moeten afdwingen. Het kabinet hoeft het advies niet over te nemen, maar moet er wel op reageren.",
+  "actions": [
+    "Zet nu al een phishingfilter aan: veel internetproviders en DNS-diensten bieden dat gratis aan.",
+    "Gebruik tweestapsverificatie en een wachtwoordmanager, zodat een gestolen wachtwoord minder schade doet.",
+    "Ben je slachtoffer van cybercrime? Doe aangifte bij de politie en meld fraude bij de Fraudehelpdesk.",
+    "Werk je bij een organisatie? Leg nu al vast wat je voor klanten doet na een datalek, zoals informeren en hulp bij het beveiligen van accounts."
+  ],
+  "faq": [
+    {
+      "q": "Wat is de Cyber Security Raad?",
+      "a": "Een onafhankelijk adviesorgaan van het kabinet met mensen uit overheid, bedrijfsleven en wetenschap. De raad adviseert gevraagd en ongevraagd over cybersecurity."
+    },
+    {
+      "q": "Komt er nu een verplicht phishingfilter?",
+      "a": "Nog niet. Het is een advies. Voor een filter dat standaard aanstaat is een wetswijziging nodig vanwege Europese regels voor netneutraliteit."
+    }
+  ],
+  "category": "overheid",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Cyber Security Raad",
+    "Ongemerkt veilig",
+    "phishingfilter",
+    "kabinet",
+    "datalek",
+    "cybercrime"
+  ],
+  "image_query": "family laptop home internet",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "CSR: het kabinet moet internet voor alle burgers veiliger maken",
+      "url": "https://www.security.nl/posting/963579/CSR%3A+het+kabinet+moet+internet+voor+alle+burgers+veiliger+maken"
+    },
+    {
+      "name": "Cyber Security Raad",
+      "title": "Adviesrapport Ongemerkt veilig",
+      "url": "https://www.cybersecurityraad.nl/actueel/nieuws/2026/11/29/adviesrapport-ongemerkt-veilig"
+    }
+  ],
+  "published": "2026-11-30T10:25:46+00:00",
+  "model": "redactie",
+  "ig_title": "Cyber Security Raad: maak internet ongemerkt veilig",
+  "ig_highlight": "ongemerkt veilig"
+}

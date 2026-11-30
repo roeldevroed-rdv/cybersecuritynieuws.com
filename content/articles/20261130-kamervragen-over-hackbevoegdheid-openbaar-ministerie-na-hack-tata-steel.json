@@ -1,0 +1,71 @@
+{
+  "id": "20261130-kamervragen-over-hackbevoegdheid-openbaar-ministerie-na-hack-tata-steel",
+  "slug": "kamervragen-over-hackbevoegdheid-openbaar-ministerie-na-hack-tata-steel",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Kamervragen over hackbevoegdheid OM na heimelijke hack van netwerk Tata Steel",
+  "tldr": "Het Openbaar Ministerie maakte bekend dat het in een strafrechtelijk onderzoek heimelijk het bedrijfsnetwerk van Tata Steel is binnengedrongen. Daarop stelt Kamerlid Van Houwelingen vragen aan minister Van Weel. Hij wil weten waarom het aantal onderzoeken met de hackbevoegdheid steeg van 13 in 2020 naar 56 in 2025, en of er een onafhankelijke toezichthouder komt.",
+  "meta_description": "Na de heimelijke hack van Tata Steel door het OM stelt een Kamerlid vragen over de hackbevoegdheid: gebruik steeg van 13 naar 56 onderzoeken. Komt er toezicht?",
+  "body": "In de Tweede Kamer zijn vragen gesteld aan minister Van Weel van Justitie en Veiligheid over de hackbevoegdheid van het Openbaar Ministerie (OM), [meldt Security.NL](https://www.security.nl/posting/963590/Kamervragen+over+hackbevoegdheid+van+Openbaar+Ministerie). Aanleiding is dat het OM onlangs zelf bekendmaakte dat het in het strafrechtelijk onderzoek naar Tata Steel 'heimelijk het digitale bedrijfsnetwerk' van het bedrijf is binnengedrongen. Hoe dat precies gebeurde, heeft het OM niet verteld.\n\n## Wat is de hackbevoegdheid?\n\nSinds 2019 mogen opsporingsdiensten onder strikte voorwaarden heimelijk computers en netwerken binnendringen, bijvoorbeeld om bewijs te verzamelen bij ernstige misdrijven. Daarvoor is toestemming van de rechter-commissaris nodig. De bevoegdheid staat in het Wetboek van Strafvordering.\n\n## Wat wil de Kamer weten?\n\nKamerlid Van Houwelingen (FVD) wil in zijn [Kamervragen](https://www.tweedekamer.nl/kamerstukken/kamervragen/detail?id=2026Z26606&did=2026D61562) onder meer weten:\n\n- waarom het aantal opsporingsonderzoeken waarin de hackbevoegdheid werd ingezet volgens de jaarverslagen steeg van 13 in 2020 naar 56 in 2025;\n- door welke diensten en bij welke soorten misdrijven de bevoegdheid is gebruikt;\n- hoe vaak gegevens uit een hack of tap zijn gebruikt in een ander onderzoek dan waarvoor toestemming was gegeven;\n- hoe vaak mensen die zijn gehackt of afgeluisterd dat achteraf te horen kregen, zoals de wet voorschrijft;\n- hoe de verdediging de betrouwbaarheid kan controleren van bewijs dat met commerciële hacksoftware is verkregen.\n\nOok vraagt hij of de minister een onafhankelijke toezichthouder wil instellen, vergelijkbaar met de toezichthouders die nu al meekijken bij de inlichtingendiensten AIVD en MIVD. De minister heeft drie weken voor een antwoord.\n\n## Waarom is dit belangrijk?\n\nDe hackbevoegdheid raakt aan de spanning tussen opsporing en privacy. Hacken door de overheid kan helpen bij het oplossen van ernstige misdrijven, maar vraagt om duidelijke grenzen en controle, ook omdat beveiligingslekken die opsporingsdiensten gebruiken, misbruikt kunnen worden door anderen. Meer nieuws over de overheid en cybersecurity vind je in [de rubriek Overheid & wetgeving](/thema/overheid/).",
+  "actions": [
+    "Ben je organisatie betrokken bij een strafrechtelijk onderzoek? Laat je juridisch adviseren over je rechten, ook als het gaat om digitale opsporing.",
+    "Houd je netwerk goed gelogd en gemonitord, zodat je ongebruikelijke toegang ziet, van wie dan ook.",
+    "Volg de beantwoording van de Kamervragen als je organisatie onder strenge regels voor gegevensverwerking valt."
+  ],
+  "faq": [
+    {
+      "q": "Mag het OM zomaar hacken?",
+      "a": "Nee. Sinds 2019 mogen opsporingsdiensten onder voorwaarden heimelijk computers binnendringen, maar alleen bij ernstige misdrijven en met toestemming van de rechter-commissaris."
+    },
+    {
+      "q": "Hoe vaak wordt de hackbevoegdheid gebruikt?",
+      "a": "Volgens de Kamervragen, op basis van jaarverslagen, steeg het aantal onderzoeken van 13 in 2020 naar 56 in 2025."
+    }
+  ],
+  "category": "overheid",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Overheid",
+      "Industrie & OT"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "hackbevoegdheid",
+    "Openbaar Ministerie",
+    "Tata Steel",
+    "Kamervragen",
+    "Van Weel",
+    "privacy"
+  ],
+  "image_query": "courthouse justice",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Kamervragen over hackbevoegdheid van Openbaar Ministerie",
+      "url": "https://www.security.nl/posting/963590/Kamervragen+over+hackbevoegdheid+van+Openbaar+Ministerie"
+    },
+    {
+      "name": "Tweede Kamer",
+      "title": "Kamervragen over de hackbevoegdheid van het OM",
+      "url": "https://www.tweedekamer.nl/kamerstukken/kamervragen/detail?id=2026Z26606&did=2026D61562"
+    }
+  ],
+  "published": "2026-11-30T10:25:46+00:00",
+  "model": "redactie",
+  "ig_title": "Kamervragen over hackbevoegdheid OM",
+  "ig_highlight": "hackbevoegdheid OM"
+}
