@@ -47,7 +47,15 @@
     "Alphen aan den Rijn"
   ],
   "image_query": "data center server",
-  "image": null,
+  "image": {
+    "id": 4922449,
+    "file": "ransomwaregroep-direwolf-claimt-datadiefstal-bij-wolters-kluwer.jpg",
+    "alt": "Ransomwaregroep DireWolf claimt 18 terabyte aan data gestolen bij Wolters Kluwer",
+    "credit": "This_is_Engineering",
+    "credit_url": "https://pixabay.com/users/This_is_Engineering-11384528/",
+    "page_url": "https://pixabay.com/photos/engineer-engineering-broadcast-4922449/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

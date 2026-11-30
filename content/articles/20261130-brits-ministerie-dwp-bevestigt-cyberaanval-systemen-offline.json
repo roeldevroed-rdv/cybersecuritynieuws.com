@@ -45,7 +45,15 @@
     "NCSC"
   ],
   "image_query": "london government building",
-  "image": null,
+  "image": {
+    "id": 4822338,
+    "file": "brits-ministerie-dwp-bevestigt-cyberaanval-systemen-offline.jpg",
+    "alt": "Brits ministerie voor uitkeringen DWP bevestigt cyberaanval: systemen offline gehaald",
+    "credit": "butti_s",
+    "credit_url": "https://pixabay.com/users/butti_s-3409346/",
+    "page_url": "https://pixabay.com/photos/uk-england-flag-taxi-london-4822338/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

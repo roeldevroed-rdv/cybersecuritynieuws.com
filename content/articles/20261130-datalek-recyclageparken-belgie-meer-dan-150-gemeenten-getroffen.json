@@ -52,7 +52,15 @@
     "Vlaanderen"
   ],
   "image_query": "recycling center containers",
-  "image": null,
+  "image": {
+    "id": 5051093,
+    "file": "datalek-recyclageparken-belgie-meer-dan-150-gemeenten-getroffen.jpg",
+    "alt": "Datalek bij recyclageparken groeit: meer dan 150 Belgische gemeenten getroffen",
+    "credit": "ivabalk",
+    "credit_url": "https://pixabay.com/users/ivabalk-782511/",
+    "page_url": "https://pixabay.com/photos/containers-waste-glass-recycling-5051093/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
