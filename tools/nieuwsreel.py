@@ -6,6 +6,7 @@
 de eerste 2,8 s, ondertitels hoger in beeld; afsluiter blijft. Met --zoom: vloeiende zooms per zin.
 --broll spec.json: eigen bewegende cyber-graphics als tussenbeeld over een regel van het script, bijv.
   [{"regel": 4, "type": "getal", "tekst": "18 TB", "sub": "aan data gestolen?"},
+   {"regel": 6, "tot": 7, "type": "stempel", "tekst": "Claim niet\nbevestigd", "sub": "..."},  (rood, over de presentator)
    {"regel": 5, "type": "lijst", "kop": "Wat zou er buit zijn?", "items": ["..."], "badge": "Niet bevestigd"}]
 
 - Opener (±4 s): logo, rubriek, korte kop met blauw gemarkeerde woorden, eigen nieuwstune (tikkende puls + akkoordslagen).
@@ -460,6 +461,44 @@ def broll_frames(spec: dict, secs: float, seed: int = 1):
         yield img.convert("RGB").tobytes()
 
 
+def stempel_frames(spec: dict, secs: float):
+    """Waarschuwing als 'stempel' over de presentator (transparant, RGBA): rood vlak met tekst dat
+    met een kleine 'bounce' in beeld komt, licht schuin, en zacht pulseert."""
+    tekst = spec.get("tekst", "Claim niet bevestigd")
+    sub = spec.get("sub", "")
+    f, fs = _font("Caladea-Bold.ttf", 104), _font("Carlito-Bold.ttf", 50)
+    probe = ImageDraw.Draw(Image.new("L", (1, 1)))
+    lines = tekst.upper().split("\n")
+    tw = max([probe.textlength(l, font=f) for l in lines] + ([probe.textlength(sub, font=fs) - 40] if sub else []))
+    bw, bh = int(tw + 150), 130 * len(lines) + (80 if sub else 0) + 60
+    card = Image.new("RGBA", (bw + 40, bh + 40), (0, 0, 0, 0))
+    d = ImageDraw.Draw(card)
+    d.rounded_rectangle([20, 20, 20 + bw, 20 + bh], radius=26, fill=DANGER + (240,), outline=WIT + (255,), width=8)
+    y = 44
+    for l in lines:
+        lw = probe.textlength(l, font=f)
+        d.text((20 + (bw - lw) / 2, y), l, font=f, fill=WIT)
+        y += 130
+    if sub:
+        sw = probe.textlength(sub, font=fs)
+        d.text((20 + (bw - sw) / 2, y + 6), sub, font=fs, fill=(255, 225, 225))
+    card = card.rotate(-4, resample=Image.BICUBIC, expand=True)
+    n = int(secs * FPS)
+    for fi in range(n):
+        t = fi / FPS
+        p_in = min(1.0, t / 0.35)
+        sc = (0.4 + 0.75 * _ease(p_in)) if p_in < 1 else 1.0 + 0.03 * math.sin((t - 0.35) * 6)
+        if 0.25 < t < 0.45:
+            sc = max(sc, 1.12 - 0.12 * (t - 0.25) / 0.2)
+        a = min(1.0, t / 0.15) * (1 - max(0.0, (t - (secs - 0.25)) / 0.25))
+        c = card.resize((max(1, int(card.width * sc)), max(1, int(card.height * sc))), Image.BICUBIC)
+        if a < 1:
+            c.putalpha(c.getchannel("A").point(lambda v: int(v * a)))
+        img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        img.alpha_composite(c, ((W - c.width) // 2, int(spec.get("y", 860) - c.height / 2)))
+        yield img.tobytes()
+
+
 def build(video: Path, slug: str, script: str, out: Path, social: bool = False, haak: str = "", broll: list | None = None) -> None:
     from tools.instagram import _article
     a = _article(slug)
@@ -532,20 +571,23 @@ def build(video: Path, slug: str, script: str, out: Path, social: bool = False, 
             r_i = int(spec["regel"]) - 1
             if not 0 <= r_i < len(unit_times):
                 continue
-            b0, b1 = unit_times[r_i]
+            r_j = min(int(spec.get("tot", spec["regel"])) - 1, len(unit_times) - 1)
+            b0, b1 = unit_times[r_i][0], unit_times[r_j][1]
             b0, b1 = b0 - trim + 0.05, b1 - trim + 0.25
             if b1 <= 0:
                 continue
             b0 = max(b0, 0.0)
             dur = b1 - b0
-            bp = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
-                                   "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-pix_fmt", "yuv420p",
-                                   "-crf", "19", str(tmp / f"broll{k}.mp4")], stdin=subprocess.PIPE)
-            for fr in broll_frames(spec, dur, seed=k + 3):
+            stempel = spec.get("type") == "stempel"
+            bfile = tmp / (f"broll{k}.mov" if stempel else f"broll{k}.mp4")
+            enc = ["-c:v", "qtrle"] if stempel else ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "19"]
+            bp = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgba" if stempel else "rgb24",
+                                   "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", *enc, str(bfile)], stdin=subprocess.PIPE)
+            for fr in (stempel_frames(spec, dur) if stempel else broll_frames(spec, dur, seed=k + 3)):
                 bp.stdin.write(fr)
             bp.stdin.close(); bp.wait()
             idx = len([x for x in inputs if x == "-i"])
-            inputs += ["-i", str(tmp / f"broll{k}.mp4")]
+            inputs += ["-i", str(bfile)]
             filt.append(f"[{idx}:v]format=rgba,fade=t=in:st=0:d=0.3:alpha=1,fade=t=out:st={max(0, dur - 0.3):.2f}:d=0.3:alpha=1,"
                         f"setpts=PTS-STARTPTS+{b0:.2f}/TB[br{k}]")
             filt.append(f"[{cur}][br{k}]overlay=0:0:eof_action=pass[vb{k}]")
