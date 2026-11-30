@@ -1,0 +1,12 @@
+Kritiek lek in Erlang/OTP laat aanvallers TLS-servers nadoen en versleuteld verkeer onderscheppen
+
+In Erlang/OTP, het platform onder onder meer RabbitMQ en Elixir-toepassingen, zit een kritiek lek (CVE-2026-124286, CVSS 9,1). Een TLS 1.2-client kan daardoor een nep-server accepteren, waarna een aanvaller versleuteld verkeer kan onderscheppen.
+
+Wat moet je doen?
+- Inventariseer welke systemen Erlang/OTP gebruiken, bijvoorbeeld RabbitMQ, CouchDB, ejabberd of eigen Elixir-toepassingen.
+- Update naar OTP 29.0.3, 28.5.0.9 of 27.3.4.14, of naar een leveranciersversie die deze fix bevat.
+- Kun je niet direct updaten? Beperk TLS-clients waar mogelijk tot TLS 1.3.
+
+Lees het hele artikel via de link in onze bio (cybersecuritynieuws.com).
+
+#cybersecurity #cyberveiligheid #onlineveiligheid #beveiligingsupdate #updaten #Erlang #OTP #TLS
