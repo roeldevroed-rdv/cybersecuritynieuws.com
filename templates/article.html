@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% block jsonld %}{% endblock %}
 {% block robots %}{% if a.example %}<meta name="robots" content="noindex">{% else %}{{ super() }}{% endif %}{% endblock %}
 {% from "_macros.html" import card, badges %}
 

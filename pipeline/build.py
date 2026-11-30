@@ -203,6 +203,11 @@ class Site:
                       page_num=n, pages=pages, base=base, **ctx)
 
 
+def items_ld(items: list[dict], site_url: str = "") -> list[dict]:
+    """ItemList-elementen (schema.org) voor overzichtspagina's."""
+    return [{"@type": "ListItem", "position": i, "url": site_url + a["url"], "name": a["title"]} for i, a in enumerate(items, 1)]
+
+
 def build(config: dict) -> None:
     arts = load_articles()
     if DIST.exists():
@@ -234,6 +239,7 @@ def build(config: dict) -> None:
             a["image"] = None  # geen (eigen gehoste) foto: typografisch beeld
         a["thumb"] = a["image"]["url"] if a.get("image") else a["art"]
     red = config.get("redactie") or {}
+    site.env.globals["items_ld"] = lambda items: items_ld(items, config["site"]["url"].rstrip("/"))
     site.env.globals.update(
         redactie=red, editor=red.get("hoofdredacteur") or f"Redactie {config['site']['name']}",
         threat=threat_level(arts), ads=active_ads(config), forms=config.get("forms") or {},

@@ -1,9 +1,23 @@
 {% extends "base.html" %}
+{% block jsonld %}{% endblock %}
 {% from "_macros.html" import card %}
 
 {% block title %}{{ title }}{% if page_num > 1 %} – pagina {{ page_num }}{% endif %} – {{ site.name }}{% endblock %}
 {% block description %}{{ intro or (title ~ ': het laatste cybersecuritynieuws in het Nederlands, met per bericht concreet advies.') }}{% endblock %}
-{% block meta %}<meta property="og:type" content="website"><meta property="og:title" content="{{ title }} – {{ site.name }}">{% endblock %}
+{% block meta %}<meta property="og:type" content="website"><meta property="og:title" content="{{ title }} – {{ site.name }}">
+<script type="application/ld+json">{{ {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": title,
+  "description": intro or (title ~ ': het laatste cybersecurity nieuws in het Nederlands.'),
+  "url": site.url ~ base ~ ("" if page_num == 1 else "pagina/" ~ page_num ~ "/"),
+  "inLanguage": "nl",
+  "isPartOf": {"@type": "WebSite", "name": site.name, "url": site.url ~ "/"},
+  "mainEntity": {"@type": "ItemList", "numberOfItems": items|length, "itemListElement": items_ld(items)},
+  "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": site.url ~ "/"},
+    {"@type": "ListItem", "position": 2, "name": title, "item": site.url ~ base}]}
+}|tojson }}</script>{% endblock %}
 {% block robots %}{% if page_num > 1 %}<meta name="robots" content="noindex,follow">{% else %}{{ super() }}{% endif %}{% endblock %}
 
 {% block main %}
