@@ -36,7 +36,7 @@
     wrapper.appendChild(half1); wrapper.appendChild(half2);
     track.appendChild(wrapper);
     // Vaste leessnelheid in pixels per seconde (onafhankelijk van schermbreedte en aantal berichten)
-    var PX_PER_SEC = 15;
+    var PX_PER_SEC = 20;
     wrapper.style.animationDuration = Math.max(30, half1.offsetWidth / PX_PER_SEC) + "s";
   }
 
