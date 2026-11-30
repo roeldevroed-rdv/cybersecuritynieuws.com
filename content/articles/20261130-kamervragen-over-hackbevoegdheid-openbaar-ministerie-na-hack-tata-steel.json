@@ -45,7 +45,15 @@
     "privacy"
   ],
   "image_query": "courthouse justice",
-  "image": null,
+  "image": {
+    "id": 4781577,
+    "file": "kamervragen-over-hackbevoegdheid-openbaar-ministerie-na-hack-tata-steel.jpg",
+    "alt": "Kamervragen over hackbevoegdheid OM na heimelijke hack van netwerk Tata Steel",
+    "credit": "LVER",
+    "credit_url": "https://pixabay.com/users/LVER-14914528/",
+    "page_url": "https://pixabay.com/photos/palace-justice-brussels-court-4781577/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,

@@ -46,7 +46,15 @@
     "cybercrime"
   ],
   "image_query": "family laptop home internet",
-  "image": null,
+  "image": {
+    "id": 4937854,
+    "file": "cyber-security-raad-kabinet-moet-internet-ongemerkt-veilig-maken-voor-burgers.jpg",
+    "alt": "Cyber Security Raad: kabinet moet internet 'ongemerkt veilig' maken, met standaard phishingfilter",
+    "credit": "Sunriseforever",
+    "credit_url": "https://pixabay.com/users/Sunriseforever-6314823/",
+    "page_url": "https://pixabay.com/photos/kids-the-internet-computer-notebook-4937854/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
