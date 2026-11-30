@@ -47,7 +47,15 @@
     "website gehackt"
   ],
   "image_query": "website code laptop",
-  "image": null,
+  "image": {
+    "id": 1076533,
+    "file": "kritiek-lek-wordpress-plugin-wp-rocket-actief-misbruikt-update-naar-3-24-2.jpg",
+    "alt": "Kritiek lek in WordPress-plug-in WP Rocket actief misbruikt: update naar 3.24.2",
+    "credit": "jamesmarkosborne",
+    "credit_url": "https://pixabay.com/users/jamesmarkosborne-1640589/",
+    "page_url": "https://pixabay.com/photos/code-html-digital-coding-web-1076533/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,

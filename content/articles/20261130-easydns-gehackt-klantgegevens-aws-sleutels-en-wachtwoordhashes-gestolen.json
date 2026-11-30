@@ -48,7 +48,15 @@
     "cloud"
   ],
   "image_query": "cloud network data",
-  "image": null,
+  "image": {
+    "id": 3044387,
+    "file": "easydns-gehackt-klantgegevens-aws-sleutels-en-wachtwoordhashes-gestolen.jpg",
+    "alt": "Domeinregistrar easyDNS gehackt: klantgegevens, AWS-sleutels en wachtwoordhashes gestolen",
+    "credit": "4832970",
+    "credit_url": "https://pixabay.com/users/4832970-4832970/",
+    "page_url": "https://pixabay.com/photos/hand-business-technology-data-3044387/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
