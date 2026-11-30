@@ -4,8 +4,9 @@
       Maakt slides (JPEG), reel en bijschrift (tools.instagram) en zet ze in content/instagram/<slug>/.
       Daarna committen en pushen: de site publiceert ze op https://cybersecuritynieuws.com/ig/<slug>/...
       (Instagram haalt media op via een openbare URL).
-  python -m tools.instagram_post ronde [--uren 3]
-      Voor elk nieuwsbericht (type nieuws) van de laatste 3 uur (rondes zijn elke 2 uur) dat nog niet op Instagram staat:
+  python -m tools.instagram_post ronde [--uren 24] [--max 1]
+      Plaatst per ronde maximaal 1 nieuwsbericht (tegen spamblokkades van Meta): het ernstigste nog niet geplaatste
+      bericht van de laatste 24 uur (actief misbruikt > kritiek > hoog ...; bij gelijke ernst het nieuwste):
       klaarzetten (alleen slides), committen + pushen, wachten tot het online staat, carrousel plaatsen,
       log committen. Hoort bij elke nieuwsronde (stap 7 in CLAUDE.md).
   python -m tools.instagram_post plaatsen <slug> [--reel]
@@ -139,19 +140,27 @@ def _push(msg: str) -> None:
     sys.exit("Pushen mislukt")
 
 
-def ronde(uren: float = 3) -> None:
+def ronde(uren: float = 24, maximum: int = 1) -> None:
+    """Plaatst per ronde maximaal `maximum` post(s) (standaard 1, tegen spamblokkades van Meta).
+    Kiest uit nog niet geplaatste nieuwsberichten van de laatste `uren` uur: eerst de ernstigste
+    (actief misbruikt, kritiek, hoog ...), bij gelijke ernst de nieuwste. Oudere berichten vervallen."""
     grens = datetime.now(timezone.utc).timestamp() - uren * 3600
     log = _log()
-    nieuw = []
+    rang = {"kritiek": 0, "hoog": 1, "middel": 2, "laag": 3, "info": 4}
+    kandidaten = []
     for p in sorted((ROOT / "content" / "articles").glob("*.json")):
         a = json.loads(p.read_text(encoding="utf-8"))
-        if a.get("type", "nieuws") != "nieuws" or f"{a['slug']}:carrousel" in log:
+        if a.get("type", "nieuws") != "nieuws" or a.get("example") or f"{a['slug']}:carrousel" in log:
             continue
-        if datetime.fromisoformat(a["published"]).timestamp() >= grens:
-            nieuw.append(a["slug"])
-    if not nieuw:
+        ts = datetime.fromisoformat(a["published"]).timestamp()
+        if ts >= grens:
+            ernst = -1 if a.get("exploited") else rang.get(a.get("severity"), 5)
+            kandidaten.append((ernst, -ts, a["slug"]))
+    if not kandidaten:
         print("Instagram: niets nieuws te plaatsen.")
         return
+    nieuw = [slug for _, _, slug in sorted(kandidaten)[:maximum]]
+    print(f"Instagram: {len(kandidaten)} in de wachtrij, nu geplaatst: {', '.join(nieuw)}")
     for slug in nieuw:
         if not (IG_DIR / slug / "slide-5.jpg").exists():
             klaarzetten(slug, video=False)
@@ -163,8 +172,9 @@ def ronde(uren: float = 3) -> None:
 
 def main() -> None:
     if sys.argv[1:2] == ["ronde"]:
-        uren = float(sys.argv[sys.argv.index("--uren") + 1]) if "--uren" in sys.argv else 3
-        return ronde(uren)
+        uren = float(sys.argv[sys.argv.index("--uren") + 1]) if "--uren" in sys.argv else 24
+        maximum = int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else 1
+        return ronde(uren, maximum)
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if len(args) < 2 or args[0] not in ("klaarzetten", "plaatsen"):
         sys.exit(__doc__)
