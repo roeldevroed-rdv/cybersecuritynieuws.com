@@ -50,7 +50,15 @@
     "kwetsbaarheid"
   ],
   "image_query": "server room network",
-  "image": null,
+  "image": {
+    "id": 2476782,
+    "file": "beheerplatform-n-able-n-central-lek-root-toegang-proof-of-concept-online.jpg",
+    "alt": "Lek in beheerplatform N-able N-central geeft root-toegang, aanvalscode staat online",
+    "credit": "Akela999",
+    "credit_url": "https://pixabay.com/users/Akela999-5825566/",
+    "page_url": "https://pixabay.com/photos/electrical-data-center-2476782/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

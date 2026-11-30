@@ -51,7 +51,15 @@
     "DDoS"
   ],
   "image_query": "tv remote living room",
-  "image": null,
+  "image": {
+    "id": 2559790,
+    "file": "botnet-greedyrat-kaapt-goedkope-android-tv-boxen-en-verkoopt-je-internetverbinding.jpg",
+    "alt": "Botnet GreedyRat kaapt goedkope Android tv-boxen en verkoopt je internetverbinding",
+    "credit": "StockSnap",
+    "credit_url": "https://pixabay.com/users/StockSnap-894430/",
+    "page_url": "https://pixabay.com/photos/room-office-modern-lectronic-2559790/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
