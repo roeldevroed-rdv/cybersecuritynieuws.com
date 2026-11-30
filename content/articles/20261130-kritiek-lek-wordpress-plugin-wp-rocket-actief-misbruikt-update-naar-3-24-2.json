@@ -74,5 +74,7 @@
   "published": "2026-11-30T16:25:43+00:00",
   "model": "redactie",
   "ig_title": "Lek in WordPress-plug-in WP Rocket actief misbruikt",
-  "ig_highlight": "WP Rocket"
+  "ig_highlight": "WP Rocket",
+  "linkedin": true,
+  "linkedin_tekst": "Een kritiek lek in de populaire WordPress-plug-in WP Rocket (5,6 miljoen sites) wordt actief misbruikt. Beheert jouw organisatie of webbureau WordPress-sites met deze plug-in? Update direct naar versie 3.24.2 en controleer de site op achterdeurtjes. Alle details:"
 }

@@ -331,6 +331,7 @@ def build(config: dict) -> None:
         {"t": a["title"], "u": a["url"], "d": a["tldr"], "c": config["categories"].get(a["category"], ""),
          "l": a["all_labels"] + a["cves"], "p": a["published"][:10]} for a in arts], ensure_ascii=False))
     write_rss(config, arts[:40])
+    write_linkedin_feed(config, arts)
     url = config["site"]["url"].rstrip("/")
     lastmod = {a["url"]: a["published"][:10] for a in arts}
     (DIST / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -369,6 +370,22 @@ def write_llms_txt(config: dict, arts: list[dict]) -> None:
     lines += ["## Laatste nieuws", ""] + [f"- [{a['title']}]({url}{a['url']}): {a['tldr']}" for a in arts if a.get("type") != "gids"][:50]
     lines += ["", "## Over", "", f"- [Werkwijze en AI-transparantie]({url}/over/)", f"- [RSS-feed]({url}/rss.xml)", ""]
     (DIST / "llms.txt").write_text("\n".join(lines), encoding="utf-8")
+
+
+def write_linkedin_feed(config: dict, arts: list[dict]) -> None:
+    """linkedin.xml: alleen topberichten (veld `linkedin: true`, max. 2 per dag) voor automatisch posten via Make.
+    Beschrijving = `linkedin_tekst` (eigen LinkedIn-tekst) of de TL;DR; afbeelding als enclosure."""
+    s, url = config["site"], config["site"]["url"].rstrip("/")
+    def item(a):
+        img = (a.get("image") or {}).get("og") or f"{url}{a['cover']}"
+        return (f"<item><title>{escape(a['title'])}</title><link>{url}{a['url']}</link><guid>{url}{a['url']}</guid>"
+                f"<pubDate>{format_datetime(a['dt'])}</pubDate><description>{escape(a.get('linkedin_tekst') or a['tldr'])}</description>"
+                f'<enclosure url="{escape(img)}" type="image/{"jpeg" if ".jpg" in img else "png"}" length="0"/></item>\n')
+    items = "".join(item(a) for a in arts if a.get("linkedin") and a.get("type") == "nieuws")
+    (DIST / "linkedin.xml").write_text(
+        f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{escape(s["name"])} (LinkedIn)</title>'
+        f"<link>{url}/</link><description>Topberichten voor LinkedIn</description><language>nl</language>\n{items}</channel></rss>\n",
+        encoding="utf-8")
 
 
 def write_rss(config: dict, arts: list[dict]) -> None:

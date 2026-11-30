@@ -13,8 +13,9 @@
 Velden per concept: slug, title, tldr, meta_description, body (Markdown), actions [..], faq [{q,a}],
 category, labels {regio, doelgroep, sector, technologie}, keywords [..], severity, zero_day,
 patch_available, cves [..], sources [{name,title,url}], image_query (Engelse zoekterm voor Pixabay-foto,
-zonder personen, bijv. "server room"), optioneel hours_ago, ig_title (korte Instagram-kop) en ig_highlight
-(max. 3 woorden uit die kop die blauw gemarkeerd worden).
+zonder personen, bijv. "server room"), optioneel hours_ago, ig_title (korte Instagram-kop), ig_highlight
+(max. 3 woorden uit die kop die blauw gemarkeerd worden), linkedin (true = topbericht voor LinkedIn, max. 2 per dag)
+en linkedin_tekst (zakelijke LinkedIn-tekst, 2-4 zinnen, zonder link: die voegt Make toe).
 """
 from __future__ import annotations
 
@@ -131,9 +132,11 @@ def opslaan(path: str) -> None:
             "kev": [{"cve": x["cveID"], "product": f"{x.get('vendorProject','')} {x.get('product','')}".strip()} for x in k],
             "sources": d["sources"], "published": pub.isoformat(), "model": "redactie",
         }
-        for f in ("ig_title", "ig_highlight"):
+        for f in ("ig_title", "ig_highlight", "linkedin_tekst"):
             if d.get(f):
                 art[f] = d[f].strip()
+        if d.get("linkedin"):
+            art["linkedin"] = True
         (ARTICLES / f"{art['id']}.json").write_text(json.dumps(art, ensure_ascii=False, indent=2), encoding="utf-8")
         seen |= {s["url"] for s in d["sources"]}
         # ook de feed-varianten van dezelfde URL's (bijv. met ?channel=rss) als behandeld markeren
