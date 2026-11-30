@@ -19,6 +19,24 @@
     });
   }
 
+  // ---- Cookiebalk (Google Analytics, Consent Mode v2; standaard geweigerd) ----
+  var bar = document.getElementById("cookiebar");
+  if (bar) {
+    var keuze = null;
+    try { keuze = localStorage.getItem("csn-cookies"); } catch (e) {}
+    if (!keuze) bar.hidden = false;
+    bar.addEventListener("click", function (ev) {
+      var b = ev.target.closest("[data-cookies]"); if (!b) return;
+      var ja = b.getAttribute("data-cookies") === "ja";
+      try { localStorage.setItem("csn-cookies", ja ? "ja" : "nee"); } catch (e) {}
+      if (typeof gtag === "function") gtag("consent", "update", {analytics_storage: ja ? "granted" : "denied"});
+      bar.hidden = true;
+    });
+    document.querySelectorAll("[data-cookie-instellingen]").forEach(function (a) {
+      a.addEventListener("click", function (ev) { ev.preventDefault(); bar.hidden = false; });
+    });
+  }
+
   // ---- Ticker: inhoud verdubbelen voor een naadloze lus ----
   var track = document.querySelector(".ticker__track");
   if (track && track.children.length) {

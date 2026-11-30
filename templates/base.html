@@ -2,6 +2,13 @@
 <html lang="nl">
 <head>
   <meta charset="utf-8">
+  {% if analytics.ga4 %}<script>
+  window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  try { if (localStorage.getItem('csn-cookies') === 'ja') gtag('consent', 'update', {analytics_storage: 'granted'}); } catch (e) {}
+  gtag('js', new Date()); gtag('config', '{{ analytics.ga4 }}');
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id={{ analytics.ga4 }}"></script>{% endif %}
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% block title %}{{ site.name }} – {{ site.tagline }}{% endblock %}</title>
   {% block robots %}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">{% endblock %}
@@ -112,8 +119,12 @@
       </ul>
     </div>
   </div>
-  <div class="wrap footer__bottom small muted">© {{ year }} {{ site.domain }} · <a href="/colofon/">Colofon</a> · <a href="/privacy/">Privacy</a> · <a href="/cookies/">Cookies</a></div>
+  <div class="wrap footer__bottom small muted">© {{ year }} {{ site.domain }} · <a href="/colofon/">Colofon</a> · <a href="/privacy/">Privacy</a> · <a href="/cookies/">Cookies</a>{% if analytics.ga4 %} · <a href="#" data-cookie-instellingen>Cookie-instellingen</a>{% endif %}</div>
 </footer>
+{% if analytics.ga4 %}<div class="cookiebar" id="cookiebar" role="dialog" aria-label="Cookies" hidden>
+  <p>Mogen we met <strong>analytische cookies</strong> (Google Analytics) meten hoe de site wordt gebruikt? Zo maken we hem beter. Geen advertentiecookies. <a href="/cookies/">Meer info</a></p>
+  <div class="cookiebar__knoppen"><button type="button" class="btn" data-cookies="ja">Accepteren</button><button type="button" class="btn" data-cookies="nee">Weigeren</button></div>
+</div>{% endif %}
 <script src="/static/app.js?v={{ asset_v }}" defer></script>
 {% block scripts %}{% endblock %}
 {% if analytics.goatcounter %}<script data-goatcounter="https://{{ analytics.goatcounter }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>{% endif %}

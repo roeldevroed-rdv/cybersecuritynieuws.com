@@ -172,6 +172,7 @@ forms:
 # Bezoekersstatistieken zonder cookies (GoatCounter, gratis). Vul je code in, bijv. "cybersecuritynieuws".
 analytics:
   goatcounter: ""
+  ga4: ""                         # Google Analytics 4 Metings-ID (G-…); met cookiebalk + Consent Mode v2 (standaard geweigerd)
 
 # Advertenties. Elk item verschijnt in het genoemde slot, duidelijk gemarkeerd als "Advertentie".
 # Slots: sidebar (voorpagina + artikelen), artikel (onder "Wat moet je doen?"), voorpagina (tussen het nieuws).
