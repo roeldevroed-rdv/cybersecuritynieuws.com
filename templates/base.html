@@ -122,8 +122,8 @@
   <div class="wrap footer__bottom small muted">© {{ year }} {{ site.domain }} · <a href="/colofon/">Colofon</a> · <a href="/privacy/">Privacy</a> · <a href="/cookies/">Cookies</a>{% if analytics.ga4 %} · <a href="#" data-cookie-instellingen>Cookie-instellingen</a>{% endif %}</div>
 </footer>
 {% if analytics.ga4 %}<div class="cookiebar" id="cookiebar" role="dialog" aria-label="Cookies" hidden>
-  <p>Mogen we met <strong>analytische cookies</strong> (Google Analytics) meten hoe de site wordt gebruikt? Zo maken we hem beter. Geen advertentiecookies. <a href="/cookies/">Meer info</a></p>
-  <div class="cookiebar__knoppen"><button type="button" class="btn" data-cookies="ja">Accepteren</button><button type="button" class="btn" data-cookies="nee">Weigeren</button></div>
+  <p>Help ons de site beter te maken? Met Google Analytics zien we welke artikelen gelezen worden. Geen advertenties. <a href="/cookies/">Info</a></p>
+  <div class="cookiebar__knoppen"><button type="button" class="btn btn--small" data-cookies="ja">Prima</button><button type="button" class="btn btn--small" data-cookies="nee">Liever niet</button></div>
 </div>{% endif %}
 <script src="/static/app.js?v={{ asset_v }}" defer></script>
 {% block scripts %}{% endblock %}
