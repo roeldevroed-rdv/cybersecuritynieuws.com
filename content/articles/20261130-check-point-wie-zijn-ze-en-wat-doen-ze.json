@@ -1,0 +1,81 @@
+{
+  "id": "20261130-check-point-wie-zijn-ze-en-wat-doen-ze",
+  "slug": "check-point-wie-zijn-ze-en-wat-doen-ze",
+  "type": "gids",
+  "topic_id": null,
+  "title": "Check Point: wie zijn ze en wat doen ze?",
+  "tldr": "Check Point is een Israëlisch securitybedrijf dat in 1993 werd opgericht en met FireWall-1 de commerciële firewallmarkt op gang bracht. Tegenwoordig levert het beveiliging voor netwerk, cloud, werkplekken en e-mail vanuit één platform. In 2025 was de omzet ruim 2,7 miljard dollar.",
+  "meta_description": "Check Point uitgelegd: de pionier van de commerciële firewall, het huidige platform voor netwerk, cloud en werkplek, en recente overnames. Een neutraal profiel.",
+  "body": "Check Point Software Technologies werd in 1993 in Israël opgericht door Gil Shwed, Marius Nacht en Shlomo Kramer. Het bedrijf werd groot met **FireWall-1**, dat in 1994 voor het eerst werd getoond en geldt als de firewall waarmee de commerciële firewallmarkt begon, [aldus Wikipedia](https://en.wikipedia.org/wiki/Check_Point). Oprichter Gil Shwed was decennialang topman en is sinds december 2024 uitvoerend voorzitter. Nadav Zafrir is sindsdien de nieuwe CEO.\n\nOver 2025 kwam de omzet uit op ongeveer 2,7 miljard dollar, 6 procent meer dan een jaar eerder, [meldt het bedrijf in zijn jaarcijfers](https://www.checkpoint.com/press-releases/check-point-software-reports-fourth-quarter-and-2025-full-year-results/). Check Point is daarmee kleiner dan concurrenten als Palo Alto Networks en Fortinet, maar staat bekend als winstgevend.\n\n## Wat doet Check Point precies?\n\nVan oudsher draait alles om netwerkbeveiliging, maar het aanbod is breed geworden. Het bedrijf brengt zijn producten samen onder de naam **Infinity**:\n\n- **netwerkbeveiliging**: firewalls voor kantoren, datacenters en de cloud, met centraal beheer;\n- **cloudbeveiliging**: bescherming van cloudomgevingen en applicaties;\n- **werkplek en e-mail**: beveiliging van laptops, mobiele telefoons, e-mail en samenwerkingsapps;\n- **onderzoek**: Check Point Research publiceert geregeld onderzoek naar nieuwe aanvallen en malware.\n\n## Welke overnames deed Check Point?\n\nIn 2025 nam het bedrijf **Veriti** over, dat beveiligingsinstellingen van verschillende producten controleert en automatisch bijstelt. Begin 2026 volgden volgens Wikipedia drie Israëlische start-ups: Cyata, Cyclops en Rotate. Met zulke overnames verbreedt Check Point zijn platform, onder meer richting de beveiliging van AI.\n\n## Voor wie is Check Point interessant?\n\nCheck Point richt zich op organisaties van elke omvang en levert via partners en IT-dienstverleners ook aan het mkb. Belangrijke concurrenten zijn [Palo Alto Networks](/artikel/palo-alto-networks-wie-zijn-ze-en-wat-doen-ze/), [Fortinet](/artikel/fortinet-wie-zijn-ze-en-wat-doen-ze/), Cisco en Sophos. Net als bij andere firewallmakers geldt: lekken in de software worden actief gezocht, dus snel updaten blijft belangrijk.",
+  "actions": [
+    "Gebruik je Check Point-producten? Volg de beveiligingsadviezen van Check Point en installeer updates snel.",
+    "Maak beheerinterfaces en VPN-portalen niet onnodig bereikbaar vanaf het internet en zet tweestapsverificatie aan.",
+    "Vergelijk bij een keuze niet alleen de prijs, maar ook het beheer en hoe snel een leverancier lekken dicht.",
+    "Controleer waar je gegevens worden verwerkt en of dat past bij AVG en NIS2."
+  ],
+  "faq": [
+    {
+      "q": "Wat is FireWall-1?",
+      "a": "De firewall waarmee Check Point in de jaren negentig groot werd. Hij wordt gezien als de firewall waarmee de commerciële firewallmarkt begon."
+    },
+    {
+      "q": "Wat is Check Point Infinity?",
+      "a": "De verzamelnaam voor het platform van Check Point, waarin beveiliging voor netwerk, cloud, werkplek en e-mail samenkomt met centraal beheer."
+    },
+    {
+      "q": "Wie leidt Check Point?",
+      "a": "Sinds december 2024 is Nadav Zafrir CEO. Oprichter Gil Shwed is uitvoerend voorzitter."
+    }
+  ],
+  "category": "markt",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Firewalls & VPN",
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Check Point",
+    "firewall",
+    "FireWall-1",
+    "Infinity",
+    "Gil Shwed",
+    "Nadav Zafrir"
+  ],
+  "image_query": "network security firewall",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Check Point",
+      "title": "Check Point Software Reports Fourth Quarter and 2025 Full Year Results",
+      "url": "https://www.checkpoint.com/press-releases/check-point-software-reports-fourth-quarter-and-2025-full-year-results/"
+    },
+    {
+      "name": "Wikipedia",
+      "title": "Check Point",
+      "url": "https://en.wikipedia.org/wiki/Check_Point"
+    },
+    {
+      "name": "SEC (6-K Check Point)",
+      "title": "Check Point Software Technologies, kwartaalcijfers 2025",
+      "url": "https://www.sec.gov/Archives/edgar/data/1015922/000117891325001386/zk2533044.htm"
+    }
+  ],
+  "published": "2026-11-30T06:26:30+00:00",
+  "model": "redactie"
+}

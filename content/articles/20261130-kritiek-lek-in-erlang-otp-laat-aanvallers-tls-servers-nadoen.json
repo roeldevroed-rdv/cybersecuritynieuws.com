@@ -1,0 +1,74 @@
+{
+  "id": "20261130-kritiek-lek-in-erlang-otp-laat-aanvallers-tls-servers-nadoen",
+  "slug": "kritiek-lek-in-erlang-otp-laat-aanvallers-tls-servers-nadoen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Kritiek lek in Erlang/OTP laat aanvallers TLS-servers nadoen en versleuteld verkeer onderscheppen",
+  "tldr": "In Erlang/OTP, het platform onder onder meer RabbitMQ en Elixir-toepassingen, zit een kritiek lek (CVE-2026-124286, CVSS 9,1). Een TLS 1.2-client kan daardoor een nep-server accepteren, waarna een aanvaller versleuteld verkeer kan onderscheppen. Updates zijn beschikbaar in OTP 29.0.3, 28.5.0.9 en 27.3.4.14.",
+  "meta_description": "Kritiek lek CVE-2026-124286 in Erlang/OTP laat aanvallers TLS-servers nadoen en verkeer onderscheppen. Update naar OTP 29.0.3, 28.5.0.9 of 27.3.4.14.",
+  "body": "In Erlang/OTP is een kritiek beveiligingslek gevonden waarmee een aanvaller zich kan voordoen als een legitieme HTTPS- of TLS-server en zo versleuteld verkeer kan onderscheppen, [meldt The Hacker News](https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html). Het lek heeft het kenmerk CVE-2026-124286 en een CVSS-score van 9,1 uit 10. Erlang/OTP is een platform waarop onder meer de berichtensoftware RabbitMQ, de database CouchDB en veel toepassingen in de programmeertaal Elixir draaien.\n\n## Wat is het probleem?\n\nHet lek zit in de TLS-clientkant van Erlang/OTP, dus in software die zelf een beveiligde verbinding opzet met een andere server. Een client met TLS 1.2 die is ingesteld om de server volledig te controleren, kan onder bepaalde omstandigheden een verbinding afronden zonder dat de server zich echt bewijst. Een aanvaller die tussen de client en de server zit, bijvoorbeeld op hetzelfde netwerk, kan zich dan voordoen als de echte server en het verkeer meelezen of aanpassen.\n\nVolgens de beschrijving van het lek zijn alleen TLS 1.2- en DTLS 1.2-clients kwetsbaar. TLS 1.3 en de serverkant van Erlang/OTP zouden niet geraakt zijn. Het lek treft versies vanaf OTP 17.0, dus ook veel oudere installaties. Er zijn geen meldingen dat het lek al actief wordt misbruikt.\n\n## Welke versies zijn veilig?\n\nDe makers hebben het lek gedicht in **OTP 29.0.3, 28.5.0.9 en 27.3.4.14**, met bijbehorende versies van de ssl-module (11.7.3, 11.6.0.8 en 11.2.12.10). Die versies worden genoemd in meerdere beschrijvingen van de beveiligingsmelding; controleer ze voor de zekerheid in de officiële melding van het Erlang/OTP-project.\n\nKun je niet direct updaten? Een tijdelijke maatregel is TLS-clients alleen nog TLS 1.3 te laten gebruiken. Draai je software van een leverancier die Erlang meelevert, zoals RabbitMQ, houd dan de updates van die leverancier in de gaten. Meer over het belang van snel patchen lees je in ons overzicht van [actief misbruikte lekken](/actief-misbruikt/).",
+  "actions": [
+    "Inventariseer welke systemen Erlang/OTP gebruiken, bijvoorbeeld RabbitMQ, CouchDB, ejabberd of eigen Elixir-toepassingen.",
+    "Update naar OTP 29.0.3, 28.5.0.9 of 27.3.4.14, of naar een leveranciersversie die deze fix bevat.",
+    "Kun je niet direct updaten? Beperk TLS-clients waar mogelijk tot TLS 1.3.",
+    "Controleer bij leveranciers die Erlang in hun product meeleveren of en wanneer een update beschikbaar is."
+  ],
+  "faq": [
+    {
+      "q": "Ben ik als thuisgebruiker kwetsbaar?",
+      "a": "Nauwelijks direct. Erlang/OTP draait vooral op servers en in bedrijfssoftware. Het is vooral een zaak voor IT-beheerders en ontwikkelaars."
+    },
+    {
+      "q": "Is mijn RabbitMQ-server kwetsbaar?",
+      "a": "Dat hangt af van de meegeleverde Erlang-versie en of de server als TLS 1.2-client verbindingen maakt, bijvoorbeeld naar andere servers of diensten. Controleer de Erlang-versie en de updates van RabbitMQ."
+    },
+    {
+      "q": "Wordt het lek al misbruikt?",
+      "a": "Er zijn bij publicatie geen meldingen van actief misbruik, en het lek staat niet op de CISA-lijst van misbruikte lekken."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": [
+      "Open source",
+      "Linux"
+    ]
+  },
+  "keywords": [
+    "Erlang",
+    "OTP",
+    "TLS",
+    "CVE-2026-124286",
+    "RabbitMQ",
+    "Elixir"
+  ],
+  "image_query": "server encryption network",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-124286"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Hacker News",
+      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
+    }
+  ],
+  "published": "2026-11-30T06:25:16+00:00",
+  "model": "redactie",
+  "ig_title": "Kritiek lek in Erlang/OTP: update nu",
+  "ig_highlight": "Kritiek lek"
+}
