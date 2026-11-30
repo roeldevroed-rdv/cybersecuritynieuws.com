@@ -1,0 +1,71 @@
+{
+  "id": "20261130-turnitin-hackers-hadden-ruim-anderhalve-maand-toegang-namen-en-e-mailadressen-gelekt",
+  "slug": "turnitin-hackers-hadden-ruim-anderhalve-maand-toegang-namen-en-e-mailadressen-gelekt",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Turnitin: hackers hadden ruim anderhalve maand toegang, namen en e-mailadressen gelekt",
+  "tldr": "Plagiaatcontroleur Turnitin bevestigt dat aanvallers van 1 oktober tot 23 november toegang hadden tot systemen achter onder meer Similarity en Feedback Studio. Namen en e-mailadressen van een deel van de gebruikers zijn mogelijk buitgemaakt. Of ingeleverde werkstukken zijn ingezien, is niet bewezen maar ook niet uitgesloten. Let op phishing.",
+  "meta_description": "Turnitin bevestigt dat hackers van 1 oktober tot 23 november toegang hadden. Namen en e-mailadressen mogelijk gelekt. Studenten en docenten: let op phishing.",
+  "body": "Turnitin, het bedrijf achter de bekende plagiaatcontrole voor scholen en universiteiten, heeft nieuwe details gegeven over de cyberaanval die vorige week werd gemeld, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/). Aanvallers hadden van **1 oktober tot 23 november** toegang tot een deel van de systemen. Dat is ruim anderhalve maand.\n\n## Welke gegevens zijn gelekt?\n\nVolgens een brief van de topman van Turnitin gaat het mogelijk om namen en e-mailadressen van een deel van de gebruikers van de integriteitsproducten. De getroffen systemen ondersteunen onder meer Similarity, SimCheck, iThenticate en Feedback Studio: de diensten waarmee docenten werkstukken op plagiaat controleren en van feedback voorzien.\n\nTurnitin zegt geen bewijs te hebben dat ingeleverde werkstukken zijn ingezien. Het bedrijf heeft dat wel nog niet uitgesloten. Het onderzoek loopt, met hulp van onderzoeksbureau Kroll. Volgens Turnitin verzamelen de getroffen platforms geen identiteitsbewijzen of financiële gegevens van onderwijsinstellingen.\n\n## Waarom is dit relevant voor studenten en docenten?\n\nTurnitin wordt wereldwijd door scholen, hogescholen en universiteiten gebruikt. Een lijst met namen en e-mailadressen van studenten en docenten is aantrekkelijk voor oplichters. Zij kunnen daarmee geloofwaardige phishingmails sturen die lijken te komen van Turnitin of van de onderwijsinstelling zelf, bijvoorbeeld over een 'plagiaatmelding' of een 'beoordeling' waarvoor je moet inloggen.\n\nWas je e-mailadres eerder al bij een datalek betrokken? Lees in [onze gids](/artikel/datalek-wat-nu/) wat je kunt doen. Hoe je phishing herkent, lees je in [Wat is phishing?](/artikel/wat-is-phishing/).",
+  "actions": [
+    "Gebruik je Turnitin via je school of universiteit? Wees extra alert op mails over plagiaat, beoordelingen of je Turnitin-account.",
+    "Log niet in via een link in een mail, maar ga zelf naar de leeromgeving van je onderwijsinstelling.",
+    "Gebruik je hetzelfde wachtwoord voor Turnitin als elders? Wijzig het en zet waar mogelijk tweestapsverificatie aan.",
+    "Houd de berichten van je onderwijsinstelling en van Turnitin in de gaten."
+  ],
+  "faq": [
+    {
+      "q": "Zijn mijn werkstukken gestolen?",
+      "a": "Daar is volgens Turnitin geen bewijs voor, maar het bedrijf heeft het ook nog niet uitgesloten. Het onderzoek loopt."
+    },
+    {
+      "q": "Welke gegevens zijn wel gelekt?",
+      "a": "Mogelijk namen en e-mailadressen van een deel van de gebruikers van onder meer Similarity, iThenticate en Feedback Studio."
+    },
+    {
+      "q": "Hoe lang hadden de aanvallers toegang?",
+      "a": "Van 1 oktober tot 23 november 2026, ruim anderhalve maand."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Onderwijs"
+    ],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Turnitin",
+    "datalek",
+    "onderwijs",
+    "studenten",
+    "plagiaatcontrole",
+    "phishing"
+  ],
+  "image_query": "university students laptop",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Turnitin confirms student data exposed in education platform breach",
+      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
+    }
+  ],
+  "published": "2026-11-30T22:25:20+00:00",
+  "model": "redactie"
+}
