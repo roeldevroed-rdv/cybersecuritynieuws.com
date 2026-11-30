@@ -1,0 +1,73 @@
+{
+  "id": "20261130-cacti-lek-4http2shell-nu-actief-misbruikt-update-beschikbaar",
+  "slug": "cacti-lek-4http2shell-nu-actief-misbruikt-update-beschikbaar",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Cacti-lek 4HTTP2SHELL nu actief misbruikt, update is beschikbaar",
+  "tldr": "Aanvallers misbruiken het lek in netwerkmonitor Cacti, een dag nadat de aanvalscode online kwam. Er zijn bijna 1.800 aanvalspogingen gezien. Inmiddels zijn er patches voor Cacti 1.2.31, die ook in versie 1.2.32 komen. Installeer de update en zet het gastaccount uit.",
+  "meta_description": "Het Cacti-lek 4HTTP2SHELL wordt actief misbruikt: bijna 1.800 aanvalspogingen. Installeer de patch voor Cacti 1.2.31 of versie 1.2.32 en zet het gastaccount uit.",
+  "body": "Het lek in Cacti waarvoor vorige week aanvalscode verscheen, wordt nu actief misbruikt, [meldt SecurityWeek](https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/). Cacti is veelgebruikte open-source software om netwerkapparatuur zoals routers, switches en servers te monitoren. Wij schreven eerder over [de exploit, toen er nog geen update was](/artikel/ongepatcht-lek-in-cacti-laat-aanvallers-binnen-via-gastaccount/).\n\n## Wat is er veranderd?\n\nDe makers van Cacti hebben zaterdag patches uitgebracht voor versie 1.2.31, de 1.2.x-reeks en de ontwikkelversie. De oplossing komt ook in de volgende release, **Cacti 1.2.32**. Het gaat om een SQL-injectie met een ernstscore van 8,8 (hoog). Een CVE-nummer is er nog niet.\n\nVolgens Cacti kan elke ingelogde gebruiker met de standaardrol 'Normal User' via het lek de hele database lezen en aanpassen, beheerder worden en daarna commando's op de server uitvoeren. De openbare exploit, eerst 4HTTP2ROOT en nu 4HTTP2SHELL genoemd, gaat nog een stap verder: als het **gastaccount** aanstaat, is er helemaal geen account nodig. Vier gewone HTTP-verzoeken zijn genoeg om een shell op de server te krijgen.\n\n## Wordt het al misbruikt?\n\nJa. De eerste aanvalspogingen werden op 27 november gezien, een dag nadat de exploit online kwam. Beveiligingsbedrijven Previdian en watchTowr melden dat. Previdian zag bijna 1.800 pogingen. Volgens watchTowr is de aanval lastig te herkennen, omdat elk verzoek er op zichzelf normaal uitziet.\n\n## Waarom is dit gevaarlijk?\n\nEen monitoringserver heeft vaak toegang tot veel systemen in het netwerk, en soms ook inloggegevens om die apparaten uit te lezen. Een aanvaller die Cacti overneemt, kan van daaruit verder het netwerk in. Lees meer over [wat je doet na een inbraak of datalek](/artikel/datalek-wat-nu/).",
+  "actions": [
+    "Installeer de patch voor Cacti 1.2.31 of update naar 1.2.32 zodra die verschijnt.",
+    "Zet het gastaccount uit via Console > Configuration > Users, als je dat nog niet had gedaan.",
+    "Maak Cacti alleen bereikbaar vanaf het interne netwerk of via vpn, nooit direct vanaf internet.",
+    "Controleer gebruikersinstellingen en poller-instellingen op onverwachte wijzigingen.",
+    "Geef gebruikers alleen de rechten die ze nodig hebben en wijzig inloggegevens die in Cacti zijn opgeslagen als je misbruik vermoedt."
+  ],
+  "faq": [
+    {
+      "q": "Ben ik kwetsbaar als het gastaccount uitstaat?",
+      "a": "Minder, maar wel als een aanvaller een gewoon gebruikersaccount heeft. Elke gebruiker met de standaardrol kan via het lek beheerder worden. Installeer daarom ook de update."
+    },
+    {
+      "q": "Welke versie moet ik hebben?",
+      "a": "Cacti 1.2.31 met de patch van de makers, of versie 1.2.32 zodra die verschijnt."
+    },
+    {
+      "q": "Hoeveel aanvallen zijn er gezien?",
+      "a": "Beveiligingsbedrijf Previdian zag sinds 27 november bijna 1.800 aanvalspogingen."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": [
+      "Open source",
+      "Linux"
+    ]
+  },
+  "keywords": [
+    "Cacti",
+    "4HTTP2SHELL",
+    "SQL-injectie",
+    "netwerkmonitoring",
+    "actief misbruikt",
+    "watchTowr"
+  ],
+  "image_query": "network server rack",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "SecurityWeek",
+      "title": "'4HTTP2SHELL' Cacti Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/"
+    }
+  ],
+  "published": "2026-11-30T20:26:08+00:00",
+  "model": "redactie",
+  "linkedin_tekst": "Het lek 4HTTP2SHELL in netwerkmonitor Cacti wordt nu actief misbruikt: er zijn bijna 1.800 aanvalspogingen gezien. Er is inmiddels een patch voor Cacti 1.2.31. Gebruikt jouw organisatie Cacti? Installeer de update en zet het gastaccount uit. Alle details:",
+  "linkedin": true
+}

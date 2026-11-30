@@ -75,5 +75,7 @@
     }
   ],
   "published": "2026-11-27T06:25:49+00:00",
-  "model": "redactie"
+  "model": "redactie",
+  "updated": "2026-11-30T20:25:56+00:00",
+  "update_note": "Het lek wordt inmiddels actief misbruikt en de makers hebben een patch uitgebracht (komt in Cacti 1.2.32). Lees ons nieuwe bericht: 'Cacti-lek 4HTTP2SHELL nu actief misbruikt, update is beschikbaar'."
 }

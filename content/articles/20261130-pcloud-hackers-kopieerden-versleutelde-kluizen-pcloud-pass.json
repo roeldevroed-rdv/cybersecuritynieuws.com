@@ -1,0 +1,69 @@
+{
+  "id": "20261130-pcloud-hackers-kopieerden-versleutelde-kluizen-pcloud-pass",
+  "slug": "pcloud-hackers-kopieerden-versleutelde-kluizen-pcloud-pass",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "pCloud: hackers kopieerden versleutelde kluizen van wachtwoordmanager pCloud Pass",
+  "tldr": "Bij de aanval op wachtwoordmanager pCloud Pass hebben hackers niet alleen e-mailadressen, maar ook volledig versleutelde kopieën van de kluisgegevens kunnen inzien. Volgens pCloud zijn die onleesbaar zonder het hoofdwachtwoord, en dat is niet buitgemaakt. Een sterk hoofdwachtwoord is nu cruciaal.",
+  "meta_description": "Hackers zagen bij pCloud Pass e-mailadressen en versleutelde kopieën van kluisgegevens. Gebruik je pCloud Pass? Controleer je hoofdwachtwoord en let op phishing.",
+  "body": "Bij de aanval op wachtwoordmanager pCloud Pass konden de aanvallers meer zien dan eerst werd gemeld, [schrijft SecurityWeek](https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/). In een nieuwe melding aan gebruikers bevestigt het Zwitserse pCloud dat de aanvallers toegang hadden tot e-mailadressen én tot volledig versleutelde kopieën van de gegevens in pCloud Pass. Eerder meldde het bedrijf alleen dat e-mailadressen waren buitgemaakt ([lees ons eerste bericht](/artikel/pcloud-bevestigt-aanval-op-wachtwoordmanager-pcloud-pass/)).\n\n## Zijn mijn wachtwoorden nu in gevaar?\n\nVolgens pCloud niet direct. pCloud Pass werkt met zogeheten zero-knowledge-versleuteling: wachtwoorden, creditcardgegevens en notities worden op je eigen apparaat versleuteld met je hoofdwachtwoord. pCloud zegt dat de hoofdwachtwoorden niet zijn buitgemaakt, dus de gegevens zijn onleesbaar voor de aanvallers.\n\nToch is dit geen reden om achterover te leunen. Met een kopie van een versleutelde kluis kan een aanvaller ongestoord proberen het hoofdwachtwoord te raden. Is dat kort of eerder gebruikt, dan is die kans groter. Zo'n scenario speelde eerder bij andere wachtwoordmanagers.\n\n## Wat is er gebeurd?\n\nGebruikers meldden eind vorige week op Reddit dat ze mails kregen over nieuwe apparaten die met hun account waren verbonden. Die meldingen noemden een apparaat met de naam 'pd' en IP-adressen van pCloud zelf. Volgens een aantal gebruikers ging het om geslaagde inlogpogingen, terwijl ze tweestapsverificatie gebruikten. Verdachte apparaten zagen ze daarna niet in hun account staan. pCloud zegt dat de aanval snel is gestopt en dat alleen pCloud Pass is getroffen, niet de cloudopslag van pCloud. Het bedrijf waarschuwt voor phishingmails die zich voordoen als pCloud. In zijn verklaring wijst pCloud ook op AI: kwetsbaarheden in software waar online diensten op draaien, worden volgens het bedrijf sneller dan ooit gevonden, soms nog voordat de makers zelf een oplossing hebben.\n\nLees in [onze gids over wachtwoordmanagers](/artikel/wachtwoordmanager/) hoe je een sterk hoofdwachtwoord kiest.",
+  "actions": [
+    "Gebruik je pCloud Pass met een kort of hergebruikt hoofdwachtwoord? Kies direct een nieuw, lang en uniek hoofdwachtwoord.",
+    "Twijfel je over de sterkte van je oude hoofdwachtwoord? Wijzig dan ook de wachtwoorden van je belangrijkste accounts, zoals mail en bank.",
+    "Zet tweestapsverificatie aan op je pCloud-account en op je belangrijkste accounts.",
+    "Wees alert op mails die zich voordoen als pCloud en log alleen in via de app of door het adres zelf te typen."
+  ],
+  "faq": [
+    {
+      "q": "Kunnen de hackers mijn wachtwoorden lezen?",
+      "a": "Volgens pCloud niet: de gegevens zijn versleuteld met je hoofdwachtwoord en dat is niet buitgemaakt. Met een zwak hoofdwachtwoord kan een aanvaller wel proberen het te raden."
+    },
+    {
+      "q": "Is de cloudopslag van pCloud ook getroffen?",
+      "a": "Nee. Volgens pCloud is alleen de wachtwoordmanager pCloud Pass aangevallen."
+    },
+    {
+      "q": "Moet ik stoppen met een wachtwoordmanager?",
+      "a": "Nee. Een wachtwoordmanager met een sterk, uniek hoofdwachtwoord blijft veel veiliger dan overal hetzelfde wachtwoord gebruiken."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Europa"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "pCloud",
+    "pCloud Pass",
+    "wachtwoordmanager",
+    "datalek",
+    "versleutelde kluis",
+    "hoofdwachtwoord"
+  ],
+  "image_query": "password security lock",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "SecurityWeek",
+      "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+      "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/"
+    }
+  ],
+  "published": "2026-11-30T20:26:08+00:00",
+  "model": "redactie"
+}
