@@ -52,7 +52,15 @@
     "Nadav Zafrir"
   ],
   "image_query": "network security firewall",
-  "image": null,
+  "image": {
+    "id": 2117996,
+    "file": "check-point-wie-zijn-ze-en-wat-doen-ze.jpg",
+    "alt": "Check Point: wie zijn ze en wat doen ze?",
+    "credit": "ChristophMeinersmann",
+    "credit_url": "https://pixabay.com/users/ChristophMeinersmann-1576342/",
+    "page_url": "https://pixabay.com/photos/privacy-policy-it-computer-security-2117996/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,

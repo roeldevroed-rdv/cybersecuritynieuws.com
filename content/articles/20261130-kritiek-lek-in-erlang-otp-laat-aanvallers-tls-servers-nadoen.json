@@ -51,7 +51,15 @@
     "Elixir"
   ],
   "image_query": "server encryption network",
-  "image": null,
+  "image": {
+    "id": 4667362,
+    "file": "kritiek-lek-in-erlang-otp-laat-aanvallers-tls-servers-nadoen.jpg",
+    "alt": "Kritiek lek in Erlang/OTP laat aanvallers TLS-servers nadoen en versleuteld verkeer onderscheppen",
+    "credit": "StefanCoders",
+    "credit_url": "https://pixabay.com/users/StefanCoders-11782809/",
+    "page_url": "https://pixabay.com/photos/personal-data-personal-security-4667362/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,
