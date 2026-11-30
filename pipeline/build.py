@@ -320,7 +320,7 @@ def build(config: dict) -> None:
     for p in config.get("products") or []:
         items = [a for a in arts if product_matches(a, p["match"])]
         prod_items.append((p, items))
-        site.listing(f"/product/{p['slug']}/", f"Beveiligingsnieuws over {p['name']}", items, kind="Product",
+        site.listing(f"/product/{p['slug']}/", f"Beveiligingsnieuws over {p['name']}", items, kind="Product", onderwerp=p["name"],
                      intro=f"Alle kwetsbaarheden, updates en incidenten rond {p['name']}, met per bericht wat je moet doen.")
     site.page("/producten/", "producten.html", prod_items=prod_items)
     # Ransomware-tracker en Patch Tuesday
