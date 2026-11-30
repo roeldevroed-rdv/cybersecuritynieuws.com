@@ -240,7 +240,7 @@ def build(config: dict) -> None:
         analytics=config.get("analytics") or {}, products=config.get("products") or [],
         zoekmachines=config.get("zoekmachines") or {})
     valid = {a["url"] for a in arts} | {f"/thema/{c}/" for c in config["categories"]} | {"/gidsen/", "/actief-misbruikt/", "/weekoverzicht/", "/over/", "/redactie/", "/contact/",
-             "/adverteren/", "/nieuwsbrief/", "/ransomware-tracker/", "/patch-tuesday/", "/producten/",
+             "/adverteren/", "/nieuwsbrief/", "/ransomware-tracker/", "/phishing-check/", "/patch-tuesday/", "/producten/",
              "/privacy/", "/cookies/", "/colofon/"} | {f"/product/{p['slug']}/" for p in config.get("products") or []}
     trusted = set(config.get("trusted_domains", []))
     totals = defaultdict(int)
@@ -323,6 +323,8 @@ def build(config: dict) -> None:
     pt = [a for a in arts if "patch tuesday" in (a["title"] + " " + " ".join(a.get("keywords", []))).lower()]
     site.listing("/patch-tuesday/", "Patch Tuesday", pt, kind="Maandelijks",
                  intro="Elke tweede dinsdag van de maand brengen Microsoft, Adobe en anderen hun beveiligingsupdates uit. Hier vind je per maand wat je moet installeren en wat al wordt misbruikt.")
+    site.page("/phishing-check/", "phishing_check.html",
+              phishing=[a for a in arts if a.get("category") == "phishing" and a.get("type") == "nieuws"][:6])
     site.page("/over/", "about.html", labels=config["labels"])
     site.page("/404.html", "404.html")
 

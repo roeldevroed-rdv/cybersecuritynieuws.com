@@ -570,3 +570,23 @@ main { padding: 24px 0 64px; min-height: 60vh; }
 .social { display:flex; gap:16px; margin:16px 0 0; flex-wrap:wrap; }
 .social a { display:inline-flex; align-items:center; gap:6px; color: var(--muted, inherit); text-decoration:none; font-size:.9rem; }
 .social a:hover { color: var(--accent); }
+
+/* ---- Phishing-check ---- */
+.pc-note { background: var(--accent-soft); border-radius: var(--radius); padding: 12px 16px; margin: 0 0 24px; font-size: .92rem; }
+.pc-q { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); padding: 16px 18px 10px; margin: 0 0 14px; }
+.pc-q legend { font-weight: 700; padding: 0 6px; margin-left: -6px; }
+.pc-n { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--accent); color: #fff; font-size: .8rem; margin-right: 6px; }
+.pc-opt { display: flex; gap: 10px; align-items: flex-start; padding: 8px 6px; border-radius: 8px; cursor: pointer; }
+.pc-opt:hover { background: var(--accent-soft); }
+.pc-opt input { margin-top: 4px; accent-color: var(--accent); }
+.pc-btn { font-size: 1.05rem; padding: 12px 22px; margin-top: 6px; }
+.pc-err { color: var(--danger-ink); font-weight: 600; }
+.pc-result { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); padding: 22px; margin: 0 0 32px; box-shadow: var(--shadow); }
+.pc-verdict { font: 700 1.5rem/1.2 var(--serif); padding: 14px 16px; border-radius: 8px; margin: 0 0 12px; }
+.pc-verdict--hoog { background: var(--danger-soft); color: var(--danger-ink); }
+.pc-verdict--twijfel { background: var(--warn-soft); color: var(--warn); }
+.pc-verdict--laag { background: var(--ok-soft); color: var(--ok); }
+.pc-signalen li { margin: 4px 0; }
+.pc-small { font-size: .85rem; color: var(--muted); }
+.pc-result .btn { margin: 6px 8px 0 0; }
+.pc-latest { margin: 40px 0; }

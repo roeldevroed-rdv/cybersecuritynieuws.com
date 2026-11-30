@@ -1,0 +1,138 @@
+{% extends "base.html" %}
+{% from "_macros.html" import card %}
+
+{% block title %}Is dit phishing? Doe de gratis phishing-check – {{ site.name }}{% endblock %}
+{% block description %}Twijfel je over een e-mail, sms of WhatsApp-bericht? Beantwoord 8 korte vragen en zie direct of het waarschijnlijk phishing is en wat je moet doen.{% endblock %}
+
+{% block main %}
+<div class="wrap wrap--narrow">
+  <header class="page-head">
+    <p class="eyebrow">Gratis check</p>
+    <h1>Is dit phishing?</h1>
+    <p class="page-head__intro">Twijfel je over een e-mail, sms, WhatsApp-bericht of telefoontje? Beantwoord 8 korte vragen en zie meteen of het waarschijnlijk phishing is, en wat je nu moet doen.</p>
+  </header>
+
+  <div class="pc-note">🔒 Je hoeft het bericht nergens te plakken of te uploaden. De check werkt helemaal in je eigen browser; we slaan niets op.</div>
+
+  <form id="pc" class="pc" novalidate>
+    {% set vragen = [
+      ("kanaal", "Hoe kreeg je het bericht?", [("mail","E-mail",0),("sms","Sms",0),("whatsapp","WhatsApp of ander chatbericht",0),("telefoon","Telefoontje",0)]),
+      ("onverwacht", "Kwam het bericht onverwacht?", [("ja","Ja, ik verwachtte niets",2),("nee","Nee, ik verwachtte dit",0),("weet","Weet ik niet",1)]),
+      ("haast", "Moet je snel iets doen, of wordt er gedreigd?", [("ja","Ja (bijv. 'binnen 24 uur', 'account geblokkeerd', 'boete')",3),("nee","Nee",0)]),
+      ("actie", "Wat wordt er van je gevraagd?", [("inloggen","Klikken op een link en inloggen of gegevens invullen",3),("betalen","Iets betalen of geld overmaken",3),("code","Een code, pincode of wachtwoord doorgeven",4),("app","Een app of bestand installeren of openen",3),("niets","Niets, het is alleen informatie",0)]),
+      ("afzender", "Klopt de afzender precies? (e-mailadres, nummer, naam)", [("nee","Nee, het adres of nummer is vreemd",3),("weet","Weet ik niet / kan ik niet zien",1),("ja","Ja, het klopt precies",0)]),
+      ("bekende", "Doet iemand zich voor als bekende met een nieuw nummer?", [("ja","Ja (bijv. 'Hoi mam, dit is mijn nieuwe nummer')",4),("nee","Nee",0)]),
+      ("aanhef", "Hoe word je aangesproken?", [("algemeen","Algemeen ('Beste klant', of helemaal niet)",1),("naam","Met mijn naam",0)]),
+      ("te_mooi", "Klinkt het te mooi om waar te zijn, of juist heel eng?", [("ja","Ja (prijs gewonnen, terugbetaling, hacker heeft je gefilmd…)",2),("nee","Nee",0)])
+    ] %}
+    {% for key, vraag, opties in vragen %}
+    <fieldset class="pc-q">
+      <legend><span class="pc-n">{{ loop.index }}</span> {{ vraag }}</legend>
+      {% for val, label, w in opties %}
+      <label class="pc-opt"><input type="radio" name="{{ key }}" value="{{ val }}" data-w="{{ w }}"> <span>{{ label }}</span></label>
+      {% endfor %}
+    </fieldset>
+    {% endfor %}
+    <button type="submit" class="btn pc-btn">Bekijk de uitslag</button>
+    <p class="pc-err" id="pcErr" hidden>Beantwoord eerst alle vragen.</p>
+  </form>
+
+  <section id="pcResult" class="pc-result" hidden aria-live="polite">
+    <p class="pc-verdict" id="pcVerdict"></p>
+    <p id="pcUitleg"></p>
+    <ul id="pcSignalen" class="pc-signalen"></ul>
+    <h2>Wat moet je doen?</h2>
+    <ol id="pcStappen"></ol>
+    <p class="pc-small">Deze check geeft een inschatting op basis van bekende kenmerken van phishing, geen garantie. Twijfel je? Neem dan zelf contact op met de organisatie, via het nummer of de website die je zelf opzoekt, nooit via het bericht.</p>
+    <button type="button" class="btn btn--ghost" id="pcOpnieuw">Nog een bericht checken</button>
+    <button type="button" class="btn btn--ghost" id="pcDeel">Deel deze check</button>
+  </section>
+
+  <div class="prose">
+    <h2>Zo herken je phishing</h2>
+    <ul>
+      <li><strong>Haast en dreiging:</strong> "je account wordt geblokkeerd", "laatste herinnering", "binnen 24 uur".</li>
+      <li><strong>Een link om in te loggen of te betalen:</strong> banken en overheid vragen dat nooit via een link in een mail of sms.</li>
+      <li><strong>Vreemde afzender:</strong> een afwijkend e-mailadres of een onbekend nummer, ook al staat er een bekende naam bij.</li>
+      <li><strong>Vragen om codes:</strong> een echte bank, PostNL of DigiD vraagt nooit om je pincode, wachtwoord of een sms-code.</li>
+      <li><strong>"Hoi mam, nieuw nummer":</strong> bel altijd eerst het oude, bekende nummer voordat je iets overmaakt.</li>
+    </ul>
+    <p>Meer weten? Lees onze gidsen <a href="/artikel/wat-is-phishing/">Wat is phishing?</a>, <a href="/artikel/account-gehackt/">Account gehackt: wat nu?</a> en <a href="/artikel/tweestapsverificatie/">Tweestapsverificatie</a>.</p>
+  </div>
+
+  {% if phishing %}
+  <section class="pc-latest">
+    <h2>Laatste nieuws over phishing</h2>
+    <div class="cards">{% for a in phishing %}{{ card(a) }}{% endfor %}</div>
+  </section>
+  {% endif %}
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+(function () {
+  var form = document.getElementById("pc"), res = document.getElementById("pcResult");
+  var signaal = {
+    onverwacht: {ja: "Het bericht kwam onverwacht."},
+    haast: {ja: "Er wordt haast gemaakt of gedreigd. Dat is het nummer 1-kenmerk van phishing."},
+    actie: {inloggen: "Je moet via een link inloggen of gegevens invullen.", betalen: "Je moet iets betalen of geld overmaken.",
+            code: "Er wordt om een code, pincode of wachtwoord gevraagd. Dat doet een echte organisatie nooit.", app: "Je moet een app of bestand installeren of openen."},
+    afzender: {nee: "De afzender klopt niet.", weet: "Je kunt de afzender niet controleren."},
+    bekende: {ja: "Iemand doet zich voor als bekende met een nieuw nummer (vriend-in-noodfraude)."},
+    aanhef: {algemeen: "Je wordt niet bij naam aangesproken."},
+    te_mooi: {ja: "Het klinkt te mooi (of te eng) om waar te zijn."}
+  };
+  function val(n) { var e = form.querySelector('input[name="' + n + '"]:checked'); return e ? e : null; }
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var namen = ["kanaal","onverwacht","haast","actie","afzender","bekende","aanhef","te_mooi"], score = 0, lijst = [];
+    for (var i = 0; i < namen.length; i++) {
+      var e = val(namen[i]);
+      if (!e) { document.getElementById("pcErr").hidden = false; form.querySelector('[name="' + namen[i] + '"]').focus(); return; }
+      score += +e.dataset.w;
+      if (signaal[namen[i]] && signaal[namen[i]][e.value]) lijst.push(signaal[namen[i]][e.value]);
+    }
+    document.getElementById("pcErr").hidden = true;
+    var kanaal = val("kanaal").value, actie = val("actie").value, bekende = val("bekende").value === "ja";
+    var hard = actie === "code" || bekende || (val("haast").value === "ja" && (actie === "inloggen" || actie === "betalen"));
+    var niveau = (hard || score >= 7) ? "hoog" : (score >= 3 ? "twijfel" : "laag");
+    var v = document.getElementById("pcVerdict");
+    v.className = "pc-verdict pc-verdict--" + niveau;
+    v.textContent = {hoog: "🚨 Waarschijnlijk phishing", twijfel: "⚠️ Twijfelachtig: wees voorzichtig", laag: "✅ Weinig kenmerken van phishing"}[niveau];
+    document.getElementById("pcUitleg").textContent = {
+      hoog: "Dit bericht heeft duidelijke kenmerken van phishing of oplichting. Ga er niet op in.",
+      twijfel: "Er zitten kenmerken van phishing in. Reageer niet via het bericht zelf, maar controleer het eerst op een andere manier.",
+      laag: "We zien weinig kenmerken van phishing. Blijf wel alert: oplichters worden steeds slimmer."
+    }[niveau];
+    var ul = document.getElementById("pcSignalen"); ul.innerHTML = "";
+    lijst.forEach(function (t) { var li = document.createElement("li"); li.textContent = t; ul.appendChild(li); });
+    var st = [];
+    if (niveau !== "laag") {
+      st.push("Klik niet op links, open geen bijlagen en reageer niet op het bericht.");
+      if (kanaal === "mail") st.push("Stuur de e-mail door naar valse@fraudehelpdesk.nl (in België: verdacht@safeonweb.be) en verwijder hem daarna.");
+      if (kanaal === "sms" || kanaal === "whatsapp") st.push("Maak een schermafbeelding, blokkeer het nummer en verwijder het bericht. Meld het bij de Fraudehelpdesk (fraudehelpdesk.nl) of in België bij safeonweb.be.");
+      if (kanaal === "telefoon") st.push("Hang op. Bel zelf de organisatie terug via het nummer op hun officiële website of je bankpas.");
+      if (bekende) st.push("Bel je bekende op het oude, vertrouwde nummer voordat je iets doet. Maak nooit geld over op basis van alleen een chatbericht.");
+      st.push("Twijfel je? Neem zelf contact op met de organisatie via de website of het nummer dat je zelf opzoekt.");
+    } else {
+      st.push("Controleer links voordat je klikt: houd je muis erboven en kijk of het adres echt klopt.");
+      st.push("Log liever in via de app of door het adres zelf te typen, niet via een link in een bericht.");
+    }
+    st.push("Al geklikt, ingelogd of iets doorgegeven? Wijzig direct je wachtwoord, zet tweestapsverificatie aan en bel bij geldzaken meteen je bank.");
+    var ol = document.getElementById("pcStappen"); ol.innerHTML = "";
+    st.forEach(function (t) { var li = document.createElement("li"); li.textContent = t; ol.appendChild(li); });
+    res.hidden = false; form.hidden = true;
+    res.scrollIntoView({behavior: "smooth", block: "start"});
+  });
+  document.getElementById("pcOpnieuw").addEventListener("click", function () {
+    form.reset(); form.hidden = false; res.hidden = true; form.scrollIntoView({behavior: "smooth"});
+  });
+  document.getElementById("pcDeel").addEventListener("click", function () {
+    var d = {title: "Is dit phishing? Doe de check", url: location.href.split("#")[0]};
+    if (navigator.share) { navigator.share(d).catch(function () {}); }
+    else if (navigator.clipboard) { navigator.clipboard.writeText(d.url); this.textContent = "Link gekopieerd ✓"; }
+  });
+})();
+</script>
+{% endblock %}
