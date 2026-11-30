@@ -3,7 +3,7 @@
   python -m tools.nieuwsreel <video.mp4> <slug> <script.txt> [--uit pad.mp4] [--social --haak "Korte haak?"]
 
 --social (Instagram/TikTok): geen opener, begroeting ("Hoi, ik ben ...") eruit geknipt, grote haak-tekst
-de eerste 2,8 s, vloeiende zooms per zin, ondertitels hoger in beeld; afsluiter blijft.
+de eerste 2,8 s, ondertitels hoger in beeld; afsluiter blijft. Met --zoom: vloeiende zooms per zin.
 --broll spec.json: eigen bewegende cyber-graphics als tussenbeeld over een regel van het script, bijv.
   [{"regel": 4, "type": "getal", "tekst": "18 TB", "sub": "aan data gestolen?"},
    {"regel": 5, "type": "lijst", "kop": "Wat zou er buit zijn?", "items": ["..."], "badge": "Niet bevestigd"}]
@@ -104,6 +104,7 @@ def subtitle_png(text: str, path: Path) -> None:
     img.save(path)
 
 
+ZOOM = False  # --zoom: vloeiende zooms in de social-versie (standaard uit, op verzoek eigenaar)
 PAUZE, NOISE = 0.35, -35  # aan te passen met --pauze 0.15 (fijnere zinsdelen)
 PRESENTATOR = "Sophie Carter"  # vaste (fictieve) AI-presentator van CyberSecurityNieuws
 
@@ -514,7 +515,7 @@ def build(video: Path, slug: str, script: str, out: Path, social: bool = False, 
         label_png(tmp / "label.png")
         naambalk_png(tmp / "naam.png")
         inputs, filt = (["-ss", f"{trim:.2f}"] if trim else []) + ["-i", str(video), "-i", str(tmp / "label.png")], []
-        if social:  # vloeiende zoom: start ingezoomd, daarna per zin zacht in/uit (smoothstep, 0,9 s)
+        if social and ZOOM:  # vloeiende zoom (alleen met --zoom): start ingezoomd, daarna per zin zacht in/uit (smoothstep, 0,9 s)
             def ss(a0):
                 return f"(clip((t-{a0:.2f})/0.9,0,1)*clip((t-{a0:.2f})/0.9,0,1)*(3-2*clip((t-{a0:.2f})/0.9,0,1)))"
             z = "1.0+0.10*(1-" + ss(0) + ")"
@@ -594,7 +595,8 @@ def main() -> None:
     args = [x for x in sys.argv[1:] if not x.startswith("--")]
     if len(args) < 3:
         sys.exit(__doc__)
-    global PAUZE, NOISE
+    global PAUZE, NOISE, ZOOM
+    ZOOM = "--zoom" in sys.argv
     if "--pauze" in sys.argv:
         PAUZE, NOISE = float(sys.argv[sys.argv.index("--pauze") + 1]), -32
         args = [a for a in args if a != sys.argv[sys.argv.index("--pauze") + 1]]
