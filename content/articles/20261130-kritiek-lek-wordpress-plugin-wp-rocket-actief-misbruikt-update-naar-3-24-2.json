@@ -1,0 +1,70 @@
+{
+  "id": "20261130-kritiek-lek-wordpress-plugin-wp-rocket-actief-misbruikt-update-naar-3-24-2",
+  "slug": "kritiek-lek-wordpress-plugin-wp-rocket-actief-misbruikt-update-naar-3-24-2",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Kritiek lek in WordPress-plug-in WP Rocket actief misbruikt: update naar 3.24.2",
+  "tldr": "Aanvallers misbruiken op grote schaal een kritiek lek in WP Rocket, een betaalde cacheplug-in voor WordPress die op meer dan 5,6 miljoen sites draait. Zonder in te loggen kunnen ze eigen PHP-code op de site laten draaien. Alleen sites met de optie 'LazyLoad voor CSS-achtergrondafbeeldingen' of 'Lettertypen lokaal hosten' aan zijn kwetsbaar. Update naar 3.24.2.",
+  "meta_description": "Lek CVE-2026-125812 in WordPress-plug-in WP Rocket wordt massaal misbruikt om sites over te nemen. Update naar 3.24.2 en controleer je site op achterdeurtjes.",
+  "body": "Hackers misbruiken een kritiek lek in WP Rocket om WordPress-websites over te nemen, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/). WP Rocket is een betaalde plug-in die websites sneller maakt met caching en het optimaliseren van CSS en afbeeldingen. Volgens maker WP Media draait de plug-in op meer dan 5,6 miljoen websites van 394.000 klanten.\n\n## Wat is er aan de hand?\n\nHet lek, CVE-2026-125812, zit in een openbaar bereikbaar onderdeel van de plug-in dat binnenkomende gegevens onvoldoende controleert. Een aanvaller zonder account kan daardoor PHP-code van een externe server laten downloaden en uitvoeren. Daarmee kan hij de hele website overnemen, bijvoorbeeld om een achterdeur te plaatsen, bezoekers door te sturen naar phishing of malware te verspreiden.\n\nAlleen versies vóór 3.24.2 zijn kwetsbaar, en dan alleen als de optie 'LazyLoad for CSS background images' of 'Host Fonts Locally' aanstaat. Beide staan standaard uit, maar worden vaak aangezet om een site sneller te maken.\n\n## Wordt het lek al misbruikt?\n\nJa. WP Media bracht de update op 19 november uit. Beveiligingsbedrijf Patchstack zag op 25 november de eerste handmatige aanvalspogingen. Een dag later waren er al volledig geautomatiseerde campagnes. Patchstack blokkeerde meer dan 25.000 kwaadaardige verzoeken van verschillende aanvallers. De aanvallers proberen beide kwetsbare functies tegelijk, zodat de aanval slaagt als een van de twee aanstaat.\n\n## Ben ik veilig na de update?\n\nNiet per se. Een update verwijdert geen bestanden die aanvallers al hebben geplaatst. Draaide je site een kwetsbare versie met een van de twee opties aan, controleer dan je logbestanden en de bestanden op je server. Lees ook [wat je doet als een account gehackt is](/artikel/account-gehackt/) en bekijk meer [kritieke lekken](/thema/kwetsbaarheden/).",
+  "actions": [
+    "Update WP Rocket direct naar versie 3.24.2 of nieuwer via Plugins in je WordPress-beheer.",
+    "Kun je niet meteen updaten? Zet dan onder WP Rocket, Media de opties 'LazyLoad for CSS background images' en het lokaal hosten van Google Fonts uit.",
+    "Controleer je server op onbekende PHP-bestanden en nieuwe beheerdersaccounts, en kijk in je logbestanden naar verdachte verzoeken en uitgaande verbindingen.",
+    "Beheer je meerdere sites, zoals een webbureau? Gebruik de hulpplug-in van WP Media om het risico op al je sites tegelijk weg te nemen.",
+    "Wijzig na een mogelijke inbraak de wachtwoorden van WordPress, je hosting en de database."
+  ],
+  "faq": [
+    {
+      "q": "Is mijn WordPress-site kwetsbaar?",
+      "a": "Alleen als je WP Rocket gebruikt in een versie ouder dan 3.24.2 en de optie 'LazyLoad for CSS background images' of 'Host Fonts Locally' aanstaat. Beide staan standaard uit."
+    },
+    {
+      "q": "Is updaten genoeg?",
+      "a": "Een update dicht het lek, maar verwijdert geen bestanden die aanvallers al hebben geplaatst. Controleer je site daarom ook op onbekende bestanden en accounts."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "MKB",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "WP Rocket",
+    "WordPress",
+    "plug-in",
+    "CVE-2026-125812",
+    "actief misbruikt",
+    "PHP",
+    "Patchstack",
+    "website gehackt"
+  ],
+  "image_query": "website code laptop",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-125812"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
+    }
+  ],
+  "published": "2026-11-30T16:25:43+00:00",
+  "model": "redactie",
+  "ig_title": "Lek in WordPress-plug-in WP Rocket actief misbruikt",
+  "ig_highlight": "WP Rocket"
+}

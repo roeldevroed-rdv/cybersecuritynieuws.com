@@ -1,0 +1,74 @@
+{
+  "id": "20261130-easydns-gehackt-klantgegevens-aws-sleutels-en-wachtwoordhashes-gestolen",
+  "slug": "easydns-gehackt-klantgegevens-aws-sleutels-en-wachtwoordhashes-gestolen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Domeinregistrar easyDNS gehackt: klantgegevens, AWS-sleutels en wachtwoordhashes gestolen",
+  "tldr": "Bij de Canadese domeinregistrar easyDNS hebben aanvallers klantgegevens, AWS-sleutels van klanten en wachtwoordhashes van bijna 29.000 mailboxen buitgemaakt. De hashes waren niet gezouten en dus makkelijker te kraken. Klanten moeten hun AWS-sleutels vervangen en easyMail-gebruikers hun wachtwoord wijzigen.",
+  "meta_description": "easyDNS gehackt: namen, adressen, AWS-sleutels en ongezouten wachtwoordhashes van 28.941 mailboxen gestolen. Vervang je sleutels en wijzig je wachtwoord.",
+  "body": "De Canadese domeinregistrar easyDNS is gehackt, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/). Aanvallers stalen persoonsgegevens van klanten en AWS-sleutels die klanten bij easyDNS hadden opgeslagen. easyDNS bestaat sinds 1998 en levert naast domeinnamen ook DNS-beheer, e-mail (easyMail) en webhosting.\n\n## Hoe kwamen de aanvallers binnen?\n\nVolgens topman Mark Jeftovic kwamen de aanvallers op 25 november binnen via een intern monitoringsysteem. Met de beheerfuncties daarvan konden ze opdrachten uitvoeren op verschillende servers. Nog dezelfde dag kopieerden ze tabellen uit de klantendatabase en lazen ze AWS-sleutels uit. Op 26 november merkte easyDNS de inbraak op, nadat klanten meldden dat hun AWS-sleutels door onbekenden werden gebruikt. Het monitoringsysteem is inmiddels offline gehaald.\n\n## Welke gegevens zijn gestolen?\n\neasyDNS heeft zo'n 100.000 actieve gebruikers ingelicht. Welke gegevens zijn buitgemaakt, verschilt per klant:\n\n- namen, e-mailadressen, adressen en telefoonnummers;\n- beperkte betaalgegevens, zoals de laatste vier cijfers en vervaldatum van een creditcard;\n- ongeveer 600 AWS-sleutels van zo'n 550 klanten, plus 150 sleutels van subaccounts;\n- wachtwoordhashes van 28.941 easyMail-mailboxen, verdeeld over 14.780 domeinen;\n- een oud bestand met 6.413 SMTP-wachtwoorden van inactieve accounts.\n\nDe wachtwoorden van de mailboxen waren opgeslagen als SHA256-hash zonder zout ('salt'). Daardoor zijn ze veel makkelijker te kraken. easyDNS is inmiddels overgestapt op een veel sterkere methode. Volledige creditcardnummers, accountwachtwoorden van easyDNS en REST API-sleutels zijn volgens het bedrijf niet gestolen.\n\n## Waarom is dit gevaarlijk?\n\nMet AWS-sleutels kunnen aanvallers in je cloudomgeving rekenkracht starten of DNS-records wijzigen. Met een gekraakt mailwachtwoord kunnen ze je mail lezen en wachtwoorden van andere diensten resetten. Lees ook [wat je doet na een datalek](/artikel/datalek-wat-nu/) en waarom een [wachtwoordmanager](/artikel/wachtwoordmanager/) helpt.",
+  "actions": [
+    "Ben je klant van easyDNS? Vervang direct alle AWS-sleutels die je in het configuratiescherm had opgeslagen en controleer AWS CloudTrail op onbekende activiteit.",
+    "Gebruik je easyMail? Wijzig je mailwachtwoord, en ook elders als je hetzelfde wachtwoord gebruikt.",
+    "Stel bij de volgende login een nieuw wachtwoord in voor het configuratiescherm; easyDNS dwingt dat af.",
+    "Zet tweestapsverificatie aan op je easyDNS-account en je AWS-account.",
+    "Wees alert op phishingmails die zogenaamd van easyDNS komen en over je domein of factuur gaan."
+  ],
+  "faq": [
+    {
+      "q": "Zijn creditcardgegevens gestolen bij easyDNS?",
+      "a": "Volgens easyDNS niet volledig: alleen beperkte gegevens, zoals de laatste vier cijfers en de vervaldatum."
+    },
+    {
+      "q": "Wat betekent een ongezouten hash?",
+      "a": "Bij zouten wordt aan elk wachtwoord een unieke willekeurige waarde toegevoegd voordat het wordt gehasht. Zonder zout kunnen aanvallers veelgebruikte wachtwoorden veel sneller terugrekenen."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "MKB",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "easyDNS",
+    "datalek",
+    "AWS",
+    "domeinregistrar",
+    "easyMail",
+    "wachtwoordhashes",
+    "cloud"
+  ],
+  "image_query": "cloud network data",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "easyDNS data breach exposes customer personal info, AWS keys",
+      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
+    },
+    {
+      "name": "The Hacker News",
+      "title": "easyDNS Breach Exposes Customer AWS Keys",
+      "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
+    }
+  ],
+  "published": "2026-11-30T16:25:43+00:00",
+  "model": "redactie",
+  "ig_title": "Domeinregistrar easyDNS gehackt",
+  "ig_highlight": "easyDNS"
+}
