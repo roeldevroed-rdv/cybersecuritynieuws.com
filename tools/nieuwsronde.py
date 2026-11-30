@@ -15,7 +15,8 @@ category, labels {regio, doelgroep, sector, technologie}, keywords [..], severit
 patch_available, cves [..], sources [{name,title,url}], image_query (Engelse zoekterm voor Pixabay-foto,
 zonder personen, bijv. "server room"), optioneel hours_ago, ig_title (korte Instagram-kop), ig_highlight
 (max. 3 woorden uit die kop die blauw gemarkeerd worden), linkedin (true = topbericht voor LinkedIn, max. 2 per dag)
-en linkedin_tekst (zakelijke LinkedIn-tekst, 2-4 zinnen, zonder link: die voegt Make toe).
+en linkedin_tekst (zakelijke LinkedIn-tekst, 2-4 zinnen, zonder link: die voegt Make toe), instagram (true = grote naam,
+wordt als carrousel op Instagram geplaatst; max. 2 per dag).
 """
 from __future__ import annotations
 
@@ -135,8 +136,9 @@ def opslaan(path: str) -> None:
         for f in ("ig_title", "ig_highlight", "linkedin_tekst"):
             if d.get(f):
                 art[f] = d[f].strip()
-        if d.get("linkedin"):
-            art["linkedin"] = True
+        for f in ("linkedin", "instagram"):
+            if d.get(f):
+                art[f] = True
         (ARTICLES / f"{art['id']}.json").write_text(json.dumps(art, ensure_ascii=False, indent=2), encoding="utf-8")
         seen |= {s["url"] for s in d["sources"]}
         # ook de feed-varianten van dezelfde URL's (bijv. met ?channel=rss) als behandeld markeren

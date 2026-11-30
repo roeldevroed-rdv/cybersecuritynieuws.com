@@ -5,7 +5,8 @@
       Daarna committen en pushen: de site publiceert ze op https://cybersecuritynieuws.com/ig/<slug>/...
       (Instagram haalt media op via een openbare URL).
   python -m tools.instagram_post ronde [--uren 24] [--max 1]
-      Plaatst per ronde maximaal 1 nieuwsbericht (tegen spamblokkades van Meta): het ernstigste nog niet geplaatste
+      Plaatst per ronde maximaal 1 nieuwsbericht (tegen spamblokkades van Meta), alleen berichten met
+      `instagram: true` (grote namen), max. 2 per dag, gepauzeerd tot PAUZE_TOT. Kiest het ernstigste nog niet geplaatste
       bericht van de laatste 24 uur (actief misbruikt > kritiek > hoog ...; bij gelijke ernst het nieuwste):
       klaarzetten (alleen slides), committen + pushen, wachten tot het online staat, carrousel plaatsen,
       log committen. Hoort bij elke nieuwsronde (stap 7 in CLAUDE.md).
@@ -140,17 +141,32 @@ def _push(msg: str) -> None:
     sys.exit("Pushen mislukt")
 
 
+PAUZE_TOT = "2026-12-03T18:00:00+00:00"  # na spamblokkade Meta (30 nov 2026): niets automatisch plaatsen
+PER_DAG = 2                               # max. automatische posts per dag (UTC)
+
+
 def ronde(uren: float = 24, maximum: int = 1) -> None:
     """Plaatst per ronde maximaal `maximum` post(s) (standaard 1, tegen spamblokkades van Meta).
+    Alleen berichten met `instagram: true` (grote namen), max. PER_DAG per dag, niet vóór PAUZE_TOT.
     Kiest uit nog niet geplaatste nieuwsberichten van de laatste `uren` uur: eerst de ernstigste
     (actief misbruikt, kritiek, hoog ...), bij gelijke ernst de nieuwste. Oudere berichten vervallen."""
-    grens = datetime.now(timezone.utc).timestamp() - uren * 3600
+    nu = datetime.now(timezone.utc)
+    if nu < datetime.fromisoformat(PAUZE_TOT):
+        print(f"Instagram: gepauzeerd tot {PAUZE_TOT} (spamblokkade Meta).")
+        return
+    grens = nu.timestamp() - uren * 3600
     log = _log()
+    vandaag = sum(1 for v in log.values() if str(v.get("datum", "")).startswith(nu.date().isoformat()))
+    maximum = min(maximum, PER_DAG - vandaag)
+    if maximum <= 0:
+        print(f"Instagram: daglimiet ({PER_DAG}) bereikt.")
+        return
     rang = {"kritiek": 0, "hoog": 1, "middel": 2, "laag": 3, "info": 4}
     kandidaten = []
     for p in sorted((ROOT / "content" / "articles").glob("*.json")):
         a = json.loads(p.read_text(encoding="utf-8"))
-        if a.get("type", "nieuws") != "nieuws" or a.get("example") or f"{a['slug']}:carrousel" in log:
+        if a.get("type", "nieuws") != "nieuws" or a.get("example") or not a.get("instagram") \
+                or f"{a['slug']}:carrousel" in log:
             continue
         ts = datetime.fromisoformat(a["published"]).timestamp()
         if ts >= grens:
