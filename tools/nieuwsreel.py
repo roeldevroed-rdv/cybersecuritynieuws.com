@@ -3,7 +3,10 @@
   python -m tools.nieuwsreel <video.mp4> <slug> <script.txt> [--uit pad.mp4] [--social --haak "Korte haak?"]
 
 --social (Instagram/TikTok): geen opener, begroeting ("Hoi, ik ben ...") eruit geknipt, grote haak-tekst
-de eerste 2,8 s, zoom-in bij de start en punch-ins per zin, ondertitels hoger in beeld; afsluiter blijft.
+de eerste 2,8 s, vloeiende zooms per zin, ondertitels hoger in beeld; afsluiter blijft.
+--broll spec.json: eigen bewegende cyber-graphics als tussenbeeld over een regel van het script, bijv.
+  [{"regel": 4, "type": "getal", "tekst": "18 TB", "sub": "aan data gestolen?"},
+   {"regel": 5, "type": "lijst", "kop": "Wat zou er buit zijn?", "items": ["..."], "badge": "Niet bevestigd"}]
 
 - Opener (±4 s): logo, rubriek, korte kop met blauw gemarkeerde woorden, eigen nieuwstune (tikkende puls + akkoordslagen).
 - Ondertiteling in huisstijl (wit op merkblauw), getimed op de pauzes in de spraak: elke zin uit
@@ -373,7 +376,90 @@ def haak_png(text: str, path: Path) -> None:
     img.save(path)
 
 
-def build(video: Path, slug: str, script: str, out: Path, social: bool = False, haak: str = "") -> None:
+def _netwerk(seed: int, n: int = 26):
+    import random
+    r = random.Random(seed)
+    return [(r.uniform(0, W), r.uniform(0, H), r.uniform(-18, 18), r.uniform(-14, 14)) for _ in range(n)]
+
+
+def broll_frames(spec: dict, secs: float, seed: int = 1):
+    """Eigen bewegende cyber-graphic als tussenbeeld (geen stockmateriaal):
+    type 'getal' (groot getal dat optelt) of 'lijst' (punten die één voor één verschijnen)."""
+    import random
+    nodes = _netwerk(seed)
+    r = random.Random(seed + 7)
+    cols = [(r.randrange(0, W, 36), r.uniform(0, H), r.uniform(140, 320)) for _ in range(34)]
+    fb = _font("IBMPlexMono-Regular.ttf", 30) if (ROOT / "assets" / "fonts" / "IBMPlexMono-Regular.ttf").exists() else _font("Carlito-Regular.ttf", 30)
+    n = int(secs * FPS)
+    for fi in range(n):
+        t = fi / FPS
+        img = Image.new("RGBA", (W, H), BG + (255,))
+        d = ImageDraw.Draw(img)
+        # vallende datakolommen (0/1), heel subtiel
+        for x, y0, v in cols:
+            y = (y0 + v * t) % (H + 400) - 200
+            for k in range(6):
+                ch = "01"[(int(t * 8) + k + x) % 2]
+                d.text((x, y - k * 34), ch, font=fb, fill=(10, 141, 255, max(0, 70 - k * 12)))
+        # bewegend netwerk
+        pts = [((x + vx * t) % W, (y + vy * t) % H) for x, y, vx, vy in nodes]
+        for i, (x1, y1) in enumerate(pts):
+            for x2, y2 in pts[i + 1:]:
+                dd = math.hypot(x1 - x2, y1 - y2)
+                if dd < 300:
+                    d.line([x1, y1, x2, y2], fill=(10, 141, 255, int(90 * (1 - dd / 300))), width=2)
+            d.ellipse([x1 - 6, y1 - 6, x1 + 6, y1 + 6], fill=(0, 168, 255, 200))
+        # langzame gloed
+        layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        dl = ImageDraw.Draw(layer)
+        if spec.get("type") == "getal":
+            m = re.match(r"([\d.,]+)(.*)", spec["tekst"])
+            num, rest = (m.group(1), m.group(2)) if m else ("", spec["tekst"])
+            p = _ease(min(1, t / 1.1))
+            if num:
+                val = float(num.replace(",", "."))
+                shown = (f"{val * p:.0f}" if val >= 10 or val == int(val) else f"{val * p:.1f}".replace(".", ",")) + rest
+            else:
+                shown = rest
+            f = _font("Caladea-Bold.ttf", 230)
+            tw = dl.textlength(shown, font=f)
+            sc = 0.9 + 0.1 * _ease(min(1, t / 0.5))
+            dl.text(((W - tw) / 2, 560), shown, font=f, fill=WIT + (int(255 * _ease(min(1, t / 0.3))),))
+            if spec.get("sub"):
+                fs = _font("Carlito-Bold.ttf", 58)
+                ps = _ease((t - 0.6) / 0.4)
+                for j, line in enumerate(spec["sub"].split("\n")):
+                    lw = dl.textlength(line, font=fs)
+                    dl.text(((W - lw) / 2, 860 + j * 72), line, font=fs, fill=(200, 226, 255, int(255 * ps)))
+        elif spec.get("type") == "lijst":
+            fk = _font("Caladea-Bold.ttf", 76)
+            pk = _ease(min(1, t / 0.35))
+            dl.text((96, 300 - 20 * (1 - pk)), spec.get("kop", ""), font=fk, fill=WIT + (int(255 * pk),))
+            fi_ = _font("Carlito-Bold.ttf", 60)
+            items = spec.get("items", [])
+            step = max(0.5, (secs - 1.2) / max(1, len(items)))
+            for j, it in enumerate(items):
+                pj = _ease((t - 0.5 - j * step) / 0.35)
+                if pj <= 0:
+                    continue
+                y = 470 + j * 130
+                x = 96 + int(60 * (1 - pj))
+                dl.rounded_rectangle([x, y, x + 90, y + 90], radius=20, fill=(DANGER if spec.get("rood") else BLUE) + (int(255 * pj),))
+                dl.text((x + 27, y + 4), "!", font=_font("Caladea-Bold.ttf", 76), fill=WIT + (int(255 * pj),))
+                dl.text((x + 120, y + 12), it, font=fi_, fill=WIT + (int(255 * pj),))
+            if spec.get("badge"):
+                pb = _ease((t - 0.5 - len(items) * step) / 0.35)
+                if pb > 0:
+                    fbg = _font("Carlito-Bold.ttf", 46)
+                    bw = dl.textlength(spec["badge"], font=fbg)
+                    y = 470 + len(items) * 130 + 20
+                    dl.rounded_rectangle([96, y, 96 + bw + 48, y + 74], radius=37, fill=DANGER + (int(255 * pb),))
+                    dl.text((120, y + 10), spec["badge"], font=fbg, fill=WIT + (int(255 * pb),))
+        img.alpha_composite(layer)
+        yield img.convert("RGB").tobytes()
+
+
+def build(video: Path, slug: str, script: str, out: Path, social: bool = False, haak: str = "", broll: list | None = None) -> None:
     from tools.instagram import _article
     a = _article(slug)
     a.setdefault("exploited", bool(a.get("kev")))
@@ -384,6 +470,7 @@ def build(video: Path, slug: str, script: str, out: Path, social: bool = False, 
     print(f"{len(blocks)} spraakblokken, {len(units)} zinnen/regels" + ("" if len(units) == len(blocks) else " -> verdeeld naar lengte"))
     fine = None
     aligned = []
+    unit_times = [(s, e) for s, e, _ in align(units, blocks)]
     for s, e, sent in align(units, blocks):
         parts_ = [x.strip() for x in sent.split("|") if x.strip()]
         if len(parts_) > 1:  # regel met " | ": deelzinnen op fijnere pauzes binnen dit spraakblok
@@ -427,28 +514,57 @@ def build(video: Path, slug: str, script: str, out: Path, social: bool = False, 
         label_png(tmp / "label.png")
         naambalk_png(tmp / "naam.png")
         inputs, filt = (["-ss", f"{trim:.2f}"] if trim else []) + ["-i", str(video), "-i", str(tmp / "label.png")], []
-        if social:  # punch-in: bij elke nieuwe zin om en om 100% / 112% (plus zoom-in op de eerste 0,6 s)
-            z = "+".join(f"0.12*between(t,{a0:.2f},{(starts[i + 1] if i + 1 < len(starts) else 999):.2f})"
-                         for i, a0 in enumerate(starts) if i % 2 == 1) or "0"
-            filt.append(f"[0:v]scale={W}:{H}:flags=lanczos,fps={FPS},setsar=1,"
-                        f"scale=w='{W}*(1+{z}+0.15*max(0,1-t/0.6))':h='{H}*(1+{z}+0.15*max(0,1-t/0.6))':eval=frame,"
-                        f"crop={W}:{H},setsar=1[v0]")
+        if social:  # vloeiende zoom: start ingezoomd, daarna per zin zacht in/uit (smoothstep, 0,9 s)
+            def ss(a0):
+                return f"(clip((t-{a0:.2f})/0.9,0,1)*clip((t-{a0:.2f})/0.9,0,1)*(3-2*clip((t-{a0:.2f})/0.9,0,1)))"
+            z = "1.0+0.10*(1-" + ss(0) + ")"
+            for i, a0 in enumerate(starts[1:], 1):
+                z += ("+" if i % 2 else "-") + "0.06*" + ss(a0)
+            filt.append(f"[0:v]scale={2 * W}:{2 * H}:flags=lanczos,fps={FPS},setsar=1,"
+                        f"scale=w='{2 * W}*({z})':h='{2 * H}*({z})':eval=frame:flags=bicubic,"
+                        f"crop={2 * W}:{2 * H},scale={W}:{H}:flags=lanczos,setsar=1[v0]")
         else:
             filt.append(f"[0:v]scale={W}:{H}:flags=lanczos,fps={FPS},setsar=1[v0]")
         filt.append("[v0][1:v]overlay=0:0[v1]")
+        cur = "v1"
+        for k, spec in enumerate(broll or []):
+            r_i = int(spec["regel"]) - 1
+            if not 0 <= r_i < len(unit_times):
+                continue
+            b0, b1 = unit_times[r_i]
+            b0, b1 = b0 - trim + 0.05, b1 - trim + 0.25
+            if b1 <= 0:
+                continue
+            b0 = max(b0, 0.0)
+            dur = b1 - b0
+            bp = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
+                                   "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-pix_fmt", "yuv420p",
+                                   "-crf", "19", str(tmp / f"broll{k}.mp4")], stdin=subprocess.PIPE)
+            for fr in broll_frames(spec, dur, seed=k + 3):
+                bp.stdin.write(fr)
+            bp.stdin.close(); bp.wait()
+            idx = len([x for x in inputs if x == "-i"])
+            inputs += ["-i", str(tmp / f"broll{k}.mp4")]
+            filt.append(f"[{idx}:v]format=rgba,fade=t=in:st=0:d=0.3:alpha=1,fade=t=out:st={max(0, dur - 0.3):.2f}:d=0.3:alpha=1,"
+                        f"setpts=PTS-STARTPTS+{b0:.2f}/TB[br{k}]")
+            filt.append(f"[{cur}][br{k}]overlay=0:0:eof_action=pass[vb{k}]")
+            cur = f"vb{k}"
         inputs += ["-i", str(tmp / "naam.png")]
-        filt.append(f"[v1][2:v]overlay=0:{1560 if social else 1080}:enable='between(t,0.4,4.4)'[v2]")
+        naam_i = len([x for x in inputs if x == "-i"]) - 1
+        filt.append(f"[{cur}][{naam_i}:v]overlay=0:{1560 if social else 1080}:enable='between(t,0.4,4.4)'[v2]")
         last = "v2"
         for i, (s, e, txt) in enumerate(cues):
             png = tmp / f"sub{i}.png"
             subtitle_png(txt, png)
             inputs += ["-i", str(png)]
-            filt.append(f"[{last}][{i + 3}:v]overlay=0:{1120 if social else 1290}:enable='between(t,{s:.2f},{e:.2f})'[s{i}]")
+            si = len([x for x in inputs if x == "-i"]) - 1
+            filt.append(f"[{last}][{si}:v]overlay=0:{1120 if social else 1290}:enable='between(t,{s:.2f},{e:.2f})'[s{i}]")
             last = f"s{i}"
         if social and haak:
             haak_png(haak, tmp / "haak.png")
             inputs += ["-i", str(tmp / "haak.png")]
-            filt.append(f"[{last}][{len(cues) + 3}:v]overlay=0:700:enable='between(t,0,2.8)'[hk]")
+            hi = len([x for x in inputs if x == "-i"]) - 1
+            filt.append(f"[{last}][{hi}:v]overlay=0:700:enable='between(t,0,2.8)'[hk]")
             last = "hk"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", ";".join(filt),
                         "-map", f"[{last}]", "-map", "0:a", "-c:v", "libx264", "-crf", "19", "-pix_fmt", "yuv420p",
@@ -487,7 +603,10 @@ def main() -> None:
     out.parent.mkdir(parents=True, exist_ok=True)
     haak = sys.argv[sys.argv.index("--haak") + 1] if "--haak" in sys.argv else ""
     args = [a for a in args if a != haak]
-    build(video, slug, script, out, social="--social" in sys.argv, haak=haak)
+    broll = json.loads(Path(sys.argv[sys.argv.index("--broll") + 1]).read_text(encoding="utf-8")) if "--broll" in sys.argv else None
+    if broll is not None:
+        args = [a for a in args if a != sys.argv[sys.argv.index("--broll") + 1]]
+    build(video, slug, script, out, social="--social" in sys.argv, haak=haak, broll=broll)
 
 
 if __name__ == "__main__":
