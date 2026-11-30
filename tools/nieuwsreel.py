@@ -3,7 +3,8 @@
   python -m tools.nieuwsreel <video.mp4> <slug> <script.txt> [--uit pad.mp4] [--social --haak "Korte haak?"]
 
 --social (Instagram/TikTok): geen opener, begroeting ("Hoi, ik ben ...") eruit geknipt, grote haak-tekst
-de eerste 2,8 s, ondertitels hoger in beeld; afsluiter blijft. Met --zoom: vloeiende zooms per zin.
+de eerste 2,8 s, grotere ondertitels hoger in beeld (*kernwoorden* in script.txt worden geel), geluidseffecten
+(whoosh bij de haak, pop bij tussenbeelden, klap bij een stempel), cover <uit>-cover.jpg; afsluiter blijft. Met --zoom: vloeiende zooms per zin.
 --broll spec.json: eigen bewegende cyber-graphics als tussenbeeld over een regel van het script, bijv.
   [{"regel": 4, "type": "getal", "tekst": "18 TB", "sub": "aan data gestolen?"},
    {"regel": 6, "tot": 7, "type": "stempel", "tekst": "Claim niet\nbevestigd", "sub": "..."},  (rood, over de presentator)
@@ -76,10 +77,10 @@ def align(sents: list[str], blocks: list[tuple[float, float]]) -> list[tuple[flo
 
 
 def chunks(text: str, max_chars: int = 30) -> list[str]:
-    """Zin in ondertitelregels van max. 2 regels."""
+    """Zin in ondertitelregels van max. 2 regels (*kernwoorden* per woord markeren)."""
     words, lines, cur = text.split(), [], ""
     for w in words:
-        if cur and len(cur) + 1 + len(w) > max_chars:
+        if cur and len(cur.replace("*", "")) + 1 + len(w.replace("*", "")) > max_chars:
             lines.append(cur); cur = w
         else:
             cur = (cur + " " + w).strip()
@@ -89,19 +90,31 @@ def chunks(text: str, max_chars: int = 30) -> list[str]:
 
 # ---------- beeld ----------
 
-def subtitle_png(text: str, path: Path) -> None:
-    f = _font("Carlito-Bold.ttf", 58)
+GEEL = (255, 214, 0)
+
+
+def subtitle_png(text: str, path: Path, big: bool = False) -> None:
+    """Ondertitel wit op merkblauw; woorden tussen *sterretjes* worden geel (kernwoorden)."""
+    f = _font("Carlito-Bold.ttf", 66 if big else 58)
+    lh = 94 if big else 84
     probe = ImageDraw.Draw(Image.new("L", (1, 1)))
     lines = [l.strip() for l in text.split("\n")]
-    img = Image.new("RGBA", (W, 220), (0, 0, 0, 0))
+    img = Image.new("RGBA", (W, 240), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    y = 220 - len(lines) * 84
+    y = 240 - len(lines) * lh
     for l in lines:
-        tw = probe.textlength(l, font=f)
+        plain = l.replace("*", "")
+        tw = probe.textlength(plain, font=f)
         x = (W - tw) / 2
-        d.rounded_rectangle([x - 22, y, x + tw + 22, y + 74], radius=10, fill=BLUE + (235,))
-        d.text((x, y + 5), l, font=f, fill=WIT)
-        y += 84
+        d.rounded_rectangle([x - 22, y, x + tw + 22, y + lh - 10], radius=10, fill=BLUE + (235,))
+        geel = False
+        for k, part in enumerate(l.split("*")):
+            if k:
+                geel = not geel
+            if part:
+                d.text((x, y + 5), part, font=f, fill=GEEL if geel else WIT)
+                x += probe.textlength(part, font=f)
+        y += lh
     img.save(path)
 
 
@@ -310,6 +323,33 @@ def _write(path, buf):
     with wave.open(str(path), "wb") as w:
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
         w.writeframes((st * 32767).astype("<i2").tobytes())
+
+
+def sfx_track(path: Path, dur: float, whoosh: list[float], pops: list[float], impacts: list[float]) -> None:
+    """Geluidseffecten (eigen synthese): whoosh bij de haak, 'pop' bij tussenbeelden, 'impact' bij een stempel."""
+    import numpy as np
+    buf = np.zeros(int(dur * SR) + SR)
+    rng = np.random.default_rng(3)
+    for at in whoosh:  # gefilterde ruis die aanzwelt en wegsterft, met stijgende toon
+        n = int(0.55 * SR); t = np.arange(n) / SR
+        noise = rng.standard_normal(n)
+        k = np.ones(24) / 24; noise = np.convolve(noise, k, mode="same")
+        env = np.sin(np.pi * np.clip(t / 0.55, 0, 1)) ** 2
+        sweep = np.sin(2 * np.pi * (300 * t + 900 * t ** 2))
+        _place(buf, 0.6 * env * noise + 0.12 * env * sweep, at, 0.5)
+    for at in pops:  # korte 'pop'
+        n = int(0.12 * SR); t = np.arange(n) / SR
+        x = np.sin(2 * np.pi * (900 - 2500 * t) * t) * np.exp(-t * 38)
+        _place(buf, x, at, 0.35)
+    for at in impacts:  # doffe klap + korte hoge tik
+        n = int(0.5 * SR); t = np.arange(n) / SR
+        x = np.sin(2 * np.pi * 55 * t) * np.exp(-t * 9) + 0.3 * np.sin(2 * np.pi * 1800 * t) * np.exp(-t * 60)
+        _place(buf, x, at, 0.55)
+    buf = buf[: int(dur * SR)]
+    st = np.stack([buf, buf], axis=1)
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
+        w.writeframes((np.clip(st, -1, 1) * 32767).astype("<i2").tobytes())
 
 
 # akkoorden (Hz): D-mineur, Bes, C, D-mineur hoog
@@ -567,6 +607,7 @@ def build(video: Path, slug: str, script: str, out: Path, social: bool = False, 
             filt.append(f"[0:v]scale={W}:{H}:flags=lanczos,fps={FPS},setsar=1[v0]")
         filt.append("[v0][1:v]overlay=0:0[v1]")
         cur = "v1"
+        pops, impacts = [], []
         for k, spec in enumerate(broll or []):
             r_i = int(spec["regel"]) - 1
             if not 0 <= r_i < len(unit_times):
@@ -579,6 +620,7 @@ def build(video: Path, slug: str, script: str, out: Path, social: bool = False, 
             b0 = max(b0, 0.0)
             dur = b1 - b0
             stempel = spec.get("type") == "stempel"
+            (impacts if stempel else pops).append(b0)
             bfile = tmp / (f"broll{k}.mov" if stempel else f"broll{k}.mp4")
             enc = ["-c:v", "qtrle"] if stempel else ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "19"]
             bp = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgba" if stempel else "rgb24",
@@ -598,7 +640,7 @@ def build(video: Path, slug: str, script: str, out: Path, social: bool = False, 
         last = "v2"
         for i, (s, e, txt) in enumerate(cues):
             png = tmp / f"sub{i}.png"
-            subtitle_png(txt, png)
+            subtitle_png(txt, png, big=social)
             inputs += ["-i", str(png)]
             si = len([x for x in inputs if x == "-i"]) - 1
             filt.append(f"[{last}][{si}:v]overlay=0:{1120 if social else 1290}:enable='between(t,{s:.2f},{e:.2f})'[s{i}]")
@@ -609,8 +651,17 @@ def build(video: Path, slug: str, script: str, out: Path, social: bool = False, 
             hi = len([x for x in inputs if x == "-i"]) - 1
             filt.append(f"[{last}][{hi}:v]overlay=0:700:enable='between(t,0,2.8)'[hk]")
             last = "hk"
+        amap = "0:a"
+        if social:  # geluidseffecten onder de stem
+            vdur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(video)],
+                                        capture_output=True, text=True).stdout.strip()) - trim
+            sfx_track(tmp / "sfx.wav", vdur, [0.0] if haak else [], pops, impacts)
+            inputs += ["-i", str(tmp / "sfx.wav")]
+            xi = len([x for x in inputs if x == "-i"]) - 1
+            filt.append(f"[0:a]aresample={SR}[av];[av][{xi}:a]amix=inputs=2:normalize=0:duration=first[aout]")
+            amap = "[aout]"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", ";".join(filt),
-                        "-map", f"[{last}]", "-map", "0:a", "-c:v", "libx264", "-crf", "19", "-pix_fmt", "yuv420p",
+                        "-map", f"[{last}]", "-map", amap, "-c:v", "libx264", "-crf", "19", "-pix_fmt", "yuv420p",
                         "-c:a", "pcm_s16le", "-ar", str(SR), "-ac", "2", str(tmp / "midden.mkv")], check=True)
         if social:
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(tmp / "midden.mkv"),
@@ -629,6 +680,9 @@ def build(video: Path, slug: str, script: str, out: Path, social: bool = False, 
                         "-map", "[v]", "-map", "[an]", "-c:v", "libx264", "-crf", "20", "-preset", "medium",
                         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "44100",
                         "-movflags", "+faststart", str(out)], check=True)
+    if social:  # cover voor Instagram/TikTok: beeld met de haak-tekst
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "1.2", "-i", str(out), "-frames:v", "1", "-q:v", "2",
+                        str(out.with_name(out.stem + "-cover.jpg"))], check=True)
     (out.parent / "ondertitels.json").write_text(json.dumps(cues, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"Klaar: {out}")
 
