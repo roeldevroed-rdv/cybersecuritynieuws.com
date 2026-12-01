@@ -53,7 +53,15 @@
     "Joe Levy"
   ],
   "image_query": "laptop security shield",
-  "image": null,
+  "image": {
+    "id": 7232600,
+    "file": "sophos-wie-zijn-ze-en-wat-doen-ze.jpg",
+    "alt": "Sophos: wie zijn ze en wat doen ze?",
+    "credit": "vicznutz",
+    "credit_url": "https://pixabay.com/users/vicznutz-9347854/",
+    "page_url": "https://pixabay.com/photos/tank-armored-car-armored-vehicle-7232600/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,

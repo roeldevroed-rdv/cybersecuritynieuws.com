@@ -51,7 +51,15 @@
     "update"
   ],
   "image_query": "smartphone lock screen security",
-  "image": null,
+  "image": {
+    "id": 4072713,
+    "file": "google-authenticator-update-crasht-op-ios-27-gebruikers-kunnen-niet-inloggen.jpg",
+    "alt": "Update Google Authenticator crasht op iOS 27: gebruikers konden niet inloggen, fix is er",
+    "credit": "StefanCoders",
+    "credit_url": "https://pixabay.com/users/StefanCoders-11782809/",
+    "page_url": "https://pixabay.com/photos/vpn-privacy-internet-unblock-4072713/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": true,
