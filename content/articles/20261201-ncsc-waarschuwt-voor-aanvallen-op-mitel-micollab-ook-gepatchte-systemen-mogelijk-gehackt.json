@@ -51,7 +51,15 @@
     "voip"
   ],
   "image_query": "office telephone conference",
-  "image": null,
+  "image": {
+    "id": 2009693,
+    "file": "ncsc-waarschuwt-voor-aanvallen-op-mitel-micollab-ook-gepatchte-systemen-mogelijk-gehackt.jpg",
+    "alt": "NCSC waarschuwt voor aanvallen op Mitel MiCollab: ook bijgewerkte systemen mogelijk gehackt",
+    "credit": "4366904",
+    "credit_url": "https://pixabay.com/users/4366904-4366904/",
+    "page_url": "https://pixabay.com/photos/office-job-computer-portable-2009693/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,

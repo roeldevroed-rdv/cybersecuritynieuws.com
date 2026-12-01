@@ -53,7 +53,15 @@
     "CloudSEK"
   ],
   "image_query": "programming code laptop",
-  "image": null,
+  "image": {
+    "id": 4795762,
+    "file": "react2keys-hacker-stal-50000-inloggegevens-via-react2shell-lek.jpg",
+    "alt": "React2Keys: hacker stal 50.000 inloggegevens bij ruim 400 organisaties via React2Shell-lek",
+    "credit": "yeiferr",
+    "credit_url": "https://pixabay.com/users/yeiferr-13554766/",
+    "page_url": "https://pixabay.com/photos/computer-laptop-tech-blue-computer-4795762/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,
