@@ -53,7 +53,15 @@
     "Drivesec"
   ],
   "image_query": "usb stick computer",
-  "image": null,
+  "image": {
+    "id": 694791,
+    "file": "usb2shell-kwaadaardige-usb-stick-geeft-rootrechten-op-linux-zonder-inloggen.jpg",
+    "alt": "USB2Shell: kwaadaardig USB-apparaat geeft rootrechten op Linux, zonder in te loggen",
+    "credit": "aiiapromogifts",
+    "credit_url": "https://pixabay.com/users/aiiapromogifts-582069/",
+    "page_url": "https://pixabay.com/photos/promotional-products-694791/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,
