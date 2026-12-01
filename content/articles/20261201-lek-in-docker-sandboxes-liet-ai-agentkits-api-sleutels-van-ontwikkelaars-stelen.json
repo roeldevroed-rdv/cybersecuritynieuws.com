@@ -50,7 +50,15 @@
     "supply chain"
   ],
   "image_query": "software developer code screen",
-  "image": null,
+  "image": {
+    "id": 1839876,
+    "file": "lek-in-docker-sandboxes-liet-ai-agentkits-api-sleutels-van-ontwikkelaars-stelen.jpg",
+    "alt": "Lek in Docker Sandboxes liet AI-agentkits API-sleutels van ontwikkelaars stelen",
+    "credit": "Pexels",
+    "credit_url": "https://pixabay.com/users/Pexels-2286921/",
+    "page_url": "https://pixabay.com/photos/laptop-notebook-cellphone-computer-1839876/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": true,

@@ -49,7 +49,15 @@
     "privacyinstelling"
   ],
   "image_query": "search engine laptop",
-  "image": null,
+  "image": {
+    "id": 4111000,
+    "file": "google-laat-je-ai-training-op-zoekgeschiedenis-uitzetten-zonder-geschiedenis-te-wissen.jpg",
+    "alt": "Google laat je AI-training op je zoekgedrag uitzetten, zonder je zoekgeschiedenis kwijt te raken",
+    "credit": "DiggityMarketing",
+    "credit_url": "https://pixabay.com/users/DiggityMarketing-12123926/",
+    "page_url": "https://pixabay.com/photos/search-engine-optimization-seo-4111000/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
