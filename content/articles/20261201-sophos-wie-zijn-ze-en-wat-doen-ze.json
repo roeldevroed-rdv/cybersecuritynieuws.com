@@ -1,0 +1,87 @@
+{
+  "id": "20261201-sophos-wie-zijn-ze-en-wat-doen-ze",
+  "slug": "sophos-wie-zijn-ze-en-wat-doen-ze",
+  "type": "gids",
+  "topic_id": null,
+  "title": "Sophos: wie zijn ze en wat doen ze?",
+  "tldr": "Sophos is een Brits securitybedrijf uit Abingdon bij Oxford dat begon met antivirussoftware. Tegenwoordig levert het endpointbeveiliging, firewalls en vooral managed detection and response (MDR), grotendeels via resellers en IT-dienstverleners. Sinds 2020 is het in handen van investeerder Thoma Bravo; in 2025 nam het Secureworks over.",
+  "meta_description": "Sophos uitgelegd: van antivirus tot MDR, eigenaar Thoma Bravo, de overname van Secureworks en voor wie de producten bedoeld zijn. Een neutraal profiel.",
+  "body": "Sophos is een Brits beveiligingsbedrijf met het hoofdkantoor in Abingdon, vlak bij Oxford, [aldus Wikipedia](https://en.wikipedia.org/wiki/Sophos). Het bedrijf werd in de jaren tachtig bekend met antivirussoftware en groeide uit tot een van de grotere leveranciers voor het middensegment: bedrijven en organisaties die geen groot eigen securityteam hebben. Volgens Sophos zelf gebruiken zo'n 600.000 organisaties wereldwijd zijn producten, en de jaaromzet ligt boven de 1,2 miljard dollar, [meldde het bedrijf in 2024](https://www.sophos.com/en-us/press/press-releases/2024/05/joe-levy-appointed-ceo-sophos).\n\n## Wie is de eigenaar?\n\nSophos was jarenlang beursgenoteerd in Londen. In maart 2020 rondde de Amerikaanse investeerder **Thoma Bravo** de overname af, voor een bedrag van ongeveer 3,9 miljard dollar, [meldde TechCrunch](https://techcrunch.com/2020/03/02/thoma-bravo-completes-3-9b-sophos-acquisition). Sindsdien is Sophos niet meer beursgenoteerd. Topman is **Joe Levy**, die in 2015 als technisch directeur begon en in mei 2024 officieel CEO werd.\n\n## Wat doet Sophos precies?\n\nHet aanbod is grotendeels samengebracht in het beheerplatform **Sophos Central**:\n\n- **endpointbeveiliging**: Intercept X beschermt laptops, pc's en servers tegen malware en ransomware;\n- **firewalls**: Sophos Firewall voor kantoren en vestigingen;\n- **MDR**: een team van Sophos dat dag en nacht meekijkt en ingrijpt bij aanvallen. Volgens eigenaar Thoma Bravo is Sophos daarmee de grootste aanbieder die zich puur op MDR richt, met meer dan 28.000 klanten, [aldus de investeerder](https://www.thomabravo.com/portfolio/sophos);\n- **onderzoek**: de onderzoeksteams van Sophos (X-Ops) publiceren geregeld rapporten over ransomware en nieuwe aanvalstechnieken.\n\nSophos verkoopt bijna alles via partners: resellers, IT-dienstverleners (MSP's) en beveiligingsdiensten (MSSP's). Als mkb'er kom je Sophos daarom vaak tegen via je IT-leverancier.\n\n## Waarom nam Sophos Secureworks over?\n\nIn februari 2025 rondde Sophos de overname van het Amerikaanse **Secureworks** af, voor ongeveer 859 miljoen dollar. Secureworks bracht onder meer het XDR- en MDR-platform Taegis mee, plus diensten voor incidentrespons en advies. Met de overname wilde Sophos zijn positie in managed security versterken.\n\nVergelijk ook onze profielen van [Arctic Wolf](/artikel/arctic-wolf-wie-zijn-ze-en-wat-doen-ze/), ook een grote MDR-aanbieder, en [CrowdStrike](/artikel/crowdstrike-wie-zijn-ze-en-wat-doen-ze/).",
+  "actions": [
+    "Gebruik je Sophos-producten? Houd Sophos Central en de firewall-firmware up-to-date en volg de beveiligingsadviezen van Sophos.",
+    "Maak de beheerinterface van je firewall niet onnodig bereikbaar vanaf internet en zet tweestapsverificatie aan.",
+    "Overweeg je MDR? Vraag naar reactietijden, wat het team mag doen zonder overleg en of er Nederlandstalige ondersteuning is.",
+    "Controleer waar je gegevens worden verwerkt en of dat past bij AVG en NIS2."
+  ],
+  "faq": [
+    {
+      "q": "Is Sophos een Nederlands bedrijf?",
+      "a": "Nee. Sophos is een Brits bedrijf met het hoofdkantoor in Abingdon, bij Oxford. Sinds 2020 is het eigendom van de Amerikaanse investeerder Thoma Bravo."
+    },
+    {
+      "q": "Wat is MDR?",
+      "a": "Managed detection and response: een extern team dat je systemen dag en nacht bewaakt, aanvallen opspoort en ingrijpt. Handig voor organisaties zonder eigen securityteam."
+    },
+    {
+      "q": "Voor wie is Sophos bedoeld?",
+      "a": "Vooral voor het mkb en middelgrote organisaties. Sophos verkoopt bijna alles via resellers en IT-dienstverleners."
+    }
+  ],
+  "category": "markt",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Firewalls & VPN",
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Sophos",
+    "MDR",
+    "Intercept X",
+    "Sophos Firewall",
+    "Secureworks",
+    "Thoma Bravo",
+    "Joe Levy"
+  ],
+  "image_query": "laptop security shield",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Wikipedia",
+      "title": "Sophos",
+      "url": "https://en.wikipedia.org/wiki/Sophos"
+    },
+    {
+      "name": "Sophos",
+      "title": "Joe Levy appointed CEO of Sophos",
+      "url": "https://www.sophos.com/en-us/press/press-releases/2024/05/joe-levy-appointed-ceo-sophos"
+    },
+    {
+      "name": "TechCrunch",
+      "title": "Thoma Bravo completes $3.9B Sophos acquisition",
+      "url": "https://techcrunch.com/2020/03/02/thoma-bravo-completes-3-9b-sophos-acquisition"
+    },
+    {
+      "name": "Thoma Bravo",
+      "title": "Sophos",
+      "url": "https://www.thomabravo.com/portfolio/sophos"
+    }
+  ],
+  "published": "2026-12-01T06:25:52+00:00",
+  "model": "redactie"
+}

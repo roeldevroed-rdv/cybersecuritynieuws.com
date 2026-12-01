@@ -1,0 +1,73 @@
+{
+  "id": "20261201-google-authenticator-update-crasht-op-ios-27-gebruikers-kunnen-niet-inloggen",
+  "slug": "google-authenticator-update-crasht-op-ios-27-gebruikers-kunnen-niet-inloggen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Update Google Authenticator crasht op iOS 27: gebruikers konden niet inloggen, fix is er",
+  "tldr": "Versie 5.2.2 van Google Authenticator liet de app op iPhones met iOS 27 direct crashen, waardoor gebruikers hun inlogcodes voor tweestapsverificatie niet meer konden zien. Google bevestigt de fout en brengt versie 5.2.3 uit; volgens Google blijven de codes bewaard. Verwijder de app niet, maar update.",
+  "meta_description": "Google Authenticator 5.2.2 crashte op iOS 27 en blokkeerde 2FA-codes. Google brengt versie 5.2.3 uit. Verwijder de app niet: dan kun je codes kwijtraken.",
+  "body": "Een update van Google Authenticator heeft iPhone-gebruikers tijdelijk buitengesloten van hun accounts, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/). Versie 5.2.2 van de app crashte direct na het opstarten op iPhones met iOS 27. Gebruikers zagen kort het logo, waarna de app weer sloot. Daardoor konden ze hun codes voor tweestapsverificatie niet zien en dus niet inloggen bij onder meer zakelijke accounts, banken en overheidsdiensten.\n\n## Is het probleem opgelost?\n\nJa. Google bevestigde dat een fout in versie 5.2.2 de oorzaak was. Het bedrijf stopte de uitrol een paar uur en brengt nu **versie 5.2.3** uit via de App Store. Volgens Google ging het om een kleine groep gebruikers, alleen op iOS 27. Google zegt dat de opgeslagen codes na de update gewoon weer beschikbaar zijn.\n\nIn de supportfora van Google meldden ruim 300 mensen het probleem. Herstarten, de app opnieuw installeren of offline openen hielp niet.\n\n## Waarom moet je de app niet verwijderen?\n\nWie zijn codes niet synchroniseert met een Google-account, bewaart ze alleen lokaal op de telefoon. Verwijder je de app, dan ben je die codes kwijt. Eén gebruiker meldde ongeveer vijftig codes die hij niet meer kon openen of exporteren. Wacht daarom op de update in plaats van de app te verwijderen.\n\n## Wat leer je hiervan?\n\nZet bij tweestapsverificatie altijd een reserve klaar: bewaar de herstelcodes die je bij het instellen krijgt op een veilige plek, en zorg voor een tweede manier om in te loggen. Lees meer in onze gids over [tweestapsverificatie](/artikel/tweestapsverificatie/) en over [wachtwoordmanagers](/artikel/wachtwoordmanager/), waarvan veel ook 2FA-codes kunnen bewaren.",
+  "actions": [
+    "Gebruik je Google Authenticator op een iPhone met iOS 27? Update via de App Store naar versie 5.2.3.",
+    "Verwijder de app niet als hij crasht: lokaal opgeslagen codes kun je dan kwijtraken.",
+    "Kun je niet inloggen? Gebruik de herstelcodes die je bij het instellen van tweestapsverificatie kreeg, of een andere inlogmethode.",
+    "Bewaar voortaan herstelcodes op een veilige plek en zet synchronisatie of een back-up van je 2FA-codes aan."
+  ],
+  "faq": [
+    {
+      "q": "Welke versie van Google Authenticator heeft het probleem?",
+      "a": "Versie 5.2.2, op iPhones met iOS 27. Versie 5.2.3 lost het op."
+    },
+    {
+      "q": "Ben ik mijn codes kwijt?",
+      "a": "Volgens Google niet: na de update naar 5.2.3 zijn de codes weer beschikbaar. Verwijder de app wel niet, want dan kun je lokaal opgeslagen codes kwijtraken."
+    },
+    {
+      "q": "Hoe voorkom ik dat ik buitengesloten raak?",
+      "a": "Bewaar de herstelcodes van je accounts en zorg voor een tweede inlogmethode of een back-up van je 2FA-codes."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": [
+      "Apple",
+      "Google"
+    ]
+  },
+  "keywords": [
+    "Google Authenticator",
+    "iOS 27",
+    "tweestapsverificatie",
+    "2FA",
+    "iPhone",
+    "update"
+  ],
+  "image_query": "smartphone lock screen security",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/"
+    }
+  ],
+  "published": "2026-12-01T06:25:23+00:00",
+  "model": "redactie",
+  "ig_title": "Update Google Authenticator sloot iPhone-gebruikers buiten",
+  "ig_highlight": "Google Authenticator",
+  "instagram": true
+}
