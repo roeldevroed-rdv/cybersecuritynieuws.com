@@ -1,0 +1,89 @@
+{
+  "id": "20261201-ncsc-waarschuwt-voor-aanvallen-op-mitel-micollab-ook-gepatchte-systemen-mogelijk-gehackt",
+  "slug": "ncsc-waarschuwt-voor-aanvallen-op-mitel-micollab-ook-gepatchte-systemen-mogelijk-gehackt",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "NCSC waarschuwt voor aanvallen op Mitel MiCollab: ook bijgewerkte systemen mogelijk gehackt",
+  "tldr": "Het NCSC waarschuwt voor actief misbruik van lekken in Mitel MiCollab, een platform voor zakelijke telefonie en videovergaderen. Het NCSC krijgt signalen dat ook systemen die al zijn bijgewerkt mogelijk zijn gehackt. Volgens onderzoekers werden de lekken al misbruikt voordat de update verscheen. Updaten is dus niet genoeg: controleer ook op sporen van een inbraak.",
+  "meta_description": "NCSC: lekken in Mitel MiCollab worden actief misbruikt en ook bijgewerkte systemen zijn mogelijk gehackt. Update én onderzoek je systeem op sporen van inbraak.",
+  "body": "Het Nationaal Cyber Security Centrum (NCSC) waarschuwt voor aanvallen op Mitel MiCollab, [meldt Security.NL](https://www.security.nl/posting/963817/NCSC+waarschuwt+voor+aanvallen+op+voip-platform+Mitel+MiCollab). MiCollab is een platform voor zakelijke telefonie (voip), chat en videovergaderen dat veel organisaties gebruiken. Het NCSC heeft zijn beveiligingsadvies bijgewerkt: er is actief misbruik bekend van in elk geval het lek CVE-2026-133323.\n\n## Waarom is deze waarschuwing extra ernstig?\n\nHet NCSC meldt dat het signalen krijgt dat kwaadwillenden mogelijk ook systemen hebben gecompromitteerd die **al waren bijgewerkt**. Volgens het NCSC is nog onbekend of dat via nieuwe, onbekende lekken gebeurt. Onderzoekers van Accenture schatten in dat de lekken al werden misbruikt voordat Mitel op 16 november zijn advies en update publiceerde, [schrijven zij in hun analyse](https://accenture.github.io/cyber-intelligence/micollab-exploitation/). Een systeem dat nu up-to-date is, kan dus al eerder zijn binnengedrongen.\n\n## Om welke lekken gaat het?\n\nDe lekken zitten in het onderdeel voor audio-, web- en videovergaderen van MiCollab, in versies tot en met 10.3.0.18. Volgens het NCSC kunnen aanvallers zonder in te loggen onder meer kwaadaardige bestanden uploaden, commando's op het systeem uitvoeren en de inlogcontrole omzeilen. CVE-2026-133323 is het ernstigste lek, met de maximale score van 10. Het Amerikaanse CISA zette vorige week al vijf MiCollab-lekken op zijn lijst van actief misbruikte kwetsbaarheden ([lees ons bericht](/artikel/cisa-tien-actief-misbruikte-lekken-danfoss-mitel-juniper-xen-orchestra/)).\n\n## Waarom zijn deze systemen zo'n doelwit?\n\nMiCollab is vaak direct bereikbaar via internet en gekoppeld aan Active Directory, het systeem waarmee organisaties gebruikers en rechten beheren. Een aanvaller die binnen is, kan van daaruit mogelijk verder het netwerk in, bijvoorbeeld voor [ransomware](/artikel/wat-is-ransomware/).",
+  "actions": [
+    "Installeer de update van Mitel voor MiCollab (versie 10.3.0.18 met patch, of nieuwer) als dat nog niet is gebeurd.",
+    "Onderzoek ook bijgewerkte systemen op sporen van inbraak: onbekende bestanden, accounts en ongebruikelijke uitgaande verbindingen.",
+    "Beperk de toegang tot het vergadercomponent vanaf internet, bijvoorbeeld via VPN of een lijst met toegestane IP-adressen.",
+    "Controleer accounts en rechten in Active Directory die aan MiCollab zijn gekoppeld.",
+    "Vind je sporen van misbruik? Schakel je IT-leverancier of een incidentresponsbedrijf in en meld het bij het NCSC (vitale sector) of je CERT."
+  ],
+  "faq": [
+    {
+      "q": "Ben ik veilig als ik de update al heb geïnstalleerd?",
+      "a": "Niet per se. Volgens het NCSC zijn mogelijk ook bijgewerkte systemen gehackt, omdat de lekken al vóór de update werden misbruikt. Controleer dus ook op sporen van een inbraak."
+    },
+    {
+      "q": "Welke versies zijn kwetsbaar?",
+      "a": "Mitel MiCollab tot en met versie 10.3.0.18 zonder de patch van november, in het onderdeel voor audio-, web- en videovergaderen."
+    },
+    {
+      "q": "Wat is Mitel MiCollab?",
+      "a": "Een platform van Mitel voor zakelijke telefonie, chat en videovergaderen, vaak gekoppeld aan het telefoniesysteem en Active Directory van een organisatie."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "MKB",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "Mitel",
+    "MiCollab",
+    "NCSC",
+    "CVE-2026-133323",
+    "actief misbruikt",
+    "voip"
+  ],
+  "image_query": "office telephone conference",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": true,
+  "cves": [
+    "CVE-2026-133323"
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-133323",
+      "product": "Mitel MiCollab"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "NCSC waarschuwt voor aanvallen op voip-platform Mitel MiCollab",
+      "url": "https://www.security.nl/posting/963817/NCSC+waarschuwt+voor+aanvallen+op+voip-platform+Mitel+MiCollab"
+    },
+    {
+      "name": "NCSC",
+      "title": "NCSC-2026-0514 Kwetsbaarheden verholpen in Mitel MiCollab",
+      "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0514"
+    },
+    {
+      "name": "Accenture",
+      "title": "When patch day comes too late: MiCollab flaws exploited before disclosure",
+      "url": "https://accenture.github.io/cyber-intelligence/micollab-exploitation/"
+    }
+  ],
+  "published": "2026-12-01T12:25:38+00:00",
+  "model": "redactie",
+  "linkedin_tekst": "Het NCSC waarschuwt voor actief misbruik van lekken in Mitel MiCollab, en meldt dat ook al bijgewerkte systemen mogelijk zijn gehackt. De lekken werden al misbruikt voordat de update verscheen. Gebruikt jouw organisatie MiCollab? Update én controleer op sporen van inbraak. Alle details:",
+  "linkedin": true
+}

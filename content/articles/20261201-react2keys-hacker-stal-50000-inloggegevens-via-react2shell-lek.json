@@ -1,0 +1,84 @@
+{
+  "id": "20261201-react2keys-hacker-stal-50000-inloggegevens-via-react2shell-lek",
+  "slug": "react2keys-hacker-stal-50000-inloggegevens-via-react2shell-lek",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "React2Keys: hacker stal 50.000 inloggegevens bij ruim 400 organisaties via React2Shell-lek",
+  "tldr": "Een aanvaller heeft via het bekende React2Shell-lek in Next.js-websites volledig automatisch meer dan 50.000 inloggegevens en sleutels gestolen, onder meer voor cloud, AI-diensten en databases. Ruim 19.000 servers en meer dan 400 organisaties zijn getroffen, ook in Europa. Wie nog niet heeft gepatcht, moet dat nu doen en alle geheimen vervangen.",
+  "meta_description": "Campagne React2Keys stal 50.000 inloggegevens via het React2Shell-lek in Next.js, bij ruim 400 organisaties. Patch en vervang alle sleutels in je .env-bestanden.",
+  "body": "Een aanvaller heeft met een volledig geautomatiseerde campagne meer dan 50.000 inloggegevens en sleutels buitgemaakt, [meldt SecurityWeek](https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/) op basis van onderzoek van beveiligingsbedrijf CloudSEK. De campagne heet **React2Keys** en maakt misbruik van React2Shell (CVE-2025-55182), een kritiek lek in React dat sinds december 2025 bekend is en wordt misbruikt.\n\n## Wat deed de aanvaller?\n\nDe campagne begon op 9 november. De aanvaller scande op grote schaal naar kwetsbare websites die met Next.js zijn gebouwd. Tussen 9 en 18 november werden die massaal aangevallen. Via het lek voerde de aanvaller code uit op de server en zocht hij naar geheimen: wachtwoorden, API-sleutels en tokens in zogeheten .env-bestanden en andere configuratiebestanden. Daarna controleerde hij automatisch welke sleutels nog werkten en hoeveel ze waard waren.\n\nVolgens CloudSEK zijn gegevens gestolen van meer dan 19.000 Next.js-servers, en is de cloud-, AI- en ontwikkelomgeving van meer dan 400 organisaties binnengedrongen. Het ging onder meer om sleutels voor AWS en Azure, Kubernetes-tokens, SSH-sleutels, sleutels voor AI-diensten en toegang tot databases zoals PostgreSQL, Redis en MongoDB. Met gestolen cloudsleutels breidde de aanvaller zijn scancapaciteit zelfs verder uit.\n\n## Wie zijn getroffen?\n\nDe slachtoffers zitten in tientallen landen. Brazilië is het zwaarst getroffen, gevolgd door India, Duitsland, Rusland en Frankrijk. Ook grote namen zoals SoftBank en Harvard University staan op de lijst. CloudSEK heeft een hulpmiddel uitgebracht waarmee organisaties kunnen controleren of hun gegevens in de buit zitten.\n\n## Waarom gaat dit nog steeds mis?\n\nHet lek is al bijna een jaar bekend, maar veel servers zijn nooit bijgewerkt. Juist automatische aanvallen vinden die achterblijvers snel. Ook het NCSC waarschuwde onlangs dat [lekken steeds sneller worden misbruikt](/artikel/ncsc-kantelpunt-cybersecurity-ai-vindt-lekken-misbruik-binnen-twee-dagen/).",
+  "actions": [
+    "Draai je websites met React of Next.js? Controleer of je versies zijn bijgewerkt tegen React2Shell (CVE-2025-55182).",
+    "Was je server kwetsbaar? Vervang dan alle wachtwoorden, API-sleutels en tokens die in .env- en configuratiebestanden stonden.",
+    "Controleer de logbestanden van je cloud- en AI-accounts op onbekend gebruik en onverwachte kosten.",
+    "Bewaar geheimen liever in een secrets manager dan in .env-bestanden op de server, en geef sleutels zo min mogelijk rechten."
+  ],
+  "faq": [
+    {
+      "q": "Wat is React2Shell?",
+      "a": "Een kritiek lek (CVE-2025-55182) in de JavaScript-bibliotheek React, waardoor aanvallers zonder in te loggen code kunnen uitvoeren op servers met kwetsbare React- of Next.js-toepassingen."
+    },
+    {
+      "q": "Hoeveel organisaties zijn getroffen?",
+      "a": "Volgens CloudSEK meer dan 400 organisaties en ruim 19.000 Next.js-servers, met in totaal meer dan 50.000 gestolen inloggegevens."
+    },
+    {
+      "q": "Is patchen genoeg?",
+      "a": "Nee. Als je server kwetsbaar was, moet je ook alle sleutels en wachtwoorden vervangen die op de server stonden."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld",
+      "Europa"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "MKB",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": [
+      "Cloud",
+      "Open source"
+    ]
+  },
+  "keywords": [
+    "React2Keys",
+    "React2Shell",
+    "CVE-2025-55182",
+    "Next.js",
+    "inloggegevens",
+    "CloudSEK"
+  ],
+  "image_query": "programming code laptop",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": true,
+  "cves": [
+    "CVE-2025-55182"
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2025-55182",
+      "product": "Meta React Server Components"
+    }
+  ],
+  "sources": [
+    {
+      "name": "SecurityWeek",
+      "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+      "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/"
+    },
+    {
+      "name": "Dark Reading",
+      "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+      "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell"
+    }
+  ],
+  "published": "2026-12-01T12:25:38+00:00",
+  "model": "redactie"
+}
