@@ -53,7 +53,15 @@
     "Unit 42"
   ],
   "image_query": "laptop security lock",
-  "image": null,
+  "image": {
+    "id": 610101,
+    "file": "nep-2fa-apps-en-ai-app-in-microsoft-store-bevatten-achterdeur.jpg",
+    "alt": "Nep-2FA-apps en AI-app in Microsoft Store bevatten achterdeur",
+    "credit": "stevepb",
+    "credit_url": "https://pixabay.com/users/stevepb-282134/",
+    "page_url": "https://pixabay.com/photos/censorship-limitations-610101/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

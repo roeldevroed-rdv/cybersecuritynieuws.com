@@ -53,7 +53,15 @@
     "CISA"
   ],
   "image_query": "hospital computer",
-  "image": null,
+  "image": {
+    "id": 2617701,
+    "file": "kritieke-lekken-in-zorgsoftware-mirth-connect-standaardwachtwoord-geeft-controle.jpg",
+    "alt": "Kritieke lekken in zorgkoppelsoftware Mirth Connect: standaardwachtwoord geeft aanvallers controle",
+    "credit": "StockSnap",
+    "credit_url": "https://pixabay.com/users/StockSnap-894430/",
+    "page_url": "https://pixabay.com/photos/stethoscope-medical-health-doctor-2617701/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,
