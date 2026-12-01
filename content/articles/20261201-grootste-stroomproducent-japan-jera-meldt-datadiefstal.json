@@ -48,7 +48,15 @@
     "KEPCO"
   ],
   "image_query": "power plant electricity",
-  "image": null,
+  "image": {
+    "id": 4349830,
+    "file": "grootste-stroomproducent-japan-jera-meldt-datadiefstal.jpg",
+    "alt": "Grootste stroomproducent van Japan, JERA, meldt datadiefstal",
+    "credit": "denfran",
+    "credit_url": "https://pixabay.com/users/denfran-4118908/",
+    "page_url": "https://pixabay.com/photos/power-plant-cooling-tower-4349830/",
+    "provider": "Pixabay"
+  },
   "severity": "laag",
   "zero_day": false,
   "patch_available": false,

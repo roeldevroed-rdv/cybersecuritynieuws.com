@@ -50,7 +50,15 @@
     "spionage"
   ],
   "image_query": "government building flag",
-  "image": null,
+  "image": {
+    "id": 3385958,
+    "file": "canada-systeem-voor-militaire-exportvergunningen-gehackt-ai-vermoed.jpg",
+    "alt": "Canada: systeem voor militaire exportvergunningen gehackt, overheid vermoedt inzet van AI",
+    "credit": "Felix-Mittermeier",
+    "credit_url": "https://pixabay.com/users/Felix-Mittermeier-4397258/",
+    "page_url": "https://pixabay.com/photos/munich-architecture-court-of-justice-3385958/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
