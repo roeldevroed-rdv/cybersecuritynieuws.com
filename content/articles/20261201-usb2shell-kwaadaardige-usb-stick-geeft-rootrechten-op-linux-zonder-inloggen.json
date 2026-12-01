@@ -1,0 +1,74 @@
+{
+  "id": "20261201-usb2shell-kwaadaardige-usb-stick-geeft-rootrechten-op-linux-zonder-inloggen",
+  "slug": "usb2shell-kwaadaardige-usb-stick-geeft-rootrechten-op-linux-zonder-inloggen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "USB2Shell: kwaadaardig USB-apparaat geeft rootrechten op Linux, zonder in te loggen",
+  "tldr": "Onderzoekers van Drivesec laten zien dat een speciaal gemaakt USB-apparaat op een niet-bijgewerkt Linux-systeem commando's als root kan uitvoeren, zodra het wordt ingeplugd. Inloggen of klikken is niet nodig. Het lek, CVE-2026-98232, zit in Linux vanaf versie 6.5 en is gedicht. Misbruik is nog niet gezien, maar de aanvaller moet wel fysiek toegang hebben.",
+  "meta_description": "Lek USB2Shell (CVE-2026-98232) in de Linux-kernel geeft een kwaadaardig USB-apparaat rootrechten bij het inpluggen. Update je kernel naar een gepatchte versie.",
+  "body": "Een speciaal gemaakt USB-apparaat kan op een Linux-computer zonder de laatste updates direct beheerdersrechten krijgen, [meldt The Hacker News](https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html). Beveiligingsbedrijf Drivesec publiceerde de details op 30 november. Het lek kreeg de naam **USB2Shell** en het nummer CVE-2026-98232.\n\n## Hoe werkt de aanval?\n\nAls je een USB-opslagapparaat insteekt, controleert de Linux-kernel dat apparaat meteen, nog voordat iemand inlogt. In die automatische controle, in het SCSI-onderdeel van de kernel, zat een fout: de lengte van bepaalde gegevens van het apparaat werd niet goed gecontroleerd. Een kwaadaardig apparaat kan zo stukjes geheugen uitlezen en aanpassen, en uiteindelijk een commando laten uitvoeren met rootrechten, de hoogste rechten op het systeem.\n\nEr hoeft dus niemand in te loggen, niets te openen en nergens op te klikken: insteken is genoeg. De onderzoekers toonden het aan met een programmeerbaar USB-apparaat tegen een standaard Debian-systeem.\n\n## Welke systemen zijn kwetsbaar?\n\nDe fout zit in Linux vanaf versie 6.5. Hij is in september in de kernel gedicht. Volgens de berichtgeving zitten de oplossingen onder meer in de kernelversies 6.6.158, 6.12.112, 6.18.54 en 7.2.8. De meeste Linux-distributies leveren die via hun gewone updates.\n\n## Hoe groot is het risico?\n\nEr zijn nog geen aanvallen of slachtoffers bekend. Een aanvaller moet bovendien **fysiek** bij de computer kunnen om het apparaat in te steken. Het risico is daarom vooral groot voor systemen die op openbare plekken staan of onbeheerd draaien, zoals kiosken, kassasystemen, laptops die onderweg worden gebruikt en apparaten in productieomgevingen.\n\nEerder deze week schreven we ook over [een twaalf jaar oud Linux-lek dat rootrechten op afstand gaf](/artikel/nfs2root-twaalf-jaar-oud-linux-lek-geeft-aanvallers-rootrechten/).",
+  "actions": [
+    "Installeer de kernelupdates van je Linux-distributie en start het systeem opnieuw op, zodat de nieuwe kernel actief is.",
+    "Controleer bij systemen op openbare of onbewaakte plekken of USB-poorten nodig zijn; schakel ze anders uit of sluit ze fysiek af.",
+    "Steek nooit onbekende USB-sticks of -apparaten in een computer, ook niet als je ze vindt of krijgt.",
+    "Gebruik bij servers en kiosken waar mogelijk beleid dat alleen goedgekeurde USB-apparaten toelaat."
+  ],
+  "faq": [
+    {
+      "q": "Moet de aanvaller bij mijn computer kunnen?",
+      "a": "Ja. Het apparaat moet fysiek in een USB-poort worden gestoken. Aanvallen via internet zijn met dit lek niet mogelijk."
+    },
+    {
+      "q": "Welke Linux-versies zijn kwetsbaar?",
+      "a": "Kernels vanaf 6.5 zonder de oplossing uit september. Gepatchte versies zijn onder meer 6.6.158, 6.12.112, 6.18.54 en 7.2.8."
+    },
+    {
+      "q": "Is dit lek al misbruikt?",
+      "a": "Er zijn nog geen aanvallen of slachtoffers bekend."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders"
+    ],
+    "sector": [
+      "Industrie & OT",
+      "Retail"
+    ],
+    "technologie": [
+      "Linux",
+      "Open source"
+    ]
+  },
+  "keywords": [
+    "USB2Shell",
+    "CVE-2026-98232",
+    "Linux-kernel",
+    "USB",
+    "root",
+    "Drivesec"
+  ],
+  "image_query": "usb stick computer",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-98232"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Hacker News",
+      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
+    }
+  ],
+  "published": "2026-12-01T08:24:58+00:00",
+  "model": "redactie"
+}

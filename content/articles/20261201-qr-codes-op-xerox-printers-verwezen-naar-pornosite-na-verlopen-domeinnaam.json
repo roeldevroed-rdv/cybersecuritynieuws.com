@@ -1,0 +1,70 @@
+{
+  "id": "20261201-qr-codes-op-xerox-printers-verwezen-naar-pornosite-na-verlopen-domeinnaam",
+  "slug": "qr-codes-op-xerox-printers-verwezen-naar-pornosite-na-verlopen-domeinnaam",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "QR-codes op Xerox-printers verwezen naar pornosite na verlopen domeinnaam",
+  "tldr": "Op servicestickers van een deel van de Xerox-printers in het Verenigd Koninkrijk stond een QR-code naar een oude domeinnaam. Die liet Xerox verlopen, waarna een onbekende hem registreerde en er een pornosite op zette. Xerox vervangt de stickers. Het laat zien hoe riskant verlopen domeinnamen en QR-codes kunnen zijn.",
+  "meta_description": "QR-codes op Xerox-printers wezen naar een verlopen domein dat nu een pornosite toont. Les voor bedrijven: laat oude domeinnamen niet verlopen en check QR-codes.",
+  "body": "Xerox vervangt in het Verenigd Koninkrijk servicestickers op een deel van zijn printers, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/). De QR-codes op die stickers, bedoeld om snel support te vragen, verwezen naar een oude domeinnaam die inmiddels een pornosite toont.\n\n## Hoe kon dit gebeuren?\n\nHet gaat om een domeinnaam van Arena Group, een Brits bedrijf dat Xerox in 2020 overnam. Die domeinnaam stuurde bezoekers eerst door naar de officiële site van Arena. Later liet het bedrijf hem verlopen. In oktober 2026 registreerde een onbekende partij de naam opnieuw en zette er pornografische inhoud op. Iedereen die de QR-code op een printer scande, kwam daar terecht.\n\nEen lezer van BleepingComputer meldde dat zijn organisatie enkele honderden Xerox-printers heeft en van een monteur het advies kreeg de stickers te verwijderen. Ook printers op scholen zouden getroffen zijn.\n\n## Wat zegt Xerox?\n\nXerox bevestigt het probleem. Volgens het bedrijf zijn de systemen of accounts van Xerox niet gehackt: de oude domeinnaam is verlopen en hoort niet meer bij Xerox. Klanten wordt gevraagd de QR-code op de oude stickers niet te gebruiken. Xerox is een vervangingsprogramma gestart; support blijft bereikbaar via de gewone kanalen.\n\n## Waarom is dit een beveiligingsrisico?\n\nDit keer ging het om een pornosite, maar de nieuwe eigenaar van zo'n domein had er net zo goed een **phishingpagina** op kunnen zetten die zich voordoet als de supportsite. Mensen vertrouwen een QR-code op een bekend apparaat, en een QR-code laat niet zien waar hij naartoe leidt. Criminelen gebruiken QR-codes ook al in phishingberichten, bijvoorbeeld bij nep-boetes. Lees meer over het herkennen daarvan in [Wat is phishing?](/artikel/wat-is-phishing/).",
+  "actions": [
+    "Heb je Xerox-printers met oude stickers van Arena? Gebruik de QR-code niet en neem contact op via de gewone supportkanalen van Xerox.",
+    "Laat als organisatie oude domeinnamen niet zomaar verlopen, zeker niet als ze nog op stickers, in handleidingen of in QR-codes staan.",
+    "Controleer na het scannen van een QR-code altijd het webadres voordat je iets invult of inlogt.",
+    "Inventariseer waar je eigen QR-codes naartoe verwijzen en controleer dat periodiek."
+  ],
+  "faq": [
+    {
+      "q": "Is Xerox gehackt?",
+      "a": "Nee. Volgens Xerox is een oude domeinnaam van het overgenomen Arena Group verlopen en door een ander geregistreerd. De systemen van Xerox zijn niet gehackt."
+    },
+    {
+      "q": "Speelt dit ook in Nederland of België?",
+      "a": "Xerox meldt het probleem alleen voor bepaalde printers in het Verenigd Koninkrijk met oude Arena-stickers."
+    },
+    {
+      "q": "Waarom zijn verlopen domeinnamen gevaarlijk?",
+      "a": "Iemand anders kan ze registreren en bezoekers die oude links of QR-codes volgen, naar een eigen site sturen, bijvoorbeeld voor phishing."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "Europa"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [
+      "Onderwijs"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Xerox",
+    "QR-code",
+    "verlopen domein",
+    "domeinnaam",
+    "quishing",
+    "Arena Group"
+  ],
+  "image_query": "office printer",
+  "image": null,
+  "severity": "laag",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+      "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/"
+    }
+  ],
+  "published": "2026-12-01T08:24:58+00:00",
+  "model": "redactie"
+}
