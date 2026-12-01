@@ -1,0 +1,67 @@
+{
+  "id": "20261201-grootste-stroomproducent-japan-jera-meldt-datadiefstal",
+  "slug": "grootste-stroomproducent-japan-jera-meldt-datadiefstal",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Grootste stroomproducent van Japan, JERA, meldt datadiefstal",
+  "tldr": "JERA, het bedrijf dat ongeveer 30 procent van de Japanse stroom produceert, meldt dat hackers meer dan 400 records hebben gestolen uit een systeem. Het gaat mogelijk om e-mailadressen en gegevens van zakenpartners. De stroomvoorziening en de centrales zijn volgens JERA niet geraakt. Wie erachter zit, is onbekend.",
+  "meta_description": "Hackers stalen ruim 400 records bij JERA, de grootste stroomproducent van Japan: mogelijk e-mailadressen en partnergegevens. De stroomvoorziening is niet geraakt.",
+  "body": "JERA, de grootste stroomproducent van Japan, heeft een datalek gemeld, [schrijft SecurityWeek](https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/). Het bedrijf ontdekte op 28 november ongeautoriseerde toegang tot een van zijn systemen en meldde een dag later dat hackers meer dan 400 records hadden buitgemaakt.\n\n## Welke gegevens zijn gestolen?\n\nIn een vervolgbericht van 30 november schrijft JERA dat het nog onderzoekt hoe groot het lek precies is. De gestolen informatie kan e-mailadressen en gegevens over zakenpartners bevatten. Volgens JERA zijn er geen creditcardgegevens of andere financiële transactiegegevens van personen gelekt.\n\n## Is de stroomvoorziening geraakt?\n\nNee. Volgens JERA heeft het incident geen gevolgen gehad voor de centrales of de levering van elektriciteit. Het bedrijf zegt geen lek te hebben gevonden dat de stabiele stroomvoorziening of de werking van centrales ernstig kan raken.\n\nJERA is een joint venture van de energiebedrijven TEPCO en Chubu Electric Power en produceert ongeveer 30 procent van de Japanse elektriciteit. Wie achter de aanval zit, is onbekend. Er heeft zich nog geen cybercriminele groep gemeld.\n\n## Waarom is dit belangrijk?\n\nEnergiebedrijven zijn een geliefd doelwit, zowel voor criminelen als voor statelijke hackers. Enkele dagen eerder meldde ook het Zuid-Koreaanse energiebedrijf KEPCO een datalek, met gegevens van 1,5 miljoen mensen. Ook als de stroom blijft lopen, zijn gestolen e-mailadressen en partnergegevens bruikbaar voor gerichte phishing op leveranciers en partners. Lees meer over [wat je doet na een datalek](/artikel/datalek-wat-nu/).",
+  "actions": [
+    "Ben je zakenpartner of leverancier van JERA? Wees alert op mails die zich voordoen als JERA, zeker over betalingen of gewijzigde gegevens.",
+    "Werk je in de energiesector? Scheid kantoorsystemen goed van systemen die centrales en netten aansturen.",
+    "Controleer bij betaalverzoeken van partners gewijzigde rekeningnummers altijd via een bekend telefoonnummer."
+  ],
+  "faq": [
+    {
+      "q": "Valt de stroom uit in Japan door deze aanval?",
+      "a": "Nee. Volgens JERA zijn de centrales en de levering van elektriciteit niet geraakt."
+    },
+    {
+      "q": "Welke gegevens zijn gestolen?",
+      "a": "Meer dan 400 records, mogelijk met e-mailadressen en gegevens over zakenpartners. Creditcardgegevens zijn volgens JERA niet gelekt."
+    },
+    {
+      "q": "Wie zit erachter?",
+      "a": "Dat is onbekend. Er heeft zich nog geen groep gemeld."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Energie"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "JERA",
+    "Japan",
+    "datalek",
+    "energiesector",
+    "stroomproducent",
+    "KEPCO"
+  ],
+  "image_query": "power plant electricity",
+  "image": null,
+  "severity": "laag",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "SecurityWeek",
+      "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+      "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/"
+    }
+  ],
+  "published": "2026-12-01T10:24:29+00:00",
+  "model": "redactie"
+}

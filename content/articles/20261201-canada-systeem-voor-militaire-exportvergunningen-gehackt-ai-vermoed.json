@@ -1,0 +1,74 @@
+{
+  "id": "20261201-canada-systeem-voor-militaire-exportvergunningen-gehackt-ai-vermoed",
+  "slug": "canada-systeem-voor-militaire-exportvergunningen-gehackt-ai-vermoed",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Canada: systeem voor militaire exportvergunningen gehackt, overheid vermoedt inzet van AI",
+  "tldr": "Canada heeft NEXCOL, het online systeem voor vergunningen om militaire en strategische goederen te exporteren, offline gehaald na een inbraak die op 25 november werd ontdekt. De overheid vermoedt dat de aanvallers AI-tools gebruikten, maar zegt niet waarom. Op 28 november was alles weer online. Of er gegevens zijn gestolen, is niet bekend.",
+  "meta_description": "Hackers drongen het Canadese systeem voor militaire exportvergunningen binnen; de overheid vermoedt AI-tools. Of er data is gestolen, is nog onduidelijk.",
+  "body": "Het Canadese ministerie van Buitenlandse Zaken (Global Affairs Canada) heeft een inbraak ontdekt in NEXCOL, het online systeem waarmee bedrijven vergunningen aanvragen om militaire en strategische goederen te exporteren, [meldt The Hacker News](https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html). De inbraak werd op 25 november ontdekt, tijdens een periode waarin al weken ongeautoriseerde activiteit op federale netwerken werd gezien.\n\n## Wat is er gebeurd?\n\nHet ministerie haalde NEXCOL offline om nieuwe beveiligingsmaatregelen te testen. Volgens een verklaring van minister van Buitenlandse Zaken Anita Anand van 30 november waren alle diensten op 28 november weer beschikbaar. Via NEXCOL werden in 2025 ruim 5.700 aanvragen voor exportvergunningen behandeld, [schrijft The Cyber Express](https://thecyberexpress.com/ai-enabled-cyberattacks-hit-canada/).\n\nDe Canadese overheid vermoedt dat de aanvallers gebruikmaakten van AI-tools. Welk bewijs daarvoor is, hebben de minister en het kantoor van de federale CIO niet toegelicht.\n\n## Wat weten we nog niet?\n\nVeel is nog onduidelijk. Er is niet bevestigd dat er gegevens zijn gestolen, en de aanvallers zijn niet bekend. Ook heeft de overheid niet gezegd of andere systemen zijn getroffen. Juist een systeem voor exportvergunningen kan interessant zijn voor spionage: het bevat informatie over welke bedrijven welke militaire of gevoelige goederen naar welke landen willen leveren.\n\n## Waarom is dit relevant?\n\nHet is een van meerdere recente incidenten waarbij de slachtoffers zeggen dat aanvallers AI gebruikten, zoals eerder bij [Zwitserland](/artikel/zwitserland-bevestigt-eerste-aanvallen-met-ai-agents-op-vitale-infrastructuur/). Ook het Nederlandse NCSC waarschuwde deze week dat [AI aanvallen versnelt](/artikel/ncsc-kantelpunt-cybersecurity-ai-vindt-lekken-misbruik-binnen-twee-dagen/). Voor organisaties betekent dat: lekken sneller dichten en verdachte activiteit sneller opsporen.",
+  "actions": [
+    "Werk je met Canadese exportvergunningen via NEXCOL? Volg de berichten van Global Affairs Canada en wees alert op phishing die over je aanvraag gaat.",
+    "Zorg dat beveiligingsupdates snel worden geïnstalleerd: aanvallers vinden en misbruiken lekken steeds sneller.",
+    "Houd logbestanden langer bij en controleer ze actief, zodat een inbraak die weken duurt sneller opvalt.",
+    "Bescherm portalen met gevoelige informatie met tweestapsverificatie en beperk wie erbij kan."
+  ],
+  "faq": [
+    {
+      "q": "Wat is NEXCOL?",
+      "a": "Het online systeem van de Canadese overheid waarmee bedrijven vergunningen aanvragen voor de export van militaire en strategische goederen."
+    },
+    {
+      "q": "Zijn er gegevens gestolen?",
+      "a": "Dat is niet bevestigd. De Canadese overheid heeft niet gezegd of er gegevens zijn buitgemaakt."
+    },
+    {
+      "q": "Waarom denkt Canada dat AI is gebruikt?",
+      "a": "Dat heeft de overheid niet toegelicht. Het is een vermoeden; het bewijs is niet openbaar gemaakt."
+    }
+  ],
+  "category": "overheid",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Overheid",
+      "Industrie & OT"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Canada",
+    "NEXCOL",
+    "exportvergunningen",
+    "Global Affairs Canada",
+    "AI-aanval",
+    "spionage"
+  ],
+  "image_query": "government building flag",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Hacker News",
+      "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
+    },
+    {
+      "name": "The Cyber Express",
+      "title": "AI-Enabled Cyberattacks Hit Canada, Export Portal Breached",
+      "url": "https://thecyberexpress.com/ai-enabled-cyberattacks-hit-canada/"
+    }
+  ],
+  "published": "2026-12-01T10:24:29+00:00",
+  "model": "redactie"
+}
