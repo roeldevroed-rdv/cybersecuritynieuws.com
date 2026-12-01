@@ -1,0 +1,71 @@
+{
+  "id": "20261201-cisa-aanvallers-zetten-ai-aanvalstools-in-tegen-overheden-en-vitale-infrastructuur",
+  "slug": "cisa-aanvallers-zetten-ai-aanvalstools-in-tegen-overheden-en-vitale-infrastructuur",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "CISA: aanvallers zetten AI-aanvalstools in tegen overheden en vitale infrastructuur",
+  "tldr": "Het Amerikaanse cyberagentschap CISA waarschuwt dat aanvallers AI-frameworks als ARTEX, PentAGI en HexStrike gebruiken tegen overheidsinstanties en vitale infrastructuur. De tools bedenken geen nieuwe aanvallen, maar automatiseren bestaande stappen, waardoor aanvallers sneller meer doelen raken. De verdediging blijft dezelfde: snel patchen en goed beveiligen.",
+  "meta_description": "CISA waarschuwt voor AI-aanvalstools als ARTEX en PentAGI tegen overheden en vitale infrastructuur. Ze maken aanvallen sneller; zo bescherm je je organisatie.",
+  "body": "Het Amerikaanse cyberagentschap CISA waarschuwt dat aanvallers AI-gestuurde aanvalstools inzetten tegen overheidsinstanties en vitale infrastructuur, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/). Het gaat om zogeheten agentische aanvalsframeworks: programma's die met taalmodellen zelfstandig stappen van een aanval uitvoeren.\n\n## Welke tools noemt CISA?\n\nCISA noemt vijf frameworks bij naam: **ARTEX, Cairn, PentAGI, HexStrike en Cyber Strike AI**. Sommige daarvan zijn oorspronkelijk gemaakt voor pentesters, die met toestemming de beveiliging van organisaties testen. De FBI waarschuwde in november al dat ARTEX wereldwijd door aanvallers wordt gebruikt.\n\nCISA zegt niet welke overheidsinstanties zijn aangevallen, hoeveel incidenten er waren of welke tool bij welke aanval is gebruikt.\n\n## Wat is er nieuw aan deze aanvallen?\n\nVolgens CISA gebruiken de aanvallers geen nieuwe zwakke plekken of technieken. De tools automatiseren wat eerder handwerk was: verkennen, lekken zoeken en uitproberen. Daardoor kunnen aanvallers sneller werken en meer doelen tegelijk aanvallen. Dat sluit aan bij wat het Nederlandse NCSC vorige week zei: [lekken worden binnen twee dagen misbruikt](/artikel/ncsc-kantelpunt-cybersecurity-ai-vindt-lekken-misbruik-binnen-twee-dagen/).\n\n## Wat raadt CISA aan?\n\nDe adviezen zijn niet nieuw, maar wel urgenter: beveilig systemen die via internet bereikbaar zijn, installeer updates voor lekken met een hoog risico als eerste, versterk het inloggen met tweestapsverificatie, geef accounts niet meer rechten dan nodig en deel het netwerk op in afgeschermde zones. Ook Nederlandse organisaties hebben daar baat bij; de tools zijn wereldwijd beschikbaar. Lees ook ons bericht over [de inbraak bij het Canadese exportvergunningensysteem](/artikel/canada-systeem-voor-militaire-exportvergunningen-gehackt-ai-vermoed/), waar ook AI wordt vermoed.",
+  "actions": [
+    "Breng in kaart welke systemen vanaf internet bereikbaar zijn en sluit wat niet nodig is.",
+    "Installeer updates voor lekken met een hoog risico, en zeker actief misbruikte lekken, binnen enkele dagen.",
+    "Zet tweestapsverificatie aan, bij voorkeur phishingbestendig, op alle externe toegang.",
+    "Geef accounts alleen de rechten die ze nodig hebben en deel je netwerk op in zones."
+  ],
+  "faq": [
+    {
+      "q": "Welke AI-tools gebruiken de aanvallers?",
+      "a": "CISA noemt ARTEX, Cairn, PentAGI, HexStrike en Cyber Strike AI."
+    },
+    {
+      "q": "Maakt AI nieuwe soorten aanvallen mogelijk?",
+      "a": "Volgens CISA niet: de tools automatiseren bestaande stappen. Aanvallers worden daardoor wel sneller en kunnen meer doelen raken."
+    },
+    {
+      "q": "Geldt dit ook voor Nederlandse organisaties?",
+      "a": "De waarschuwing gaat over Amerikaanse instanties, maar de tools zijn wereldwijd beschikbaar. De adviezen zijn voor elke organisatie nuttig."
+    }
+  ],
+  "category": "overheid",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Overheid",
+      "Energie"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "CISA",
+    "AI-aanvallen",
+    "ARTEX",
+    "PentAGI",
+    "HexStrike",
+    "agentische AI",
+    "vitale infrastructuur"
+  ],
+  "image_query": "artificial intelligence network",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "CISA warns of hackers using AI tools to target federal agencies",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/"
+    }
+  ],
+  "published": "2026-12-01T14:24:55+00:00",
+  "model": "redactie"
+}

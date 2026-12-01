@@ -1,0 +1,70 @@
+{
+  "id": "20261201-duizenden-nep-gamecheats-op-hugging-face-en-github-verspreiden-wachtwoordsteler",
+  "slug": "duizenden-nep-gamecheats-op-hugging-face-en-github-verspreiden-wachtwoordsteler",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Duizenden nep-gamecheats op Hugging Face en GitHub verspreiden wachtwoordsteler",
+  "tldr": "Criminelen hebben ruim 5.000 nep-pagina's op Hugging Face en GitHub gezet die gratis cheats voor games beloven. Wie de instructies volgt, installeert een Windows-programma dat wachtwoorden, cookies en game-accounts uit de browser steelt. Vooral jonge gamers zijn doelwit. Download nooit cheats en plak nooit commando's die een website je opgeeft.",
+  "meta_description": "Ruim 5.000 nep-gamecheats op Hugging Face en GitHub installeren malware die wachtwoorden en game-accounts steelt. Zo herken je de truc en bescherm je je kind.",
+  "body": "Aanvallers hebben Hugging Face en GitHub overspoeld met duizenden nep-pagina's voor gamecheats, [meldt The Hacker News](https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html) op basis van onderzoek van beveiligingsbedrijf JFrog. Het gaat om 3.501 pagina's op Hugging Face, een populair platform voor AI-toepassingen, en 1.559 projecten op GitHub, het grootste platform voor softwarecode.\n\n## Hoe werkt de truc?\n\nDe pagina's beloven gratis cheats of hulpprogramma's voor populaire games. Bezoekers krijgen een nep-downloadpagina te zien. Die vraagt ze een installatieprogramma te downloaden of een commando te kopiëren en in Windows te plakken. Die laatste truc heet **ClickFix**: de bezoeker voert zelf, zonder het te weten, kwaadaardige code uit.\n\nHet programma dat de onderzoekers tot nu toe hebben gevonden, is een zogeheten infostealer: het steelt opgeslagen wachtwoorden en cookies uit de browser, sessies van game-accounts en wat er op het klembord staat. Met gestolen cookies kunnen criminelen soms zelfs inloggen zonder wachtwoord of tweestapsverificatie.\n\nOpvallend is dat de malware het adres van zijn controleserver uit een slim contract op de Ethereum-blockchain haalt. Zo kunnen de criminelen van server wisselen zonder de malware aan te passen, wat het lastig maakt om de campagne stil te leggen.\n\n## Wat doen de platforms?\n\nGitHub had eerder al een golf van ongeveer 500 nep-projecten verwijderd. Beide platforms onderzoeken het nieuwe netwerk. Volgens een controle van een ander medium stond het merendeel van de onderzochte GitHub-projecten een dag later nog online.\n\n## Waarom is dit gevaarlijk voor gezinnen?\n\nCheats zijn vooral populair bij jonge gamers, die vaak op de gezinscomputer spelen. Een wachtwoordsteler daarop kan de inloggegevens van het hele gezin buitmaken, ook van mail en bank. Lees in [Account gehackt: wat nu?](/artikel/account-gehackt/) wat je doet als het misgaat, en waarom een [wachtwoordmanager](/artikel/wachtwoordmanager/) helpt.",
+  "actions": [
+    "Download geen cheats, cracks of 'gratis' versies van games of software, ook niet van bekende platforms als GitHub.",
+    "Plak nooit een commando in Windows (Uitvoeren, PowerShell of Terminal) omdat een website daarom vraagt.",
+    "Praat met je kinderen over nep-cheats en laat ze op een apart Windows-account zonder beheerdersrechten spelen.",
+    "Al iets gedownload of uitgevoerd? Scan de computer, log overal uit en wijzig vanaf een ander, schoon apparaat je wachtwoorden.",
+    "Zet tweestapsverificatie aan op game-, mail- en bankaccounts."
+  ],
+  "faq": [
+    {
+      "q": "Is Hugging Face of GitHub gehackt?",
+      "a": "Nee. Criminelen hebben er zelf nep-pagina's en -projecten op gezet. De platforms worden misbruikt als gratis hosting voor hun lokpagina's."
+    },
+    {
+      "q": "Wat steelt de malware?",
+      "a": "Opgeslagen wachtwoorden en cookies uit de browser, sessies van game-accounts en de inhoud van het klembord."
+    },
+    {
+      "q": "Wat is ClickFix?",
+      "a": "Een truc waarbij een website je vraagt een commando te kopiëren en zelf in Windows uit te voeren. Daarmee installeer je ongemerkt malware."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft"
+    ]
+  },
+  "keywords": [
+    "gamecheats",
+    "Hugging Face",
+    "GitHub",
+    "infostealer",
+    "ClickFix",
+    "JFrog",
+    "malware"
+  ],
+  "image_query": "gaming keyboard",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Hacker News",
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+      "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html"
+    }
+  ],
+  "published": "2026-12-01T14:24:55+00:00",
+  "model": "redactie"
+}
