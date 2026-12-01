@@ -1,0 +1,84 @@
+{
+  "id": "20261201-hema-datalek-via-leverancier-bazaarvoice-mogelijk-500000-klanten",
+  "slug": "hema-datalek-via-leverancier-bazaarvoice-mogelijk-500000-klanten",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalek bij HEMA via leverancier Bazaarvoice: gegevens van mogelijk 500.000 klanten",
+  "tldr": "HEMA waarschuwt klanten voor een datalek bij Bazaarvoice, de leverancier die de productreviews verzorgt. Hackers braken in op een server van Bazaarvoice. Waarschijnlijk zijn namen, e-mailadressen, woonplaats en bestelgegevens buitgemaakt van klanten die tussen 10 september en 22 oktober online bestelden; volgens HEMA zo'n 500.000 mensen. Wachtwoorden en betaalgegevens zijn niet gelekt. Let op phishing.",
+  "meta_description": "HEMA-datalek via Bazaarvoice: namen, e-mailadressen en bestelgegevens van mogelijk 500.000 klanten gelekt. Geen wachtwoorden of betaalgegevens. Let op phishing.",
+  "body": "HEMA waarschuwt klanten voor een datalek bij een externe leverancier, [meldt Security.NL](https://www.security.nl/posting/963918/Hema+waarschuwt+klanten+voor+datalek+bij+externe+leverancier). Het gaat om **Bazaarvoice**, het bedrijf dat de productreviews op de site van HEMA verzorgt en namens HEMA mails stuurt met het verzoek een review te schrijven. Aanvallers zijn binnengedrongen op een server van Bazaarvoice.\n\n## Welke gegevens zijn gelekt?\n\nVolgens [HEMA zelf](https://corporate.hema.com/datalek-bij-leverancier-bazaarvoice) gaat het waarschijnlijk om gegevens van klanten die tussen **10 september en 22 oktober 2026** online een bestelling plaatsten:\n\n- naam en e-mailadres;\n- woonplaats;\n- besteldatum, ordernummer en het bedrag van de bestelling;\n- een deel van het IP-adres.\n\nWachtwoorden en betaalgegevens zijn volgens HEMA niet betrokken. Een woordvoerder noemde een aantal van ongeveer 500.000 getroffen klanten, [schrijft Transport Online](https://www.transport-online.nl/146790/klantgegevens-hema-gelekt-na-hack-bij-externe-leverancier/). HEMA heeft de Autoriteit Persoonsgegevens ingelicht en Bazaarvoice heeft zijn systemen offline gehaald.\n\n## Waarom is dit gevaarlijk?\n\nMet een naam, e-mailadres én echte bestelgegevens kunnen criminelen heel geloofwaardige phishingmails sturen. Denk aan een mail over 'je bestelling van 12 oktober' met het juiste ordernummer en bedrag, met een link om 'een probleem met de levering op te lossen' of 'je betaling te bevestigen'. Omdat de details kloppen, trappen mensen daar sneller in.\n\nHEMA is niet het enige slachtoffer: ook de Duitse drogisterijketen dm meldde eerder een datalek via Bazaarvoice. Lees in [Wat is phishing?](/artikel/wat-is-phishing/) hoe je nepmails herkent, en in onze gids [Datalek, wat nu?](/artikel/datalek-wat-nu/) wat je verder kunt doen.",
+  "actions": [
+    "Heb je tussen 10 september en 22 oktober online bij HEMA besteld? Wees extra alert op mails, sms'jes en telefoontjes over je bestelling.",
+    "Klik niet op links in onverwachte berichten over HEMA-bestellingen en vul nergens gegevens in; ga zelf naar de site of app.",
+    "Neem bij twijfel contact op met HEMA via de klantenservice op de officiële website, niet via gegevens uit het bericht.",
+    "Je hoeft je wachtwoord niet te wijzigen voor dit lek, maar gebruik wel overal unieke wachtwoorden."
+  ],
+  "faq": [
+    {
+      "q": "Zijn mijn betaalgegevens of wachtwoord gelekt?",
+      "a": "Nee. Volgens HEMA zijn wachtwoorden en betaalgegevens niet betrokken bij het datalek."
+    },
+    {
+      "q": "Wie zijn er getroffen?",
+      "a": "Waarschijnlijk klanten die tussen 10 september en 22 oktober 2026 online bij HEMA bestelden. Een woordvoerder noemde ongeveer 500.000 klanten."
+    },
+    {
+      "q": "Moet ik iets doen?",
+      "a": "Volgens HEMA hoef je geen actie te ondernemen, maar wees alert op phishing die je naam en bestelgegevens gebruikt."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Retail"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "HEMA",
+    "datalek",
+    "Bazaarvoice",
+    "phishing",
+    "klantgegevens",
+    "reviews"
+  ],
+  "image_query": "shopping bag online order",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Hema waarschuwt klanten voor datalek bij externe leverancier",
+      "url": "https://www.security.nl/posting/963918/Hema+waarschuwt+klanten+voor+datalek+bij+externe+leverancier"
+    },
+    {
+      "name": "HEMA",
+      "title": "Datalek bij leverancier Bazaarvoice",
+      "url": "https://corporate.hema.com/datalek-bij-leverancier-bazaarvoice"
+    },
+    {
+      "name": "Transport Online",
+      "title": "Klantgegevens HEMA gelekt na hack bij externe leverancier",
+      "url": "https://www.transport-online.nl/146790/klantgegevens-hema-gelekt-na-hack-bij-externe-leverancier/"
+    }
+  ],
+  "published": "2026-12-01T18:25:37+00:00",
+  "model": "redactie",
+  "ig_title": "Datalek bij HEMA: gegevens van 500.000 klanten",
+  "ig_highlight": "HEMA",
+  "linkedin_tekst": "HEMA waarschuwt voor een datalek bij leverancier Bazaarvoice: namen, e-mailadressen en bestelgegevens van mogelijk 500.000 klanten zijn waarschijnlijk buitgemaakt. Wachtwoorden en betaalgegevens zijn niet gelekt. Een schoolvoorbeeld van risico's in de toeleveringsketen, en van het gevaar van geloofwaardige phishing. Alle details:",
+  "linkedin": true,
+  "instagram": true
+}

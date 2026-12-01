@@ -1,0 +1,72 @@
+{
+  "id": "20261201-whatsapp-dwingt-iphone-gebruikers-ios-bij-te-werken-na-aanvallen-via-websites",
+  "slug": "whatsapp-dwingt-iphone-gebruikers-ios-bij-te-werken-na-aanvallen-via-websites",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "WhatsApp dwingt iPhone-gebruikers iOS bij te werken na aanvallen via websites",
+  "tldr": "WhatsApp waarschuwt dat een lek in oudere iOS-versies malware op een iPhone kan zetten, alleen door een kwaadaardige website te bezoeken. De komende weken moeten alle gebruikers met een kwetsbare iOS-versie updaten. WhatsApp logt gehackte accounts uit en blokkeert inloggen op kwetsbare versies. Update je iPhone via Instellingen.",
+  "meta_description": "WhatsApp verplicht iPhone-gebruikers met oude iOS te updaten na malware via websites. Gehackte accounts worden uitgelogd. Zo werk je je iPhone bij.",
+  "body": "WhatsApp roept iPhone-gebruikers op hun toestel direct bij te werken, [meldt The Hacker News](https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html). Volgens WhatsApp-topman Kunal Shah zit er een lek in oudere versies van iOS waardoor malware een iPhone kan overnemen, alleen doordat iemand een kwaadaardige website bezoekt. Daarmee lopen alle apps op de telefoon risico, ook WhatsApp.\n\n## Hoe werken de aanvallen?\n\nBezoekers van besmette websites krijgen code te zien die ze doorstuurt naar oplichtingssites. Herkent de site een iPhone, dan wordt er malware afgeleverd, die in de berichtgeving Coruna en DarkSword wordt genoemd. De gebruiker hoeft daarvoor verder niets te doen.\n\n## Wat gaat WhatsApp doen?\n\nDe komende weken moeten alle gebruikers met een kwetsbare iOS-versie updaten, ook als er geen tekenen van een aanval zijn. WhatsApp logt accounts uit die gehackt zijn en blokkeert inloggen vanaf kwetsbare versies van iOS. Ook nieuwe accounts kunnen alleen nog worden aangemaakt op een veilige iOS-versie. Welke iOS-versie precies als kwetsbaar geldt, staat niet in de berichtgeving. Werk je iPhone daarom bij naar de nieuwste versie die beschikbaar is.\n\n## Waarom is dit belangrijk?\n\nHet is ongebruikelijk dat een app als WhatsApp een update van het besturingssysteem afdwingt. Het laat zien hoe serieus de dreiging is. Een telefoon met verouderde software is een makkelijk doelwit, en via WhatsApp hebben criminelen toegang tot je gesprekken en contacten. Eerder waarschuwde ook Telegram-topman Pavel Durov voor vergelijkbare aanvallen. Lees ook wat je doet als je [account gehackt](/artikel/account-gehackt/) is.",
+  "actions": [
+    "Werk je iPhone bij via Instellingen > Algemeen > Software-update naar de nieuwste versie.",
+    "Zet automatische updates aan, zodat beveiligingsupdates direct worden geïnstalleerd.",
+    "Word je uitgelogd uit WhatsApp? Update eerst iOS en log daarna opnieuw in; zet tweestapsverificatie aan in WhatsApp.",
+    "Kan je iPhone niet meer worden bijgewerkt? Overweeg dan een nieuwer toestel, zeker als je er bankzaken mee regelt."
+  ],
+  "faq": [
+    {
+      "q": "Moet ik iets doen?",
+      "a": "Ja: werk je iPhone bij naar de nieuwste iOS-versie via Instellingen > Algemeen > Software-update."
+    },
+    {
+      "q": "Waarom word ik uitgelogd uit WhatsApp?",
+      "a": "WhatsApp logt gehackte accounts uit en blokkeert inloggen vanaf kwetsbare iOS-versies. Na een update kun je weer inloggen."
+    },
+    {
+      "q": "Hoe raakt een iPhone besmet?",
+      "a": "Door een kwaadaardige website te bezoeken op een iPhone met een verouderde iOS-versie. Verder hoef je niets te doen."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": [
+      "Apple"
+    ]
+  },
+  "keywords": [
+    "WhatsApp",
+    "iPhone",
+    "iOS-update",
+    "malware",
+    "Coruna",
+    "DarkSword",
+    "Meta"
+  ],
+  "image_query": "smartphone messaging app",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Hacker News",
+      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+      "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
+    }
+  ],
+  "published": "2026-12-01T18:25:37+00:00",
+  "model": "redactie",
+  "ig_title": "WhatsApp: update je iPhone nu",
+  "ig_highlight": "update",
+  "instagram": true
+}
