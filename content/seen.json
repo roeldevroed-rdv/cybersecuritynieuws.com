@@ -71,12 +71,14 @@
 "https://tweakers.net/nieuws/255022/stichting-sleept-odido-voor-de-rechter-eist-500-euro-per-persoon-wegens-datalek.html",
 "https://tweakers.net/nieuws/255026/wachtwoordmanager-pcloud-pass-bevestigt-cyberaanval-na-vreemde-inlogmeldingen.html",
 "https://tweakers.net/nieuws/255036/runescape-was-korte-tijd-niet-toegankelijk-na-hack.html",
+"https://tweakers.net/nieuws/255152/gegevens-klanten-hema-en-hornbach-zijn-gelekt-door-hack-server-toeleverancier.html",
 "https://vgtimes.com/gaming-news/176120-runescape-players-urged-to-change-passwords-after-jagex-confirms-data-breach.html",
 "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
 "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
 "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/",
 "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
 "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+"https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
 "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
 "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
 "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
@@ -91,6 +93,7 @@
 "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
 "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
 "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
 "https://www.cloudsek.com/blog/182-banks-38-crypto-platforms-one-toolkit-the-godfather-tech-android-fraud-arsenal",
 "https://www.computable.nl/2026/11/26/overheid-mist-elk-zicht-op-omvang-van-verouderde-software/",
 "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
@@ -173,6 +176,5 @@
 "https://www.tweedekamer.nl/kamerstukken/kamervragen/detail?id=2026Z26606&did=2026D61562",
 "https://www.vrt.be/vrtnws/nl/2026/11/27/hack-bij-recyclageparken-secutec-maakt-lijst-van-betrokken-geme/",
 "https://www.vrt.be/vrtnws/nl/2026/11/30/ccb-over-datalek-containerparken/",
-"https://xint.io/blog/nginx2root-remote-code-execution",
-"https://tweakers.net/nieuws/255152/gegevens-klanten-hema-en-hornbach-zijn-gelekt-door-hack-server-toeleverancier.html"
+"https://xint.io/blog/nginx2root-remote-code-execution"
 ]

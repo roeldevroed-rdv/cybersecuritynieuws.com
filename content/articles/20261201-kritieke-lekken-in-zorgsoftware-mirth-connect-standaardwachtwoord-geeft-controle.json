@@ -1,0 +1,76 @@
+{
+  "id": "20261201-kritieke-lekken-in-zorgsoftware-mirth-connect-standaardwachtwoord-geeft-controle",
+  "slug": "kritieke-lekken-in-zorgsoftware-mirth-connect-standaardwachtwoord-geeft-controle",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Kritieke lekken in zorgkoppelsoftware Mirth Connect: standaardwachtwoord geeft aanvallers controle",
+  "tldr": "CISA waarschuwt voor drie lekken in Mirth Connect, BridgeLink en Open Integration Engine, software die zorgsystemen met elkaar laat communiceren. Wie het standaardwachtwoord niet wijzigt en de beheerpoort openzet, loopt het risico dat aanvallers scripts uitvoeren, inloggegevens buitmaken of verkeer onderscheppen. Update naar Mirth Connect 4.7.0 of BridgeLink 26.3.1.",
+  "meta_description": "Lekken in zorgsoftware Mirth Connect en BridgeLink (score 9,8): standaardwachtwoord geeft aanvallers controle. Update naar 4.7.0 of 26.3.1.",
+  "body": "Het Amerikaanse cyberagentschap CISA waarschuwt voor drie kwetsbaarheden in software die in de zorg veel wordt gebruikt om systemen met elkaar te laten praten, [meldt CISA](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01). Het gaat om **Mirth Connect** van NextGen Healthcare en de daarop gebaseerde producten **BridgeLink** (Innovar Healthcare) en **Open Integration Engine**. Zulke 'integratie-engines' zorgen er bijvoorbeeld voor dat een laboratoriumsysteem uitslagen kan doorsturen naar het patiëntendossier.\n\n## Wat is het probleem?\n\nDe lekken (CVE-2026-128050, CVE-2026-128061 en CVE-2026-128062) hebben te maken met standaardwachtwoorden, slecht beschermde inloggegevens en te zwakke wachtwoordeisen. CISA geeft een ernstscore tot 9,8 op 10.\n\nHet belangrijkste scenario: iemand installeert een nieuwe Mirth Connect-server, wijzigt het **standaardwachtwoord van de beheerder niet** en laat de API-poort bereikbaar op het netwerk. Een aanvaller kan dan met dat standaardwachtwoord inloggen en zogeheten kanalen aanmaken die scripts uitvoeren op de server. Volgens CISA kunnen aanvallers via de lekken ook inloggegevens buitmaken en zich voordoen als de server, waardoor ze verkeer kunnen onderscheppen.\n\n## Welke versies zijn kwetsbaar?\n\nKwetsbaar zijn Mirth Connect vóór versie **4.7.0** en BridgeLink vóór versie **26.3.1**. Ook Open Integration Engine is getroffen. NextGen Healthcare heeft de problemen opgelost in Mirth Connect 4.7.0.\n\n## Waarom is dit belangrijk voor de zorg?\n\nIntegratiesoftware zit midden in de informatiestroom van een ziekenhuis of laboratorium en verwerkt vaak gevoelige patiëntgegevens. Een aanvaller die daar binnenkomt, kan gegevens inzien of aanpassen, of verder het netwerk in. Zorginstellingen zijn bovendien een geliefd doelwit voor [ransomware](/artikel/wat-is-ransomware/). Recent werd nog [Zorggroep Lelie getroffen](/artikel/zorggroep-lelie-gehackt-mogelijk-gegevens-clienten-en-medewerkers-gestolen/).",
+  "actions": [
+    "Update Mirth Connect naar versie 4.7.0 of nieuwer en BridgeLink naar 26.3.1 of nieuwer.",
+    "Wijzig direct het standaardwachtwoord van de beheerder op elke installatie en gebruik sterke, unieke wachtwoorden.",
+    "Maak de API- en beheerpoort niet bereikbaar vanaf internet of vanaf het algemene netwerk.",
+    "Gebruik in Mirth Connect de extensie voor rolgebaseerde toegang om de rechten via de API te beperken.",
+    "Controleer bestaande kanalen op scripts die je niet zelf hebt gemaakt."
+  ],
+  "faq": [
+    {
+      "q": "Wat is Mirth Connect?",
+      "a": "Integratiesoftware waarmee zorgsystemen, zoals laboratorium- en dossiersystemen, gegevens met elkaar uitwisselen."
+    },
+    {
+      "q": "Welke versies zijn veilig?",
+      "a": "Mirth Connect 4.7.0 of nieuwer en BridgeLink 26.3.1 of nieuwer, mits ook het standaardwachtwoord is gewijzigd."
+    },
+    {
+      "q": "Wordt het lek misbruikt?",
+      "a": "CISA meldt geen actief misbruik. Standaardwachtwoorden zijn wel een bekende en makkelijke ingang voor aanvallers."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Zorg"
+    ],
+    "technologie": [
+      "Open source"
+    ]
+  },
+  "keywords": [
+    "Mirth Connect",
+    "BridgeLink",
+    "Open Integration Engine",
+    "zorg",
+    "standaardwachtwoord",
+    "CISA"
+  ],
+  "image_query": "hospital computer",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-128050",
+    "CVE-2026-128061",
+    "CVE-2026-128062"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "CISA",
+      "title": "Nextgen Healthcare Mirth Connect (ICSMA-26-335-01)",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01"
+    }
+  ],
+  "published": "2026-12-01T22:26:14+00:00",
+  "model": "redactie"
+}

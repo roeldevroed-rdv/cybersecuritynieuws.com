@@ -1,0 +1,75 @@
+{
+  "id": "20261201-nep-2fa-apps-en-ai-app-in-microsoft-store-bevatten-achterdeur",
+  "slug": "nep-2fa-apps-en-ai-app-in-microsoft-store-bevatten-achterdeur",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Nep-2FA-apps en AI-app in Microsoft Store bevatten achterdeur",
+  "tldr": "In de Microsoft Store stonden van september tot november drie nep-apps voor tweestapsverificatie (2FA Code Engine, Velora Auth en Vespera Auth) en een nep-AI-beeldverbeteraar (Ascalora) met een verborgen achterdeur. Criminelen lokten slachtoffers via advertenties en zoekresultaten. Microsoft heeft de apps verwijderd. Gebruikte je er een? Behandel de gekoppelde accounts als gehackt.",
+  "meta_description": "Nep-2FA-apps Velora Auth, Vespera Auth en 2FA Code Engine en AI-app Ascalora in de Microsoft Store bevatten een achterdeur. Zo herstel je je accounts.",
+  "body": "In de Microsoft Store stonden maandenlang nep-apps met een verborgen achterdeur, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/) op basis van onderzoek van Unit 42, het onderzoeksteam van Palo Alto Networks. Drie apps deden zich voor als app voor tweestapsverificatie (2FA) en één als AI-programma om foto's scherper te maken.\n\n## Om welke apps gaat het?\n\n- **2FA Code Engine**, **Velora Auth** en **Vespera Auth**: nep-apps die beloofden inlogcodes voor tweestapsverificatie te maken;\n- **Ascalora**: een nep-AI-programma om afbeeldingen te vergroten en te verbeteren.\n\nDe apps stonden tussen september en november in de Microsoft Store. Microsoft heeft ze inmiddels verwijderd. Volgens de onderzoekers werden zeker 220 actieve slachtoffers gevonden.\n\n## Hoe kwamen mensen erop terecht?\n\nDe criminelen kochten advertenties en manipuleerden zoekresultaten, zodat wie zocht naar een 'authenticator'-app bovenaan een link naar hun app in de Microsoft Store kreeg. Omdat de apps via de officiële Store kwamen en door Microsoft waren ondertekend, gaf de beveiliging van Windows geen waarschuwing. Dat maakt de truc extra verraderlijk: de Microsoft Store voelt als een veilige plek.\n\n## Waarom is een nep-2FA-app zo gevaarlijk?\n\nIn een 2FA-app zet je de geheime sleutels waarmee je inlogcodes voor je accounts worden gemaakt. Wie die sleutels in handen heeft, kan zelf geldige codes maken. Volgens de onderzoekers maakte de app bij het genereren van een code zelfs contact met de servers van de aanvallers. Gebruik daarom alleen authenticator-apps van bekende makers en installeer ze via de link op hun eigen website. Lees meer in onze gids over [tweestapsverificatie](/artikel/tweestapsverificatie/). Eerder deze week bleek ook dat [een update van Google Authenticator](/artikel/google-authenticator-update-crasht-op-ios-27-gebruikers-kunnen-niet-inloggen/) iPhone-gebruikers buitensloot: zorg altijd voor herstelcodes.",
+  "actions": [
+    "Controleer in Windows (Instellingen > Apps) of 2FA Code Engine, Velora Auth, Vespera Auth of Ascalora is geïnstalleerd en verwijder ze.",
+    "Heb je accounts in een van de nep-2FA-apps gezet? Wijzig vanaf een schoon apparaat de wachtwoorden en stel tweestapsverificatie opnieuw in met een betrouwbare app.",
+    "Scan de computer met een virusscanner en controleer of er onbekende programma's draaien.",
+    "Installeer apps via de link op de officiële website van de maker, niet via een advertentie of zoekresultaat.",
+    "Organisaties: blokkeer consumentenapps uit de Store via groepsbeleid als medewerkers die niet nodig hebben."
+  ],
+  "faq": [
+    {
+      "q": "Welke apps waren besmet?",
+      "a": "De 2FA-apps 2FA Code Engine, Velora Auth en Vespera Auth, en de AI-beeldverbeteraar Ascalora."
+    },
+    {
+      "q": "Is de Microsoft Store dan niet veilig?",
+      "a": "Meestal wel, maar ook daar glippen soms kwaadaardige apps doorheen. Controleer altijd wie de maker is en installeer bij voorkeur via de officiële website van de maker."
+    },
+    {
+      "q": "Wat als ik een van de 2FA-apps heb gebruikt?",
+      "a": "Behandel de accounts die je erin had gezet als gehackt: wijzig wachtwoorden en stel tweestapsverificatie opnieuw in met een betrouwbare app."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft"
+    ]
+  },
+  "keywords": [
+    "Microsoft Store",
+    "2FA",
+    "nep-apps",
+    "Velora Auth",
+    "Vespera Auth",
+    "Ascalora",
+    "achterdeur",
+    "Unit 42"
+  ],
+  "image_query": "laptop security lock",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/"
+    }
+  ],
+  "published": "2026-12-01T22:26:14+00:00",
+  "model": "redactie",
+  "ig_title": "Nep-apps in Microsoft Store met achterdeur",
+  "ig_highlight": "Microsoft Store",
+  "instagram": true
+}
