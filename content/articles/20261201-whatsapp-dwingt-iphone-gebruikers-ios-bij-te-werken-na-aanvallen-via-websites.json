@@ -50,7 +50,15 @@
     "Meta"
   ],
   "image_query": "smartphone messaging app",
-  "image": null,
+  "image": {
+    "id": 3353701,
+    "file": "whatsapp-dwingt-iphone-gebruikers-ios-bij-te-werken-na-aanvallen-via-websites.jpg",
+    "alt": "WhatsApp dwingt iPhone-gebruikers iOS bij te werken na aanvallen via websites",
+    "credit": "Erik_Lucatero",
+    "credit_url": "https://pixabay.com/users/Erik_Lucatero-8817894/",
+    "page_url": "https://pixabay.com/photos/technology-smartphone-telephone-3353701/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,

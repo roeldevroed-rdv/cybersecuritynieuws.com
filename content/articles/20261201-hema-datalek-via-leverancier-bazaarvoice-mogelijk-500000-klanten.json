@@ -50,7 +50,15 @@
     "reviews"
   ],
   "image_query": "shopping bag online order",
-  "image": null,
+  "image": {
+    "id": 4516039,
+    "file": "hema-datalek-via-leverancier-bazaarvoice-mogelijk-500000-klanten.jpg",
+    "alt": "Datalek bij HEMA via leverancier Bazaarvoice: gegevens van mogelijk 500.000 klanten",
+    "credit": "Preis_King",
+    "credit_url": "https://pixabay.com/users/Preis_King-13794513/",
+    "page_url": "https://pixabay.com/photos/shopping-venture-shopping-laptop-4516039/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
