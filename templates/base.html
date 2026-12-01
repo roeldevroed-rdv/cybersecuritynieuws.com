@@ -127,6 +127,7 @@
 </div>{% endif %}
 <script src="/static/app.js?v={{ asset_v }}" defer></script>
 {% block scripts %}{% endblock %}
+{% if analytics.ahrefs %}<script src="https://analytics.ahrefs.com/analytics.js" data-key="{{ analytics.ahrefs }}" async></script>{% endif %}
 {% if analytics.goatcounter %}<script data-goatcounter="https://{{ analytics.goatcounter }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>{% endif %}
 </body>
 </html>

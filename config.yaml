@@ -172,6 +172,7 @@ forms:
 # Bezoekersstatistieken zonder cookies (GoatCounter, gratis). Vul je code in, bijv. "cybersecuritynieuws".
 analytics:
   goatcounter: ""
+  ahrefs: "Qp+MsF1mBsmrlUSkZLc0Hg"                    # Ahrefs Web Analytics data-key (cookieloos, geen toestemming nodig)
   ga4: "G-Q1FPCBT8W0"                       # Google Analytics 4 Metings-ID (G-…); met cookiebalk + Consent Mode v2 (standaard geweigerd)
 
 # Advertenties. Elk item verschijnt in het genoemde slot, duidelijk gemarkeerd als "Advertentie".
