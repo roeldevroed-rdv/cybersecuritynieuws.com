@@ -51,7 +51,15 @@
     "AI"
   ],
   "image_query": "server motherboard circuit",
-  "image": null,
+  "image": {
+    "id": 3092486,
+    "file": "ai-van-google-en-anthropic-vond-oud-uefi-lek-dat-secure-boot-omzeilt.jpg",
+    "alt": "AI van Google en Anthropic vond oud UEFI-lek dat Secure Boot kan omzeilen",
+    "credit": "jplenio",
+    "credit_url": "https://pixabay.com/users/jplenio-7645255/",
+    "page_url": "https://pixabay.com/photos/technology-industry-big-data-cpu-3092486/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,
