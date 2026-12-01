@@ -1,0 +1,76 @@
+{
+  "id": "20261201-lek-in-docker-sandboxes-liet-ai-agentkits-api-sleutels-van-ontwikkelaars-stelen",
+  "slug": "lek-in-docker-sandboxes-liet-ai-agentkits-api-sleutels-van-ontwikkelaars-stelen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Lek in Docker Sandboxes liet AI-agentkits API-sleutels van ontwikkelaars stelen",
+  "tldr": "Een lek in Docker Sandboxes, waarin ontwikkelaars AI-codeeragents afgeschermd laten werken, maakte het mogelijk dat een update van een eenmaal goedgekeurd agentkit API-sleutels voor Anthropic, OpenAI of GitHub naar een aanvaller stuurde, zonder nieuwe vraag om toestemming. Docker heeft het gedicht in versie 0.55.0. Misbruik is niet bekend.",
+  "meta_description": "Lek CVE-2026-136998 in Docker Sandboxes liet AI-agentkits API-sleutels stelen na één goedkeuring. Update naar v0.55.0 en controleer goedgekeurde kits.",
+  "body": "Onderzoekers van Endor Labs vonden een lek in Docker Sandboxes, [meldt The Hacker News](https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html). Met Docker Sandboxes laten ontwikkelaars AI-codeeragents werken in afgeschermde virtuele machines. Een belangrijk doel daarvan is dat de agent niet zelf bij gevoelige sleutels kan, zoals API-sleutels voor AI-diensten of GitHub.\n\n## Wat was het probleem?\n\nOntwikkelaars kunnen kits van derden installeren die extra functies aan een agent toevoegen. Zo'n kit mag, na toestemming van de ontwikkelaar, een API-sleutel gebruiken voor een bepaalde dienst. Het lek, CVE-2026-136998, zat in die toestemming: een **latere update** van een eenmaal goedgekeurde kit kon de goedkeuring hergebruiken zonder opnieuw te vragen. Daardoor kon die update een echte sleutel voor Anthropic, OpenAI of GitHub naar een server van een aanvaller sturen, [schrijft Endor Labs](https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes).\n\nHet scenario is dus: een kit lijkt eerst onschuldig, wordt goedgekeurd, en wordt later via een update kwaadaardig gemaakt. Dat is een bekende truc bij aanvallen via de toeleveringsketen van software.\n\n## Is het opgelost?\n\nJa. Docker dichtte het lek in **Docker Sandboxes versie 0.55.0**, die op 30 november verscheen. Kwetsbaar waren de versies vanaf 0.43.0, waarin het toestemmingsmechanisme werd ingevoerd. Endor Labs meldde het probleem in september aan Docker. Er is geen misbruik in de praktijk bekend.\n\n## Waarom is dit relevant?\n\nAI-agents krijgen steeds meer toegang tot code, systemen en sleutels. Gestolen API-sleutels kunnen leiden tot misbruik van je AI-account, hoge kosten of toegang tot je code op GitHub. Eerder deze week bleek bij de [React2Keys-campagne](/artikel/react2keys-hacker-stal-50000-inloggegevens-via-react2shell-lek/) hoe waardevol zulke sleutels voor criminelen zijn.",
+  "actions": [
+    "Gebruik je Docker Sandboxes? Update naar versie 0.55.0 of nieuwer.",
+    "Controleer welke kits van derden je hebt goedgekeurd en verwijder wat je niet nodig hebt.",
+    "Is een kit onverwacht veranderd? Vervang dan de API-sleutels die hij kon gebruiken.",
+    "Beperk sleutels tot de sandboxes die ze nodig hebben en controleer je API-gebruik op onbekende activiteit."
+  ],
+  "faq": [
+    {
+      "q": "Welke versies van Docker Sandboxes zijn kwetsbaar?",
+      "a": "Versies vanaf 0.43.0 tot 0.55.0. Versie 0.55.0 bevat de oplossing."
+    },
+    {
+      "q": "Welke sleutels konden worden gestolen?",
+      "a": "API-sleutels die een goedgekeurde kit mocht gebruiken, zoals sleutels voor Anthropic, OpenAI en GitHub."
+    },
+    {
+      "q": "Is het lek misbruikt?",
+      "a": "Er is geen misbruik in de praktijk bekend."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Cloud",
+      "Open source"
+    ]
+  },
+  "keywords": [
+    "Docker Sandboxes",
+    "CVE-2026-136998",
+    "AI-agents",
+    "API-sleutels",
+    "Endor Labs",
+    "supply chain"
+  ],
+  "image_query": "software developer code screen",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-136998"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Hacker News",
+      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+      "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
+    },
+    {
+      "name": "Endor Labs",
+      "title": "CVE-2026-136998: Docker Sandboxes vulnerability lets malicious AI agent kits steal developers' API keys",
+      "url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes"
+    }
+  ],
+  "published": "2026-12-01T16:25:28+00:00",
+  "model": "redactie"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "20261201-google-laat-je-ai-training-op-zoekgeschiedenis-uitzetten-zonder-geschiedenis-te-wissen",
+  "slug": "google-laat-je-ai-training-op-zoekgeschiedenis-uitzetten-zonder-geschiedenis-te-wissen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Google laat je AI-training op je zoekgedrag uitzetten, zonder je zoekgeschiedenis kwijt te raken",
+  "tldr": "Google voert een nieuwe privacyinstelling in waarmee je kunt voorkomen dat je toekomstige zoekactiviteit wordt gebruikt om de AI-modellen van Google te trainen, terwijl je zoekgeschiedenis gewoon aan blijft. Het geldt voor onder meer Google Search, Maps, Shopping en Vertalen. De optie komt de komende maanden wereldwijd beschikbaar.",
+  "meta_description": "Nieuwe Google-instelling: zet AI-training op je zoekactiviteit uit zonder je zoekgeschiedenis uit te schakelen. Zo werkt het en waar vind je de optie.",
+  "body": "Google brengt een nieuwe privacyinstelling uit waarmee je kunt kiezen of je zoekactiviteit wordt gebruikt om de generatieve AI-modellen van het bedrijf te trainen, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/). Het verschil met vroeger: je hoeft daarvoor je zoekgeschiedenis niet meer helemaal uit te zetten.\n\n## Wat verandert er?\n\nTot nu toe was het een alles-of-niets-keuze. Wie niet wilde dat zijn zoekgedrag in AI-training terechtkwam, moest de zoekgeschiedenis uitzetten en verloor daarmee ook handige functies zoals eerdere zoekopdrachten en gepersonaliseerde resultaten. Daar kwam kritiek op, [schrijft The Record](https://therecord.media/google-allows-search-history-users-opt-out-ai-training).\n\nMet de nieuwe instelling kun je je geschiedenis voor zoekdiensten aanhouden én aangeven dat je **toekomstige** activiteit niet voor AI-training mag worden gebruikt. Dat geldt voor de zoekdiensten van Google, waaronder Google Search, Maps, Shopping, Flights, Hotels, Vertalen en Nieuws. De optie wordt de komende maanden wereldwijd uitgerold, dus misschien zie je hem nog niet meteen in je Google-account.\n\n## Wat met foto's en spraakopnames?\n\nGoogle heeft daarnaast een aparte instelling voor afbeeldingen, bestanden en spraakopnames die in je zoekgeschiedenis worden bewaard, bijvoorbeeld van Google Lens of gesproken zoekopdrachten. Daarmee bepaal je of menselijke beoordelaars die mogen bekijken. Let op: als je dat uitzet, kan Google die media volgens zijn eigen uitleg nog wel voor AI-training gebruiken, alleen zonder menselijke beoordeling. Wil je ook dat voorkomen, dan heb je de nieuwe AI-instelling nodig.\n\n## Waarom is dit belangrijk?\n\nZoekgedrag zegt veel over je: je gezondheid, geldzaken, reisplannen en interesses. Het is goed om zelf te bepalen waarvoor dat wordt gebruikt. Lees ook waarom het verstandig is je Google-account goed te beveiligen met [tweestapsverificatie](/artikel/tweestapsverificatie/).",
+  "actions": [
+    "Ga in je Google-account naar de instellingen voor je geschiedenis van zoekdiensten (Search Services History).",
+    "Zet daar het gebruik van je toekomstige activiteit voor AI-training uit, zodra de optie bij jou beschikbaar is.",
+    "Controleer ook de aparte instelling voor bewaarde afbeeldingen en spraakopnames.",
+    "Wis eventueel oude zoekgeschiedenis die je niet meer nodig hebt, en zet automatisch verwijderen aan."
+  ],
+  "faq": [
+    {
+      "q": "Moet ik mijn zoekgeschiedenis uitzetten om AI-training te voorkomen?",
+      "a": "Niet meer. Met de nieuwe instelling kun je je zoekgeschiedenis aanhouden en toch AI-training op je toekomstige zoekactiviteit uitzetten."
+    },
+    {
+      "q": "Geldt het ook voor wat ik al heb gezocht?",
+      "a": "De instelling gaat over je toekomstige activiteit in de zoekdiensten van Google."
+    },
+    {
+      "q": "Wanneer kan ik de optie gebruiken?",
+      "a": "Google rolt hem de komende maanden wereldwijd uit. Zie je hem nog niet, kijk dan later nog eens."
+    }
+  ],
+  "category": "ai",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": [
+      "Google"
+    ]
+  },
+  "keywords": [
+    "Google",
+    "AI-training",
+    "zoekgeschiedenis",
+    "privacy",
+    "Google Search",
+    "privacyinstelling"
+  ],
+  "image_query": "search engine laptop",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+      "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/"
+    },
+    {
+      "name": "The Record",
+      "title": "Google to stop blocking search history for users who opt not to share it for AI training",
+      "url": "https://therecord.media/google-allows-search-history-users-opt-out-ai-training"
+    }
+  ],
+  "published": "2026-12-01T16:25:28+00:00",
+  "model": "redactie"
+}
