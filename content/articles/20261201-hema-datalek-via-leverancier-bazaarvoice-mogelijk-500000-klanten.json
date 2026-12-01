@@ -80,6 +80,11 @@
       "name": "Transport Online",
       "title": "Klantgegevens HEMA gelekt na hack bij externe leverancier",
       "url": "https://www.transport-online.nl/146790/klantgegevens-hema-gelekt-na-hack-bij-externe-leverancier/"
+    },
+    {
+      "name": "Tweakers",
+      "title": "Gegevens klanten HEMA en Hornbach zijn gelekt door hack server toeleverancier",
+      "url": "https://tweakers.net/nieuws/255152/gegevens-klanten-hema-en-hornbach-zijn-gelekt-door-hack-server-toeleverancier.html"
     }
   ],
   "published": "2026-12-01T18:25:37+00:00",
@@ -88,5 +93,7 @@
   "ig_highlight": "HEMA",
   "linkedin_tekst": "HEMA waarschuwt voor een datalek bij leverancier Bazaarvoice: namen, e-mailadressen en bestelgegevens van mogelijk 500.000 klanten zijn waarschijnlijk buitgemaakt. Wachtwoorden en betaalgegevens zijn niet gelekt. Een schoolvoorbeeld van risico's in de toeleveringsketen, en van het gevaar van geloofwaardige phishing. Alle details:",
   "linkedin": true,
-  "instagram": true
+  "instagram": true,
+  "updated": "2026-12-01T20:24:46+00:00",
+  "update_note": "Volgens Tweakers zijn bij dezelfde hack bij Bazaarvoice ook gegevens van klanten van Hornbach in Nederland gelekt. Ook daar gaat het niet om wachtwoorden of betaalgegevens. Ben je klant van Hornbach, wees dan ook alert op phishing."
 }

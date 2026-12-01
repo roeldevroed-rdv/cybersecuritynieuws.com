@@ -1,0 +1,77 @@
+{
+  "id": "20261201-ai-van-google-en-anthropic-vond-oud-uefi-lek-dat-secure-boot-omzeilt",
+  "slug": "ai-van-google-en-anthropic-vond-oud-uefi-lek-dat-secure-boot-omzeilt",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "AI van Google en Anthropic vond oud UEFI-lek dat Secure Boot kan omzeilen",
+  "tldr": "AI-modellen van Google en Anthropic vonden los van elkaar een kritiek lek in EDK II, de open-source basis van de UEFI-firmware van veel computers en servers. Via netwerkopstart (PXE) kan een aanvaller code uitvoeren nog voordat het besturingssysteem start, en zo Secure Boot omzeilen. De fout zit sinds 2010 in de code. Installeer firmware-updates van je fabrikant.",
+  "meta_description": "Kritiek UEFI-lek CVE-2026-97631 in EDK II, gevonden door AI van Google en Anthropic, kan Secure Boot omzeilen via netwerkopstart. Update firmware of zet PXE uit.",
+  "body": "AI-modellen van Google en Anthropic hebben los van elkaar een kritiek lek gevonden in de firmware van veel computers en servers, [meldt The Hacker News](https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html). Beide bedrijven publiceerden de afgelopen dagen hoe hun AI de fout vond, maanden voordat het lek in oktober openbaar werd gemaakt.\n\n## Wat is het probleem?\n\nHet lek, CVE-2026-97631, zit in EDK II van TianoCore: de open-source code waarop veel hardwarefabrikanten hun UEFI-firmware baseren. UEFI is de software die een computer start, nog vóór Windows of Linux. De fout zit in het onderdeel voor **netwerkopstart (PXE)**, waarmee servers en werkplekken hun besturingssysteem via het netwerk kunnen laden.\n\nEen aanvaller die tijdens het opstarten de computer via het netwerk kan bereiken, kan te grote foutberichten sturen die een stukje geheugen laten overlopen. Daarmee kan hij code uitvoeren **voordat het besturingssysteem start**. In een lab van Google lukte het zo een niet-ondertekend besturingssysteem op te starten terwijl Secure Boot aanstond, de beveiliging die juist moet voorkomen dat er ongeautoriseerde software opstart. Of dat lukt, hangt wel af van de specifieke firmwareversie.\n\nTianoCore gaf het lek in oktober een ernstscore van 9,5 op 10. Volgens onderzoekers zit de fout al sinds 2010 in de code, [schreef The Hacker News eerder](https://thehackernews.com/2026/10/critical-16-year-old-uefi-flaw-can-run.html).\n\n## Is er een oplossing?\n\nDe oplossing zit in de broncode van EDK II. Maar omdat fabrikanten die code in hun eigen firmware verwerken, moet de update via **de fabrikant van je computer, moederbord of server** komen. Dat gaat per merk in een eigen tempo. Misbruik in de praktijk is niet gemeld.\n\n## Waarom is dit opvallend?\n\nDe fout zat jarenlang onopgemerkt in veelgebruikte code, en werd nu door AI gevonden. Dat laat zien hoe AI het vinden van lekken versnelt, voor verdedigers én aanvallers. Ook het NCSC wees daar onlangs op: [lekken worden steeds sneller misbruikt](/artikel/ncsc-kantelpunt-cybersecurity-ai-vindt-lekken-misbruik-binnen-twee-dagen/).",
+  "actions": [
+    "Controleer bij de fabrikant van je servers, pc's of moederborden of er een firmware-update (BIOS/UEFI) voor CVE-2026-97631 is en installeer die.",
+    "Schakel netwerkopstart (PXE) uit in het BIOS/UEFI van machines die dat niet gebruiken.",
+    "Gebruik je PXE wel? Zorg dat het opstartnetwerk afgeschermd is van andere netwerken en van internet.",
+    "Neem firmware mee in je vaste updateproces; die wordt vaak vergeten."
+  ],
+  "faq": [
+    {
+      "q": "Wat is UEFI?",
+      "a": "De firmware die een computer opstart, nog vóór het besturingssysteem. Veel fabrikanten baseren die op de open-source code EDK II."
+    },
+    {
+      "q": "Ben ik kwetsbaar als ik geen netwerkopstart gebruik?",
+      "a": "Het lek zit in het onderdeel voor netwerkopstart (PXE). Staat dat uit, dan is deze aanvalsroute niet bruikbaar. Installeer toch de firmware-update van je fabrikant."
+    },
+    {
+      "q": "Wordt het lek al misbruikt?",
+      "a": "Er is geen misbruik in de praktijk gemeld."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": [
+      "Open source"
+    ]
+  },
+  "keywords": [
+    "UEFI",
+    "EDK II",
+    "CVE-2026-97631",
+    "Secure Boot",
+    "PXE",
+    "firmware",
+    "AI"
+  ],
+  "image_query": "server motherboard circuit",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-97631"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Hacker News",
+      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+    },
+    {
+      "name": "The Hacker News",
+      "title": "Critical 16-Year-Old UEFI Flaw Can Run Code Before Secure Boot on Network-Booting Servers",
+      "url": "https://thehackernews.com/2026/10/critical-16-year-old-uefi-flaw-can-run.html"
+    }
+  ],
+  "published": "2026-12-01T20:24:45+00:00",
+  "model": "redactie"
+}
