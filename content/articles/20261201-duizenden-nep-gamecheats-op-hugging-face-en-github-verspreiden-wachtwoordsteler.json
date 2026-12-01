@@ -51,7 +51,15 @@
     "malware"
   ],
   "image_query": "gaming keyboard",
-  "image": null,
+  "image": {
+    "id": 7913431,
+    "file": "duizenden-nep-gamecheats-op-hugging-face-en-github-verspreiden-wachtwoordsteler.jpg",
+    "alt": "Duizenden nep-gamecheats op Hugging Face en GitHub verspreiden wachtwoordsteler",
+    "credit": "Storme22k",
+    "credit_url": "https://pixabay.com/users/Storme22k-4337202/",
+    "page_url": "https://pixabay.com/photos/keyboard-keys-logitech-rgb-7913431/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

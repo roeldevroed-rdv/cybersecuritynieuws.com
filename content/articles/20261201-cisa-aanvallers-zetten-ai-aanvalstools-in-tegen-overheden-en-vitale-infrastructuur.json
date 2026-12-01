@@ -52,7 +52,15 @@
     "vitale infrastructuur"
   ],
   "image_query": "artificial intelligence network",
-  "image": null,
+  "image": {
+    "id": 7977960,
+    "file": "cisa-aanvallers-zetten-ai-aanvalstools-in-tegen-overheden-en-vitale-infrastructuur.jpg",
+    "alt": "CISA: aanvallers zetten AI-aanvalstools in tegen overheden en vitale infrastructuur",
+    "credit": "Alexandra_Koch",
+    "credit_url": "https://pixabay.com/users/Alexandra_Koch-621802/",
+    "page_url": "https://pixabay.com/photos/ai-robot-artificial-intelligence-7977960/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
