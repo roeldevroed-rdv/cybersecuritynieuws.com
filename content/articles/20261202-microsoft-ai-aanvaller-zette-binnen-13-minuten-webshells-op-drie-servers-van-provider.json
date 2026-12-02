@@ -1,0 +1,77 @@
+{
+  "id": "20261202-microsoft-ai-aanvaller-zette-binnen-13-minuten-webshells-op-drie-servers-van-provider",
+  "slug": "microsoft-ai-aanvaller-zette-binnen-13-minuten-webshells-op-drie-servers-van-provider",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Microsoft: AI-aanvaller zette binnen 13 minuten webshells op drie servers van internetprovider",
+  "tldr": "Microsoft beschrijft een inbraak bij een internetprovider waarbij de aanvaller een AI-aanvalsplatform (CyberStrikeAI) gebruikte. Binnen zeven minuten werden klantgegevens opgevraagd en binnen dertien minuten stonden er webshells op drie andere servers. De technieken waren bekend, maar het tempo niet. Snel patchen en monitoren wordt nog belangrijker.",
+  "meta_description": "Microsoft: aanvaller met AI-platform CyberStrikeAI zette in 13 minuten webshells op drie servers van een provider. Wat dit betekent en hoe je je verdedigt.",
+  "body": "Microsoft heeft details gepubliceerd over een snelle inbraak bij een niet bij naam genoemde internetprovider, [meldt The Hacker News](https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html). De aanvaller gebruikte volgens Microsoft **CyberStrikeAI**, een AI-platform dat oorspronkelijk is bedoeld om de beveiliging van systemen te testen. Microsoft beschrijft de aanval in een [eigen blog](https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/).\n\n## Hoe snel ging het?\n\nOngeveer zeven minuten na het eerste commando dat de onderzoekers terugvonden, vroeg de aanvaller al gegevens van abonnees op. Binnen **dertien minuten** stonden er zogeheten webshells, verborgen programma's waarmee een aanvaller een server op afstand bestuurt, op drie andere servers in het netwerk.\n\nDe aanvaller las daarvoor de configuratie van een webapplicatie op de eerste server, ontdekte via testverzoeken een uploadfunctie en gebruikte die om de webshells op de andere servers te zetten. Toen directe verbindingen naar buiten werden geblokkeerd, gebruikte hij een server die intern wel bereikbaar was als tussenstation. Volgens Microsoft paste de aanvaller steeds snel zijn inloggegevens, tools en routes aan.\n\n## Was de aanval volledig door AI uitgevoerd?\n\nNee, dat kan Microsoft niet aantonen. Het bewijs wijst niet op een volledig zelfstandig werkende AI. Wel was het tempo en de manier waarop de aanvaller steeds bijstuurde typisch voor AI-ondersteunde aanvallen. Microsoft vergeleek het met zeven andere inbraken met vergelijkbaar snel gedrag, zonder te bevestigen dat die bij dezelfde campagne horen.\n\n## Wat betekent dit voor verdedigers?\n\nDe gebruikte technieken zijn niet nieuw, maar de snelheid wel. Er blijft weinig tijd over tussen de eerste stap van een aanvaller en schade. Dat sluit aan bij de [recente waarschuwing van CISA over AI-aanvalstools](/artikel/cisa-aanvallers-zetten-ai-aanvalstools-in-tegen-overheden-en-vitale-infrastructuur/). Automatische detectie en snelle reactie worden daardoor belangrijker dan ooit.",
+  "actions": [
+    "Controleer webapplicaties op uploadfuncties die meer toestaan dan nodig, en beperk welke bestandstypen geüpload mogen worden.",
+    "Bewaak webservers op nieuwe of gewijzigde PHP- en scriptbestanden; dat zijn vaak webshells.",
+    "Beperk welke servers intern met elkaar mogen praten, zodat een aanvaller zich minder snel verspreidt.",
+    "Zorg voor automatische detectie en een reactieplan, want handmatig ingrijpen kan te laat zijn."
+  ],
+  "faq": [
+    {
+      "q": "Wat is CyberStrikeAI?",
+      "a": "Een AI-platform voor beveiligingstests dat volgens Microsoft door een aanvaller is ingezet bij een inbraak bij een internetprovider."
+    },
+    {
+      "q": "Welke provider is getroffen?",
+      "a": "Microsoft noemt de naam van de internetprovider niet."
+    },
+    {
+      "q": "Wat is een webshell?",
+      "a": "Een verborgen script op een webserver waarmee een aanvaller de server op afstand kan besturen."
+    }
+  ],
+  "category": "ai",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Telecom"
+    ],
+    "technologie": [
+      "Linux",
+      "Microsoft"
+    ]
+  },
+  "keywords": [
+    "Microsoft",
+    "CyberStrikeAI",
+    "AI-aanval",
+    "internetprovider",
+    "webshell",
+    "Linux"
+  ],
+  "image_query": "data center server lights",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Hacker News",
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
+    },
+    {
+      "name": "Microsoft",
+      "title": "Threat actors use AI-assisted framework to target Linux systems",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"
+    }
+  ],
+  "published": "2026-12-02T08:25:14+00:00",
+  "model": "redactie"
+}

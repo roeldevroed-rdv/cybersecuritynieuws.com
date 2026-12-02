@@ -1,0 +1,68 @@
+{
+  "id": "20261202-datalek-bij-amerikaanse-vermogensbeheerder-osaic-wealth-raakt-33-miljoen-mensen",
+  "slug": "datalek-bij-amerikaanse-vermogensbeheerder-osaic-wealth-raakt-33-miljoen-mensen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalek bij Amerikaanse vermogensbeheerder Osaic Wealth raakt 3,3 miljoen mensen",
+  "tldr": "Hackers hadden van 1 tot 9 november toegang tot systemen van Osaic Wealth, een Amerikaanse broker en vermogensadviseur. Namen, burgerservicenummers (SSN), rekeningnummers, e-mailadressen en telefoonnummers van ruim 3,3 miljoen mensen zijn mogelijk ingezien. Wie erachter zit, is niet bekend. Het lek laat zien hoe waardevol financiële klantgegevens zijn.",
+  "meta_description": "Hackers hadden toegang tot Osaic Wealth: gegevens van 3,3 miljoen mensen, met SSN's en rekeningnummers, mogelijk ingezien. Wat er gebeurde en wat je ervan leert.",
+  "body": "Osaic Wealth, een Amerikaanse effectenmakelaar en beleggingsadviseur, heeft een datalek gemeld dat ruim 3,3 miljoen mensen raakt, [meldt SecurityWeek](https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/). Het bedrijf, gevestigd in Scottsdale (Arizona), valt onder Osaic, het voormalige Advisor Group, en biedt beleggings- en financiële planningsdiensten.\n\n## Wat is er gebeurd?\n\nOsaic Wealth ontdekte op 9 november aanwijzingen voor ongeautoriseerde toegang. Uit onderzoek bleek dat de aanvaller tussen **1 en 9 november** toegang had tot de systemen. Volgens een melding bij de procureur-generaal van de Amerikaanse staat Oregon gaat het om 3.336.120 getroffen mensen.\n\n## Welke gegevens zijn gelekt?\n\nIn de getroffen systemen stonden klantgegevens zoals:\n\n- namen;\n- burgerservicenummers (Social Security Numbers);\n- rekeningnummers;\n- e-mailadressen en telefoonnummers;\n- andere gegevens die klanten aan Osaic hadden verstrekt.\n\nHet bedrijf zegt zijn systemen te hebben beveiligd en biedt getroffen mensen gratis monitoring aan. Er heeft zich nog geen cybercriminele groep gemeld die de aanval opeist.\n\n## Waarom is dit relevant?\n\nDe combinatie van identiteitsnummers en rekeningnummers is goud waard voor criminelen: ze kunnen er identiteitsfraude mee plegen of slachtoffers heel overtuigend benaderen, bijvoorbeeld met nepberichten van 'hun adviseur'. Dat geldt ook voor Nederlandse en Belgische financiële dienstverleners, die vergelijkbare gegevens bewaren. Hoe je reageert als jouw gegevens bij een lek betrokken zijn, lees je in [Datalek, wat nu?](/artikel/datalek-wat-nu/). Ook het recente [datalek bij HEMA](/artikel/hema-datalek-via-leverancier-bazaarvoice-mogelijk-500000-klanten/) laat zien hoe gelekte gegevens voor phishing worden gebruikt.",
+  "actions": [
+    "Ben je klant van Osaic Wealth? Maak gebruik van de aangeboden monitoring en wees alert op berichten die zich voordoen als je adviseur.",
+    "Geef nooit inloggegevens of rekeningnummers door via een link of telefoontje dat je niet zelf hebt gestart.",
+    "Organisaties: bewaar identiteitsnummers alleen als het echt moet, versleutel ze en beperk wie erbij kan.",
+    "Controleer regelmatig je rekeningen op ongebruikelijke transacties."
+  ],
+  "faq": [
+    {
+      "q": "Hoeveel mensen zijn getroffen?",
+      "a": "Volgens de melding bij de staat Oregon 3.336.120 mensen."
+    },
+    {
+      "q": "Welke gegevens zijn ingezien?",
+      "a": "Onder meer namen, Social Security Numbers, rekeningnummers, e-mailadressen en telefoonnummers."
+    },
+    {
+      "q": "Speelt dit in Nederland?",
+      "a": "Osaic Wealth is een Amerikaans bedrijf; de getroffen klanten zitten vooral in de VS."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Osaic Wealth",
+    "datalek",
+    "financiële sector",
+    "Social Security Number",
+    "identiteitsfraude"
+  ],
+  "image_query": "finance documents calculator",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "SecurityWeek",
+      "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+      "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/"
+    }
+  ],
+  "published": "2026-12-02T08:25:14+00:00",
+  "model": "redactie"
+}
