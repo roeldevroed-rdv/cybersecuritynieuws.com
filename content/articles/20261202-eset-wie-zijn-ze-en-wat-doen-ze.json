@@ -53,7 +53,15 @@
     "ESET PROTECT"
   ],
   "image_query": "computer antivirus security",
-  "image": null,
+  "image": {
+    "id": 7774394,
+    "file": "eset-wie-zijn-ze-en-wat-doen-ze.jpg",
+    "alt": "ESET: wie zijn ze en wat doen ze?",
+    "credit": "AbsolutVision",
+    "credit_url": "https://pixabay.com/users/AbsolutVision-6158753/",
+    "page_url": "https://pixabay.com/photos/computer-protection-umbrella-laptop-7774394/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
