@@ -50,7 +50,15 @@
     "NIS2"
   ],
   "image_query": "government building netherlands",
-  "image": null,
+  "image": {
+    "id": 586636,
+    "file": "rekenkamer-overheidsregisters-met-gegevens-van-burgers-onvoldoende-beveiligd.jpg",
+    "alt": "Rekenkamer: registers met gegevens van burgers onvoldoende beveiligd",
+    "credit": "AJEL",
+    "credit_url": "https://pixabay.com/users/AJEL-676477/",
+    "page_url": "https://pixabay.com/photos/court-pond-mauritshuis-ministries-586636/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

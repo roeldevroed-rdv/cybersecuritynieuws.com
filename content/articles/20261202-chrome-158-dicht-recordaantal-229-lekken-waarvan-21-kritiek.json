@@ -54,7 +54,15 @@
     "beveiligingsupdate"
   ],
   "image_query": "web browser laptop screen",
-  "image": null,
+  "image": {
+    "id": 5175029,
+    "file": "chrome-158-dicht-recordaantal-229-lekken-waarvan-21-kritiek.jpg",
+    "alt": "Chrome 158 dicht recordaantal van 229 lekken, waarvan 21 kritiek: update je browser",
+    "credit": "RoonzNL",
+    "credit_url": "https://pixabay.com/users/RoonzNL-17511/",
+    "page_url": "https://pixabay.com/photos/laptop-chromebook-notebook-tech-5175029/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,
