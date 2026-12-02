@@ -1,0 +1,72 @@
+{
+  "id": "20261202-fbi-oplichters-doen-zich-voor-als-europese-investeerders-om-crypto-van-startups-te-stelen",
+  "slug": "fbi-oplichters-doen-zich-voor-als-europese-investeerders-om-crypto-van-startups-te-stelen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "FBI: oplichters doen zich voor als Europese investeerders om crypto van startups te stelen",
+  "tldr": "De FBI waarschuwt dat criminelen zich voordoen als Europese durfinvesteerders om techstartups op te lichten. Na maanden onderhandelen vragen ze oprichters naar Amsterdam of Barcelona te komen en als 'bewijs van vermogen' privésleutels van cryptowallets te geven. Daarmee stelen ze de crypto. Geef nooit privésleutels af, aan wie dan ook.",
+  "meta_description": "FBI: nep-investeerders lokken startups naar Amsterdam of Barcelona en vragen privésleutels van cryptowallets als 'bewijs van vermogen'. Zo herken je de truc.",
+  "body": "De FBI waarschuwt Amerikaanse techstartups voor oplichters die zich voordoen als Europese durfinvesteerders, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/). Het doel van de oplichting is het stelen van cryptovaluta. Opvallend voor Nederland: de criminelen nodigen slachtoffers vaak uit in **Amsterdam**.\n\n## Hoe werkt de oplichting?\n\nDe oplichters zoeken startups via openbare informatie van investeringsconferenties en websites. Ze sturen ongevraagd een mail met een aanbod om te investeren. Om vertrouwen te winnen, onderhandelen ze maandenlang over voorwaarden en ondertekenen ze geheimhoudingsverklaringen, contracten en intentieverklaringen.\n\nUiteindelijk vragen ze vertegenwoordigers van het bedrijf om naar een Europese stad te reizen, meestal Amsterdam of Barcelona, om de deal af te ronden. Daar vragen ze om bewijs dat het bedrijf cryptovaluta bezit ter waarde van minstens 10 procent van de investering. Dat 'bewijs' moet worden geleverd door **privésleutels** van de wallet te geven, of de wallet te koppelen aan een kwaadaardige website. Daarmee halen de criminelen de crypto weg en verbreken ze alle contact.\n\n## Hoe herken je de truc?\n\nDe FBI noemt een aantal signalen: ongevraagde investeringsaanbiedingen, websites met nep-samenwerkingen en -prijzen, en biografieën die met AI lijken te zijn gemaakt. Wees vooral argwanend als juist de startup moet aantonen dat zij geld heeft, als er wordt gevraagd om crypto over te maken of privésleutels te geven, of als de investeerder beweert dat zo'n werkwijze 'in Europa normaal' is. Dat is het niet.\n\nOok Nederlandse startups en scale-ups kunnen dit soort benaderingen krijgen. Het patroon lijkt op andere vormen van [phishing](/artikel/wat-is-phishing/): vertrouwen opbouwen en dan toeslaan.",
+  "actions": [
+    "Laat de identiteit van een onbekende investeerder controleren door een onafhankelijke partij voordat je verder gaat.",
+    "Geef nooit privésleutels of herstelzinnen van een cryptowallet af, ook niet als 'bewijs van vermogen'.",
+    "Koppel je wallet niet aan websites die een investeerder aanwijst.",
+    "Wees extra argwanend bij investeerders die alleen in crypto willen werken of een opvallend gunstig aanbod doen."
+  ],
+  "faq": [
+    {
+      "q": "Waarom noemt de FBI Amsterdam?",
+      "a": "De oplichters vragen slachtoffers vaak om naar Amsterdam of Barcelona te reizen om de zogenaamde investering af te ronden."
+    },
+    {
+      "q": "Is het normaal om privésleutels te delen als bewijs van vermogen?",
+      "a": "Nee, nooit. Met een privésleutel heeft iemand volledige controle over je cryptowallet."
+    },
+    {
+      "q": "Geldt dit ook voor Nederlandse startups?",
+      "a": "De waarschuwing richt zich op Amerikaanse startups, maar dezelfde truc kan iedere startup met cryptobezit treffen."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "Wereld",
+      "Europa"
+    ],
+    "doelgroep": [
+      "MKB"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": [
+      "Crypto"
+    ]
+  },
+  "keywords": [
+    "FBI",
+    "investeringsfraude",
+    "durfinvesteerders",
+    "startups",
+    "cryptovaluta",
+    "privésleutel",
+    "Amsterdam"
+  ],
+  "image_query": "business meeting handshake contract",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "FBI warns US startups of scammers impersonating European venture capitalists",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/"
+    }
+  ],
+  "published": "2026-12-02T10:25:39+00:00",
+  "model": "redactie"
+}

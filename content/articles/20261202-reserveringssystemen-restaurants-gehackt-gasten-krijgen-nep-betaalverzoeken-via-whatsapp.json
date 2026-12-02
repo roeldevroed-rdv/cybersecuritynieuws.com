@@ -1,0 +1,90 @@
+{
+  "id": "20261202-reserveringssystemen-restaurants-gehackt-gasten-krijgen-nep-betaalverzoeken-via-whatsapp",
+  "slug": "reserveringssystemen-restaurants-gehackt-gasten-krijgen-nep-betaalverzoeken-via-whatsapp",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Reserveringssystemen van restaurants gehackt: gasten krijgen nep-betaalverzoeken via WhatsApp",
+  "tldr": "Criminelen hebben gegevens uit reserveringssystemen van Nederlandse restaurants buitgemaakt en sturen gasten nu nep-betaalverzoeken via WhatsApp, zogenaamd om hun reservering te bevestigen. Onder meer gasten van De Librije, Montimar en restaurants van de Efteling zijn benaderd, met verzoeken tot 200 euro. Betaal nooit via zo'n bericht.",
+  "meta_description": "Hackers misbruiken gegevens uit reserveringssystemen van restaurants voor nep-betaalverzoeken via WhatsApp. Ook De Librije getroffen. Zo herken je de oplichting.",
+  "body": "Aanvallers hebben de reserveringssystemen van verschillende Nederlandse restaurants gehackt en de gegevens daaruit gebruikt voor phishing, [meldt Security.NL](https://www.security.nl/posting/963987/Reserveringssystemen+restaurants+gehackt%2C+data+misbruikt+voor+phishing). Gasten die een tafel hebben gereserveerd, krijgen een WhatsApp-bericht met een betaalverzoek, zogenaamd om hun reservering te bevestigen. Wie betaalt, is het geld kwijt.\n\n## Welke restaurants zijn getroffen?\n\nOnder meer gasten van sterrenrestaurant **De Librije** in Zwolle, restaurant **Montimar** en restaurants van de **Efteling** zijn benaderd, [schrijft Nationale Horecagids](https://www.nationalehorecagids.nl/restaurant/hackers-misbruiken-reserveringsgegevens-van-restaurants-voor-valse-betaalverzoeken-ook-de-librije-getroffen/). Volgens [Brabants Centrum](https://www.brabantscentrum.nl/nieuws/boxtel/64471/ook-boxtels-restaurant-slachtoffer-van-hack-valse-betaalverzoeken-van-200-euro) vroegen de oplichters in één geval 200 euro. Ook vakblad [Misset Horeca](https://www.missethoreca.nl/420537/nederlandse-horeca-getroffen-door-massale-cyberaanval) spreekt van een grootschalige aanval op de Nederlandse horeca.\n\n## Waar komen de gegevens vandaan?\n\nIn de berichtgeving worden meerdere reserveringssystemen genoemd, waaronder Meet Frank, Formitable, Zenchef en Guestplan. Volgens Guestplan blijkt uit eigen onderzoek dat de gegevens in de nepberichten afkomstig zijn van Zenchef. Dat is nog niet officieel bevestigd. Hoeveel gasten zijn getroffen, is ook nog niet bekend.\n\n## Waarom is deze oplichting zo overtuigend?\n\nDe oplichters weten precies bij welk restaurant je hebt gereserveerd, en soms ook voor wanneer. Een betaalverzoek dat daarover gaat, lijkt daardoor echt. Maar restaurants vragen zelden via WhatsApp om een vooruitbetaling, en zeker niet via een betaallink van een onbekend nummer. Twijfel je? Bel het restaurant zelf via het nummer op hun website. Lees meer over [hoe je phishing herkent](/artikel/wat-is-phishing/). Ook bij het [datalek bij HEMA](/artikel/hema-datalek-via-leverancier-bazaarvoice-mogelijk-500000-klanten/) waarschuwden we al voor phishing met echte bestelgegevens.",
+  "actions": [
+    "Krijg je na een reservering een betaalverzoek via WhatsApp of sms? Klik niet op de link en betaal niet.",
+    "Bel bij twijfel het restaurant zelf via het nummer op hun officiële website.",
+    "Al betaald? Neem direct contact op met je bank en doe aangifte bij de politie.",
+    "Restaurants: waarschuw gasten op je site en in bevestigingsmails dat je nooit via WhatsApp om betaling vraagt, en vraag je reserveringsleverancier om opheldering."
+  ],
+  "faq": [
+    {
+      "q": "Vragen restaurants echt om vooruitbetaling via WhatsApp?",
+      "a": "Zelden. Krijg je een onverwacht betaalverzoek via WhatsApp of sms, ga er dan van uit dat het oplichting is en bel het restaurant zelf."
+    },
+    {
+      "q": "Welke restaurants zijn getroffen?",
+      "a": "Onder meer gasten van De Librije, Montimar en restaurants van de Efteling zijn benaderd. Het precieze aantal is niet bekend."
+    },
+    {
+      "q": "Welk reserveringssysteem is gehackt?",
+      "a": "Dat is nog niet officieel bevestigd. Volgens Guestplan komen de gegevens in de nepberichten van Zenchef."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [
+      "Retail"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "restaurants",
+    "reserveringssysteem",
+    "WhatsApp",
+    "betaalverzoek",
+    "phishing",
+    "De Librije",
+    "Zenchef"
+  ],
+  "image_query": "restaurant table reservation",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Reserveringssystemen restaurants gehackt, data misbruikt voor phishing",
+      "url": "https://www.security.nl/posting/963987/Reserveringssystemen+restaurants+gehackt%2C+data+misbruikt+voor+phishing"
+    },
+    {
+      "name": "Nationale Horecagids",
+      "title": "Hackers misbruiken reserveringsgegevens van restaurants voor valse betaalverzoeken, ook De Librije getroffen",
+      "url": "https://www.nationalehorecagids.nl/restaurant/hackers-misbruiken-reserveringsgegevens-van-restaurants-voor-valse-betaalverzoeken-ook-de-librije-getroffen/"
+    },
+    {
+      "name": "Brabants Centrum",
+      "title": "Ook Boxtels restaurant slachtoffer van hack: valse betaalverzoeken van 200 euro",
+      "url": "https://www.brabantscentrum.nl/nieuws/boxtel/64471/ook-boxtels-restaurant-slachtoffer-van-hack-valse-betaalverzoeken-van-200-euro"
+    },
+    {
+      "name": "Misset Horeca",
+      "title": "Nederlandse horeca getroffen door massale cyberaanval",
+      "url": "https://www.missethoreca.nl/420537/nederlandse-horeca-getroffen-door-massale-cyberaanval"
+    }
+  ],
+  "published": "2026-12-02T10:25:39+00:00",
+  "model": "redactie",
+  "ig_title": "Nep-betaalverzoek na reservering bij restaurant",
+  "ig_highlight": "Nep-betaalverzoek",
+  "linkedin_tekst": "Criminelen misbruiken gegevens uit reserveringssystemen van Nederlandse restaurants, waaronder De Librije, om gasten nep-betaalverzoeken via WhatsApp te sturen. Volgens Guestplan komen de gegevens van Zenchef; dat is nog niet officieel bevestigd. Een duidelijk voorbeeld van ketenrisico in de horeca. Alle details:",
+  "linkedin": true,
+  "instagram": true
+}
