@@ -49,7 +49,15 @@
     "identiteitsfraude"
   ],
   "image_query": "finance documents calculator",
-  "image": null,
+  "image": {
+    "id": 385506,
+    "file": "datalek-bij-amerikaanse-vermogensbeheerder-osaic-wealth-raakt-33-miljoen-mensen.jpg",
+    "alt": "Datalek bij Amerikaanse vermogensbeheerder Osaic Wealth raakt 3,3 miljoen mensen",
+    "credit": "stevepb",
+    "credit_url": "https://pixabay.com/users/stevepb-282134/",
+    "page_url": "https://pixabay.com/photos/calculator-calculation-insurance-385506/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

@@ -53,7 +53,15 @@
     "Linux"
   ],
   "image_query": "data center server lights",
-  "image": null,
+  "image": {
+    "id": 2588137,
+    "file": "microsoft-ai-aanvaller-zette-binnen-13-minuten-webshells-op-drie-servers-van-provider.jpg",
+    "alt": "Microsoft: AI-aanvaller zette binnen 13 minuten webshells op drie servers van internetprovider",
+    "credit": "StockSnap",
+    "credit_url": "https://pixabay.com/users/StockSnap-894430/",
+    "page_url": "https://pixabay.com/photos/glass-reflection-lights-door-stock-2588137/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
