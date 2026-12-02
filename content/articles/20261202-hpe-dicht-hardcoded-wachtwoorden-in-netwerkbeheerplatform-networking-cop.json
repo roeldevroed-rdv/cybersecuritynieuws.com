@@ -1,0 +1,74 @@
+{
+  "id": "20261202-hpe-dicht-hardcoded-wachtwoorden-in-netwerkbeheerplatform-networking-cop",
+  "slug": "hpe-dicht-hardcoded-wachtwoorden-in-netwerkbeheerplatform-networking-cop",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "HPE dicht hardgecodeerde inloggegevens in netwerkbeheerplatform Networking COP",
+  "tldr": "HPE heeft 21 lekken gedicht in Networking Central On-Premises (COP), het beheerplatform voor netwerken dat organisaties zelf draaien. Twee lekken met de maximale ernstscore zijn hardgecodeerde inloggegevens: daarmee kan een aanvaller zonder account via SSH beheerder worden. Misbruik is niet bekend, maar HPE raadt aan direct te updaten.",
+  "meta_description": "HPE dicht 21 lekken in Networking Central On-Premises, waaronder hardgecodeerde inloggegevens met maximale score (CVE-2026-137285/137286). Update direct.",
+  "body": "Hewlett Packard Enterprise (HPE) heeft updates uitgebracht voor 21 kwetsbaarheden in **Networking Central On-Premises (COP)**, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/). COP is een beheerplatform voor netwerken van HPE Aruba Networking dat organisaties in hun eigen omgeving draaien, bijvoorbeeld omdat ze om redenen van regelgeving of gegevenssoevereiniteit geen cloudbeheer willen. Het wordt ook gebruikt op plekken zonder of met beperkte internetverbinding.\n\n## Wat zijn de ernstigste lekken?\n\nTwee lekken, **CVE-2026-137285** en **CVE-2026-137286**, hebben de maximale ernstscore. Het gaat om hardgecodeerde inloggegevens: vaste wachtwoorden die in de software zelf zitten. Een aanvaller zonder account kan daarmee via SSH inloggen en beheerdersrechten krijgen, of gevoelige informatie inzien. Er is geen actie van een gebruiker nodig.\n\nDaarnaast dichtte HPE andere kritieke lekken. Met CVE-2026-137288 kan een aanvaller met beperkte rechten kwaadaardige commando's uitvoeren, en via CVE-2026-137287 kan hij beheerder worden.\n\n## Wordt het lek al misbruikt?\n\nVolgens HPE niet. Het bedrijf zegt niet op de hoogte te zijn van openbare discussie of aanvalscode. Toch roept HPE klanten met nadruk op snel te updaten, vanwege de impact van de lekken. Een beheerplatform voor het netwerk is voor aanvallers een ideale ingang: wie het overneemt, bepaalt hoe switches, access points en gateways zijn ingesteld.\n\nHPE bracht eerder dit jaar ook al updates uit voor kritieke lekken in AOS-CX en ArubaOS. Lees ook waarom het verstandig is [beheerinterfaces af te schermen](/artikel/ncsc-kantelpunt-cybersecurity-ai-vindt-lekken-misbruik-binnen-twee-dagen/), nu lekken steeds sneller worden misbruikt.",
+  "actions": [
+    "Installeer de updates van HPE voor Networking Central On-Premises zo snel mogelijk.",
+    "Maak de CLI en webbeheer alleen bereikbaar vanaf een apart beheer-VLAN en scherm ze af met firewallregels.",
+    "Sta SSH naar het platform alleen toe vanaf vertrouwde beheerwerkplekken.",
+    "Houd logboeken bij van wie wanneer inlogt en controleer ze op onbekende sessies."
+  ],
+  "faq": [
+    {
+      "q": "Wat is HPE Networking Central On-Premises?",
+      "a": "Een beheerplatform van HPE Aruba Networking waarmee organisaties hun netwerk in hun eigen omgeving beheren, zonder cloud."
+    },
+    {
+      "q": "Wat zijn hardgecodeerde inloggegevens?",
+      "a": "Vaste gebruikersnamen en wachtwoorden die in de software zelf zitten. Wie ze kent, kan op elk kwetsbaar systeem inloggen."
+    },
+    {
+      "q": "Worden de lekken misbruikt?",
+      "a": "Volgens HPE niet: er is geen openbare aanvalscode bekend. Toch raadt HPE aan direct te updaten."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": [
+      "Firewalls & VPN"
+    ]
+  },
+  "keywords": [
+    "HPE",
+    "Aruba",
+    "Networking Central On-Premises",
+    "hardgecodeerde wachtwoorden",
+    "CVE-2026-137285",
+    "CVE-2026-137286"
+  ],
+  "image_query": "network switch cables",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-137285",
+    "CVE-2026-137286",
+    "CVE-2026-137287",
+    "CVE-2026-137288"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "HPE warns admins of Networking COP hardcoded credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/"
+    }
+  ],
+  "published": "2026-12-02T12:25:18+00:00",
+  "model": "redactie"
+}

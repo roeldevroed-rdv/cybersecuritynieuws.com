@@ -86,6 +86,11 @@
       "name": "Misset Horeca",
       "title": "Nederlandse horeca getroffen door massale cyberaanval",
       "url": "https://www.missethoreca.nl/420537/nederlandse-horeca-getroffen-door-massale-cyberaanval"
+    },
+    {
+      "name": "NU.nl",
+      "title": "Grote hack bij reserveringssystemen treft mogelijk tienduizenden restaurants",
+      "url": "https://www.nu.nl/economie/6418502/grote-hack-bij-reserveringssystemen-treft-mogelijk-tienduizenden-restaurants.html"
     }
   ],
   "published": "2026-12-02T10:25:39+00:00",
@@ -94,5 +99,7 @@
   "ig_highlight": "Nep-betaalverzoek",
   "linkedin_tekst": "Criminelen misbruiken gegevens uit reserveringssystemen van Nederlandse restaurants, waaronder De Librije, om gasten nep-betaalverzoeken via WhatsApp te sturen. Volgens Guestplan komen de gegevens van Zenchef; dat is nog niet officieel bevestigd. Een duidelijk voorbeeld van ketenrisico in de horeca. Alle details:",
   "linkedin": true,
-  "instagram": true
+  "instagram": true,
+  "updated": "2026-12-02T12:25:18+00:00",
+  "update_note": "Volgens NU.nl treft de hack mogelijk tienduizenden restaurants. Wees na elke reservering alert op betaalverzoeken via WhatsApp."
 }

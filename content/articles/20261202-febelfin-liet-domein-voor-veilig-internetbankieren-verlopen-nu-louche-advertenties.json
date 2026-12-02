@@ -1,0 +1,75 @@
+{
+  "id": "20261202-febelfin-liet-domein-voor-veilig-internetbankieren-verlopen-nu-louche-advertenties",
+  "slug": "febelfin-liet-domein-voor-veilig-internetbankieren-verlopen-nu-louche-advertenties",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Febelfin liet domein voor veilig internetbankieren verlopen: site toont nu louche advertenties",
+  "tldr": "De Belgische bankenfederatie Febelfin heeft de domeinnaam safeinternetbanking.be, van een oude campagne over veilig internetbankieren, laten verlopen. Een andere partij registreerde hem en toont er nu advertenties voor dubieuze nieuwssites en datingplatforms. Banken, overheid en politiezones verwezen nog naar de site. Ook de oude coronasite qvax.be is nu een gokplatform.",
+  "meta_description": "Febelfin liet safeinternetbanking.be verlopen; de site toont nu louche advertenties, terwijl banken en politie er nog naar verwijzen. Ook qvax.be is overgenomen.",
+  "body": "De Belgische bankenfederatie Febelfin heeft een domeinnaam laten verlopen die ooit werd gebruikt voor een campagne over veilig internetbankieren, [meldt Security.NL](https://www.security.nl/posting/964034/Belgische+bankenkoepel+laat+domein+voor+veilig+internetbankieren+verlopen). Het gaat om **safeinternetbanking.be**. Een andere partij heeft de naam geregistreerd en toont er nu advertenties voor louche nieuwssites en datingplatforms, [bericht VRT NWS](https://www.vrt.be/vrtnws/nl/2026/11/30/website-qvax-nu-gokplatform/).\n\n## Hoe kon dit gebeuren?\n\nVolgens een woordvoerder van Febelfin werd de domeinnaam na de campagne nog lange tijd aangehouden en doorgestuurd naar de eigen website van Febelfin. Uiteindelijk werd hij in 2025 vrijgegeven. Daarna kon iedereen de naam registreren. Febelfin benadrukt dat de huidige website niets met de federatie te maken heeft.\n\nHet probleem: verschillende organisaties verwezen nog steeds naar de site, waaronder volgens VRT bank Belfius, de FOD Economie en verschillende politiezones. Febelfin heeft hen opgeroepen die verwijzingen zo snel mogelijk aan te passen.\n\n## Is dit vaker gebeurd?\n\nJa. Volgens VRT verwijst ook **qvax.be**, de vroegere Belgische website voor coronavaccinaties, nu naar een gokplatform. Vorige week bleek ook dat [QR-codes op Xerox-printers naar een pornosite leidden](/artikel/qr-codes-op-xerox-printers-verwezen-naar-pornosite-na-verlopen-domeinnaam/) omdat een oude domeinnaam was verlopen.\n\n## Waarom is dit een beveiligingsrisico?\n\nDit keer gaat het om advertenties, maar wie zo'n domein in handen krijgt, kan er net zo goed een phishingpagina op zetten. Juist een site over veilig bankieren, waar banken en politie naar verwijzen, wekt vertrouwen. Bezoekers verwachten daar betrouwbaar advies en vullen er misschien eerder gegevens in. Lees in [Wat is phishing?](/artikel/wat-is-phishing/) hoe je nepsites herkent.",
+  "actions": [
+    "Organisaties: laat oude domeinnamen niet verlopen zolang er nog naar wordt verwezen, en houd ze bij voorkeur jarenlang aan.",
+    "Zoek op je eigen website, in brochures en in e-mailsjablonen naar links naar oude campagnesites en pas ze aan.",
+    "Gebruikers: kom je via een oude link op een site die niet past bij de afzender? Vul niets in en sluit de pagina.",
+    "Informatie over veilig bankieren zoek je bij je eigen bank of op safeonweb.be."
+  ],
+  "faq": [
+    {
+      "q": "Is Febelfin gehackt?",
+      "a": "Nee. Febelfin heeft een oude domeinnaam laten verlopen, waarna een andere partij die registreerde."
+    },
+    {
+      "q": "Is safeinternetbanking.be gevaarlijk?",
+      "a": "De site heeft niets meer met Febelfin te maken en toont dubieuze advertenties. Vul er niets in en gebruik hem niet voor advies."
+    },
+    {
+      "q": "Waarom zijn verlopen domeinnamen riskant?",
+      "a": "Bestaande links en verwijzingen sturen bezoekers dan naar een site van een onbekende eigenaar, die er ook phishing op kan zetten."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Financieel",
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Febelfin",
+    "safeinternetbanking.be",
+    "verlopen domein",
+    "qvax.be",
+    "België",
+    "internetbankieren"
+  ],
+  "image_query": "online banking laptop",
+  "image": null,
+  "severity": "laag",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Belgische bankenkoepel laat domein voor veilig internetbankieren verlopen",
+      "url": "https://www.security.nl/posting/964034/Belgische+bankenkoepel+laat+domein+voor+veilig+internetbankieren+verlopen"
+    },
+    {
+      "name": "VRT NWS",
+      "title": "Verlopen domeinnamen van coronawebsite en site voor veilig bankieren nu in handen van gokplatform en louche adverteerder",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/11/30/website-qvax-nu-gokplatform/"
+    }
+  ],
+  "published": "2026-12-02T12:25:18+00:00",
+  "model": "redactie"
+}

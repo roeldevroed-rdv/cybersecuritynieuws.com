@@ -75,8 +75,15 @@
       "name": "The Cyber Express",
       "title": "AI-Enabled Cyberattacks Hit Canada, Export Portal Breached",
       "url": "https://thecyberexpress.com/ai-enabled-cyberattacks-hit-canada/"
+    },
+    {
+      "name": "SecurityWeek",
+      "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
+      "url": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/"
     }
   ],
   "published": "2026-12-01T10:24:29+00:00",
-  "model": "redactie"
+  "model": "redactie",
+  "updated": "2026-12-02T12:25:18+00:00",
+  "update_note": "Canada bevestigt inmiddels dat er gegevens zijn gestolen: volgens minister Anand gaat het om ongeveer 125.000 documenten. De ongeveer 4.600 getroffen personen en organisaties zijn ingelicht. Ook een website voor militaire werving werd tijdelijk offline gehaald."
 }
