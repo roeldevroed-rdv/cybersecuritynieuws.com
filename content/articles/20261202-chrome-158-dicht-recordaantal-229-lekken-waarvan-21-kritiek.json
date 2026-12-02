@@ -1,0 +1,86 @@
+{
+  "id": "20261202-chrome-158-dicht-recordaantal-229-lekken-waarvan-21-kritiek",
+  "slug": "chrome-158-dicht-recordaantal-229-lekken-waarvan-21-kritiek",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Chrome 158 dicht recordaantal van 229 lekken, waarvan 21 kritiek: update je browser",
+  "tldr": "Google heeft in Chrome 158 een recordaantal van 229 beveiligingslekken gedicht, waarvan 21 kritiek. Veel daarvan werden gevonden door onderzoekers van AI-bedrijven Anthropic en OpenAI. Misbruik is niet bekend. Update Chrome naar versie 158.0.8127.107 of nieuwer en start de browser opnieuw.",
+  "meta_description": "Chrome 158 dicht 229 lekken, 21 kritiek: een record. Veel bugs gevonden door onderzoekers van Anthropic en OpenAI. Update naar 158.0.8127.107 en herstart Chrome.",
+  "body": "Google heeft een beveiligingsupdate voor Chrome uitgebracht die een recordaantal lekken dicht, [meldt Tweakers](https://tweakers.net/nieuws/255184/google-dicht-recordaantal-van-229-lekken-in-chrome-waarvan-21-kritiek.html). Chrome 158 bevat oplossingen voor **229 beveiligingsproblemen**, waarvan **21 met de hoogste ernst: kritiek**. Ook dat laatste is een record.\n\n## Om welke lekken gaat het?\n\nVolgens [SecurityWeek](https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/) zijn 21 lekken kritiek, 182 hoog, 21 middel en 5 laag. Het meest voorkomende type is de zogeheten use-after-free-fout, waarbij een programma geheugen gebruikt dat al is vrijgegeven. Daarvan werden er 101 gedicht, waarvan 14 kritiek. Meerdere kritieke lekken zitten in ANGLE, het onderdeel dat grafische opdrachten van websites (WebGL) verwerkt. Eén kritiek lek zat in Web Authentication, het onderdeel voor inloggen met passkeys en beveiligingssleutels.\n\nGoogle meldt niet dat een van de lekken al wordt misbruikt.\n\n## Waarom zijn het er zoveel?\n\nOpvallend is wie de lekken vond. Volgens SecurityWeek werden bijna 80 van de problemen gemeld door onderzoekers van de AI-bedrijven Anthropic en OpenAI. Volgens [Techzine](https://www.techzine.eu/news/security/146229/chrome-patches-21-critical-vulnerabilities-claude-found-10/) vond een onderzoeker van Anthropic tien van de kritieke lekken. AI helpt dus om fouten sneller te vinden, waardoor softwaremakers er meer tegelijk kunnen dichten. Dezelfde technologie kan aanvallers ook helpen, daarom is snel updaten belangrijker dan ooit. Zie ook ons bericht over [het UEFI-lek dat door AI werd gevonden](/artikel/ai-van-google-en-anthropic-vond-oud-uefi-lek-dat-secure-boot-omzeilt/).\n\n## Welke versie heb je nodig?\n\nDe veilige versies zijn **158.0.8127.107/.108** voor Windows en Mac, **158.0.8127.107** voor Linux en ook 158.0.8127.107 voor Android. De update wordt de komende dagen en weken uitgerold. Je kunt hem zelf versnellen via het menu: *Help > Over Google Chrome*. Start de browser daarna opnieuw op; pas dan is de update actief. Gebruik je Edge, Brave of Opera, die ook op Chromium zijn gebaseerd? Houd ook die up-to-date.",
+  "actions": [
+    "Open in Chrome het menu Help > Over Google Chrome en installeer de update naar 158.0.8127.107 of nieuwer.",
+    "Start Chrome daarna opnieuw op; zonder herstart blijft de oude, kwetsbare versie actief.",
+    "Update ook Chrome op je Android-telefoon via de Play Store.",
+    "Gebruik je Edge, Brave of Opera? Controleer of die ook de nieuwste versie hebben.",
+    "Organisaties: zorg dat browsers centraal en automatisch worden bijgewerkt."
+  ],
+  "faq": [
+    {
+      "q": "Welke Chrome-versie is veilig?",
+      "a": "Versie 158.0.8127.107 of nieuwer (op Windows en Mac ook .108)."
+    },
+    {
+      "q": "Worden de lekken al misbruikt?",
+      "a": "Google meldt niet dat een van de lekken al wordt misbruikt. Toch is snel updaten verstandig."
+    },
+    {
+      "q": "Waarom vonden AI-bedrijven zoveel lekken?",
+      "a": "Onderzoekers van Anthropic en OpenAI zetten AI in om fouten in software op te sporen. Daardoor worden meer lekken gevonden en gedicht."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Google",
+      "Browsers"
+    ]
+  },
+  "keywords": [
+    "Chrome 158",
+    "Google Chrome",
+    "browserupdate",
+    "use-after-free",
+    "Anthropic",
+    "OpenAI",
+    "beveiligingsupdate"
+  ],
+  "image_query": "web browser laptop screen",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Tweakers",
+      "title": "Google dicht recordaantal van 229 lekken in Chrome, waarvan 21 Kritiek",
+      "url": "https://tweakers.net/nieuws/255184/google-dicht-recordaantal-van-229-lekken-in-chrome-waarvan-21-kritiek.html"
+    },
+    {
+      "name": "SecurityWeek",
+      "title": "Chrome 158 Update Patches 229 Vulnerabilities",
+      "url": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/"
+    },
+    {
+      "name": "Techzine",
+      "title": "Chrome patches 21 critical vulnerabilities, Claude found 10",
+      "url": "https://www.techzine.eu/news/security/146229/chrome-patches-21-critical-vulnerabilities-claude-found-10/"
+    }
+  ],
+  "published": "2026-12-02T14:25:18+00:00",
+  "model": "redactie",
+  "ig_title": "Update Chrome: 229 lekken gedicht",
+  "ig_highlight": "Update Chrome",
+  "instagram": true
+}

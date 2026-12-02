@@ -1,0 +1,81 @@
+{
+  "id": "20261202-rekenkamer-overheidsregisters-met-gegevens-van-burgers-onvoldoende-beveiligd",
+  "slug": "rekenkamer-overheidsregisters-met-gegevens-van-burgers-onvoldoende-beveiligd",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Rekenkamer: registers met gegevens van burgers onvoldoende beveiligd",
+  "tldr": "De Algemene Rekenkamer onderzocht 23 overheidsregisters bij 15 organisaties en concludeert dat ze niet weerbaar genoeg zijn tegen verstoring en misbruik. Burgers en bedrijven kunnen er volgens de Rekenkamer nu niet op vertrouwen dat hun gegevens veilig zijn. Basismaatregelen ontbreken en de risico's bij leveranciers worden te weinig beheerst.",
+  "meta_description": "Algemene Rekenkamer: 23 overheidsregisters met persoonsgegevens zijn onvoldoende beveiligd tegen verstoring en misbruik. Basismaatregelen ontbreken.",
+  "body": "De overheid beschermt de gegevens van burgers en bedrijven onvoldoende, concludeert de Algemene Rekenkamer in het rapport *Een schat aan gegevens*, [meldt Security.NL](https://www.security.nl/posting/964072/Rekenkamer%3A+overheid+beschermt+gegevens+van+burgers+onvoldoende). De Rekenkamer onderzocht **23 registers bij 15 organisaties** en concludeert dat die niet weerbaar genoeg zijn tegen verstoring en misbruik, [aldus het rapport](https://www.rekenkamer.nl/documenten/2026/12/02/een-schat-aan-gegevens-weerbaarheid-van-overheidsregisters-onderzocht).\n\n## Wat zijn de belangrijkste conclusies?\n\nVolgens de Rekenkamer kunnen burgers en bedrijven er op dit moment niet op vertrouwen dat hun gegevens bij de overheid veilig zijn. Overheidsregisters bevatten gevoelige informatie, en misbruik of uitval kan volgens de Rekenkamer leiden tot maatschappelijke ontwrichting.\n\nDe Rekenkamer ziet onder meer:\n\n- veel organisaties hebben de actuele risico's niet in kaart gebracht, waardoor de juiste beveiliging mogelijk ontbreekt;\n- registers nemen niet alle **basismaatregelen** voor informatiebeveiliging;\n- de risico's bij **externe leveranciers** worden zorgwekkend beperkt beheerst.\n\nDe verantwoordelijke staatssecretaris zegt dat er een verbetertraject is gestart, maar volgens de Rekenkamer komt dat te laat, [schrijft de NOS](https://nos.nl/artikel/2641967-rekenkamer-overheid-beschermt-zeer-persoonlijke-gegevens-nederlanders-onvoldoende).\n\n## Waarom is dit belangrijk?\n\nDe Rekenkamer verwijst naar de hack bij de gemeente Epe in maart 2026, waarbij persoonsgegevens van bijna alle inwoners werden gestolen. Dat soort incidenten laat zien wat er op het spel staat. Bovendien bevestigen recente lekken bij leveranciers, zoals bij de [reserveringssystemen van restaurants](/artikel/reserveringssystemen-restaurants-gehackt-gasten-krijgen-nep-betaalverzoeken-via-whatsapp/) en [HEMA](/artikel/hema-datalek-via-leverancier-bazaarvoice-mogelijk-500000-klanten/), hoe groot het risico van de keten is. Voor overheden geldt bovendien de Europese NIS2-richtlijn, die eisen stelt aan het beheersen van zulke risico's.",
+  "actions": [
+    "Overheidsorganisaties: breng de risico's per register in kaart en neem in elk geval de basismaatregelen voor informatiebeveiliging.",
+    "Leg in contracten met leveranciers beveiligingseisen vast en controleer die ook.",
+    "Burgers: wees alert op berichten die zich voordoen als overheidsinstantie en gebruik waar mogelijk DigiD met de app.",
+    "Lees het volledige rapport van de Algemene Rekenkamer voor de bevindingen per register."
+  ],
+  "faq": [
+    {
+      "q": "Hoeveel registers onderzocht de Rekenkamer?",
+      "a": "23 registers bij 15 organisaties."
+    },
+    {
+      "q": "Wat is de belangrijkste conclusie?",
+      "a": "De registers zijn niet weerbaar genoeg tegen verstoring en misbruik; burgers en bedrijven kunnen er nu niet op vertrouwen dat hun gegevens veilig zijn."
+    },
+    {
+      "q": "Wat doet de overheid eraan?",
+      "a": "Volgens de staatssecretaris is een verbetertraject gestart. De Rekenkamer vindt dat te laat."
+    }
+  ],
+  "category": "overheid",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Algemene Rekenkamer",
+    "overheidsregisters",
+    "persoonsgegevens",
+    "informatiebeveiliging",
+    "leveranciers",
+    "NIS2"
+  ],
+  "image_query": "government building netherlands",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Rekenkamer: overheid beschermt gegevens van burgers onvoldoende",
+      "url": "https://www.security.nl/posting/964072/Rekenkamer%3A+overheid+beschermt+gegevens+van+burgers+onvoldoende"
+    },
+    {
+      "name": "Algemene Rekenkamer",
+      "title": "Een schat aan gegevens - Weerbaarheid van overheidsregisters onderzocht",
+      "url": "https://www.rekenkamer.nl/documenten/2026/12/02/een-schat-aan-gegevens-weerbaarheid-van-overheidsregisters-onderzocht"
+    },
+    {
+      "name": "NOS",
+      "title": "Rekenkamer: overheid beschermt zeer persoonlijke gegevens Nederlanders onvoldoende",
+      "url": "https://nos.nl/artikel/2641967-rekenkamer-overheid-beschermt-zeer-persoonlijke-gegevens-nederlanders-onvoldoende"
+    }
+  ],
+  "published": "2026-12-02T14:25:18+00:00",
+  "model": "redactie",
+  "linkedin_tekst": "De Algemene Rekenkamer onderzocht 23 overheidsregisters bij 15 organisaties: ze zijn niet weerbaar genoeg tegen verstoring en misbruik. Basismaatregelen ontbreken en de risico's bij leveranciers worden zorgwekkend beperkt beheerst. Een belangrijk signaal voor iedereen die met NIS2 aan de slag is. Alle details:",
+  "linkedin": true
+}
