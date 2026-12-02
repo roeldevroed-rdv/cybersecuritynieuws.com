@@ -51,7 +51,15 @@
     "internetbankieren"
   ],
   "image_query": "online banking laptop",
-  "image": null,
+  "image": {
+    "id": 2607114,
+    "file": "febelfin-liet-domein-voor-veilig-internetbankieren-verlopen-nu-louche-advertenties.jpg",
+    "alt": "Febelfin liet domein voor veilig internetbankieren verlopen: site toont nu louche advertenties",
+    "credit": "StockSnap",
+    "credit_url": "https://pixabay.com/users/StockSnap-894430/",
+    "page_url": "https://pixabay.com/photos/ecommerce-shopping-credit-card-2607114/",
+    "provider": "Pixabay"
+  },
   "severity": "laag",
   "zero_day": false,
   "patch_available": false,

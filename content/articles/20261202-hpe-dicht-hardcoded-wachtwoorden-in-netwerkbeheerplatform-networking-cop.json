@@ -50,7 +50,15 @@
     "CVE-2026-137286"
   ],
   "image_query": "network switch cables",
-  "image": null,
+  "image": {
+    "id": 499792,
+    "file": "hpe-dicht-hardcoded-wachtwoorden-in-netwerkbeheerplatform-networking-cop.jpg",
+    "alt": "HPE dicht hardgecodeerde inloggegevens in netwerkbeheerplatform Networking COP",
+    "credit": "blickpixel",
+    "credit_url": "https://pixabay.com/users/blickpixel-52945/",
+    "page_url": "https://pixabay.com/photos/network-cable-rj45-patch-patch-cord-499792/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,
