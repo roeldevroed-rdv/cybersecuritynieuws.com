@@ -1,0 +1,82 @@
+{
+  "id": "20261202-eset-wie-zijn-ze-en-wat-doen-ze",
+  "slug": "eset-wie-zijn-ze-en-wat-doen-ze",
+  "type": "gids",
+  "topic_id": null,
+  "title": "ESET: wie zijn ze en wat doen ze?",
+  "tldr": "ESET is een Slowaaks beveiligingsbedrijf uit Bratislava, bekend van de antivirussoftware NOD32. Het werd in 1992 opgericht en is nog steeds in handen van de oprichters, zonder beursnotering of investeerders. Tegenwoordig levert het beveiliging voor thuisgebruikers en bedrijven, van antivirus tot detectie en respons. Ook in Nederland heeft ESET een eigen vestiging.",
+  "meta_description": "ESET uitgelegd: het Slowaakse bedrijf achter NOD32, eigendom van de oprichters, de producten voor thuis en zakelijk en de Nederlandse tak. Een neutraal profiel.",
+  "body": "ESET is een beveiligingsbedrijf met het hoofdkantoor in Bratislava, de hoofdstad van Slowakije, [aldus Wikipedia](https://en.wikipedia.org/wiki/ESET). Het bedrijf werd in 1992 opgericht door Miroslav Trnka, Peter Paško en Rudolf Hrubý, maar de geschiedenis begint eerder: Trnka en Paško schreven in 1987 al de antivirussoftware NOD. Daaruit groeide **NOD32**, dat in 1998 voor Windows verscheen en jarenlang het bekendste product van ESET was.\n\nTopman is **Richard Marko**, die het [jaarverslag over 2025](https://web-assets.eset.com/fileadmin/ESET/INT/Pages/About/new_design/annual-report-2025-eng.pdf) als CEO ondertekent. Volgens Wikipedia had ESET in 2025 een omzet van ongeveer 733 miljoen euro en meer dan 2.400 medewerkers.\n\n## Wie is de eigenaar?\n\nAnders dan de meeste grote securitybedrijven is ESET niet beursgenoteerd en niet in handen van een investeringsfonds. Het bedrijf is nog altijd eigendom van de oprichters. Dat maakt ESET een van de grootere onafhankelijke Europese spelers in een markt die wordt gedomineerd door Amerikaanse en Israëlische bedrijven.\n\n## Wat doet ESET precies?\n\nHet aanbod valt grofweg in twee delen:\n\n- **thuisgebruikers**: antivirus en internetbeveiliging voor Windows, Mac, Android en andere apparaten, de opvolgers van NOD32;\n- **zakelijk**: beveiliging van werkplekken en servers, beheer vanuit één platform (ESET PROTECT), en detectie en respons (EDR/XDR), ook als beheerde dienst (MDR).\n\nDaarnaast staat ESET bekend om zijn onderzoeksteam, ESET Research, dat geregeld rapporten publiceert over nieuwe malware en aanvallen van statelijke hackers.\n\n## Is ESET actief in Nederland?\n\nJa. ESET heeft een eigen Nederlandse vestiging. Dave Maasland, al jaren topman van ESET Nederland, stapt begin 2027 over naar een internationale strategische functie binnen het bedrijf, [meldt Dutch IT Channel](https://www.dutchitchannel.nl/people/765435/dave-maasland-maakt-overstap-naar-internationale-topfunctie-bij-eset). Hij blijft aan tot er een opvolger is.\n\nVergelijk ook onze profielen van [Sophos](/artikel/sophos-wie-zijn-ze-en-wat-doen-ze/) en [CrowdStrike](/artikel/crowdstrike-wie-zijn-ze-en-wat-doen-ze/).",
+  "actions": [
+    "Gebruik je ESET? Zorg dat automatische updates aanstaan, zowel voor het programma als voor de detectiegegevens.",
+    "Zakelijk: houd het beheerplatform up-to-date en maak de beheerconsole niet onnodig bereikbaar vanaf internet.",
+    "Vergelijk bij een keuze niet alleen de prijs, maar ook ondersteuning in het Nederlands, beheer en onafhankelijke testresultaten.",
+    "Controleer waar je gegevens worden verwerkt en of dat past bij AVG en NIS2."
+  ],
+  "faq": [
+    {
+      "q": "Is ESET een Russisch bedrijf?",
+      "a": "Nee. ESET is een Slowaaks bedrijf met het hoofdkantoor in Bratislava, opgericht in 1992."
+    },
+    {
+      "q": "Wie is de eigenaar van ESET?",
+      "a": "ESET is niet beursgenoteerd en niet in handen van een investeerder, maar nog altijd eigendom van de oprichters."
+    },
+    {
+      "q": "Wat is NOD32?",
+      "a": "De bekende antivirussoftware van ESET, die in 1998 voor Windows verscheen en voortkwam uit het programma NOD uit 1987."
+    }
+  ],
+  "category": "markt",
+  "labels": {
+    "regio": [
+      "Europa",
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft"
+    ]
+  },
+  "keywords": [
+    "ESET",
+    "NOD32",
+    "antivirus",
+    "Bratislava",
+    "Richard Marko",
+    "Dave Maasland",
+    "ESET PROTECT"
+  ],
+  "image_query": "computer antivirus security",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Wikipedia",
+      "title": "ESET",
+      "url": "https://en.wikipedia.org/wiki/ESET"
+    },
+    {
+      "name": "ESET",
+      "title": "Annual report 2025",
+      "url": "https://web-assets.eset.com/fileadmin/ESET/INT/Pages/About/new_design/annual-report-2025-eng.pdf"
+    },
+    {
+      "name": "Dutch IT Channel",
+      "title": "Dave Maasland maakt overstap naar internationale topfunctie bij ESET",
+      "url": "https://www.dutchitchannel.nl/people/765435/dave-maasland-maakt-overstap-naar-internationale-topfunctie-bij-eset"
+    }
+  ],
+  "published": "2026-12-02T06:25:26+00:00",
+  "model": "redactie"
+}
