@@ -53,7 +53,15 @@
     "Amsterdam"
   ],
   "image_query": "business meeting handshake contract",
-  "image": null,
+  "image": {
+    "id": 3091906,
+    "file": "fbi-oplichters-doen-zich-voor-als-europese-investeerders-om-crypto-van-startups-te-stelen.jpg",
+    "alt": "FBI: oplichters doen zich voor als Europese investeerders om crypto van startups te stelen",
+    "credit": "geralt",
+    "credit_url": "https://pixabay.com/users/geralt-9301/",
+    "page_url": "https://pixabay.com/photos/shaking-hands-handshake-hands-3091906/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

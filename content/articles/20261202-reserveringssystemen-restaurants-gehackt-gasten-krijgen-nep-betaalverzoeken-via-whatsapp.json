@@ -51,7 +51,15 @@
     "Zenchef"
   ],
   "image_query": "restaurant table reservation",
-  "image": null,
+  "image": {
+    "id": 5421878,
+    "file": "reserveringssystemen-restaurants-gehackt-gasten-krijgen-nep-betaalverzoeken-via-whatsapp.jpg",
+    "alt": "Reserveringssystemen van restaurants gehackt: gasten krijgen nep-betaalverzoeken via WhatsApp",
+    "credit": "valentin_b90",
+    "credit_url": "https://pixabay.com/users/valentin_b90-17099702/",
+    "page_url": "https://pixabay.com/photos/reservation-reserved-metal-plate-5421878/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
