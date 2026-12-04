@@ -1,0 +1,64 @@
+{
+  "id": "20261204-website-g-skill-gehackt-rgb-software-bevatte-backdoor",
+  "slug": "website-g-skill-gehackt-rgb-software-bevatte-backdoor",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Website van G.SKILL gehackt: download van RGB-software bevatte backdoor",
+  "tldr": "De website van geheugenfabrikant G.SKILL is gehackt. Downloadlinks voor de Trident Z Lighting Control-software verwezen naar een nepdomein met een installatiebestand dat een backdoor op Windows-pc's zet. Heb je deze software onlangs gedownload, behandel je pc dan als besmet.",
+  "meta_description": "G.SKILL-website gehackt: Trident Z Lighting Control-download bevatte een backdoor voor Windows. Zo herken je besmetting en dit moet je nu doen.",
+  "body": "De officiële website van G.SKILL, bekend van RGB-werkgeheugen voor gaming-pc's, is gehackt. Aanvallers pasten downloadlinks aan zodat ze verwezen naar een extern domein, gskill[.]cfd. Daar stond een besmette versie van de Trident Z Lighting Control-software, waarmee je de verlichting van G.SKILL-geheugen regelt. Dat meldt [BleepingComputer](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/), dat de besmetting zelf bevestigde.\n\n## Wat doet de malware?\n\nHet installatiebestand is een niet-ondertekend MSI-bestand in een ZIP-archief. Het installeert zich in een map met de naam TechMaxliteTechSoft en start automatisch. De malware misbruikt een legitiem, digitaal ondertekend programma (Twake.exe) waarin een gemanipuleerd JavaScript-bestand wordt geladen. Zo lijkt het voor beveiligingssoftware een betrouwbaar programma.\n\nDe backdoor start mee bij het aanmelden in Windows, stuurt de computernaam en gebruikersnaam naar de aanvallers en vraagt ongeveer elke drie minuten om nieuwe opdrachten. Daarmee kunnen de aanvallers extra malware downloaden en uitvoeren.\n\n## Sinds wanneer is de website gehackt?\n\nDat is nog niet bekend. Een gearchiveerde versie van 23 november toont de downloads nog op het eigen domein van G.SKILL; het nepdomein werd op 1 december geregistreerd. Een lezer ontdekte de aanval doordat de browserextensie uBlock Origin het externe domein blokkeerde. Op Reddit melden gebruikers onbekende opstartprogramma's na installatie van de software. G.SKILL heeft nog niet gereageerd.\n\nHet is opnieuw een voorbeeld van een aanval via de website van een betrouwbare leverancier. Lees ook onze gidsen over [wat je doet als je account is gehackt](/artikel/account-gehackt/) en waarom een [wachtwoordmanager](/artikel/wachtwoordmanager/) helpt bij het snel wijzigen van wachtwoorden.",
+  "actions": [
+    "Download voorlopig geen software van de website van G.SKILL.",
+    "Heb je sinds eind november Trident Z Lighting Control gedownload? Kijk of er een map TechMaxliteTechSoft of een onbekend Twake-programma tussen je opstartprogramma's staat.",
+    "Ben je besmet? Koppel de pc los van internet, scan hem met een virusscanner en wijzig vanaf een ander, schoon apparaat je wachtwoorden.",
+    "Het veiligst is Windows opnieuw te installeren, omdat onbekend is welke extra malware de aanvallers mogelijk hebben geplaatst."
+  ],
+  "faq": [
+    {
+      "q": "Welke G.SKILL-software was besmet?",
+      "a": "De download van Trident Z Lighting Control, de software voor de RGB-verlichting van G.SKILL-geheugen. De downloadlinks verwezen naar het nepdomein gskill[.]cfd."
+    },
+    {
+      "q": "Hoe weet ik of mijn pc besmet is?",
+      "a": "Een teken is een map met de naam TechMaxliteTechSoft of een onbekend programma dat bij het opstarten van Windows meestart. Twijfel je, behandel de pc dan als besmet en laat hem controleren of installeer Windows opnieuw."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft"
+    ]
+  },
+  "keywords": [
+    "G.SKILL",
+    "Trident Z Lighting Control",
+    "malware",
+    "backdoor",
+    "supply chain"
+  ],
+  "image_query": "computer memory ram",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+    }
+  ],
+  "published": "2026-12-04T22:24:58+00:00",
+  "model": "redactie"
+}

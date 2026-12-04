@@ -1,0 +1,70 @@
+{
+  "id": "20261204-chrome-vertrouwt-vanaf-maart-geen-certificaten-van-p-256-ca-sleutels-meer",
+  "slug": "chrome-vertrouwt-vanaf-maart-geen-certificaten-van-p-256-ca-sleutels-meer",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Chrome vertrouwt vanaf maart 2027 geen certificaten van CA's met P-256-sleutels meer",
+  "tldr": "Google Chrome stopt op 15 maart 2027 met het vertrouwen van certificaatautoriteiten die ECDSA P-256-sleutels gebruiken. Websites met zo'n certificaatketen krijgen dan een waarschuwing over het hele scherm. Google wil de overstap naar kwantumbestendige cryptografie versnellen. Websitebeheerders moeten voor maart een nieuw certificaat regelen.",
+  "meta_description": "Chrome vertrouwt vanaf 15 maart 2027 geen CA's met ECDSA P-256-sleutels meer. Wat betekent dit voor je website en wat moet je als beheerder nu doen?",
+  "body": "Google Chrome gaat vanaf 15 maart 2027 geen certificaten meer vertrouwen van certificaatautoriteiten (CA's) die een ECDSA P-256-sleutel gebruiken, ook bekend als secp256r1. Dat meldt [BleepingComputer](https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/). Bezoekers van websites met zo'n certificaatketen krijgen dan een waarschuwing die het hele scherm vult.\n\n## Waarom neemt Google deze stap?\n\nHet Chrome-beveiligingsteam wil de overstap naar kwantumbestendige cryptografie versnellen vanwege een toegenomen urgentie, schrijft [Security.NL](https://www.security.nl/posting/964420/Google+Chrome+zegt+binnenkort+vertrouwen+op+in+P-256+CA+keys). Kwantumcomputers kunnen in de toekomst de wiskunde achter huidige versleuteling zoals ECDSA kraken. Ook het NCSC riep onlangs op om [je voor te bereiden op kwantumcomputers](/artikel/ncsc-bereid-je-voor-op-kwantumcomputers-die-huidige-versleuteling-kraken/).\n\nVolgens BleepingComputer volgt het besluit op een niet-openbare ontdekking die AI-bedrijven aan de Amerikaanse overheid meldden. Amerikaanse diensten verklaarden dat die ontdekking geen directe en wijdverspreide dreiging vormt. Of Googles besluit daar rechtstreeks mee samenhangt, is niet bevestigd.\n\n## Wat betekent dit voor websites?\n\nHet gaat om de sleutels van de certificaatautoriteiten in de keten, niet direct om de certificaten zelf. Grote partijen zoals Google en Cloudflare gebruiken volgens BleepingComputer ook ketens met P-256. Websitebeheerders moeten met hun certificaatleverancier of hostingpartij regelen dat ze voor maart een vervangend certificaat hebben. Google raadt daarnaast aan om eigen ECDSA P-256-serversleutels te vervangen en hybride ML-KEM-sleuteluitwisseling te gaan gebruiken.\n\nVoor gewone internetgebruikers verandert er voorlopig niets. Houd Chrome wel bijgewerkt. Lees ook onze gids over [phishing herkennen](/artikel/wat-is-phishing/): een slotje in de adresbalk zegt niets over de betrouwbaarheid van een website.",
+  "actions": [
+    "Beheer je een website? Controleer bij je certificaatleverancier of hostingpartij of je certificaatketen een CA met een ECDSA P-256-sleutel bevat.",
+    "Regel ruim voor 15 maart 2027 een vervangend certificaat, zodat bezoekers geen waarschuwing krijgen.",
+    "Maak een overzicht van alle certificaten en sleutels in je organisatie als eerste stap naar kwantumbestendige cryptografie.",
+    "Houd Chrome en andere browsers automatisch bijgewerkt."
+  ],
+  "faq": [
+    {
+      "q": "Moet ik als gewone gebruiker iets doen?",
+      "a": "Nee. Het besluit treft websitebeheerders. Houd je browser wel bijgewerkt en negeer nooit zomaar een certificaatwaarschuwing."
+    },
+    {
+      "q": "Wanneer stopt Chrome met het vertrouwen van P-256-CA's?",
+      "a": "Op 15 maart 2027. Websites met een certificaatketen van zo'n CA krijgen vanaf dan een waarschuwing over het hele scherm."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": [
+      "Google",
+      "Browsers"
+    ]
+  },
+  "keywords": [
+    "Chrome",
+    "ECDSA P-256",
+    "certificaten",
+    "post-quantum",
+    "kwantumcomputer"
+  ],
+  "image_query": "browser security lock",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+    },
+    {
+      "name": "Security.NL",
+      "title": "Google Chrome zegt binnenkort vertrouwen op in P-256 CA keys",
+      "url": "https://www.security.nl/posting/964420/Google+Chrome+zegt+binnenkort+vertrouwen+op+in+P-256+CA+keys?channel=rss"
+    }
+  ],
+  "published": "2026-12-04T22:24:58+00:00",
+  "model": "redactie"
+}
