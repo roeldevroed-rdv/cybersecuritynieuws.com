@@ -1,0 +1,72 @@
+{
+  "id": "20261204-acquia-gehackt-drupal-klanten-moeten-wachtwoorden-en-sleutels-vervangen",
+  "slug": "acquia-gehackt-drupal-klanten-moeten-wachtwoorden-en-sleutels-vervangen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Acquia gehackt: Drupal-klanten moeten wachtwoorden en sleutels vervangen",
+  "tldr": "Acquia, het cloudplatform voor Drupal-websites, is gehackt. Aanvallers hebben mogelijk configuratiegegevens van klantomgevingen gestolen, waaronder inloggegevens, API-sleutels en SAML-sleutels. Acquia roept klanten op alle opgeslagen wachtwoorden en sleutels in te trekken en te vernieuwen, en hun logbestanden vanaf half november te controleren.",
+  "meta_description": "Acquia gehackt: aanvallers stalen mogelijk inloggegevens, API- en SAML-sleutels uit Drupal-omgevingen van klanten. Vervang alle sleutels en check je logs.",
+  "body": "Acquia, een cloudplatform voor het bouwen en draaien van Drupal-websites, waarschuwt klanten na een inbraak, [meldt SecurityWeek](https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/). Aanvallers hebben mogelijk configuratiegegevens uit klantomgevingen gestolen. Acquia werd opgericht door Drupal-bedenker Dries Buytaert en wordt ook door Nederlandse en Belgische organisaties gebruikt voor hun websites.\n\n## Wat is er gebeurd?\n\nDe kwaadaardige activiteit begon waarschijnlijk op 19 november en werd op 21 november ontdekt. Acquia haalde diensten op 22 november offline en bracht ze daarna stap voor stap terug. Op 27 november werd opnieuw verdachte activiteit gezien, waarna het herstel tijdelijk werd stilgezet. Sinds 30 november draaien de belangrijkste diensten weer.\n\nVolgens Acquia gingen de aanvallers op zoek naar inloggegevens in bestanden, configuraties en databases. In de gestolen gegevens kunnen **omgevingsvariabelen, inloggegevens, geheime sleutels en API-sleutels** zitten, en mogelijk ook **SAML-sleutels en certificaten** voor single sign-on. Hoe de aanvallers binnenkwamen en hoeveel klanten getroffen zijn, is niet bekend.\n\n## Wat heeft Acquia al gedaan?\n\nAcquia heeft inloggegevens binnen zijn eigen diensten vernieuwd en sleutels in Code Studio ingetrokken. Maar sleutels en wachtwoorden die klanten zelf in hun omgeving hebben opgeslagen, bijvoorbeeld voor koppelingen met andere diensten, moeten klanten zelf vervangen.\n\n## Waarom is dit ernstig?\n\nMet gestolen API-sleutels en wachtwoorden kunnen aanvallers ook bij gekoppelde systemen komen, zoals mailservices, betaalproviders of cloudopslag. Met een gestolen SAML-sleutel kunnen ze zich mogelijk voordoen als legitieme gebruikers. Vorige week werden ook [lekken in Drupal zelf actief misbruikt](/artikel/nieuw-drupal-lek-actief-misbruikt-patch-vorige-week-niet-genoeg/).",
+  "actions": [
+    "Trek alle wachtwoorden, API-sleutels en geheimen in die in je Acquia-omgevingen en pipelines staan, en maak nieuwe aan.",
+    "Maak een nieuwe SAML-sleutel en -certificaat aan; hergebruik de oude sleutel niet.",
+    "Vervang ook de inloggegevens van externe diensten die aan Acquia gekoppeld zijn.",
+    "Controleer toegangslogs vanaf 19 november en netwerklogs vanaf 16 november op verdachte activiteit.",
+    "Volg de volledige checklist van Acquia, waaronder het bijwerken van de Acquia DAM Drupal-module naar 1.1.21."
+  ],
+  "faq": [
+    {
+      "q": "Wat is Acquia?",
+      "a": "Een cloudplatform voor het bouwen en hosten van Drupal-websites, opgericht door Drupal-bedenker Dries Buytaert."
+    },
+    {
+      "q": "Welke gegevens zijn mogelijk gestolen?",
+      "a": "Configuratiegegevens van klantomgevingen, waaronder omgevingsvariabelen, inloggegevens, geheime sleutels, API-sleutels en mogelijk SAML-sleutels en certificaten."
+    },
+    {
+      "q": "Moet ik als Acquia-klant iets doen?",
+      "a": "Ja. Acquia roept klanten op alle opgeslagen wachtwoorden en sleutels in te trekken en te vernieuwen, en logbestanden vanaf half november te controleren."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": [
+      "Cloud",
+      "Open source"
+    ]
+  },
+  "keywords": [
+    "Acquia",
+    "Drupal",
+    "datalek",
+    "API-sleutels",
+    "SAML",
+    "inloggegevens",
+    "cloud"
+  ],
+  "image_query": "server room data center",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "SecurityWeek",
+      "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+      "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/"
+    }
+  ],
+  "published": "2026-12-04T16:25:36+00:00",
+  "model": "redactie"
+}

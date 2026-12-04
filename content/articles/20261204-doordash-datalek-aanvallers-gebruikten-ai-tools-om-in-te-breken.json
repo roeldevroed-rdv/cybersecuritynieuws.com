@@ -1,0 +1,69 @@
+{
+  "id": "20261204-doordash-datalek-aanvallers-gebruikten-ai-tools-om-in-te-breken",
+  "slug": "doordash-datalek-aanvallers-gebruikten-ai-tools-om-in-te-breken",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalek bij DoorDash: aanvallers gebruikten AI-tools om in te breken",
+  "tldr": "Maaltijdbezorger DoorDash meldt een datalek waarbij aanvallers met geautomatiseerde AI-tools een kwetsbaarheid misbruikten. Ze stalen vooral contactgegevens: namen, e-mailadressen, telefoonnummers en bezorgadressen. Wachtwoorden, bankgegevens en betaalkaarten zijn volgens DoorDash niet geraakt. Hoeveel mensen getroffen zijn, maakt het bedrijf niet bekend.",
+  "meta_description": "DoorDash meldt datalek na aanval met AI-tools: namen, e-mailadressen, telefoonnummers en adressen gestolen. Geen wachtwoorden of betaalgegevens geraakt.",
+  "body": "DoorDash, de Amerikaanse maaltijdbezorger, informeert gebruikers over een datalek, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/). Volgens DoorDash gebruikten de aanvallers **geautomatiseerde AI-tools** om een kwetsbaarheid in de systemen te vinden en te misbruiken. Technische details geeft het bedrijf niet.\n\n## Wat is er gestolen?\n\nHet gaat vooral om contactgegevens: namen, e-mailadressen, telefoonnummers, bezorgadressen en afleverlocaties. Van een klein deel van de bezorgers (Dashers) zijn ook het aantal bezorgingen, de datum van hun eerste bezorging en bedragen van doorverwijsbonussen buitgemaakt. Volgens DoorDash zijn **wachtwoorden, volledige bankgegevens en betaalkaartgegevens niet geraakt**, en ook niet de identiteitsbewijzen en rijbewijsgegevens van bezorgers.\n\nDe aanvallers zochten tussen 22 oktober en 25 november naar zwakke plekken; DoorDash ontdekte de activiteit in november. Hoeveel mensen getroffen zijn en wie erachter zit, is niet bekend. DoorDash schakelde de politie en een extern securitybedrijf in en zegt geen aanwijzingen te hebben dat de gestolen gegevens al zijn misbruikt.\n\n## Waarom is het AI-aspect belangrijk?\n\n\"AI verandert hoe aanvallen gebeuren en hoe bedrijven zich verdedigen\", zegt een woordvoerder van DoorDash. Het past in een bredere trend: aanvallers zetten AI in om sneller lekken te vinden en te misbruiken. Eerder deze week beschreef Microsoft hoe [een AI-aanvaller binnen 13 minuten webshells op servers van een provider zette](/artikel/microsoft-ai-aanvaller-zette-binnen-13-minuten-webshells-op-drie-servers-van-provider/), en het NCSC sprak van [een kantelpunt in cybersecurity](/artikel/ncsc-kantelpunt-cybersecurity-ai-vindt-lekken-misbruik-binnen-twee-dagen/). Voor organisaties betekent dit: de tijd tussen een kwetsbaarheid en misbruik wordt korter, dus snel patchen en goed monitoren wordt nog belangrijker.\n\n## Wat betekent dit voor gebruikers?\n\nMet naam, adres en telefoonnummer kunnen oplichters overtuigende berichten sturen, bijvoorbeeld over een 'mislukte bezorging' of 'terugbetaling'. Lees in [Wat is phishing?](/artikel/wat-is-phishing/) hoe je die herkent.",
+  "actions": [
+    "Gebruik je DoorDash? Wees alert op berichten over bezorgingen, terugbetalingen of je account, en klik niet op links erin.",
+    "Log alleen in via de officiële app of website en zet tweestapsverificatie aan waar dat kan.",
+    "Organisaties: houd rekening met snellere aanvallen door AI en verkort de tijd tussen het uitkomen en installeren van updates.",
+    "Controleer logbestanden op ongebruikelijke scans en inlogpogingen; geautomatiseerde aanvallen laten vaak veel sporen na."
+  ],
+  "faq": [
+    {
+      "q": "Welke gegevens zijn gestolen bij DoorDash?",
+      "a": "Vooral namen, e-mailadressen, telefoonnummers, bezorgadressen en afleverlocaties. Van een deel van de bezorgers ook bezorggegevens en bonusbedragen."
+    },
+    {
+      "q": "Zijn wachtwoorden of betaalgegevens gestolen?",
+      "a": "Nee, volgens DoorDash zijn wachtwoorden, volledige bankgegevens en betaalkaartgegevens niet geraakt."
+    },
+    {
+      "q": "Wat bedoelt DoorDash met een AI-aanval?",
+      "a": "De aanvallers gebruikten geautomatiseerde AI-tools om een kwetsbaarheid te vinden en te misbruiken. Technische details zijn niet bekendgemaakt."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "IT-beheerders"
+    ],
+    "sector": [
+      "Retail"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "DoorDash",
+    "datalek",
+    "AI-aanval",
+    "maaltijdbezorger",
+    "contactgegevens",
+    "phishing"
+  ],
+  "image_query": "food delivery scooter",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+    }
+  ],
+  "published": "2026-12-04T16:25:36+00:00",
+  "model": "redactie"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "20261204-woolworths-datalek-gegevens-van-tot-14-miljoen-australiers-buitgemaakt",
+  "slug": "woolworths-datalek-gegevens-van-tot-14-miljoen-australiers-buitgemaakt",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalek bij Woolworths: gegevens van tot 14 miljoen Australiërs buitgemaakt",
+  "tldr": "Aanvallers hebben bij Woolworths, de grootste supermarktketen van Australië, toegang gekregen tot een klantendatabase met ruim 14 miljoen records. Het gaat om namen, geboortedata, adressen, e-mailadressen, telefoonnummers en spaarkaartnummers. Wachtwoorden en betaalgegevens zijn volgens Woolworths niet geraakt. Hoeveel klanten echt getroffen zijn, wordt nog onderzocht.",
+  "meta_description": "Woolworths meldt datalek: database met 14 miljoen klantrecords ingezien. Namen, adressen en geboortedata buit, geen wachtwoorden. Wat leert dit ons?",
+  "body": "Woolworths Group, de grootste supermarktketen van Australië, meldt dat aanvallers toegang hebben gekregen tot een klantendatabase, [schrijft BleepingComputer](https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/). Volgens het bedrijf bevat die database ongeveer **14 miljoen records** van Australische leden en klanten. Hoeveel mensen echt getroffen zijn, wordt nog onderzocht. Ook [Security.NL](https://www.security.nl/posting/964394/Woolworths+waarschuwt+voor+datalek+met+gegevens+van+14+miljoen+klanten) meldt het lek.\n\n## Welke gegevens zijn buitgemaakt?\n\nIn de database staan voor- en achternaam, geboortedatum, adres, e-mailadres, telefoonnummer en het nummer van de Everyday Rewards-spaarkaart. Volgens Woolworths zijn **creditcardgegevens, bankgegevens en wachtwoorden niet geraakt**. Klanten in Nieuw-Zeeland zijn volgens het bedrijf niet getroffen.\n\nHoe de aanvallers binnenkwamen en wanneer het lek werd ontdekt, heeft Woolworths niet bekendgemaakt. Ook is niet bekend wie erachter zit. Het getroffen systeem is afgesloten en blijft offline. De website en de spaarapp waren tijdelijk beperkt beschikbaar; de winkels en online bestellen werken gewoon. Woolworths heeft het Australische cybercentrum en de privacytoezichthouder ingelicht.\n\n## Waarom is dit ook voor Nederlanders relevant?\n\nWoolworths zit alleen in Australië en Nieuw-Zeeland, maar het patroon is ook hier bekend: een klantenkaart of spaarprogramma levert een database op met precies de gegevens die oplichters nodig hebben voor geloofwaardige phishing. Met naam, adres, geboortedatum en telefoonnummer kunnen criminelen zich overtuigend voordoen als een winkel, bank of bezorger. Woolworths waarschuwt klanten daarom alert te zijn op ongebruikelijke berichten, en benadrukt dat het nooit om een wachtwoord vraagt of vraagt om via een link gegevens te delen.\n\nLees in [Datalek: wat nu?](/artikel/datalek-wat-nu/) wat je doet als jouw gegevens bij een lek betrokken zijn, en in [Wat is phishing?](/artikel/wat-is-phishing/) hoe je nepberichten herkent.",
+  "actions": [
+    "Ben je klant van Woolworths? Wees extra alert op mails, sms'jes en telefoontjes die naar je spaarpunten of account verwijzen.",
+    "Klik niet op links in onverwachte berichten en geef nooit een wachtwoord of code door; Woolworths vraagt daar nooit om.",
+    "Gebruik voor elke winkel en app een ander, sterk wachtwoord, bijvoorbeeld met een wachtwoordmanager.",
+    "Controleer via haveibeenpwned.com of je e-mailadres in bekende datalekken voorkomt."
+  ],
+  "faq": [
+    {
+      "q": "Hoeveel mensen zijn getroffen?",
+      "a": "De database bevat ongeveer 14 miljoen records van Australische klanten. Hoeveel daarvan echt zijn ingezien, onderzoekt Woolworths nog."
+    },
+    {
+      "q": "Zijn wachtwoorden of betaalgegevens gestolen?",
+      "a": "Nee, volgens Woolworths zijn creditcardgegevens, bankgegevens en wachtwoorden niet geraakt."
+    },
+    {
+      "q": "Zijn Nederlandse of Nieuw-Zeelandse klanten getroffen?",
+      "a": "Volgens Woolworths zijn klanten in Nieuw-Zeeland niet getroffen. Het gaat om Australische klanten."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Retail"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Woolworths",
+    "datalek",
+    "Australië",
+    "Everyday Rewards",
+    "klantgegevens",
+    "supermarkt"
+  ],
+  "image_query": "supermarket shopping cart",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
+    },
+    {
+      "name": "Security.NL",
+      "title": "Woolworths waarschuwt voor datalek met gegevens van 14 miljoen klanten",
+      "url": "https://www.security.nl/posting/964394/Woolworths+waarschuwt+voor+datalek+met+gegevens+van+14+miljoen+klanten"
+    }
+  ],
+  "published": "2026-12-04T16:25:36+00:00",
+  "model": "redactie"
+}
