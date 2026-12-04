@@ -86,5 +86,7 @@
     }
   ],
   "published": "2026-11-24T11:38:47+00:00",
-  "model": "redactie (Claude)"
+  "model": "redactie (Claude)",
+  "updated": "2026-12-04T21:00:00+00:00",
+  "update_note": "Het lek heeft inmiddels het nummer CVE-2026-139934 gekregen en staat sinds 4 december op de CISA-lijst van actief misbruikte kwetsbaarheden. Lees ons vervolgbericht: CISA: lekken in Azure API Management en PingIDM actief misbruikt."
 }
