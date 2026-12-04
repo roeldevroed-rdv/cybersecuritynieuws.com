@@ -8,7 +8,9 @@ de eerste 2,8 s, grotere ondertitels hoger in beeld (*kernwoorden* in script.txt
 --broll spec.json: eigen bewegende cyber-graphics als tussenbeeld over een regel van het script, bijv.
   [{"regel": 4, "type": "getal", "tekst": "18 TB", "sub": "aan data gestolen?"},
    {"regel": 6, "tot": 7, "type": "stempel", "tekst": "Claim niet\nbevestigd", "sub": "..."},  (rood, over de presentator)
-   {"regel": 5, "type": "lijst", "kop": "Wat zou er buit zijn?", "items": ["..."], "badge": "Niet bevestigd"}]
+   {"regel": 5, "type": "lijst", "kop": "Wat zou er buit zijn?", "items": ["..."], "badge": "Niet bevestigd"},
+   {"regel": 4, "type": "logos", "kop": "Tijdelijk onbruikbaar", "items": [{"logo": "bol.png", "woord": "bol"}, ...]}]
+  (logos: witte kaarten over de presentator; elk logo verschijnt als het merk in die regel genoemd wordt)
 
 - Opener (±4 s): logo, rubriek, korte kop met blauw gemarkeerde woorden, eigen nieuwstune (tikkende puls + akkoordslagen).
 - Ondertiteling in huisstijl (wit op merkblauw), getimed op de pauzes in de spraak: elke zin uit
@@ -550,6 +552,70 @@ def stempel_frames(spec: dict, secs: float):
         yield img.tobytes()
 
 
+def logos_frames(spec: dict, secs: float, ats: list[float]):
+    """Merklogo's als witte kaarten over de presentator (transparant, RGBA), elk logo verschijnt
+    op het moment dat het merk wordt genoemd (ats = starttijd per logo, in s vanaf begin van dit tussenbeeld)."""
+    items = spec.get("items", [])
+    n_it = len(items)
+    cols = 2 if n_it > 1 else 1
+    cw, ch, gap = 400, 210, 34
+    rows = (n_it + cols - 1) // cols
+    y0 = int(spec.get("y", 600))
+    cards = []
+    for it in items:
+        logo = Image.open(it["logo"]).convert("RGBA")
+        logo.thumbnail((cw - 90, ch - 70), Image.LANCZOS)
+        card = Image.new("RGBA", (cw + 40, ch + 40), (0, 0, 0, 0))
+        sh = Image.new("RGBA", card.size, (0, 0, 0, 0))
+        ImageDraw.Draw(sh).rounded_rectangle([24, 30, 20 + cw, 26 + ch], radius=30, fill=(0, 0, 0, 90))
+        from PIL import ImageFilter
+        card.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)))
+        ImageDraw.Draw(card).rounded_rectangle([20, 20, 20 + cw, 20 + ch], radius=30, fill=(255, 255, 255, 250))
+        card.alpha_composite(logo, (20 + (cw - logo.width) // 2, 20 + (ch - logo.height) // 2))
+        cards.append(card)
+    kop = spec.get("kop", "")
+    pill = None
+    if kop:
+        fk = _font("Carlito-Bold.ttf", 50)
+        probe = ImageDraw.Draw(Image.new("L", (1, 1)))
+        kw = int(probe.textlength(kop.upper(), font=fk))
+        pill = Image.new("RGBA", (kw + 70, 84), (0, 0, 0, 0))
+        dp = ImageDraw.Draw(pill)
+        dp.rounded_rectangle([0, 0, kw + 70, 84], radius=42, fill=(DANGER if spec.get("rood") else BLUE) + (245,))
+        dp.text((35, 12), kop.upper(), font=fk, fill=WIT)
+    total_w = cols * cw + (cols - 1) * gap
+    n = int(secs * FPS)
+    for fi in range(n):
+        t = fi / FPS
+        out_a = 1 - max(0.0, (t - (secs - 0.3)) / 0.3)
+        img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        if pill is not None:
+            pa = _ease(min(1, t / 0.3)) * out_a
+            pc = pill.copy()
+            pc.putalpha(pc.getchannel("A").point(lambda v: int(v * pa)))
+            img.alpha_composite(pc, ((W - pill.width) // 2, y0 - 120 + int(20 * (1 - pa))))
+        for j, card in enumerate(cards):
+            at = ats[j] if j < len(ats) else 0.2 + j * 0.4
+            lt = t - at
+            if lt <= 0:
+                continue
+            p_in = min(1.0, lt / 0.28)
+            sc = 0.5 + 0.5 * _ease(p_in)
+            if 0.2 < lt < 0.4:
+                sc *= 1.06 - 0.06 * (lt - 0.2) / 0.2
+            a = min(1.0, lt / 0.12) * out_a
+            c = card.resize((max(1, int(card.width * sc)), max(1, int(card.height * sc))), Image.BICUBIC)
+            if a < 1:
+                c.putalpha(c.getchannel("A").point(lambda v: int(v * a)))
+            r_, k_ = divmod(j, cols)
+            in_row = min(cols, n_it - r_ * cols)
+            row_w = in_row * cw + (in_row - 1) * gap
+            cx = (W - row_w) // 2 + k_ * (cw + gap) + cw // 2 + 20
+            cy = y0 + r_ * (ch + gap) + ch // 2 + 20
+            img.alpha_composite(c, (cx - c.width // 2, cy - c.height // 2))
+        yield img.tobytes()
+
+
 def build(video: Path, slug: str, script: str, out: Path, social: bool = False, haak: str = "", broll: list | None = None) -> None:
     from tools.instagram import _article
     a = _article(slug)
@@ -630,13 +696,25 @@ def build(video: Path, slug: str, script: str, out: Path, social: bool = False, 
                 continue
             b0 = max(b0, 0.0)
             dur = b1 - b0
-            stempel = spec.get("type") == "stempel"
-            (impacts if stempel else pops).append(b0)
+            stempel = spec.get("type") in ("stempel", "logos")
+            ats = []
+            if spec.get("type") == "logos":  # logo verschijnt als het merk genoemd wordt (positie in de regel)
+                plain = re.sub(r"[*|]", "", units[r_i]).replace("  ", " ")
+                u0, u1 = unit_times[r_i]
+                for it in spec.get("items", []):
+                    pos = plain.lower().find(it.get("woord", "").lower())
+                    frac = (pos / max(1, len(plain))) if pos >= 0 else 0.0
+                    ats.append(max(0.0, u0 + frac * (u1 - u0) - trim - b0 - 0.05))
+                pops.extend(b0 + x for x in ats)
+            else:
+                (impacts if stempel else pops).append(b0)
             bfile = tmp / (f"broll{k}.mov" if stempel else f"broll{k}.mp4")
             enc = ["-c:v", "qtrle"] if stempel else ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "19"]
             bp = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgba" if stempel else "rgb24",
                                    "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", *enc, str(bfile)], stdin=subprocess.PIPE)
-            for fr in (stempel_frames(spec, dur) if stempel else broll_frames(spec, dur, seed=k + 3)):
+            gen = (logos_frames(spec, dur, ats) if spec.get("type") == "logos" else
+                   stempel_frames(spec, dur) if stempel else broll_frames(spec, dur, seed=k + 3))
+            for fr in gen:
                 bp.stdin.write(fr)
             bp.stdin.close(); bp.wait()
             idx = len([x for x in inputs if x == "-i"])
