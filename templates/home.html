@@ -28,7 +28,7 @@
       <a class="hero__link" href="{{ hero.url }}">
         <img class="hero__img" src="{{ hero.thumb }}" alt="{{ hero.title }}" width="1200" height="630" decoding="async">
         <div class="card__meta">
-          <span class="card__cat">{{ categories[hero.category] }}</span>
+          <span class="card__cat">{% if hero.type == 'interview' %}Interview{% else %}{{ categories[hero.category] }}{% endif %}</span>
           <time data-ago datetime="{{ hero.published }}">{{ hero.dt|ago }}</time>
         </div>
         <h2 class="hero__title">{{ hero.title }}</h2>

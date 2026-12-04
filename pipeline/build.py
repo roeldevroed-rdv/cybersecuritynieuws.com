@@ -280,6 +280,12 @@ def build(config: dict) -> None:
     nieuws = [a for a in arts if a.get("type", "nieuws") == "nieuws"] or arts
     urgent = [a for a in nieuws if a["exploited"] and a["dt"] > datetime.now(timezone.utc) - timedelta(hours=3)]
     hero = max(urgent or nieuws, key=lambda a: a["dt"]) if nieuws else None
+    # Uitgelicht (veld `uitgelicht_tot`, ISO-datum): staat bovenaan tot die datum (actief misbruik staat ernaast)
+    nu = datetime.now(timezone.utc)
+    uitgelicht = [a for a in arts if a.get("uitgelicht_tot") and datetime.fromisoformat(a["uitgelicht_tot"]).replace(
+        tzinfo=datetime.fromisoformat(a["uitgelicht_tot"]).tzinfo or timezone.utc) > nu]
+    if uitgelicht:
+        hero = max(uitgelicht, key=lambda a: a["dt"])
     rest = [a for a in arts if a is not hero]
     nl = [a for a in arts if {"Nederland", "België"} & set(a["labels"].get("regio", []))]
     site.page("/", "home.html", hero=hero, items=rest[:12], nl_items=nl[:5], exploited=exploited[:5],
