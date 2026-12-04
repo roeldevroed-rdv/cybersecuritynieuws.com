@@ -10,7 +10,8 @@
       "mcp__HeyGen__publish_video_to_social_platforms",
       "mcp__HeyGen__get_social_post",
       "mcp__HeyGen__list_social_posts",
-      "mcp__HeyGen__get_social_connection"
+      "mcp__HeyGen__get_social_connection",
+      "mcp__Windsor_ai_for_Social_Media__execute_action"
     ]
   }
 }
