@@ -80,6 +80,19 @@
       {{ badges(a) }}
     </header>
 
+    {% set g = a.geinterviewde or {} %}
+    {% if a.type == 'interview' and g.portret %}
+    <section class="iv-hero" aria-label="Over de geïnterviewde">
+      <img src="{{ g.portret }}?v={{ asset_v }}" alt="{{ g.naam }}" width="800" height="1000" loading="eager" decoding="async">
+      <div class="iv-hero__text">
+        <p class="interviewee__label">In gesprek met</p>
+        <p class="interviewee__name">{{ g.naam }}</p>
+        {% if g.functie %}<p class="interviewee__role">{{ g.functie }}</p>{% endif %}
+        <p class="lead">{{ a.tldr }}</p>
+        {% if g.foto_credit %}<p class="small muted">Foto: {{ g.foto_credit }}</p>{% endif %}
+      </div>
+    </section>
+    {% else %}
     <figure class="article__img">
       {% if a.image %}
       <img src="{{ a.image.url }}" alt="{{ a.image.alt }}" width="1200" height="675" loading="eager" decoding="async">
@@ -88,10 +101,11 @@
       <img src="{{ a.art }}" alt="{{ a.title }}" width="1200" height="630" loading="eager" decoding="async">
       {% endif %}
     </figure>
+    {% endif %}
     {% if a.update_note %}<p class="notice notice--update"><strong>Update {{ a.updated_dt|nl_date(true) }}:</strong> {{ a.update_note }}</p>{% endif %}
 
-    {% if a.type == 'interview' %}
-    {% set g = a.geinterviewde or {} %}
+    {% if a.type == 'interview' and g.portret %}
+    {% elif a.type == 'interview' %}
     <section class="interviewee" aria-label="Over de geïnterviewde">
       {% if g.foto %}<img src="{{ g.foto }}?v={{ asset_v }}" alt="{{ g.naam }}" width="88" height="88">{% endif %}
       <div><p class="interviewee__label">In gesprek met</p><p class="interviewee__name">{{ g.naam }}</p>{% if g.functie %}<p class="interviewee__role">{{ g.functie }}</p>{% endif %}</div>
