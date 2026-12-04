@@ -1,0 +1,93 @@
+{
+  "id": "20261204-lek-in-azure-api-management-actief-misbruikt-vervang-geheimen",
+  "slug": "lek-in-azure-api-management-actief-misbruikt-vervang-geheimen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Lek in Azure API Management actief misbruikt: vervang je sleutels en geheimen",
+  "tldr": "Een kritiek lek in Azure API Management (CVE-2026-139934) wordt actief misbruikt. Aanvallers kunnen met speciaal opgestelde verzoeken beheeracties uitvoeren, ook op opgeslagen geheimen. Er is geen patch om te installeren: Microsoft adviseert om sleutels en geheimen te vervangen. CISA zette ook twee PingIDM-lekken op de lijst van misbruikte kwetsbaarheden.",
+  "meta_description": "Azure API Management-lek CVE-2026-139934 actief misbruikt: aanvallers kunnen geheimen beheren. Microsoft adviseert sleutels te vervangen. Ook PingIDM-lekken.",
+  "body": "Microsoft waarschuwt voor een kritiek lek in Azure API Management (APIM) dat al actief wordt misbruikt. Een aanvaller kan via het netwerk speciaal opgestelde verzoeken sturen naar een kwetsbare APIM-omgeving en daarmee beheeracties uitvoeren, waaronder het beheren van geheimen, staat in het [advies van Microsoft](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934). De Amerikaanse cyberdienst CISA heeft het lek (CVE-2026-139934) op 4 december toegevoegd aan de [lijst van actief misbruikte kwetsbaarheden](https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog).\n\n## Welke Azure-omgevingen lopen risico?\n\nVolgens Microsoft zijn de v2- en Consumption-varianten van Azure API Management niet getroffen. Het gaat om de klassieke APIM-varianten. Azure API Management is een dienst waarmee organisaties hun API's publiceren en beveiligen; daarin staan vaak sleutels en verwijzingen naar geheimen in Azure Key Vault.\n\nOmdat het om een clouddienst gaat, is er geen update die je zelf hoeft te installeren. Het risico zit in wat een aanvaller al heeft kunnen buitmaken. Microsoft adviseert daarom om alle inloggegevens en geheimen die in APIM zijn opgeslagen te vervangen, net als de Key Vault-geheimen waar APIM naar verwijst. Heb je dat al gedaan na eerdere meldingen in Azure Service Health (tracking-ID MZK9-GH0), dan hoeft dat volgens [SmartScope](https://smartscope.blog/en/blog/azure-api-management-cve-2026-139934-rotate-credentials-2026/) niet opnieuw.\n\n## Wat is er aan de hand met PingIDM?\n\nIn dezelfde update zette CISA twee lekken in PingIDM van Ping Identity op de lijst, software voor identiteitsbeheer. Bij CVE-2026-80325 kan een ingelogde gebruiker via de validatie van policy-objecten willekeurige scripts uitvoeren op de IDM-server. CVE-2026-80326 laat een gebruiker met minder rechten toegangsregels op velden omzeilen. Getroffen zijn onder meer versies 7.3 tot en met 8.1.1. Nieuwe installaties van 8.1.2, 8.0.3 en 7.5.4 zijn standaard niet kwetsbaar, maar wie bijwerkt naar die versies moet ook de configuratie aanpassen, volgens het advies van Ping Identity.\n\nLees ook onze gids over [tweestapsverificatie](/artikel/tweestapsverificatie/) en een eerder bericht over [actief misbruikte lekken](/actief-misbruikt/).",
+  "actions": [
+    "Gebruik je Azure API Management in een klassieke variant? Vervang alle sleutels, wachtwoorden en geheimen die in APIM zijn opgeslagen, en de Key Vault-geheimen waar APIM naar verwijst.",
+    "Controleer Azure Service Health op meldingen over dit lek (tracking-ID MZK9-GH0) en de activiteitenlogboeken van APIM op onverwachte beheeracties.",
+    "Overweeg over te stappen naar APIM v2 of Consumption; die zijn volgens Microsoft niet getroffen.",
+    "Gebruik je PingIDM? Werk bij naar 8.1.2, 8.0.3 of 7.5.4 en pas de configuratie aan volgens het advies van Ping Identity."
+  ],
+  "faq": [
+    {
+      "q": "Moet ik een update installeren voor het Azure API Management-lek?",
+      "a": "Nee, het is een clouddienst. Microsoft adviseert wel om alle geheimen en sleutels in APIM en de gekoppelde Key Vault-geheimen te vervangen, omdat aanvallers die mogelijk al hebben kunnen inzien."
+    },
+    {
+      "q": "Welke Azure API Management-varianten zijn kwetsbaar?",
+      "a": "De klassieke varianten. Volgens Microsoft zijn de v2- en Consumption-varianten niet getroffen."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft",
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Azure API Management",
+    "CVE-2026-139934",
+    "PingIDM",
+    "CVE-2026-80325",
+    "CVE-2026-80326",
+    "Microsoft"
+  ],
+  "image_query": "cloud computing network",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": true,
+  "patch_available": true,
+  "exploited": true,
+  "cves": [
+    "CVE-2026-139934",
+    "CVE-2026-80325",
+    "CVE-2026-80326"
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-139934",
+      "product": "Microsoft Azure API Management (APIM)"
+    },
+    {
+      "cve": "CVE-2026-80325",
+      "product": "Ping Identity PingIDM"
+    },
+    {
+      "cve": "CVE-2026-80326",
+      "product": "Ping Identity PingIDM"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Microsoft",
+      "title": "Azure API Management Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934"
+    },
+    {
+      "name": "CISA",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "name": "SmartScope",
+      "title": "Azure API Management CVE-2026-139934: Rotate Credentials",
+      "url": "https://smartscope.blog/en/blog/azure-api-management-cve-2026-139934-rotate-credentials-2026/"
+    }
+  ],
+  "published": "2026-12-04T20:24:59+00:00",
+  "model": "redactie"
+}

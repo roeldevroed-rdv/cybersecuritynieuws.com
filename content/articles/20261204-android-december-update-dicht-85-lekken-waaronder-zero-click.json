@@ -1,0 +1,75 @@
+{
+  "id": "20261204-android-december-update-dicht-85-lekken-waaronder-zero-click",
+  "slug": "android-december-update-dicht-85-lekken-waaronder-zero-click",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Android-update van december dicht 85 lekken, waaronder aanvallen zonder klikken",
+  "tldr": "Google heeft de Android-beveiligingsupdate van december uitgebracht met 85 gedichte lekken: één kritiek en 84 met de ernst hoog. Twee lekken in de videodecoder en telefoniefuncties laten aanvallers op afstand code uitvoeren zonder dat je iets hoeft te doen. Misbruik is niet bekend. Je toestel heeft patchniveau 1 december 2026 nodig.",
+  "meta_description": "Android-update december 2026 dicht 85 lekken, waaronder twee zero-click lekken in video en telefonie. Misbruik niet bekend. Zo controleer je je patchniveau.",
+  "body": "Google heeft de maandelijkse beveiligingsupdate voor Android uitgebracht. De update dicht 85 kwetsbaarheden, waarvan één als kritiek en 84 als hoog zijn ingeschaald, meldt [SecurityWeek](https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/). Ook het NCSC [waarschuwt](https://advisories.ncsc.nl/advisory?id=NCSC-2026-0530) voor de lekken. Toestellen met beveiligingspatchniveau 1 december 2026 of later zijn beschermd.\n\n## Wat is er zo gevaarlijk aan deze Android-lekken?\n\nDe meeste lekken stellen een aanvaller die al toegang heeft tot het toestel in staat om meer rechten te krijgen of informatie te stelen. Twee lekken zijn ernstiger: ze zitten in de videodecoder en in de telefoniefuncties van Android en laten een aanvaller op afstand code uitvoeren, zonder dat de gebruiker ergens op hoeft te klikken, schrijft [Security Affairs](https://securityaffairs.com/204563/security/android-17-update-fixes-rce-flaws-that-require-no-user-interaction.html). Zulke zogeheten zero-click lekken zijn populair bij makers van spyware.\n\nGoogle zegt geen meldingen te hebben dat de lekken al worden misbruikt. De update hoort bij Android 17 QPR2, de tweede kwartaalupdate sinds de lancering van Android 17.\n\n## Hoe weet ik of mijn telefoon de update heeft?\n\nGa naar Instellingen en zoek naar 'Beveiligingsupdate' of 'Android-versie'. Daar staat het beveiligingspatchniveau. Staat daar 1 december 2026 of later, dan ben je beschermd. Pixel-toestellen krijgen de update meestal als eerste; andere fabrikanten zoals Samsung volgen vaak later.\n\nKrijgt je toestel geen beveiligingsupdates meer, dan blijven deze lekken open. Overweeg dan een nieuwer toestel. Lees ook onze gids over [wat je doet als je account is gehackt](/artikel/account-gehackt/).",
+  "actions": [
+    "Controleer in Instellingen het beveiligingspatchniveau van je Android-telefoon en installeer de update zodra die beschikbaar is.",
+    "Zet automatische updates aan, ook voor Google Play-systeemupdates.",
+    "Krijgt je toestel geen beveiligingsupdates meer? Overweeg een nieuwer toestel dat nog jaren updates krijgt.",
+    "Beheer je Android-toestellen voor een organisatie? Dwing via je MDM een minimaal patchniveau van 1 december 2026 af."
+  ],
+  "faq": [
+    {
+      "q": "Worden de Android-lekken van december al misbruikt?",
+      "a": "Volgens Google zijn er geen meldingen van misbruik. Omdat twee lekken zonder klikken kunnen worden misbruikt, is snel updaten wel verstandig."
+    },
+    {
+      "q": "Welk patchniveau heb ik nodig?",
+      "a": "Beveiligingspatchniveau 1 december 2026 of later. Je vindt het in de instellingen van je telefoon onder Beveiliging of Over de telefoon."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Android",
+      "Google"
+    ]
+  },
+  "keywords": [
+    "Android",
+    "beveiligingsupdate",
+    "december 2026",
+    "zero-click",
+    "Google"
+  ],
+  "image_query": "smartphone screen",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "SecurityWeek",
+      "title": "Android's December 2026 Updates Patch Vulnerabilities, Improve Protections",
+      "url": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/"
+    },
+    {
+      "name": "Security Affairs",
+      "title": "Android 17 Update Fixes RCE Flaws That Require No User Interaction",
+      "url": "https://securityaffairs.com/204563/security/android-17-update-fixes-rce-flaws-that-require-no-user-interaction.html"
+    },
+    {
+      "name": "NCSC",
+      "title": "NCSC-2026-0530 Kwetsbaarheden verholpen in Google Android",
+      "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0530"
+    }
+  ],
+  "published": "2026-12-04T20:24:59+00:00",
+  "model": "redactie"
+}
