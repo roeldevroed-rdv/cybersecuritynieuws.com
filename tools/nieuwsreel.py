@@ -557,20 +557,21 @@ def logos_frames(spec: dict, secs: float, ats: list[float]):
     op het moment dat het merk wordt genoemd (ats = starttijd per logo, in s vanaf begin van dit tussenbeeld)."""
     items = spec.get("items", [])
     n_it = len(items)
-    cols = 2 if n_it > 1 else 1
-    cw, ch, gap = 400, 210, 34
-    rows = (n_it + cols - 1) // cols
-    y0 = int(spec.get("y", 600))
+    cols = int(spec.get("cols", min(4, max(1, n_it))))
+    gap = 22
+    cw = min(400, (W - 60 - (cols - 1) * gap) // cols)
+    ch = int(cw * 0.6)
+    y0 = int(spec.get("y", 1080 - ch - 60))  # onder het gezicht, boven de ondertitels
     cards = []
     for it in items:
         logo = Image.open(it["logo"]).convert("RGBA")
-        logo.thumbnail((cw - 90, ch - 70), Image.LANCZOS)
+        logo.thumbnail((int(cw * 0.8), int(ch * 0.7)), Image.LANCZOS)
         card = Image.new("RGBA", (cw + 40, ch + 40), (0, 0, 0, 0))
         sh = Image.new("RGBA", card.size, (0, 0, 0, 0))
-        ImageDraw.Draw(sh).rounded_rectangle([24, 30, 20 + cw, 26 + ch], radius=30, fill=(0, 0, 0, 90))
+        ImageDraw.Draw(sh).rounded_rectangle([24, 30, 20 + cw, 26 + ch], radius=24, fill=(0, 0, 0, 90))
         from PIL import ImageFilter
         card.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)))
-        ImageDraw.Draw(card).rounded_rectangle([20, 20, 20 + cw, 20 + ch], radius=30, fill=(255, 255, 255, 250))
+        ImageDraw.Draw(card).rounded_rectangle([20, 20, 20 + cw, 20 + ch], radius=24, fill=(255, 255, 255, 250))
         card.alpha_composite(logo, (20 + (cw - logo.width) // 2, 20 + (ch - logo.height) // 2))
         cards.append(card)
     kop = spec.get("kop", "")
@@ -593,7 +594,7 @@ def logos_frames(spec: dict, secs: float, ats: list[float]):
             pa = _ease(min(1, t / 0.3)) * out_a
             pc = pill.copy()
             pc.putalpha(pc.getchannel("A").point(lambda v: int(v * pa)))
-            img.alpha_composite(pc, ((W - pill.width) // 2, y0 - 120 + int(20 * (1 - pa))))
+            img.alpha_composite(pc, ((W - pill.width) // 2, y0 - 84 + int(20 * (1 - pa))))
         for j, card in enumerate(cards):
             at = ats[j] if j < len(ats) else 0.2 + j * 0.4
             lt = t - at
