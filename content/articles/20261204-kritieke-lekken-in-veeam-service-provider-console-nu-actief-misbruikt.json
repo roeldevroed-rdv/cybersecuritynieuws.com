@@ -50,7 +50,15 @@
     "ransomware"
   ],
   "image_query": "backup server data storage",
-  "image": null,
+  "image": {
+    "id": 4393370,
+    "file": "kritieke-lekken-in-veeam-service-provider-console-nu-actief-misbruikt.jpg",
+    "alt": "Kritieke lekken in Veeam Service Provider Console nu actief misbruikt",
+    "credit": "Bru-nO",
+    "credit_url": "https://pixabay.com/users/Bru-nO-1161770/",
+    "page_url": "https://pixabay.com/photos/server-drive-bay-hard-drives-4393370/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,

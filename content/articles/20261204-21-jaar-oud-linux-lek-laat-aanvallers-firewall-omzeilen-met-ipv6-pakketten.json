@@ -52,7 +52,15 @@
     "ANSSI"
   ],
   "image_query": "network firewall server",
-  "image": null,
+  "image": {
+    "id": 5033077,
+    "file": "21-jaar-oud-linux-lek-laat-aanvallers-firewall-omzeilen-met-ipv6-pakketten.jpg",
+    "alt": "21 jaar oud Linux-lek laat aanvallers firewallregels omzeilen met IPv6-pakketten",
+    "credit": "Peggy_Marco",
+    "credit_url": "https://pixabay.com/users/Peggy_Marco-1553824/",
+    "page_url": "https://pixabay.com/photos/connection-cable-country-cable-red-5033077/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,

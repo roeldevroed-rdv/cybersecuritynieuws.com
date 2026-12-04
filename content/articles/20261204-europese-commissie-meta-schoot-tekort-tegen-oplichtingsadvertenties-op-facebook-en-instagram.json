@@ -48,7 +48,15 @@
     "beleggingsfraude"
   ],
   "image_query": "smartphone social media",
-  "image": null,
+  "image": {
+    "id": 1917737,
+    "file": "europese-commissie-meta-schoot-tekort-tegen-oplichtingsadvertenties-op-facebook-en-instagram.jpg",
+    "alt": "Europese Commissie: Meta schoot tekort tegen oplichtingsadvertenties op Facebook en Instagram",
+    "credit": "geralt",
+    "credit_url": "https://pixabay.com/users/geralt-9301/",
+    "page_url": "https://pixabay.com/photos/mobile-phone-smartphone-keyboard-1917737/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

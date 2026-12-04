@@ -52,7 +52,15 @@
     "vitale infrastructuur"
   ],
   "image_query": "london government building",
-  "image": null,
+  "image": {
+    "id": 4593987,
+    "file": "verenigd-koninkrijk-verbiedt-overheid-en-vitale-sector-losgeld-te-betalen-aan-ransomwarebendes.jpg",
+    "alt": "Verenigd Koninkrijk verbiedt overheid en vitale sector losgeld te betalen aan ransomwarebendes",
+    "credit": "Waid1995",
+    "credit_url": "https://pixabay.com/users/Waid1995-5326289/",
+    "page_url": "https://pixabay.com/photos/horse-guards-parade-palace-uk-4593987/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,

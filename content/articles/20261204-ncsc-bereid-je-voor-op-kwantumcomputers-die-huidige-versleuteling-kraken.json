@@ -49,7 +49,15 @@
     "store now decrypt later"
   ],
   "image_query": "quantum computer technology",
-  "image": null,
+  "image": {
+    "id": 3679893,
+    "file": "ncsc-bereid-je-voor-op-kwantumcomputers-die-huidige-versleuteling-kraken.jpg",
+    "alt": "NCSC: bereid je voor op kwantumcomputers die huidige versleuteling kunnen kraken",
+    "credit": "TheDigitalArtist",
+    "credit_url": "https://pixabay.com/users/TheDigitalArtist-202249/",
+    "page_url": "https://pixabay.com/photos/quantum-computer-processor-computer-3679893/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
