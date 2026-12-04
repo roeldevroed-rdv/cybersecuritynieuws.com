@@ -49,7 +49,15 @@
     "supermarkt"
   ],
   "image_query": "supermarket shopping cart",
-  "image": null,
+  "image": {
+    "id": 1275480,
+    "file": "woolworths-datalek-gegevens-van-tot-14-miljoen-australiers-buitgemaakt.jpg",
+    "alt": "Datalek bij Woolworths: gegevens van tot 14 miljoen Australiërs buitgemaakt",
+    "credit": "652234",
+    "credit_url": "https://pixabay.com/users/652234-652234/",
+    "page_url": "https://pixabay.com/photos/shopping-carts-grocery-shopping-1275480/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

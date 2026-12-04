@@ -53,7 +53,15 @@
     "cloud"
   ],
   "image_query": "server room data center",
-  "image": null,
+  "image": {
+    "id": 2476790,
+    "file": "acquia-gehackt-drupal-klanten-moeten-wachtwoorden-en-sleutels-vervangen.jpg",
+    "alt": "Acquia gehackt: Drupal-klanten moeten wachtwoorden en sleutels vervangen",
+    "credit": "Akela999",
+    "credit_url": "https://pixabay.com/users/Akela999-5825566/",
+    "page_url": "https://pixabay.com/photos/data-center-engine-room-2476790/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

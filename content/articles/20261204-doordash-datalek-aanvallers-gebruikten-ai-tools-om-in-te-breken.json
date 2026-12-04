@@ -50,7 +50,15 @@
     "phishing"
   ],
   "image_query": "food delivery scooter",
-  "image": null,
+  "image": {
+    "id": 187333,
+    "file": "doordash-datalek-aanvallers-gebruikten-ai-tools-om-in-te-breken.jpg",
+    "alt": "Datalek bij DoorDash: aanvallers gebruikten AI-tools om in te breken",
+    "credit": "Hans",
+    "credit_url": "https://pixabay.com/users/Hans-2/",
+    "page_url": "https://pixabay.com/photos/pizza-service-pizza-supplier-187333/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
