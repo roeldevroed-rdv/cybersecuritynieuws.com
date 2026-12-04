@@ -45,7 +45,15 @@
     "GGD Zuid-Limburg"
   ],
   "image_query": "locked folder documents",
-  "image": null,
+  "image": {
+    "id": 1614223,
+    "file": "veilig-thuis-zuid-limburg-gehackt-dossiers-kwetsbare-mensen-ingezien.jpg",
+    "alt": "Veilig Thuis Zuid-Limburg gehackt: dossiers van kwetsbare mensen ingezien",
+    "credit": "myrfa",
+    "credit_url": "https://pixabay.com/users/myrfa-3126475/",
+    "page_url": "https://pixabay.com/photos/files-paper-office-paperwork-stack-1614223/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

@@ -44,7 +44,15 @@
     "provider"
   ],
   "image_query": "email inbox spam",
-  "image": null,
+  "image": {
+    "id": 3597088,
+    "file": "lebara-onderzoekt-mogelijk-datalek-na-spam-op-klantmailadressen.jpg",
+    "alt": "Lebara onderzoekt mogelijk datalek na spam op e-mailadressen van klanten",
+    "credit": "geralt",
+    "credit_url": "https://pixabay.com/users/geralt-9301/",
+    "page_url": "https://pixabay.com/photos/e-mail-mail-contact-letter-hand-3597088/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
