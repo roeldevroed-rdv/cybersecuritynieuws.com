@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__HeyGen__create_video_from_avatar",
+      "mcp__HeyGen__get_video",
+      "mcp__HeyGen__get_video_scenes",
+      "mcp__HeyGen__create_asset_upload",
+      "mcp__HeyGen__complete_asset_upload",
+      "mcp__HeyGen__get_publish_fields",
+      "mcp__HeyGen__publish_video_to_social_platforms",
+      "mcp__HeyGen__get_social_post",
+      "mcp__HeyGen__list_social_posts",
+      "mcp__HeyGen__get_social_connection"
+    ]
+  }
+}
