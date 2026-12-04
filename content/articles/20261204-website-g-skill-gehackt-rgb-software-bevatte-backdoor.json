@@ -45,7 +45,15 @@
     "supply chain"
   ],
   "image_query": "computer memory ram",
-  "image": null,
+  "image": {
+    "id": 8141642,
+    "file": "website-g-skill-gehackt-rgb-software-bevatte-backdoor.jpg",
+    "alt": "Website van G.SKILL gehackt: download van RGB-software bevatte backdoor",
+    "credit": "cliffsmith23",
+    "credit_url": "https://pixabay.com/users/cliffsmith23-38386472/",
+    "page_url": "https://pixabay.com/photos/memory-ram-computer-technology-8141642/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

@@ -46,7 +46,15 @@
     "kwantumcomputer"
   ],
   "image_query": "browser security lock",
-  "image": null,
+  "image": {
+    "id": 8050534,
+    "file": "chrome-vertrouwt-vanaf-maart-geen-certificaten-van-p-256-ca-sleutels-meer.jpg",
+    "alt": "Chrome vertrouwt vanaf maart 2027 geen certificaten van CA's met P-256-sleutels meer",
+    "credit": "TheOtherKev",
+    "credit_url": "https://pixabay.com/users/TheOtherKev-9436196/",
+    "page_url": "https://pixabay.com/photos/padlocks-chain-love-lock-locks-8050534/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
