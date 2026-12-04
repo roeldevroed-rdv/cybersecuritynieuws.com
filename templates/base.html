@@ -62,6 +62,7 @@
       <a href="/" {% if path == '/' %}aria-current="page"{% endif %}>Laatste nieuws</a>
       {% for slug, name in hoofd %}<a href="/thema/{{ slug }}/" {% if path.startswith('/thema/' ~ slug) %}aria-current="page"{% endif %}>{{ name }}</a>{% endfor %}
       <a href="/gidsen/" {% if path.startswith('/gidsen/') %}aria-current="page"{% endif %}>Gidsen</a>
+      {% if interviews %}<a href="/interviews/" {% if path.startswith('/interviews/') %}aria-current="page"{% endif %}>Interviews</a>{% endif %}
       {% for slug, name in categories.items() if slug not in hoofd_slugs %}<a class="nav__extra" href="/thema/{{ slug }}/" {% if path.startswith('/thema/' ~ slug) %}aria-current="page"{% endif %}>{{ name }}</a>{% endfor %}
       <a class="nav__extra" href="/weekoverzicht/">Weekoverzicht</a>
       <details class="nav__more">
@@ -102,6 +103,7 @@
         <li><a href="/ransomware-tracker/">Ransomware-tracker</a></li>
         <li><a href="/producten/">Per product</a></li>
         <li><a href="/gidsen/">Gidsen &amp; uitleg</a></li>
+        {% if interviews %}<li><a href="/interviews/">Interviews</a></li>{% endif %}
         <li><a href="/weekoverzicht/">Weekoverzicht</a></li>
         <li><a href="/label/nederland/">Nederland</a> · <a href="/label/belgie/">België</a></li>
       </ul>

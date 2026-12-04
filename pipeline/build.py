@@ -245,7 +245,7 @@ def build(config: dict) -> None:
         threat=threat_level(arts), ads=active_ads(config), forms=config.get("forms") or {},
         analytics=config.get("analytics") or {}, products=config.get("products") or [],
         zoekmachines=config.get("zoekmachines") or {})
-    valid = {a["url"] for a in arts} | {f"/thema/{c}/" for c in config["categories"]} | {"/gidsen/", "/actief-misbruikt/", "/weekoverzicht/", "/over/", "/redactie/", "/contact/",
+    valid = {a["url"] for a in arts} | {f"/thema/{c}/" for c in config["categories"]} | {"/gidsen/", "/interviews/", "/actief-misbruikt/", "/weekoverzicht/", "/over/", "/redactie/", "/contact/",
              "/adverteren/", "/nieuwsbrief/", "/ransomware-tracker/", "/patch-tuesday/", "/producten/",
              "/privacy/", "/cookies/", "/colofon/"} | {f"/product/{p['slug']}/" for p in config.get("products") or []}
     trusted = set(config.get("trusted_domains", []))
@@ -257,7 +257,8 @@ def build(config: dict) -> None:
     print(f"Links: {totals['intern']} intern, {totals['extern']} extern, {totals['verwijderd']} ongeldig verwijderd")
     exploited = [a for a in arts if a["exploited"] or a["zero_day"]]
     site.env.globals.update(ticker=[a for a in arts if a.get("type", "nieuws") == "nieuws"][:10], latest=[a for a in arts if a.get("type") != "gids"][:6],
-                            guides=[a for a in arts if a.get("type") == "gids"][:6])
+                            guides=[a for a in arts if a.get("type") == "gids"][:6],
+                            interviews=[a for a in arts if a.get("type") == "interview"])
 
     by_cat, by_label = defaultdict(list), defaultdict(list)
     for a in arts:
@@ -293,6 +294,8 @@ def build(config: dict) -> None:
     guides = [a for a in arts if a.get("type") == "gids"]
     site.listing("/gidsen/", "Gidsen", guides, kind="Uitgelegd",
                  intro="Tijdloze uitleg en stappenplannen: van phishing herkennen tot NIS2. Praktisch, in gewoon Nederlands.")
+    site.listing("/interviews/", "Interviews", [a for a in arts if a.get("type") == "interview"], kind="Interview",
+                 intro="Gesprekken met mensen uit de cybersecuritywereld: wat speelt er, wat zien zij, en wat kun jij ermee?")
     site.page("/weekoverzicht/", "week.html", week=week, week_by_cat=week_by_cat)
     site.page("/zoeken/", "search.html")
     # Vertrouwen, contact, verdienmodel

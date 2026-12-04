@@ -63,17 +63,18 @@
     {% endif %}
 
     <nav class="crumbs small" aria-label="Kruimelpad">
-      <a href="/">Home</a> <span aria-hidden="true">/</span> {% if a.type == 'gids' %}<a href="/gidsen/">Gidsen</a> <span aria-hidden="true">/</span> {% endif %}<a href="/thema/{{ a.category }}/">{{ categories[a.category] }}</a>
+      <a href="/">Home</a> <span aria-hidden="true">/</span> {% if a.type == 'gids' %}<a href="/gidsen/">Gidsen</a> <span aria-hidden="true">/</span> {% elif a.type == 'interview' %}<a href="/interviews/">Interviews</a> <span aria-hidden="true">/</span> {% endif %}<a href="/thema/{{ a.category }}/">{{ categories[a.category] }}</a>
     </nav>
 
     <header class="article__head">
       <h1 class="article__title">{{ a.title }}</h1>
       <div class="article__meta small muted">
-        {% set air = (redactie.ai_gidsen if a.type == "gids" and redactie.ai_gidsen else redactie.ai_redacteur) %}{% if air and a.type != "partner" %}<span class="byline">{% if air.foto %}<img src="{{ air.foto }}?v={{ asset_v }}" alt="{{ air.naam }}" width="24" height="24">{% endif %}Door <a href="/redactie/">{{ air.naam }}</a></span>{% else %}<span class="byline">{% if redactie.foto %}<img src="{{ redactie.foto }}?v={{ asset_v }}" alt="{{ editor }}" width="24" height="24">{% endif %}Door <a href="/redactie/">{{ editor }}</a></span>{% endif %}
+        {% set air = (redactie.ai_gidsen if a.type == "gids" and redactie.ai_gidsen else redactie.ai_redacteur) %}{% if air and a.type not in ("partner", "interview") %}<span class="byline">{% if air.foto %}<img src="{{ air.foto }}?v={{ asset_v }}" alt="{{ air.naam }}" width="24" height="24">{% endif %}Door <a href="/redactie/">{{ air.naam }}</a></span>{% else %}<span class="byline">{% if redactie.foto %}<img src="{{ redactie.foto }}?v={{ asset_v }}" alt="{{ editor }}" width="24" height="24">{% endif %}Door <a href="/redactie/">{{ editor }}</a></span>{% endif %}
         <span aria-hidden="true">·</span> <time datetime="{{ a.published }}">{{ a.dt|nl_date(true) }}</time>
         {% if a.updated %}<span aria-hidden="true">·</span> <span class="updated">Bijgewerkt {{ a.updated_dt|nl_date(true) }}</span>{% endif %}
         <span aria-hidden="true">·</span> {{ a.reading_min }} min lezen
         {% if a.type == 'gids' %}<span aria-hidden="true">·</span> Gids{% endif %}
+        {% if a.type == 'interview' %}<span aria-hidden="true">·</span> Interview{% endif %}
         {% if a.severity in severity_names and a.severity != 'info' %}<span aria-hidden="true">·</span> Ernst: <span class="sev sev--{{ a.severity }}">{{ severity_names[a.severity] }}</span>{% endif %}
       </div>
       {{ badges(a) }}
@@ -89,12 +90,21 @@
     </figure>
     {% if a.update_note %}<p class="notice notice--update"><strong>Update {{ a.updated_dt|nl_date(true) }}:</strong> {{ a.update_note }}</p>{% endif %}
 
+    {% if a.type == 'interview' %}
+    {% set g = a.geinterviewde or {} %}
+    <section class="interviewee" aria-label="Over de geïnterviewde">
+      {% if g.foto %}<img src="{{ g.foto }}?v={{ asset_v }}" alt="{{ g.naam }}" width="88" height="88">{% endif %}
+      <div><p class="interviewee__label">In gesprek met</p><p class="interviewee__name">{{ g.naam }}</p>{% if g.functie %}<p class="interviewee__role">{{ g.functie }}</p>{% endif %}</div>
+    </section>
+    <p class="lead">{{ a.tldr }}</p>
+    {% else %}
     <section class="tldr" aria-label="Samenvatting">
       <h2 class="tldr__label">TL;DR</h2>
       <p>{{ a.tldr }}</p>
     </section>
+    {% endif %}
 
-    <div class="prose">{{ a.html|safe }}</div>
+    <div class="prose{% if a.type == 'interview' %} prose--interview{% endif %}">{{ a.html|safe }}</div>
 
     {% if a.actions %}
     <section class="todo" aria-labelledby="todo-h">
@@ -143,7 +153,7 @@
     {% if a.sources %}
     <p class="sources-line">Bronnen: {% for s in a.sources %}<a href="{{ s.url }}" rel="noopener nofollow" target="_blank">{{ s.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}{% if a.example %} (fictief){% endif %}</p>
     {% endif %}
-    {% if a.type != "partner" %}<p class="ai-line">Dit artikel is met behulp van AI geschreven{% if a.sources %} op basis van de genoemde bronnen{% endif %}. <a href="/over/">Hoe we werken</a></p>{% endif %}
+    {% if a.type not in ("partner", "interview") %}<p class="ai-line">Dit artikel is met behulp van AI geschreven{% if a.sources %} op basis van de genoemde bronnen{% endif %}. <a href="/over/">Hoe we werken</a></p>{% endif %}
 
     {% if site.newsletter_action %}
     <section class="panel panel--newsletter nb-inline" aria-labelledby="nb-art-h">
