@@ -11,7 +11,11 @@
       "mcp__HeyGen__get_social_post",
       "mcp__HeyGen__list_social_posts",
       "mcp__HeyGen__get_social_connection",
-      "mcp__Windsor_ai_for_Social_Media__execute_action"
+      "mcp__Windsor_ai_for_Social_Media__execute_action",
+      "mcp__Windsor_ai_for_Social_Media__list_actions",
+      "mcp__Windsor_ai_for_Social_Media__get_connectors",
+      "mcp__Windsor_ai_for_Social_Media__get_data",
+      "mcp__Windsor_ai_for_Social_Media__get_fields"
     ]
   }
 }
