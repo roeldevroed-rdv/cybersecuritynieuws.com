@@ -1,0 +1,76 @@
+{
+  "id": "20261204-jetbrains-teamcity-lek-dag-na-patch-misbruikt-update-direct",
+  "slug": "jetbrains-teamcity-lek-dag-na-patch-misbruikt-update-direct",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Kritiek lek in JetBrains TeamCity een dag na de patch al misbruikt: update direct",
+  "tldr": "Een kritiek lek in JetBrains TeamCity On-Premises (CVE-2026-136858) wordt een dag na bekendmaking al misbruikt. Een aanvaller zonder account kan zich voordoen als build-agent, builds onderscheppen, geheimen buitmaken en build-resultaten aanpassen. Update naar 2026.1.7, 2026.2.3 of 2026.3, of installeer de beveiligingsplugin.",
+  "meta_description": "Kritiek TeamCity-lek CVE-2026-136858 wordt al misbruikt: aanvallers kapen build-agents en stelen geheimen. Update naar 2026.1.7, 2026.2.3 of 2026.3.",
+  "body": "Aanvallers misbruiken een kritiek lek in JetBrains TeamCity, een veelgebruikte server om software automatisch te bouwen en te testen (CI/CD), [meldt SecurityWeek](https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/). Beveiligingsbedrijf watchTowr zag de eerste aanvallen ongeveer een dag nadat JetBrains het lek op 2 december bekendmaakte.\n\n## Wat is het probleem?\n\nHet lek, **CVE-2026-136858**, heeft een ernstscore van 9,1 en treft alle versies van TeamCity On-Premises. Een aanvaller zonder account kan zich via HTTP(S) voordoen als een bestaande **build-agent**: de machine die opdrachten van de server uitvoert. Daarmee kan hij builds onderscheppen, wachtwoorden en andere geheimen die naar de agent worden gestuurd buitmaken, en build-resultaten aanpassen, [schrijft The Hacker News](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html). Via aangepaste bestanden kan hij zelfs code laten uitvoeren in latere builds die die bestanden gebruiken.\n\nVolgens watchTowr probeerden de aanvallers de ID-nummers van bestaande build-agents te raden. Zijn die oplopend genummerd, dan is dat volgens de onderzoekers vrij eenvoudig.\n\n## Is er een update?\n\nJa. JetBrains roept gebruikers op te updaten naar versie **2026.1.7, 2026.2.3 of 2026.3**. TeamCity Cloud is automatisch bijgewerkt. Voor wie niet direct kan updaten, is er een beveiligingsplugin voor TeamCity 2021.2 en nieuwer, die zonder herstart werkt. JetBrains raadt ook aan verzoeken naar /app/agents alleen toe te staan vanaf vertrouwde IP-adressen.\n\n## Waarom is dit zo gevaarlijk?\n\nEen CI/CD-server heeft toegang tot broncode, inloggegevens en de software die je aan klanten levert. Een aanvaller die daar binnenkomt, kan een aanval op de toeleveringsketen uitvoeren: kwaadaardige code in software die anderen vertrouwen. Lees ook over [React2Keys](/artikel/react2keys-hacker-stal-50000-inloggegevens-via-react2shell-lek/), waar ontwikkelomgevingen massaal werden leeggehaald.",
+  "actions": [
+    "Update TeamCity On-Premises naar 2026.1.7, 2026.2.3 of 2026.3, of installeer de beveiligingsplugin als updaten niet direct kan.",
+    "Sta verzoeken naar /app/agents alleen toe vanaf vertrouwde IP-adressen en maak TeamCity niet onnodig bereikbaar vanaf internet.",
+    "Controleer met de indicatoren van JetBrains op sporen van misbruik.",
+    "Was je server kwetsbaar en bereikbaar? Vervang geheimen die naar build-agents gaan en controleer recente build-resultaten."
+  ],
+  "faq": [
+    {
+      "q": "Welke TeamCity-versies zijn kwetsbaar?",
+      "a": "Alle versies van TeamCity On-Premises vóór 2026.1.7, 2026.2.3 en 2026.3. TeamCity Cloud is automatisch bijgewerkt."
+    },
+    {
+      "q": "Wordt het lek al misbruikt?",
+      "a": "Ja. watchTowr zag aanvallen ongeveer een dag na de bekendmaking op 2 december."
+    },
+    {
+      "q": "Wat als ik niet direct kan updaten?",
+      "a": "Installeer de beveiligingsplugin van JetBrains (voor TeamCity 2021.2 en nieuwer) en beperk de toegang tot /app/agents."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "JetBrains",
+    "TeamCity",
+    "CVE-2026-136858",
+    "CI/CD",
+    "build-agent",
+    "actief misbruikt",
+    "watchTowr"
+  ],
+  "image_query": "software development code monitor",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-136858"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "SecurityWeek",
+      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+      "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+    },
+    {
+      "name": "The Hacker News",
+      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+      "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+    }
+  ],
+  "published": "2026-12-04T15:09:45+00:00",
+  "model": "redactie",
+  "linkedin_tekst": "Een kritiek lek in JetBrains TeamCity On-Premises (CVE-2026-136858) wordt een dag na bekendmaking al misbruikt. Aanvallers kunnen zich voordoen als build-agent en geheimen en builds onderscheppen. Gebruikt jouw organisatie TeamCity? Update naar 2026.1.7, 2026.2.3 of 2026.3. Alle details:",
+  "linkedin": true
+}

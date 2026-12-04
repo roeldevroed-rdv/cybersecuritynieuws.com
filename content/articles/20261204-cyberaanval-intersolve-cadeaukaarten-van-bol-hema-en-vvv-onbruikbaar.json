@@ -1,0 +1,91 @@
+{
+  "id": "20261204-cyberaanval-intersolve-cadeaukaarten-van-bol-hema-en-vvv-onbruikbaar",
+  "slug": "cyberaanval-intersolve-cadeaukaarten-van-bol-hema-en-vvv-onbruikbaar",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Cyberaanval bij Intersolve: cadeaukaarten van bol, HEMA, VVV en honderden andere merken onbruikbaar",
+  "tldr": "Intersolve, het bedrijf achter ruim 80 procent van de Nederlandse cadeaukaarten, heeft zijn platform offline gehaald na een cyberaanval. Kaarten van onder meer bol, HEMA, VVV en Albert Heijn zijn tijdelijk niet te gebruiken, ook niet om het saldo te checken. Volgens Intersolve zijn de tegoeden veilig. Of persoonsgegevens zijn buitgemaakt, is nog niet bekend.",
+  "meta_description": "Na een cyberaanval bij Intersolve zijn cadeaukaarten van bol, HEMA, VVV en honderden andere merken onbruikbaar. Tegoeden zijn veilig. Pas op voor nep-saldocheckers.",
+  "body": "Intersolve, een bedrijf uit Woudenberg, heeft woensdagavond 2 december zijn platform offline gehaald na een cyberbeveiligingsincident, [meldt ICT Magazine](https://www.ictmagazine.nl/nieuws/cadeaukaarten-van-honderden-merken-tijdelijk-onbruikbaar-na-hack/). Intersolve regelt de techniek achter ruim 80 procent van de cadeaukaarten in Nederland, voor meer dan 800 merken. Daardoor zijn veel cadeaukaarten tijdelijk niet te gebruiken, vlak voor Sinterklaas en de feestdagen.\n\n## Welke cadeaukaarten werken niet?\n\nHet gaat onder meer om kaarten van **bol, HEMA, VVV en Albert Heijn**, [schrijft Hart van Nederland](https://www.hartvannederland.nl/tech/storing/artikelen/cadeaukaarten-vvv-bol-hema-niet-te-verzilveren-cyberincident). Volgens [Opgelicht?!](https://opgelicht.avrotros.nl/nieuws/cyberincident-maakt-80-procent-van-de-cadeaubonnen-tijdelijk-onbruikbaar-onder-meer-rituals-bol-thuisbezorgd-geraakt-20678) zijn ook onder meer Rituals en Thuisbezorgd geraakt. Ook het saldo checken lukt niet, en de kaarten kunnen voorlopig niet worden verkocht.\n\nDe gevolgen zijn ook voelbaar bij Actie Pepernoot van het Nationaal Fonds Kinderhulp, dat elk jaar zo'n 70.000 kinderen een Sinterklaascadeau geeft via cadeaubonnen. Die bonnen zijn door de aanval onbruikbaar, [meldt de NOS](https://nos.nl/l/2642223). Een noodteam probeerde alsnog voor ongeveer 2.000 kinderen een cadeau te bestellen.\n\n## Is mijn tegoed weg?\n\nNee. Volgens Intersolve zijn de tegoeden op de kaarten veilig. Wanneer de kaarten weer werken, is nog niet bekend: het bedrijf zet het platform pas weer aan als dat veilig kan. Of er persoonsgegevens zijn buitgemaakt, is ook nog niet bekend. Er heeft zich nog geen criminele groep gemeld.\n\n## Waar moet je op letten?\n\nCriminelen springen vaak in op dit soort nieuws. Verwacht nepberichten en -websites die beloven dat je je saldo kunt 'checken' of 'veiligstellen' door je kaartnummer en code in te vullen. Doe dat niet. Volg alleen de berichten van de winkel zelf of van Intersolve. Lees in [Wat is phishing?](/artikel/wat-is-phishing/) hoe je dat soort trucs herkent.",
+  "actions": [
+    "Bewaar je cadeaukaart en de bon of het bewijs van aankoop; volgens Intersolve is het tegoed veilig.",
+    "Vul je kaartnummer en code nergens in via een link in een mail, sms of WhatsApp-bericht.",
+    "Volg voor updates alleen de officiële statuspagina van Intersolve of de website van de winkel.",
+    "Moet je snel een cadeau geven? Vraag de winkel of er een alternatief is, zoals betalen op een andere manier."
+  ],
+  "faq": [
+    {
+      "q": "Ben ik mijn tegoed kwijt?",
+      "a": "Nee. Volgens Intersolve zijn de tegoeden op de cadeaukaarten veilig. Je kunt ze gebruiken zodra het platform weer werkt."
+    },
+    {
+      "q": "Welke kaarten werken niet?",
+      "a": "Onder meer cadeaukaarten van bol, HEMA, VVV en Albert Heijn, en volgens berichten ook van Rituals en Thuisbezorgd. Intersolve werkt voor meer dan 800 merken."
+    },
+    {
+      "q": "Zijn er persoonsgegevens gestolen?",
+      "a": "Dat is nog niet bekend."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [
+      "Retail"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Intersolve",
+    "cadeaukaarten",
+    "VVV-bon",
+    "bol",
+    "HEMA",
+    "cyberaanval",
+    "Sinterklaas",
+    "Actie Pepernoot"
+  ],
+  "image_query": "gift card present",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "ICT Magazine",
+      "title": "Cadeaukaarten van honderden merken tijdelijk onbruikbaar na hack",
+      "url": "https://www.ictmagazine.nl/nieuws/cadeaukaarten-van-honderden-merken-tijdelijk-onbruikbaar-na-hack/"
+    },
+    {
+      "name": "Hart van Nederland",
+      "title": "Cadeaukaarten van Albert Heijn, Bol, VVV, en HEMA niet in te wisselen door cyberincident",
+      "url": "https://www.hartvannederland.nl/tech/storing/artikelen/cadeaukaarten-vvv-bol-hema-niet-te-verzilveren-cyberincident"
+    },
+    {
+      "name": "Opgelicht?!",
+      "title": "Cyberincident maakt 80 procent van de cadeaubonnen tijdelijk onbruikbaar",
+      "url": "https://opgelicht.avrotros.nl/nieuws/cyberincident-maakt-80-procent-van-de-cadeaubonnen-tijdelijk-onbruikbaar-onder-meer-rituals-bol-thuisbezorgd-geraakt-20678"
+    },
+    {
+      "name": "NOS",
+      "title": "Onduidelijk of pakjes via Actie Pepernoot op tijd komen na hack cadeaukaarten",
+      "url": "https://nos.nl/l/2642223"
+    }
+  ],
+  "published": "2026-12-04T15:09:45+00:00",
+  "model": "redactie",
+  "ig_title": "Cadeaukaarten bol, HEMA en VVV werken niet na hack",
+  "ig_highlight": "Cadeaukaarten",
+  "linkedin_tekst": "Intersolve, de partij achter ruim 80 procent van de Nederlandse cadeaukaarten, heeft na een cyberaanval zijn platform offline gehaald. Kaarten van onder meer bol, HEMA, VVV en Albert Heijn werken tijdelijk niet; volgens Intersolve zijn de tegoeden veilig. Een pijnlijk voorbeeld van concentratierisico in de keten, vlak voor de feestdagen. Alle details:",
+  "linkedin": true,
+  "instagram": true
+}

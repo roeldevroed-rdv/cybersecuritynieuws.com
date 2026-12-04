@@ -1,0 +1,84 @@
+{
+  "id": "20261204-acronis-backup-plugin-voor-cpanel-en-plesk-actief-misbruikt",
+  "slug": "acronis-backup-plugin-voor-cpanel-en-plesk-actief-misbruikt",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Lek in Acronis Backup-plugin voor cPanel en Plesk actief misbruikt",
+  "tldr": "Aanvallers misbruiken een lek in de Acronis Backup-plugin voor de hostingpanelen cPanel/WHM en Plesk (CVE-2026-87887). Een aanvaller zonder rechten kan gevoelige informatie inzien. CISA zette het lek op de lijst van actief misbruikte kwetsbaarheden. Acronis heeft hotfixes uitgebracht; voor cPanel-versie 1.9.4 is een omweg nodig.",
+  "meta_description": "Lek CVE-2026-87887 in de Acronis Backup-plugin voor cPanel/WHM en Plesk wordt misbruikt. Installeer de hotfix en controleer back-upplannen op wijzigingen.",
+  "body": "Acronis heeft hotfixes uitgebracht voor een lek dat actief wordt misbruikt, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/). Het gaat om de **Acronis Backup-plugin** voor de hostingpanelen **cPanel en WebHost Manager (WHM)** en de extensie voor **Plesk**. Hostingbedrijven en webbureaus gebruiken die om websites, databases en mailboxen te back-uppen naar Acronis Cyber Protect Cloud.\n\n## Wat is het probleem?\n\nHet lek, **CVE-2026-87887**, is een fout in de controle van rechten. Een aanvaller zonder rechten kan op afstand gevoelige informatie inzien. Acronis meldt dat het lek in de praktijk wordt misbruikt bij beperkte, gerichte aanvallen op de plugin voor cPanel en WHM. Het Amerikaanse CISA zette het op 3 december op zijn lijst van actief misbruikte kwetsbaarheden, [meldt CISA](https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog).\n\nHet is niet de eerste keer: in september dichtte Acronis al een ander actief misbruikt lek in dezelfde plugin.\n\n## Wat moet je updaten?\n\n- **Plesk**: update de extensie naar build 1.8.12-659.\n- **cPanel & WHM, versie 1.9.3**: installeer de hotfix.\n- **cPanel & WHM, versie 1.9.4**: Acronis adviseert terug te gaan naar de vorige versie en daarna te updaten naar Acronis Backup **1.9.3.1031**.\n\nAcronis raadt daarnaast aan te controleren of er onverwachte wijzigingen zijn in de beschermingsplannen, en of er onbekende pre- of post-commando's in de back-upopties staan. Die kunnen wijzen op misbruik.\n\n## Waarom is dit belangrijk?\n\nHostingservers bevatten de websites, databases en e-mail van veel klanten tegelijk. Wie daar binnenkomt, kan veel schade aanrichten. Back-upsoftware is bovendien een geliefd doelwit bij [ransomware](/artikel/wat-is-ransomware/)-aanvallen, omdat aanvallers juist de back-ups willen uitschakelen.",
+  "actions": [
+    "Plesk: update de Acronis Backup-extensie naar build 1.8.12-659.",
+    "cPanel & WHM: installeer de hotfix voor 1.9.3, of ga van 1.9.4 terug naar 1.9.3.1031 zoals Acronis adviseert.",
+    "Controleer beschermingsplannen op onverwachte wijzigingen en de back-upopties op onbekende pre- of post-commando's.",
+    "Laat je je website hosten? Vraag je hostingpartij of zij deze plugin gebruiken en of de update is geïnstalleerd."
+  ],
+  "faq": [
+    {
+      "q": "Wie is kwetsbaar?",
+      "a": "Servers met de Acronis Backup-plugin voor cPanel/WHM of de Acronis Backup-extensie voor Plesk zonder de hotfix."
+    },
+    {
+      "q": "Wordt het lek misbruikt?",
+      "a": "Ja. Acronis meldt beperkte, gerichte aanvallen op de plugin voor cPanel en WHM, en CISA zette het lek op de KEV-lijst."
+    },
+    {
+      "q": "Hoe zie ik of ik ben aangevallen?",
+      "a": "Controleer de beschermingsplannen op onverwachte wijzigingen en de back-upopties op onbekende pre- of post-commando's."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": [
+      "Linux",
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Acronis",
+    "Acronis Backup",
+    "cPanel",
+    "WHM",
+    "Plesk",
+    "CVE-2026-87887",
+    "actief misbruikt",
+    "hosting"
+  ],
+  "image_query": "server backup storage",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": true,
+  "cves": [
+    "CVE-2026-87887"
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-87887",
+      "product": "Acronis Acronis Backup"
+    }
+  ],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Acronis warns of new backup plugin flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
+    },
+    {
+      "name": "CISA",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"
+    }
+  ],
+  "published": "2026-12-04T15:09:45+00:00",
+  "model": "redactie"
+}
