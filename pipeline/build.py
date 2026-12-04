@@ -237,6 +237,14 @@ def build(config: dict) -> None:
             img["og"] = f"{config['site']['url']}/foto/og/{a['slug']}.jpg?v={ASSET_V}"
         else:
             a["image"] = None  # geen (eigen gehoste) foto: typografisch beeld
+        g_beeld = (a.get("geinterviewde") or {}).get("beeld") if a.get("type") == "interview" else None
+        if g_beeld and (ROOT / g_beeld.lstrip("/")).exists():  # eigen foto van de geïnterviewde i.p.v. stock/typografisch
+            from PIL import ImageOps as _Ops
+            (DIST / "foto" / "og").mkdir(parents=True, exist_ok=True)
+            _Ops.fit(_Img.open(ROOT / g_beeld.lstrip("/")).convert("RGB"), (1200, 630), _Img.LANCZOS).save(
+                DIST / "foto" / "og" / f"{a['slug']}.jpg", quality=85, optimize=True)
+            a["image"] = {"url": f"{g_beeld}?v={ASSET_V}", "alt": a["title"],
+                          "og": f"{config['site']['url']}/foto/og/{a['slug']}.jpg?v={ASSET_V}"}
         a["thumb"] = a["image"]["url"] if a.get("image") else a["art"]
     red = config.get("redactie") or {}
     site.env.globals["items_ld"] = lambda items: items_ld(items, config["site"]["url"].rstrip("/"))

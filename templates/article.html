@@ -98,10 +98,12 @@
     {% if a.update_note %}<p class="notice notice--update"><strong>Update {{ a.updated_dt|nl_date(true) }}:</strong> {{ a.update_note }}</p>{% endif %}
 
     {% if a.type == 'interview' %}
+    {% if not g.beeld %}
     <section class="interviewee" aria-label="Over de geïnterviewde">
       {% if g.foto %}<img src="{{ g.foto }}?v={{ asset_v }}" alt="{{ g.naam }}" width="88" height="88">{% endif %}
       <div><p class="interviewee__label">In gesprek met</p><p class="interviewee__name">{{ g.naam }}</p>{% if g.functie %}<p class="interviewee__role">{{ g.functie }}</p>{% endif %}</div>
     </section>
+    {% endif %}
     <p class="lead">{{ a.tldr }}</p>
     {% else %}
     <section class="tldr" aria-label="Samenvatting">
