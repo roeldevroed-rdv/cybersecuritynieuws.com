@@ -49,7 +49,7 @@ def internal_candidates(existing: list[dict], text: str, limit: int = 20) -> lis
         if s > 0:
             scored.append((s, a["published"], a))
     scored.sort(key=lambda t: (t[0], t[1]), reverse=True)
-    return [{"title": a["title"], "url": f"/artikel/{a['slug']}/"} for _, _, a in scored[:limit]]
+    return [{"title": a["title"], "url": f"/{'interview' if a.get('type') == 'interview' else 'artikel'}/{a['slug']}/"} for _, _, a in scored[:limit]]
 
 
 def save(art: dict, used_photos: set | None = None) -> None:

@@ -70,7 +70,7 @@ def load_articles() -> list[dict]:
             dt = datetime.now(timezone.utc) - timedelta(hours=a["offset_hours"])
             a["published"] = dt.isoformat(timespec="seconds")
         a["dt"] = datetime.fromisoformat(a["published"])
-        a["url"] = f"/artikel/{a['slug']}/"
+        a["url"] = f"/{'interview' if a.get('type') == 'interview' else 'artikel'}/{a['slug']}/"
         a.setdefault("example", False)
         a.setdefault("type", "nieuws")
         a.setdefault("faq", [])
@@ -320,6 +320,15 @@ def build(config: dict) -> None:
                        f'<link rel="canonical" href="{config["site"]["url"]}{target}"><meta name="robots" content="noindex">'
                        f'<meta http-equiv="refresh" content="0; url={target}"></head>'
                        f'<body><p>Deze rubriek is verhuisd: <a href="{target}">ga verder</a>.</p></body></html>', encoding="utf-8")
+    # Interviews stonden eerder onder /artikel/: oude links (o.a. LinkedIn) blijven werken
+    for a in arts:
+        if a.get("type") == "interview":
+            out = DIST / "artikel" / a["slug"] / "index.html"
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text(f'<!doctype html><html lang="nl"><head><meta charset="utf-8"><title>Doorverwijzing</title>'
+                           f'<link rel="canonical" href="{config["site"]["url"]}{a["url"]}"><meta name="robots" content="noindex">'
+                           f'<meta http-equiv="refresh" content="0; url={a["url"]}"></head>'
+                           f'<body><p>Dit interview is verhuisd: <a href="{a["url"]}">ga verder</a>.</p></body></html>', encoding="utf-8")
     # Bevestigingspagina's nieuwsbrief (Brevo dubbele opt-in); niet in sitemap
     site.page("/nieuwsbrief/bijna-klaar/", "nieuwsbrief_status.html", stap="bijna", kop="Bijna klaar: bevestig je aanmelding",
               intro="We hebben je een mail gestuurd. Klik op de link daarin om je aanmelding te bevestigen.")
