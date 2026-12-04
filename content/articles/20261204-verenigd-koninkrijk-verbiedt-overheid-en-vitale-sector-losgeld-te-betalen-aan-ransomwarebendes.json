@@ -1,0 +1,71 @@
+{
+  "id": "20261204-verenigd-koninkrijk-verbiedt-overheid-en-vitale-sector-losgeld-te-betalen-aan-ransomwarebendes",
+  "slug": "verenigd-koninkrijk-verbiedt-overheid-en-vitale-sector-losgeld-te-betalen-aan-ransomwarebendes",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Verenigd Koninkrijk verbiedt overheid en vitale sector losgeld te betalen aan ransomwarebendes",
+  "tldr": "Het Verenigd Koninkrijk gaat overheidsorganisaties en vitale sectoren, zoals ziekenhuizen, scholen en energiebedrijven, verbieden losgeld te betalen aan ransomwarebendes. Middelgrote en grote bedrijven moeten aanvallen binnen 72 uur melden. Volgens de Britse regering is het verbod een wereldprimeur. Ook in Nederland wordt over zo'n verbod gediscussieerd.",
+  "meta_description": "VK verbiedt overheid, ziekenhuizen, scholen en vitale sector losgeld te betalen aan ransomwarebendes. Bedrijven moeten aanvallen binnen 72 uur melden.",
+  "body": "De Britse regering wil overheidsorganisaties en beheerders van vitale infrastructuur verbieden losgeld te betalen aan ransomwarebendes, [meldt SecurityWeek](https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/). Volgens de regering is het een wereldprimeur. Het doel: ziekenhuizen, scholen, energiebedrijven, spoorwegen en gemeenten minder aantrekkelijk maken als doelwit.\n\n## Wat houdt het verbod in?\n\nHet verbod geldt niet alleen voor aanvallen waarbij bestanden worden versleuteld, maar ook voor afpersing met gestolen gegevens. Organisaties die toch betalen, kunnen een boete krijgen. Een algemeen verbod voor alle bedrijven noemt de Britse minister van Veiligheid Dan Jarvis disproportioneel. De maatregelen worden onderdeel van een nieuwe nationale veiligheidswet en zijn dus nog niet van kracht.\n\nDaarnaast komt er een **meldplicht**: middelgrote en grote organisaties moeten een ransomwareaanval binnen 72 uur bij de overheid melden, en na 28 dagen een tweede rapport indienen. Bedrijven die niet onder het verbod vallen, moeten een betaling binnen 24 uur melden. De Britse regering investeert ook 90 miljoen pond om kleinere bedrijven te helpen hun beveiliging en incidentrespons te verbeteren. Meer details volgen later deze maand in het National Cyber Action Plan.\n\n## Waarom is dit belangrijk?\n\nRansomwarebendes leven van losgeld. Als hun doelwitten niet meer mogen betalen, worden aanvallen op die sectoren minder lonend. Er is ook kritiek: volgens beveiligingsbedrijf OPSWAT dreigen slachtoffers die in nood betalen, gecriminaliseerd te worden, en kunnen bendes uitwijken naar organisaties die niet onder het verbod vallen. Goede, offline back-ups worden daardoor nog belangrijker.\n\nOok in Nederland is betalen aan ransomwarebendes niet verboden. Lees meer over [hoe ransomware werkt en hoe je je beschermt](/artikel/wat-is-ransomware/).",
+  "actions": [
+    "Zorg voor back-ups die offline of onveranderbaar zijn, zodat je kunt herstellen zonder te betalen.",
+    "Oefen een ransomwarescenario: wie beslist wat, en hoe herstel je je belangrijkste systemen?",
+    "Werk je met Britse partners in de vitale sector? Houd rekening met de nieuwe meldplicht en het betaalverbod.",
+    "Leg vast hoe je bij een aanval snel meldt bij toezichthouders en politie."
+  ],
+  "faq": [
+    {
+      "q": "Voor wie geldt het verbod?",
+      "a": "Voor Britse overheidsorganisaties en beheerders van vitale infrastructuur, zoals ziekenhuizen, scholen, energiebedrijven, spoorwegen en lokale overheden. De wet is nog niet van kracht."
+    },
+    {
+      "q": "Moeten bedrijven aanvallen melden?",
+      "a": "Ja. Middelgrote en grote organisaties moeten een ransomwareaanval binnen 72 uur melden, met een tweede rapport na 28 dagen."
+    },
+    {
+      "q": "Geldt dit ook in Nederland?",
+      "a": "Nee, het gaat om Britse wetgeving. In Nederland is betalen aan ransomwarebendes niet verboden."
+    }
+  ],
+  "category": "overheid",
+  "labels": {
+    "regio": [
+      "Europa"
+    ],
+    "doelgroep": [
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Overheid",
+      "Zorg",
+      "Energie",
+      "Onderwijs"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "ransomware",
+    "losgeld",
+    "betaalverbod",
+    "Verenigd Koninkrijk",
+    "meldplicht",
+    "vitale infrastructuur"
+  ],
+  "image_query": "london government building",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "SecurityWeek",
+      "title": "UK Advances Targeted Ransomware Payment Ban",
+      "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/"
+    }
+  ],
+  "published": "2026-12-04T15:12:55+00:00",
+  "model": "redactie"
+}

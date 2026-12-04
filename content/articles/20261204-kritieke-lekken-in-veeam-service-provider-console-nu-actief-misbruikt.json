@@ -1,0 +1,72 @@
+{
+  "id": "20261204-kritieke-lekken-in-veeam-service-provider-console-nu-actief-misbruikt",
+  "slug": "kritieke-lekken-in-veeam-service-provider-console-nu-actief-misbruikt",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Kritieke lekken in Veeam Service Provider Console nu actief misbruikt",
+  "tldr": "Twee kritieke lekken in Veeam Service Provider Console, het beheerplatform dat IT-dienstverleners gebruiken voor back-ups van klanten, worden volgens het Canadese cybercentrum actief misbruikt. De lekken zijn in augustus gedicht. Een aanvaller kan code uitvoeren op de beheerserver of inloggegevens van agents stelen. Update naar 9.3.0.35057.",
+  "meta_description": "Lekken CVE-2026-58072 en -58073 in Veeam Service Provider Console worden misbruikt. Update naar 9.3.0.35057. Back-upservers zijn geliefd doelwit van ransomware.",
+  "body": "Twee kritieke lekken in de **Veeam Service Provider Console** worden actief misbruikt, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/) op basis van een waarschuwing van het Canadese Centre for Cyber Security. Met die console beheren IT-dienstverleners (MSP's) de back-ups en het noodherstel van hun klanten vanuit één plek.\n\n## Wat zijn de lekken?\n\n- **CVE-2026-58072**: een aanvaller met beperkte rechten kan willekeurige bestanden op de beheerserver zetten en zo code uitvoeren.\n- **CVE-2026-58073**: een aanvaller **zonder account** kan zich voordoen als een beheerde agent en de inloggegevens van die agent bemachtigen.\n\nVeeam dichtte beide lekken al in augustus. Kwetsbaar zijn versie 9.2.1.33875 en alle eerdere builds van versie 9. Veeam adviseert te updaten naar **9.3.0.35057**. Het advies van Veeam zelf meldt het misbruik nog niet, maar het Canadese cybercentrum waarschuwt op basis van openbare berichten dat de lekken nu worden aangevallen.\n\n## Waarom zijn Veeam-servers zo'n doelwit?\n\nRansomwarebendes richten zich graag op back-upsoftware. Als ze de back-ups wissen of versleutelen, kan het slachtoffer niet zelf herstellen en is de kans groter dat het losgeld betaalt. Bendes als Akira, Fog en Frag misbruikten eerder lekken in Veeam Backup & Replication. Volgens Veeam gebruiken meer dan 550.000 klanten wereldwijd zijn producten.\n\nVoor klanten van een IT-dienstverlener betekent dit: als de beheerconsole van je dienstverlener wordt overgenomen, kunnen ook jouw back-ups in gevaar komen. Lees meer over [hoe ransomware werkt en hoe je je beschermt](/artikel/wat-is-ransomware/).",
+  "actions": [
+    "Update Veeam Service Provider Console naar versie 9.3.0.35057 of nieuwer.",
+    "Maak de console niet direct bereikbaar vanaf internet en beperk wie erbij kan.",
+    "Controleer de server op onbekende bestanden en agents op verdachte activiteit.",
+    "Zorg voor minstens één back-up die offline of onveranderbaar is, zodat ransomware hem niet kan wissen.",
+    "Besteed je IT uit? Vraag je dienstverlener of de update is geïnstalleerd."
+  ],
+  "faq": [
+    {
+      "q": "Welke versies zijn kwetsbaar?",
+      "a": "Veeam Service Provider Console 9.2.1.33875 en alle eerdere builds van versie 9. Versie 9.3.0.35057 lost het op."
+    },
+    {
+      "q": "Worden de lekken misbruikt?",
+      "a": "Ja, volgens het Canadese Centre for Cyber Security op basis van openbare berichten."
+    },
+    {
+      "q": "Waarom vallen ransomwarebendes back-upsoftware aan?",
+      "a": "Zonder werkende back-ups kunnen slachtoffers niet zelf herstellen, waardoor ze eerder losgeld betalen."
+    }
+  ],
+  "category": "ransomware",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "Veeam",
+    "Service Provider Console",
+    "CVE-2026-58072",
+    "CVE-2026-58073",
+    "back-up",
+    "MSP",
+    "ransomware"
+  ],
+  "image_query": "backup server data storage",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-58072",
+    "CVE-2026-58073"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
+    }
+  ],
+  "published": "2026-12-04T15:12:55+00:00",
+  "model": "redactie"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "20261204-ncsc-bereid-je-voor-op-kwantumcomputers-die-huidige-versleuteling-kraken",
+  "slug": "ncsc-bereid-je-voor-op-kwantumcomputers-die-huidige-versleuteling-kraken",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "NCSC: bereid je voor op kwantumcomputers die huidige versleuteling kunnen kraken",
+  "tldr": "Het NCSC waarschuwt Nederlandse organisaties dat versleutelde berichten en bestanden in de toekomst kunnen worden gekraakt door kwantumcomputers. Na de Amerikaanse NSA en grote techbedrijven roept ook het NCSC op nu te beginnen met overstappen op 'kwantumveilige' versleuteling. Gegevens die nu worden onderschept, kunnen later alsnog worden ontsleuteld.",
+  "meta_description": "NCSC: kwantumcomputers kunnen huidige versleuteling kraken. Organisaties moeten nu beginnen met overstappen op kwantumveilige encryptie. Wat betekent dat?",
+  "body": "Het Nationaal Cyber Security Centrum (NCSC) waarschuwt Nederlandse bedrijven en instellingen dat versleutelde berichten en bestanden in de toekomst kunnen worden gekraakt, [meldt de NOS](https://nos.nl/l/2642112). Dat kan met **kwantumcomputers**, die op een andere manier rekenen dan gewone computers en bepaalde berekeningen veel sneller kunnen uitvoeren.\n\n## Waarom waarschuwt het NCSC nu?\n\nDe waarschuwing volgt op oproepen van de Amerikaanse veiligheidsdienst NSA en grote techbedrijven als Google, Apple en OpenAI. Zij roepen op de beveiliging snel te verbeteren. \"Elke organisatie die internet gebruikt moet zich hierop voorbereiden\", zegt NCSC-directeur Matthijs van Amelsfort volgens de NOS. Ook [NU.nl](https://www.nu.nl/tech/6418678/dringende-oproep-om-computersystemen-beter-te-beveiligen-negeer-dit-niet.html) bericht over de dringende oproep.\n\n## Wat is het risico?\n\nVeel versleuteling die we nu gebruiken, bijvoorbeeld voor beveiligde websites, VPN-verbindingen en e-mail, is gebaseerd op wiskundige problemen die gewone computers niet kunnen oplossen, maar krachtige kwantumcomputers waarschijnlijk wel. Een extra risico: aanvallers kunnen versleutelde gegevens **nu al verzamelen** en bewaren, om ze later te ontsleutelen zodra dat kan. Dat heet 'store now, decrypt later'. Voor gegevens die jarenlang geheim moeten blijven, zoals medische dossiers, bedrijfsgeheimen of staatsgeheimen, is dat een reëel probleem.\n\n## Wat is kwantumveilige versleuteling?\n\nEr bestaan al nieuwe vormen van versleuteling die bestand zijn tegen kwantumcomputers, ook wel post-kwantumcryptografie genoemd. Die worden geleidelijk ingebouwd in browsers, besturingssystemen en netwerkapparatuur. Voor organisaties gaat het vooral om voorbereiding: weten waar je welke versleuteling gebruikt, en plannen wanneer je overstapt. Dat kost jaren, daarom is het advies om nu te beginnen. Lees ook waarom [het NCSC eerder van een kantelpunt in cybersecurity sprak](/artikel/ncsc-kantelpunt-cybersecurity-ai-vindt-lekken-misbruik-binnen-twee-dagen/).",
+  "actions": [
+    "Breng in kaart waar je organisatie versleuteling gebruikt: websites, VPN, e-mail, opslag en koppelingen met leveranciers.",
+    "Bepaal welke gegevens nog jarenlang geheim moeten blijven; die hebben de meeste haast.",
+    "Vraag leveranciers naar hun plannen voor kwantumveilige versleuteling en neem dat mee bij aanschaf.",
+    "Houd software, browsers en netwerkapparatuur up-to-date, zodat nieuwe, kwantumveilige algoritmen automatisch beschikbaar komen."
+  ],
+  "faq": [
+    {
+      "q": "Kunnen kwantumcomputers nu al versleuteling kraken?",
+      "a": "Nog niet op grote schaal, maar het NCSC en de NSA waarschuwen dat dit in de toekomst mogelijk wordt. Daarom moet de voorbereiding nu beginnen."
+    },
+    {
+      "q": "Wat is 'store now, decrypt later'?",
+      "a": "Aanvallers verzamelen nu versleutelde gegevens en bewaren die, om ze later te ontsleutelen zodra kwantumcomputers dat kunnen."
+    },
+    {
+      "q": "Moet ik als thuisgebruiker iets doen?",
+      "a": "Vooral je apparaten en apps up-to-date houden. Grote softwaremakers bouwen kwantumveilige versleuteling geleidelijk in."
+    }
+  ],
+  "category": "overheid",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Grote organisaties",
+      "IT-beheerders",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "NCSC",
+    "kwantumcomputer",
+    "versleuteling",
+    "post-kwantumcryptografie",
+    "encryptie",
+    "store now decrypt later"
+  ],
+  "image_query": "quantum computer technology",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NOS",
+      "title": "Waarschuwing voor Nederlandse bedrijven: 'Versleutelde bestanden zijn straks te kraken'",
+      "url": "https://nos.nl/l/2642112"
+    },
+    {
+      "name": "NU.nl",
+      "title": "Dringende oproep om computersystemen beter te beveiligen: 'Negeer dit niet'",
+      "url": "https://www.nu.nl/tech/6418678/dringende-oproep-om-computersystemen-beter-te-beveiligen-negeer-dit-niet.html"
+    }
+  ],
+  "published": "2026-12-04T15:12:55+00:00",
+  "model": "redactie",
+  "linkedin_tekst": "Het NCSC waarschuwt Nederlandse organisaties dat versleutelde gegevens in de toekomst door kwantumcomputers kunnen worden gekraakt, en dat gegevens die nu worden onderschept later alsnog kunnen worden ontsleuteld. Begin nu met in kaart brengen waar je welke versleuteling gebruikt. Alle details:",
+  "linkedin": true
+}

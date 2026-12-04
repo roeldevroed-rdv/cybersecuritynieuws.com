@@ -1,0 +1,75 @@
+{
+  "id": "20261204-europese-commissie-meta-schoot-tekort-tegen-oplichtingsadvertenties-op-facebook-en-instagram",
+  "slug": "europese-commissie-meta-schoot-tekort-tegen-oplichtingsadvertenties-op-facebook-en-instagram",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Europese Commissie: Meta schoot tekort tegen oplichtingsadvertenties op Facebook en Instagram",
+  "tldr": "Volgens een voorlopig oordeel van de Europese Commissie heeft Meta gebruikers van Facebook en Instagram onvoldoende beschermd tegen miljoenen oplichtingsadvertenties, zoals nep-beleggingsadvertenties met bekende Nederlanders. Meta riskeert een boete tot 6 procent van zijn wereldwijde omzet. Meta is het niet eens met de bevindingen.",
+  "meta_description": "Europese Commissie: Meta beschermde Facebook- en Instagram-gebruikers onvoldoende tegen oplichtingsadvertenties. Boete tot 6% van de omzet dreigt. Zo herken je ze.",
+  "body": "De Europese Commissie heeft Meta gewaarschuwd dat het een boete kan krijgen van maximaal 6 procent van zijn wereldwijde jaaromzet, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/). Volgens een voorlopig oordeel heeft Meta gebruikers van Facebook en Instagram onvoldoende beschermd tegen miljoenen oplichtingsadvertenties, die samen miljarden keren werden getoond.\n\n## Wat verwijt de Commissie Meta?\n\nVolgens de Commissie blokkeerde Meta oplichtingsadvertenties soms niet, zelfs niet nadat het ze had herkend. Ook deed het te weinig om (vaak geautomatiseerde) accounts op te sporen die de platforms overspoelden met zulke advertenties, en waren er onvoldoende manieren om ze te melden. Meta zou ook te weinig oog hebben gehad voor bekende trucs, zoals **advertenties met AI-gegenereerde of gemanipuleerde beelden van bekende personen** die zogenaamd rijk werden met een belegging. Wie klikt, komt op een nepsite terecht waar om betaalgegevens wordt gevraagd.\n\nVolgens de Commissie had Meta beter moeten nagaan welke personen of organisaties achter de advertenties zitten, en informatie over verdachte inhoud moeten uitwisselen met betrouwbare partijen, waaronder banken. Het gaat om een voorlopig oordeel op basis van de Digital Services Act (DSA); Meta mag zich nog verdedigen, [schrijft The Record](https://therecord.media/ec-says-meta-likely-broke-law-scam-ads).\n\n## Wat zegt Meta?\n\nMeta wijst de bevindingen af. Volgens woordvoerder Andy Stone haalde het bedrijf in 2025 meer dan 159 miljoen oplichtingsadvertenties weg, waarvan 92 procent voordat iemand ze meldde.\n\n## Hoe herken je zo'n advertentie?\n\nBekende Nederlanders of Belgen die 'snel rijk werden' met crypto of een beleggingsplatform: dat is vrijwel altijd oplichting. Klik niet, vul geen gegevens in en meld de advertentie. Lees meer in [Wat is phishing?](/artikel/wat-is-phishing/).",
+  "actions": [
+    "Klik niet op advertenties waarin bekende personen een belegging of cryptoplatform aanprijzen; die zijn vrijwel altijd nep.",
+    "Meld oplichtingsadvertenties via de drie puntjes bij de advertentie op Facebook of Instagram.",
+    "Vul nooit betaalgegevens in op een site waar je via een advertentie terechtkwam zonder die zelf te controleren.",
+    "Al geld overgemaakt? Bel direct je bank en doe aangifte."
+  ],
+  "faq": [
+    {
+      "q": "Krijgt Meta een boete?",
+      "a": "Dat kan: tot 6 procent van de wereldwijde jaaromzet. Het gaat nu nog om een voorlopig oordeel; Meta mag zich verdedigen."
+    },
+    {
+      "q": "Welke advertenties zijn het probleem?",
+      "a": "Onder meer nep-beleggingsadvertenties met (vaak AI-gemanipuleerde) beelden van bekende personen die naar een oplichtingssite leiden."
+    },
+    {
+      "q": "Wat zegt Meta?",
+      "a": "Meta wijst de bevindingen af en zegt in 2025 meer dan 159 miljoen oplichtingsadvertenties te hebben verwijderd."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "Europa"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "Meta",
+    "Facebook",
+    "Instagram",
+    "oplichtingsadvertenties",
+    "Europese Commissie",
+    "DSA",
+    "beleggingsfraude"
+  ],
+  "image_query": "smartphone social media",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+      "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/"
+    },
+    {
+      "name": "The Record",
+      "title": "European Commission: Meta likely broke the law by allowing scam ads",
+      "url": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads"
+    }
+  ],
+  "published": "2026-12-04T15:12:55+00:00",
+  "model": "redactie",
+  "ig_title": "EU: Meta deed te weinig tegen nepadvertenties",
+  "ig_highlight": "nepadvertenties",
+  "instagram": true
+}

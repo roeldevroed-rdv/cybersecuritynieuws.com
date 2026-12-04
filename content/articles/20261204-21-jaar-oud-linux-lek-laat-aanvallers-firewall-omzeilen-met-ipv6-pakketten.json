@@ -1,0 +1,78 @@
+{
+  "id": "20261204-21-jaar-oud-linux-lek-laat-aanvallers-firewall-omzeilen-met-ipv6-pakketten",
+  "slug": "21-jaar-oud-linux-lek-laat-aanvallers-firewall-omzeilen-met-ipv6-pakketten",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "21 jaar oud Linux-lek laat aanvallers firewallregels omzeilen met IPv6-pakketten",
+  "tldr": "Een kritiek lek in de Linux-kernel (CVE-2026-139281) laat aanvallers met speciaal gemaakte IPv6-pakketten langs firewallregels glippen. De fout zit sinds 2006 in Netfilter, het onderdeel waarop Linux-firewalls draaien. Er zijn kernelupdates, maar nog niet voor alle distributies. Werk je kernel bij zodra je distributie een update heeft.",
+  "meta_description": "Kritiek Linux-lek CVE-2026-139281 in Netfilter laat IPv6-verkeer langs firewallregels. Sinds 2006 in de kernel. Update je kernel zodra je distributie een fix heeft.",
+  "body": "Een kritiek lek in de Linux-kernel laat aanvallers op afstand firewallregels omzeilen met speciaal gemaakte IPv6-pakketten, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/). Het lek, **CVE-2026-139281**, zit in Netfilter, het onderdeel van Linux waarop firewalls het verkeer filteren. De fout zit al in de kernel sinds versie 2.6.15 uit januari 2006, bijna 21 jaar.\n\n## Hoe werkt de aanval?\n\nNetfilter houdt bij welke netwerkverbindingen er zijn (connection tracking). Een aanvaller kan IPv6-pakketten in stukjes sturen met extra lange headers. Bij het weer in elkaar zetten van die stukjes loopt een berekening over, waardoor de kernel het verkeer verkeerd herkent. In een voorbeeld van de kernelontwikkelaars registreert de firewall het verkeer als UDP-verkeer naar poort 53 (DNS), terwijl het in werkelijkheid naar poort 9999 gaat. Zo kan verkeer diensten bereiken die de firewall juist moest afschermen.\n\nEen aanvaller hoeft niet in te loggen. Het lek speelt alleen als gefragmenteerd IPv6-verkeer een kwetsbare kernel bereikt, [schrijft The Hacker News](https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html). Het lek werd gemeld door Jérémy Jean van het Franse cyberagentschap ANSSI. Over misbruik is niets bekend.\n\n## Hoe ernstig is het?\n\nDaarover verschillen de makers van Linux-distributies van mening. Red Hat noemt het lek kritiek, met een score van 9,1. Canonical (Ubuntu) geeft het een gemiddelde prioriteit, met een score van 6,9. Canonical onderzoekt nog welke Ubuntu-versies getroffen zijn; Debian noemt Debian 12 en 13 kwetsbaar. Red Hat raadt aan IPv6 uit te schakelen tot de update is geïnstalleerd.\n\n## Welke versies lossen het op?\n\nHet lek is gedicht in de kernelversies 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6 en 7.4-rc1. Distributies werken nog aan hun eigen updates. Eerder deze week schreven we ook over [USB2Shell, een ander Linux-lek](/artikel/usb2shell-kwaadaardige-usb-stick-geeft-rootrechten-op-linux-zonder-inloggen/).",
+  "actions": [
+    "Installeer de kernelupdate van je Linux-distributie zodra die beschikbaar is en start het systeem opnieuw op.",
+    "Vertrouw voor belangrijke diensten niet alleen op een firewall op de server zelf: scherm ze ook af met netwerkfirewalls of segmentatie.",
+    "Gebruik je geen IPv6? Overweeg het uit te schakelen of gefragmenteerd IPv6-verkeer aan de rand van je netwerk te blokkeren.",
+    "Controleer welke diensten op je servers luisteren en sluit wat niet nodig is."
+  ],
+  "faq": [
+    {
+      "q": "Welke Linux-systemen zijn kwetsbaar?",
+      "a": "Systemen met een kernel vanaf 2.6.15 zonder de oplossing, waarop gefragmenteerd IPv6-verkeer binnenkomt en firewallregels op connection tracking leunen."
+    },
+    {
+      "q": "Is het lek al misbruikt?",
+      "a": "Daarover is niets bekend."
+    },
+    {
+      "q": "Welke kernelversies zijn veilig?",
+      "a": "Onder meer 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65 en 7.3.6. Wacht op de update van je distributie."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Linux",
+      "Firewalls & VPN",
+      "Open source"
+    ]
+  },
+  "keywords": [
+    "Linux-kernel",
+    "Netfilter",
+    "IPv6",
+    "CVE-2026-139281",
+    "firewall",
+    "conntrack",
+    "ANSSI"
+  ],
+  "image_query": "network firewall server",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-139281"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+    },
+    {
+      "name": "The Hacker News",
+      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
+    }
+  ],
+  "published": "2026-12-04T15:12:55+00:00",
+  "model": "redactie"
+}

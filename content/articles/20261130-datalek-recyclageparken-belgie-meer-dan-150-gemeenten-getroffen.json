@@ -82,6 +82,11 @@
       "name": "Stad Oostende",
       "title": "Datalek van TWS systeem in de recyclageparken",
       "url": "https://www.oostende.be/datalektws"
+    },
+    {
+      "name": "Tweakers",
+      "title": "Stichting eist schadevergoeding voor diefstal gegevens van 1,2 miljoen Vlamingen",
+      "url": "https://tweakers.net/nieuws/255266/stichting-eist-schadevergoeding-voor-diefstal-gegevens-van-1-komma-2-miljoen-vlamingen.html"
     }
   ],
   "published": "2026-11-30T12:26:02+00:00",
@@ -89,5 +94,7 @@
   "ig_title": "Datalek recyclageparken treft 150 gemeenten",
   "ig_highlight": "150 gemeenten",
   "linkedin": true,
-  "linkedin_tekst": "Het datalek bij de Belgische recyclageparken is groter dan gedacht: inmiddels zijn meer dan 150 gemeenten getroffen. Inwoners die hun gegevens bij een recyclagepark hebben opgegeven, moeten alert zijn op gerichte phishing. Wat er gelekt is en wat je nu kunt doen:"
+  "linkedin_tekst": "Het datalek bij de Belgische recyclageparken is groter dan gedacht: inmiddels zijn meer dan 150 gemeenten getroffen. Inwoners die hun gegevens bij een recyclagepark hebben opgegeven, moeten alert zijn op gerichte phishing. Wat er gelekt is en wat je nu kunt doen:",
+  "updated": "2026-12-04T12:00:00+01:00",
+  "update_note": "De Belgische stichting Ministry of Privacy start een massaclaim voor de getroffen Vlamingen. Volgens de stichting heeft hackersgroep Ghost Hunters gegevens van 1,2 miljoen mensen gestolen."
 }
