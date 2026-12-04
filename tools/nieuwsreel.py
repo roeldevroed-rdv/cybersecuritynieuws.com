@@ -2,6 +2,7 @@
 
   python -m tools.nieuwsreel <video.mp4> <slug> <script.txt> [--uit pad.mp4] [--social --haak "Korte haak?"]
 
+--tiktok: afsluiter "Volg @cybersecuritynieuws.com" (TikTok-handle) i.p.v. @cybersecuritynieuws (Instagram).
 --social (Instagram/TikTok): geen opener, begroeting ("Hoi, ik ben ...") eruit geknipt, grote haak-tekst
 de eerste 2,8 s, grotere ondertitels hoger in beeld (*kernwoorden* in script.txt worden geel), geluidseffecten
 (whoosh bij de haak, pop bij tussenbeelden, klap bij een stempel), cover <uit>-cover.jpg; afsluiter blijft. Met --zoom: vloeiende zooms per zin.
@@ -123,6 +124,7 @@ def subtitle_png(text: str, path: Path, big: bool = False) -> None:
     img.save(path)
 
 
+VOLG = "@cybersecuritynieuws"  # --tiktok: "@cybersecuritynieuws.com" (TikTok-handle)
 ZOOM = False  # --zoom: vloeiende zooms in de social-versie (standaard uit, op verzoek eigenaar)
 PAUZE, NOISE = 0.35, -35  # aan te passen met --pauze 0.15 (fijnere zinsdelen)
 PRESENTATOR = "Sophie Carter"  # vaste (fictieve) AI-presentator van CyberSecurityNieuws
@@ -240,7 +242,7 @@ def card_frames(a: dict, kind: str, secs: float):
                 tw = d.textlength(txt, font=f)
                 d.text(((W - tw) / 2, y), txt, font=f, fill=WIT + (int(255 * p2),))
             p3 = _ease((t - 1.6) / 0.4)
-            txt = "Volg @cybersecuritynieuws"
+            txt = "Volg " + VOLG
             fv = _font("Carlito-Bold.ttf", 46)
             tw = d.textlength(txt, font=fv)
             d.rounded_rectangle([(W - tw) / 2 - 34, 1200, (W + tw) / 2 + 34, 1280], radius=40, fill=BLUE + (int(255 * p3),))
@@ -781,8 +783,10 @@ def main() -> None:
     args = [x for x in sys.argv[1:] if not x.startswith("--")]
     if len(args) < 3:
         sys.exit(__doc__)
-    global PAUZE, NOISE, ZOOM
+    global PAUZE, NOISE, ZOOM, VOLG
     ZOOM = "--zoom" in sys.argv
+    if "--tiktok" in sys.argv:
+        VOLG = "@cybersecuritynieuws.com"
     if "--pauze" in sys.argv:
         PAUZE, NOISE = float(sys.argv[sys.argv.index("--pauze") + 1]), -32
         args = [a for a in args if a != sys.argv[sys.argv.index("--pauze") + 1]]
