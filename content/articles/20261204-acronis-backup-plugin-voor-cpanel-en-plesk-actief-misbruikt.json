@@ -53,7 +53,15 @@
     "hosting"
   ],
   "image_query": "server backup storage",
-  "image": null,
+  "image": {
+    "id": 8097838,
+    "file": "acronis-backup-plugin-voor-cpanel-en-plesk-actief-misbruikt.jpg",
+    "alt": "Lek in Acronis Backup-plugin voor cPanel en Plesk actief misbruikt",
+    "credit": "cookieone",
+    "credit_url": "https://pixabay.com/users/cookieone-14478386/",
+    "page_url": "https://pixabay.com/photos/internet-information-service-system-8097838/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,

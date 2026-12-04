@@ -52,7 +52,15 @@
     "Actie Pepernoot"
   ],
   "image_query": "gift card present",
-  "image": null,
+  "image": {
+    "id": 5954177,
+    "file": "cyberaanval-intersolve-cadeaukaarten-van-bol-hema-en-vvv-onbruikbaar.jpg",
+    "alt": "Cyberaanval bij Intersolve: cadeaukaarten van bol, HEMA, VVV en honderden andere merken onbruikbaar",
+    "credit": "waichi2021",
+    "credit_url": "https://pixabay.com/users/waichi2021-20043186/",
+    "page_url": "https://pixabay.com/photos/valentine-gifts-flat-lay-hearts-5954177/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

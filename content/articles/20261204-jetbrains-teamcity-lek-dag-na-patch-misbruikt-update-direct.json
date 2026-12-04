@@ -48,7 +48,15 @@
     "watchTowr"
   ],
   "image_query": "software development code monitor",
-  "image": null,
+  "image": {
+    "id": 6521720,
+    "file": "jetbrains-teamcity-lek-dag-na-patch-misbruikt-update-direct.jpg",
+    "alt": "Kritiek lek in JetBrains TeamCity een dag na de patch al misbruikt: update direct",
+    "credit": "Innovalabs",
+    "credit_url": "https://pixabay.com/users/Innovalabs-22783312/",
+    "page_url": "https://pixabay.com/photos/software-developer-web-developer-6521720/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,
