@@ -1,6 +1,6 @@
-"""Wekelijkse nieuwsbrief en Brevo-mails in de huisstijl.
+"""Maandelijkse nieuwsbrief en Brevo-mails in de huisstijl.
 
-  python -m tools.nieuwsbrief voorbeeld            # schrijft /tmp/nieuwsbrief.html (laatste 7 dagen)
+  python -m tools.nieuwsbrief voorbeeld            # schrijft /tmp/nieuwsbrief.html (afgelopen maand)
   python -m tools.nieuwsbrief concept              # zet de nieuwsbrief als CONCEPT-campagne klaar in Brevo
   python -m tools.nieuwsbrief systeemmails         # zet de Brevo-standaardmails (bevestigen, afmelden) in het Nederlands
 
@@ -71,7 +71,7 @@ def systeemmails() -> None:
 <h1 style="margin:0 0 14px;font:700 24px/1.3 {FONT};color:{INK};">Bevestig je aanmelding</h1>
 {p("Bedankt voor je aanmelding voor de nieuwsbrief van CyberSecurityNieuws. Klik op de knop hieronder om te bevestigen dat dit jouw e-mailadres is.")}
 {button("{{ doubleoptin }}", "Ja, ik wil de nieuwsbrief ontvangen")}
-{p("Elke week krijg je de lekken die je moet patchen, de grootste incidenten en één praktische tip. Afmelden kan altijd met één klik.", 15, MUTED)}
+{p("Elke maand krijg je de belangrijkste lekken, de grootste incidenten en één praktische tip. Afmelden kan altijd met één klik.", 15, MUTED)}
 {p("Heb je je niet zelf aangemeld? Dan kun je deze mail negeren; je ontvangt dan niets van ons.", 14, MUTED)}
 </td></tr>""", "Nog één klik: bevestig je aanmelding")
     afmeld = shell(f"""<tr><td style="padding:28px 32px 8px;">
@@ -81,7 +81,7 @@ def systeemmails() -> None:
 </td></tr>""", "Je bent afgemeld voor de nieuwsbrief")
     welkom = shell(f"""<tr><td style="padding:28px 32px 8px;">
 <h1 style="margin:0 0 14px;font:700 24px/1.3 {FONT};color:{INK};">Welkom bij de nieuwsbrief!</h1>
-{p("Je aanmelding is bevestigd. Elke week krijg je van ons de kwetsbaarheden die je moet patchen, de grootste incidenten en één praktische tip.")}
+{p("Je aanmelding is bevestigd. Elke maand krijg je van ons de belangrijkste lekken, de grootste incidenten en één praktische tip.")}
 {p("Tip: zet info@cybersecuritynieuws.com in je contacten, dan komt de nieuwsbrief niet in je spam terecht.", 15, MUTED)}
 {button(SITE + "/", "Lees het laatste nieuws")}
 </td></tr>""", "Je aanmelding is bevestigd")
@@ -97,9 +97,16 @@ def systeemmails() -> None:
         print(f"sjabloon {tid} bijgewerkt: {name}")
 
 
-# ---------------------------------------------------------------- weekbrief
+# ---------------------------------------------------------------- maandbrief
 
-def recent_articles(days: int = 7) -> list[dict]:
+MAANDEN = ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"]
+
+
+def maandnaam(dt: datetime | None = None) -> str:
+    dt = dt or datetime.now()
+    return f"{MAANDEN[dt.month - 1]} {dt.year}"
+
+def recent_articles(days: int = 31) -> list[dict]:
     arts = []
     for f in (ROOT / "content" / "articles").glob("*.json"):
         a = json.loads(f.read_text(encoding="utf-8"))
@@ -138,20 +145,20 @@ def section(title: str, color: str = INK) -> str:
             f'text-transform:uppercase;color:{color};">{title}</td></tr>')
 
 
-def weekbrief() -> tuple[str, str, str]:
+def maandbrief() -> tuple[str, str, str]:
     news, guides = recent_articles()
     urgent = sorted([a for a in news if a.get("exploited") or a.get("severity") == "kritiek"],
-                    key=lambda a: (not a.get("exploited"), SEV.get(a.get("severity"), 9)))[:5]
-    rest = [a for a in news if a not in urgent][:6]
+                    key=lambda a: (not a.get("exploited"), SEV.get(a.get("severity"), 9)))[:6]
+    rest = [a for a in news if a not in urgent][:8]
     nl = [a for a in news if any(l in ("Nederland", "België") for l in a.get("labels", []))]
-    week = datetime.now().isocalendar().week
+    maand = maandnaam()
     top = urgent[0] if urgent else (news[0] if news else None)
-    subject = f"Week {week}: {top['title']}" if top else f"Cybersecuritynieuws week {week}"
+    subject = f"{maand.capitalize()}: {top['title']}" if top else f"Cybersecuritynieuws {maand}"
     if len(subject) > 90:
         subject = subject[:87].rstrip() + "…"
     intro = (f'<tr><td style="padding:26px 32px 4px;">'
-             f'<h1 style="margin:0 0 10px;font:700 24px/1.3 {FONT};color:{INK};">Het cybersecuritynieuws van week {week}</h1>'
-             + p(f"Deze week {len(news)} berichten, waarvan {sum(1 for a in news if a.get('exploited'))} over lekken die al actief "
+             f'<h1 style="margin:0 0 10px;font:700 24px/1.3 {FONT};color:{INK};">Het cybersecuritynieuws van {maand}</h1>'
+             + p(f"Deze maand {len(news)} berichten, waarvan {sum(1 for a in news if a.get('exploited'))} over lekken die al actief "
                  f"worden misbruikt. Hieronder het belangrijkste, met wat je moet doen.", 16, MUTED) + "</td></tr>")
     parts = [intro]
     if urgent:
@@ -161,8 +168,8 @@ def weekbrief() -> tuple[str, str, str]:
     if nl:
         parts += [section("Nederland &amp; België")] + [item(a) for a in nl if a not in urgent and a not in rest][:3]
     if guides:
-        g = guides[(week) % len(guides)]
-        parts.append(section("Tip van de week", BLUE))
+        g = guides[datetime.now().month % len(guides)]
+        parts.append(section("Tip van de maand", BLUE))
         parts.append(f'<tr><td style="padding:6px 32px 18px;">'
                      + p(f'<strong>{html.escape(g["title"])}</strong><br>{html.escape(g.get("tldr", ""))}', 15)
                      + button(f"{SITE}/artikel/{g['slug']}/?utm_source=nieuwsbrief&utm_medium=email", "Lees de gids") + "</td></tr>")
@@ -170,7 +177,7 @@ def weekbrief() -> tuple[str, str, str]:
                  + button(f"{SITE}/?utm_source=nieuwsbrief&utm_medium=email", "Al het nieuws op de site") + "</td></tr>")
     footer = ('Je ontvangt deze mail omdat je je hebt aangemeld op cybersecuritynieuws.com. '
               f'<a href="{{{{ unsubscribe }}}}" style="color:{BLUE};">Afmelden</a><br><br>')
-    pre = top["tldr"][:140] if top else "Het belangrijkste cybersecuritynieuws van deze week"
+    pre = top["tldr"][:140] if top else "Het belangrijkste cybersecuritynieuws van deze maand"
     return subject, shell("\n".join(parts), pre, footer), pre
 
 
@@ -179,14 +186,13 @@ def main() -> None:
     if cmd == "systeemmails":
         systeemmails()
         return
-    subject, body, pre = weekbrief()
+    subject, body, pre = maandbrief()
     out = Path(sys.argv[2]) if len(sys.argv) > 2 else Path("/tmp/nieuwsbrief.html")
     out.write_text(body, encoding="utf-8")
     print(f"Onderwerp: {subject}\nVoorbeeld: {out}")
     if cmd == "concept":
-        week = datetime.now().isocalendar().week
         r = brevo("POST", "/emailCampaigns", {
-            "name": f"Nieuwsbrief week {week} ({datetime.now():%Y})", "subject": subject, "previewText": pre,
+            "name": f"Nieuwsbrief {maandnaam()}", "subject": subject, "previewText": pre,
             "sender": SENDER, "replyTo": SENDER["email"], "htmlContent": body, "recipients": {"listIds": [LIST_ID]},
             "inlineImageActivation": False})
         print(f"Concept-campagne aangemaakt in Brevo (id {r.get('id')}); niet verzonden.")

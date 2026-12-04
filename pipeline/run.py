@@ -133,7 +133,7 @@ def add_missing_photos() -> None:
     used = {(a.get("image") or {}).get("id") for a in arts}
     n = 0
     for a in arts:
-        if not (a.get("image") or {}).get("file"):
+        if not (a.get("image") or {}).get("file") and a.get("type") != "interview":
             a["image"] = find_photo(a.get("image_query") or " ".join(a.get("keywords", [])[:2]), used, a["title"], slug=a["slug"])
             if a["image"]:
                 (ARTICLES / f"{a['id']}.json").write_text(json.dumps(a, ensure_ascii=False, indent=2), encoding="utf-8")
