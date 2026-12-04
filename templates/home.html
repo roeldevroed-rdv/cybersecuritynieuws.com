@@ -115,7 +115,7 @@
       <section class="panel panel--interview" aria-labelledby="iv-h">
         <h2 class="panel__title" id="iv-h">Interview</h2>
         <a class="iv-teaser" href="{{ iv.url }}">
-          {% set ivf = iv.geinterviewde and (iv.geinterviewde.foto or iv.geinterviewde.portret) %}{% if ivf %}<img src="{{ ivf }}?v={{ asset_v }}" alt="{{ iv.geinterviewde.naam }}" width="64" height="64" loading="lazy">{% endif %}
+          {% set ivf = iv.geinterviewde and iv.geinterviewde.foto %}{% if ivf %}<img src="{{ ivf }}?v={{ asset_v }}" alt="{{ iv.geinterviewde.naam }}" width="64" height="64" loading="lazy">{% endif %}
           <span><strong>{{ iv.title }}</strong>{% if iv.geinterviewde %}<span class="small muted">{{ iv.geinterviewde.naam }}{% if iv.geinterviewde.functie %}, {{ iv.geinterviewde.functie }}{% endif %}</span>{% endif %}</span>
         </a>
         <a class="more" href="/interviews/">Alle interviews →</a>
