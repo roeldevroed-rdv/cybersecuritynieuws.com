@@ -1,0 +1,69 @@
+{
+  "id": "20261204-veilig-thuis-zuid-limburg-gehackt-dossiers-kwetsbare-mensen-ingezien",
+  "slug": "veilig-thuis-zuid-limburg-gehackt-dossiers-kwetsbare-mensen-ingezien",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Veilig Thuis Zuid-Limburg gehackt: dossiers van kwetsbare mensen ingezien",
+  "tldr": "Criminelen hebben via een lek in een online formulier vertrouwelijke dossiers van Veilig Thuis Zuid-Limburg kunnen inzien, het meldpunt voor huiselijk geweld en kindermishandeling. Het gaat volgens een eerste onderzoek om gegevens van tientallen kwetsbare mensen. Politie en Autoriteit Persoonsgegevens onderzoeken de hack.",
+  "meta_description": "Hack bij Veilig Thuis Zuid-Limburg: via een online formulier zagen criminelen dossiers van tientallen kwetsbare mensen in. Dit is bekend en dit kun je doen.",
+  "body": "Veilig Thuis Zuid-Limburg, het advies- en meldpunt voor huiselijk geweld en kindermishandeling, is getroffen door een hack. Criminelen konden vertrouwelijke gegevens uit tientallen dossiers inzien, waaronder namen en inhoudelijke informatie over situaties waarin Veilig Thuis hulp of advies geeft. Dat meldden [L1 Nieuws](https://www.l1nieuws.nl/nieuws/3282772/veilig-thuis-zuid-limburg-getroffen-door-hack-tientallen-dossiers-kwetsbare-personen-gelekt) en de [NOS](https://nos.nl/artikel/2642284-veilig-thuis-zuid-limburg-gehackt-privacygevoelige-data-van-kwetsbare-mensen-gelekt).\n\n## Hoe konden de hackers bij de dossiers komen?\n\nDe aanvallers kwamen binnen via een systeem waarop mensen een online formulier konden invullen. Via dat lek kregen ze toegang tot dossiergegevens. Begin deze week werden de eerste verdachte activiteiten opgemerkt; woensdag werd duidelijk dat het om een hack ging. Het formulier is inmiddels uitgeschakeld en de organisatie heeft direct maatregelen genomen.\n\nHoe de hack precies mogelijk was, is nog niet bekend. Veilig Thuis Zuid-Limburg onderzoekt dat samen met de leverancier van het systeem, cybersecurityspecialisten en het landelijke netwerk van Veilig Thuis. Ook de politie en de Autoriteit Persoonsgegevens zijn ingeschakeld.\n\n## Waarom is dit datalek zo ernstig?\n\nMensen die bij Veilig Thuis aankloppen, zitten vaak in een kwetsbare of onveilige situatie. Gegevens over huiselijk geweld of kindermishandeling zijn extra gevoelig: in verkeerde handen kunnen ze worden gebruikt voor afpersing, intimidatie of om iemand op te sporen. Veilig Thuis noemt de situatie zelf \"zeer aangrijpend\".\n\nMensen van wie dossiergegevens uitgebreid zijn ingezien, worden persoonlijk benaderd door Veilig Thuis.\n\nHet is het zoveelste datalek bij een zorg- of hulporganisatie via software van een externe leverancier. Lees in onze gids [wat je kunt doen na een datalek](/artikel/datalek-wat-nu/) en hoe je [phishing herkent](/artikel/wat-is-phishing/).",
+  "actions": [
+    "Heb je contact gehad met Veilig Thuis Zuid-Limburg? Wacht af of je persoonlijk wordt benaderd en neem bij vragen zelf contact op via het bekende telefoonnummer, niet via een nummer uit een onverwacht bericht.",
+    "Wees extra alert op berichten, mails of telefoontjes die naar jouw situatie of dossier verwijzen. Criminelen kunnen gestolen gegevens gebruiken om vertrouwen te wekken.",
+    "Voel je je onveilig door dit lek? Bespreek dit met je hulpverlener of bel in acute nood 112.",
+    "Organisaties met online formulieren: laat de beveiliging van formulieren en de koppeling met achterliggende systemen controleren en beperk welke gegevens via een formulier bereikbaar zijn."
+  ],
+  "faq": [
+    {
+      "q": "Welke gegevens zijn bij Veilig Thuis Zuid-Limburg buitgemaakt?",
+      "a": "Volgens een eerste onderzoek konden de criminelen namen en inhoudelijke informatie uit tientallen dossiers inzien. Het gaat om informatie over situaties waarin Veilig Thuis hulp of advies biedt."
+    },
+    {
+      "q": "Hoe weet ik of mijn gegevens zijn ingezien?",
+      "a": "Veilig Thuis Zuid-Limburg benadert mensen van wie dossiergegevens uitgebreid zijn ingezien persoonlijk. Twijfel je, neem dan zelf contact op via het officiële telefoonnummer."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Zorg",
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Veilig Thuis",
+    "Zuid-Limburg",
+    "datalek",
+    "hack",
+    "GGD Zuid-Limburg"
+  ],
+  "image_query": "locked folder documents",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "L1 Nieuws",
+      "title": "Veilig Thuis Zuid-Limburg getroffen door hack: tientallen dossiers kwetsbare personen gelekt",
+      "url": "https://www.l1nieuws.nl/nieuws/3282772/veilig-thuis-zuid-limburg-getroffen-door-hack-tientallen-dossiers-kwetsbare-personen-gelekt"
+    },
+    {
+      "name": "NOS",
+      "title": "Veilig Thuis Zuid-Limburg gehackt: privacygevoelige data van kwetsbare mensen gelekt",
+      "url": "https://nos.nl/artikel/2642284-veilig-thuis-zuid-limburg-gehackt-privacygevoelige-data-van-kwetsbare-mensen-gelekt"
+    }
+  ],
+  "published": "2026-12-04T18:25:52+00:00",
+  "model": "redactie"
+}

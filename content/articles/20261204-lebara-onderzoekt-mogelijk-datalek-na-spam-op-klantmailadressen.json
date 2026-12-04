@@ -1,0 +1,63 @@
+{
+  "id": "20261204-lebara-onderzoekt-mogelijk-datalek-na-spam-op-klantmailadressen",
+  "slug": "lebara-onderzoekt-mogelijk-datalek-na-spam-op-klantmailadressen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Lebara onderzoekt mogelijk datalek na spam op e-mailadressen van klanten",
+  "tldr": "Telecomprovider Lebara onderzoekt een mogelijk datalek. Klanten melden spam op e-mailadressen die ze alleen bij Lebara hebben opgegeven. Volgens Lebara zijn er geen aanwijzingen dat er meer gegevens zijn uitgelekt; de oorzaak wordt nog gezocht.",
+  "meta_description": "Lebara onderzoekt een mogelijk datalek: klanten krijgen spam op mailadressen die alleen bij de provider bekend zijn. Wat weten we en waar moet je op letten?",
+  "body": "De Nederlandse mobiele provider Lebara onderzoekt een mogelijk datalek. Meerdere klanten melden aan [Tweakers](https://tweakers.net/nieuws/255074/lebara-onderzoekt-mogelijk-datalek-nadat-klanten-spammails-ontvingen.html) dat ze spam krijgen op een e-mailadres dat ze alleen bij Lebara hebben geregistreerd. Lebara zoekt nog naar de oorzaak.\n\n## Wat is er bekend over het mogelijke lek?\n\nVeel mensen gebruiken een apart of uniek e-mailadres per dienst. Komt er spam binnen op een adres dat je alleen aan één bedrijf hebt gegeven, dan is dat een sterke aanwijzing dat dat adres ergens is uitgelekt: bij het bedrijf zelf, of bij een partij waarmee het samenwerkt. Precies dat melden de klanten nu.\n\nLebara zegt geen signalen te hebben dat er naast e-mailadressen ook andere gegevens zijn uitgelekt. Of er daadwerkelijk een datalek is, en hoe de adressen bij spammers terecht zijn gekomen, is nog niet bevestigd. Hoeveel klanten mogelijk zijn getroffen, is ook nog niet bekend.\n\n## Waarom moet je nu extra opletten?\n\nOok als alleen e-mailadressen zijn uitgelekt, kunnen criminelen die gebruiken voor gerichte phishing. Een mail die lijkt te komen van je eigen provider, bijvoorbeeld over een openstaande rekening, een nieuwe simkaart of een probleem met je abonnement, komt geloofwaardiger over als hij op het adres binnenkomt dat je bij die provider gebruikt.\n\nKlik daarom niet op links in onverwachte mails die over je Lebara-abonnement gaan. Log bij twijfel zelf in via de officiële app of website. Lees ook onze gidsen over [phishing herkennen](/artikel/wat-is-phishing/) en [wat je kunt doen na een datalek](/artikel/datalek-wat-nu/).\n\nWe werken dit bericht bij zodra Lebara meer bekendmaakt over de oorzaak.",
+  "actions": [
+    "Ben je klant van Lebara? Wees extra alert op mails, sms'jes en telefoontjes die over je abonnement of betalingen gaan, en klik niet op links daarin.",
+    "Log bij twijfel zelf in via de officiële Lebara-app of website in plaats van via een link in een bericht.",
+    "Gebruik je hetzelfde wachtwoord bij Lebara als elders? Verander het dan en zet waar mogelijk tweestapsverificatie aan.",
+    "Markeer spam als spam in je mailprogramma, zodat vergelijkbare berichten vaker worden tegengehouden."
+  ],
+  "faq": [
+    {
+      "q": "Is er bij Lebara echt een datalek?",
+      "a": "Dat is nog niet bevestigd. Lebara onderzoekt het, nadat klanten spam kregen op e-mailadressen die ze alleen bij Lebara gebruiken. Volgens Lebara zijn er geen signalen dat andere gegevens zijn uitgelekt."
+    },
+    {
+      "q": "Moet ik als Lebara-klant iets doen?",
+      "a": "Wees alert op phishing die zich voordoet als Lebara of een andere bekende partij. Klik niet op links in onverwachte berichten en verander je wachtwoord als je dat ook elders gebruikt."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Telecom"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Lebara",
+    "datalek",
+    "spam",
+    "phishing",
+    "provider"
+  ],
+  "image_query": "email inbox spam",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Tweakers",
+      "title": "Lebara onderzoekt mogelijk datalek nadat klanten spammails ontvingen",
+      "url": "https://tweakers.net/nieuws/255074/lebara-onderzoekt-mogelijk-datalek-nadat-klanten-spammails-ontvingen.html"
+    }
+  ],
+  "published": "2026-12-04T18:25:52+00:00",
+  "model": "redactie"
+}
