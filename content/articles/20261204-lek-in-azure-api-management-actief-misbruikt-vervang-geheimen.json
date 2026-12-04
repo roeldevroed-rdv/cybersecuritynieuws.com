@@ -47,7 +47,15 @@
     "Microsoft"
   ],
   "image_query": "cloud computing network",
-  "image": null,
+  "image": {
+    "id": 6181051,
+    "file": "lek-in-azure-api-management-actief-misbruikt-vervang-geheimen.jpg",
+    "alt": "Lek in Azure API Management actief misbruikt: vervang je sleutels en geheimen",
+    "credit": "Tumisu",
+    "credit_url": "https://pixabay.com/users/Tumisu-148124/",
+    "page_url": "https://pixabay.com/photos/cloud-network-finger-6181051/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": true,
   "patch_available": false,

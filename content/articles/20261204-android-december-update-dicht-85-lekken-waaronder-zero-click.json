@@ -46,7 +46,15 @@
     "Google"
   ],
   "image_query": "smartphone screen",
-  "image": null,
+  "image": {
+    "id": 1851218,
+    "file": "android-december-update-dicht-85-lekken-waaronder-zero-click.jpg",
+    "alt": "Android-update van december dicht 85 lekken, waaronder aanvallen zonder klikken",
+    "credit": "Pexels",
+    "credit_url": "https://pixabay.com/users/Pexels-2286921/",
+    "page_url": "https://pixabay.com/photos/hands-phone-smartphone-electronics-1851218/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,
