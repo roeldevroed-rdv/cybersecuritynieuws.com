@@ -141,7 +141,7 @@ def _push(msg: str) -> None:
     sys.exit("Pushen mislukt")
 
 
-PAUZE_TOT = "2026-12-03T18:00:00+00:00"  # na spamblokkade Meta (30 nov 2026): niets automatisch plaatsen
+PAUZE_TOT = "2026-12-11T18:00:00+00:00"  # na spamblokkade Meta (30 nov, opnieuw 4 dec 2026): niets automatisch plaatsen
 PER_DAG = 2                               # max. automatische posts per dag (UTC)
 
 
