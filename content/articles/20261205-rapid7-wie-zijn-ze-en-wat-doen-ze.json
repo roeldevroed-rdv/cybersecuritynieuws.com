@@ -50,7 +50,15 @@
     "exposure management"
   ],
   "image_query": "security operations center",
-  "image": null,
+  "image": {
+    "id": 1807543,
+    "file": "rapid7-wie-zijn-ze-en-wat-doen-ze.jpg",
+    "alt": "Rapid7: wie zijn ze en wat doen ze?",
+    "credit": "sasint",
+    "credit_url": "https://pixabay.com/users/sasint-3639875/",
+    "page_url": "https://pixabay.com/photos/operation-operating-room-surgery-1807543/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,

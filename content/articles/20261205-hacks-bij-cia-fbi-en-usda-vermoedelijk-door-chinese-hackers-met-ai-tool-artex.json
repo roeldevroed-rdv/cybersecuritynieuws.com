@@ -46,7 +46,15 @@
     "staatshackers"
   ],
   "image_query": "government building computer",
-  "image": null,
+  "image": {
+    "id": 637999,
+    "file": "hacks-bij-cia-fbi-en-usda-vermoedelijk-door-chinese-hackers-met-ai-tool-artex.jpg",
+    "alt": "Hacks bij CIA, FBI en Amerikaans ministerie vermoedelijk door Chinese hackers met AI-tool Artex",
+    "credit": "LoboStudioHamburg",
+    "credit_url": "https://pixabay.com/users/LoboStudioHamburg-13838/",
+    "page_url": "https://pixabay.com/photos/federal-chancellery-637999/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
