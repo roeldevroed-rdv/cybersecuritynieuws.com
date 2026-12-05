@@ -53,7 +53,15 @@
     "webshell"
   ],
   "image_query": "hospital computer",
-  "image": null,
+  "image": {
+    "id": 4099428,
+    "file": "acht-lekken-in-zorgsoftware-openemr-actief-misbruikt-update-naar-8-5-0.jpg",
+    "alt": "Acht lekken in zorgsoftware OpenEMR actief misbruikt: update naar versie 8.5.0",
+    "credit": "fernandozhiminaicela",
+    "credit_url": "https://pixabay.com/users/fernandozhiminaicela-6246704/",
+    "page_url": "https://pixabay.com/photos/medical-equipment-medicine-4099428/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,
