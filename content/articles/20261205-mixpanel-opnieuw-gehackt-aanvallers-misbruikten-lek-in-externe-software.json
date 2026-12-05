@@ -53,7 +53,15 @@
     "analytics"
   ],
   "image_query": "data analytics dashboard",
-  "image": null,
+  "image": {
+    "id": 1433427,
+    "file": "mixpanel-opnieuw-gehackt-aanvallers-misbruikten-lek-in-externe-software.jpg",
+    "alt": "Mixpanel opnieuw gehackt: aanvallers misbruikten lek in externe software",
+    "credit": "AS_Photography",
+    "credit_url": "https://pixabay.com/users/AS_Photography-1546875/",
+    "page_url": "https://pixabay.com/photos/digital-marketing-technology-1433427/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
