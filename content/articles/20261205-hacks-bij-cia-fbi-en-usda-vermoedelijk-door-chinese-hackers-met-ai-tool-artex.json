@@ -1,0 +1,70 @@
+{
+  "id": "20261205-hacks-bij-cia-fbi-en-usda-vermoedelijk-door-chinese-hackers-met-ai-tool-artex",
+  "slug": "hacks-bij-cia-fbi-en-usda-vermoedelijk-door-chinese-hackers-met-ai-tool-artex",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Hacks bij CIA, FBI en Amerikaans ministerie vermoedelijk door Chinese hackers met AI-tool Artex",
+  "tldr": "Amerikaanse functionarissen denken dat hackers met banden met China achter recente inbraken bij de CIA, de FBI en het ministerie van Landbouw zitten, meldt The New York Times. Daarbij zou het AI-hackprogramma Artex zijn gebruikt. Geheime systemen zijn volgens de VS niet geraakt. China ontkent.",
+  "meta_description": "Chinese hackers zaten volgens Amerikaanse functionarissen achter hacks bij CIA, FBI en USDA, met hulp van AI-tool Artex. Wat is bekend en wat betekent het?",
+  "body": "Recente inbraken in computersystemen van de Amerikaanse overheid zijn waarschijnlijk gepleegd door hackers met banden met China. Dat meldt The New York Times op basis van Amerikaanse functionarissen, schrijft de [NOS](https://nos.nl/artikel/2642336). De aanvallers zouden onder meer zijn binnengedrongen bij de CIA, de FBI en het ministerie van Landbouw (USDA), met hulp van het AI-hackprogramma Artex.\n\n## Welke systemen zijn geraakt?\n\nVolgens de berichtgeving gaat het om een niet-geheim systeem voor inlichtingenanalyse bij de CIA, de database van het National Crime Information Center van de FBI en systemen van het ministerie van Landbouw, schrijft [Interesting Engineering](https://interestingengineering.com/ai-robotics/china-linked-hackers-us-government-cyberattacks). Een functionaris van de Amerikaanse inlichtingendiensten zei tegen de krant dat er geen verstoring was van kritieke functies of geheime systemen. Wat er precies is buitgemaakt, is niet bekend.\n\nDe toeschrijving aan China is nog niet officieel bevestigd. De CIA wilde niet reageren; de FBI en het ministerie van Landbouw reageerden niet. China ontkent beschuldigingen over cyberaanvallen altijd.\n\n## Wat is Artex?\n\nArtex is een AI-programma dat aanvallen grotendeels automatiseert. Microsoft meldde eind november al dat Chinese en Noord-Koreaanse hackers de tool gebruiken en daarmee in enkele minuten van verkenning tot beheerderstoegang komen. Wij schreven daar eerder over: [Chinese en Noord-Koreaanse hackers gebruiken AI-tool Artex](/artikel/microsoft-chinese-en-noord-koreaanse-hackers-gebruiken-ai-tool-artex/). Ook bij de hack op het Nederlandse DIVD werd Artex vermoedelijk gebruikt.\n\nVolgens Amerikaanse functionarissen en experts is het ongebruikelijk dat zoveel hacks tegelijk slagen. AI maakt het voor aanvallers makkelijker en sneller om binnen te komen, ook bij goed beveiligde organisaties. Voor organisaties betekent dat: snel patchen en goed letten op ongebruikelijk gedrag, zoals veel verzoeken in korte tijd. Lees ook onze gids over [tweestapsverificatie](/artikel/tweestapsverificatie/).",
+  "actions": [
+    "Patch systemen die vanaf internet bereikbaar zijn zo snel mogelijk: AI-tools zoals Artex zoeken bekende lekken in hoog tempo af.",
+    "Zet monitoring op voor ongebruikelijk gedrag, zoals veel inlogpogingen of verzoeken in korte tijd vanaf één bron.",
+    "Gebruik phishingbestendige tweestapsverificatie voor beheerdersaccounts en externe toegang.",
+    "Lees de detectieadviezen van Microsoft over Artex na en controleer je logbestanden op de genoemde kenmerken."
+  ],
+  "faq": [
+    {
+      "q": "Is bevestigd dat China achter de hacks zit?",
+      "a": "Nee. Amerikaanse functionarissen vermoeden het volgens The New York Times, maar een officiële toeschrijving is er nog niet. China ontkent."
+    },
+    {
+      "q": "Zijn er geheime gegevens gestolen?",
+      "a": "Volgens een Amerikaanse inlichtingenfunctionaris zijn er geen geheime systemen of kritieke functies verstoord. Wat er wel is buitgemaakt, is niet bekend."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Artex",
+    "China",
+    "CIA",
+    "FBI",
+    "AI-hackers",
+    "staatshackers"
+  ],
+  "image_query": "government building computer",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NOS",
+      "title": "'Hacks bij Amerikaanse overheid waarschijnlijk gelinkt aan China'",
+      "url": "https://nos.nl/artikel/2642336"
+    },
+    {
+      "name": "Interesting Engineering",
+      "title": "China-linked hackers suspected of using AI tools in CIA, FBI attacks",
+      "url": "https://interestingengineering.com/ai-robotics/china-linked-hackers-us-government-cyberattacks"
+    }
+  ],
+  "published": "2026-12-05T06:25:15+00:00",
+  "model": "redactie"
+}

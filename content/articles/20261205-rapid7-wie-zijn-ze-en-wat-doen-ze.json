@@ -1,0 +1,84 @@
+{
+  "id": "20261205-rapid7-wie-zijn-ze-en-wat-doen-ze",
+  "slug": "rapid7-wie-zijn-ze-en-wat-doen-ze",
+  "type": "gids",
+  "topic_id": null,
+  "title": "Rapid7: wie zijn ze en wat doen ze?",
+  "tldr": "Rapid7 is een Amerikaans beursgenoteerd securitybedrijf uit Boston dat organisaties helpt kwetsbaarheden te vinden en aanvallen te detecteren, ook als beheerde dienst. Het is bekend van de pentesttool Metasploit. Sinds juni 2026 is Wael Mohamed topman; de omzet bedroeg in 2025 ongeveer 860 miljoen dollar.",
+  "meta_description": "Rapid7 uitgelegd: het Amerikaanse securitybedrijf achter Metasploit, InsightVM en MDR. Wie is de topman, wat doet Rapid7 en welke bedrijven kocht het?",
+  "body": "Rapid7 is een Amerikaans cybersecuritybedrijf met het hoofdkantoor in Boston. Het bedrijf staat sinds juli 2015 genoteerd aan de Nasdaq-beurs en noemt zichzelf tegenwoordig een aanbieder van door AI ondersteunde, beheerde securitydiensten. Volgens de [jaarcijfers](https://www.sec.gov/Archives/edgar/data/1560327/000156032726000004/q42025rapid78-kex991.htm) bedroeg de omzet over 2025 ongeveer 860 miljoen dollar, een groei van 2 procent.\n\nSinds 1 juni 2026 is **Wael Mohamed** topman. Hij volgde Corey Thomas op, die voorzitter van de raad van bestuur werd. In het [derde kwartaal van 2026](https://investors.rapid7.com/news/news-details/2026/Rapid7-Announces-Third-Quarter-2026-Financial-Results/default.aspx) daalde de omzet met 2,5 procent tot 212,4 miljoen dollar. Mohamed wil dat Rapid7 zich meer richt op twee kerngebieden in plaats van steeds breder te worden.\n\n## Wat doet Rapid7 precies?\n\nHet aanbod draait om twee dingen:\n\n- **exposure management**: kwetsbaarheden en zwakke plekken in netwerken, cloud en apps opsporen en prioriteren, bijvoorbeeld met InsightVM;\n- **detectie en respons**: aanvallen herkennen en stoppen met een SIEM/XDR-platform, ook als beheerde dienst (MDR) waarbij Rapid7 dag en nacht meekijkt.\n\nBij securityprofessionals is Rapid7 vooral bekend van **Metasploit**, volgens het bedrijf de meest gebruikte tool voor penetratietests. Daarmee testen beveiligers of systemen echt aan te vallen zijn.\n\n## Welke bedrijven kocht Rapid7?\n\nRapid7 groeide deels door overnames. In 2021 kocht het het opensourceproject [Velociraptor](https://www.rapid7.com/about/press-releases/rapid7-acquires-digital-forensics-and-incident-response-open-source-project-velociraptor) voor digitaal forensisch onderzoek en het dreigingsinformatiebedrijf [IntSights](https://www.rapid7.com/about/press-releases/rapid7-acquires-intsights/) voor ongeveer 335 miljoen dollar. In 2024 volgde [Noetic Cyber](https://www.rapid7.com/about/press-releases/rapid7-acquires-cyber-asset-attack-surface-management-company-noetic-cyber/), dat helpt overzicht te houden over alle apparaten en systemen. In maart 2026 kocht Rapid7 Kenzo Security, een platform voor AI-agents in securitywerk.\n\nVergelijk ook onze profielen van [Arctic Wolf](/artikel/arctic-wolf-wie-zijn-ze-en-wat-doen-ze/) en [CrowdStrike](/artikel/crowdstrike-wie-zijn-ze-en-wat-doen-ze/), die ook beheerde detectie en respons aanbieden.",
+  "actions": [
+    "Overweeg een beheerde dienst (MDR) als je geen eigen securityteam hebt dat dag en nacht meldingen kan opvolgen.",
+    "Laat je netwerk regelmatig scannen op kwetsbaarheden en pak eerst de lekken aan die actief worden misbruikt.",
+    "Vergelijk meerdere aanbieders op prijs, dekking en ondersteuning in het Nederlands voordat je kiest."
+  ],
+  "faq": [
+    {
+      "q": "Wie is de topman van Rapid7?",
+      "a": "Sinds 1 juni 2026 is Wael Mohamed CEO van Rapid7. Hij volgde Corey Thomas op, die voorzitter van de raad van bestuur werd."
+    },
+    {
+      "q": "Is Metasploit van Rapid7?",
+      "a": "Ja. Metasploit, een veelgebruikte tool voor penetratietests, wordt door Rapid7 ontwikkeld en aangeboden."
+    },
+    {
+      "q": "Wat zijn concurrenten van Rapid7?",
+      "a": "Bekende andere aanbieders van kwetsbaarheidsbeheer en beheerde detectie zijn onder meer Tenable, Qualys, CrowdStrike en Arctic Wolf."
+    }
+  ],
+  "category": "markt",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Rapid7",
+    "Metasploit",
+    "InsightVM",
+    "MDR",
+    "Wael Mohamed",
+    "exposure management"
+  ],
+  "image_query": "security operations center",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Rapid7",
+      "title": "Rapid7 Announces Third Quarter 2026 Financial Results",
+      "url": "https://investors.rapid7.com/news/news-details/2026/Rapid7-Announces-Third-Quarter-2026-Financial-Results/default.aspx"
+    },
+    {
+      "name": "SEC",
+      "title": "Rapid7 fourth quarter 2025 results (Form 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1560327/000156032726000004/q42025rapid78-kex991.htm"
+    },
+    {
+      "name": "Rapid7",
+      "title": "Rapid7 Acquires IntSights",
+      "url": "https://www.rapid7.com/about/press-releases/rapid7-acquires-intsights/"
+    },
+    {
+      "name": "Rapid7",
+      "title": "Rapid7 acquires Noetic Cyber",
+      "url": "https://www.rapid7.com/about/press-releases/rapid7-acquires-cyber-asset-attack-surface-management-company-noetic-cyber/"
+    }
+  ],
+  "published": "2026-12-05T06:25:15+00:00",
+  "model": "redactie"
+}
