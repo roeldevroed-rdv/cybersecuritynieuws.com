@@ -1,0 +1,77 @@
+{
+  "id": "20261205-acht-lekken-in-zorgsoftware-openemr-actief-misbruikt-update-naar-8-5-0",
+  "slug": "acht-lekken-in-zorgsoftware-openemr-actief-misbruikt-update-naar-8-5-0",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Acht lekken in zorgsoftware OpenEMR actief misbruikt: update naar versie 8.5.0",
+  "tldr": "Aanvallers misbruiken acht lekken in OpenEMR, open source software voor elektronische patiëntdossiers. Ze stelen databasewachtwoorden en plaatsen webshells en een SSH-achterdeur. Versie 8.5.0 dicht alle acht lekken. Gebruik je OpenEMR, update dan direct en controleer je server op sporen van een inbraak.",
+  "meta_description": "Acht lekken in zorgsoftware OpenEMR worden actief misbruikt om wachtwoorden te stelen en achterdeuren te plaatsen. Update naar 8.5.0 en controleer je server.",
+  "body": "Aanvallers misbruiken acht beveiligingslekken in **OpenEMR**, een veelgebruikt open source pakket voor elektronische patiëntdossiers en praktijkbeheer. Dat meldt beveiligingsbedrijf VulnCheck, [schrijft BleepingComputer](https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/). De lekken zijn opgelost in **versie 8.5.0**, de nieuwste stabiele versie.\n\n## Wat doen de aanvallers?\n\nDe honeypots van VulnCheck registreerden tussen 9 en 27 november 1.053 aanvallen die specifiek op OpenEMR waren gericht. Volgens de onderzoekers begonnen aanvallers sommige lekken al binnen 24 uur na de bekendmaking te misbruiken. Bij de aanvallen werden wachtwoorden voor de database gestolen, webshells geplaatst en werd een SSH-achterdeur geïnstalleerd, zodat de aanvaller later terug kan komen.\n\nHet gaat om verschillende soorten lekken: het lezen en schrijven van bestanden, command injection, SQL-injectie en het omzeilen van de inlogcontrole. Vijf van de acht lekken waren al gedicht in versie 8.3.0, de rest in 8.5.0. De lekken staan nog niet op de lijst van actief misbruikte kwetsbaarheden van de Amerikaanse cyberdienst CISA.\n\n## Waarom is dit ernstig?\n\nOpenEMR bevat medische en persoonlijke gegevens van patiënten. Een aanvaller die de databasewachtwoorden in handen heeft, kan in principe alle dossiers inzien of meenemen. [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html) meldt in hetzelfde bericht dat ook twee lekken in de Veeam Service Provider Console worden misbruikt; daarover [schreven we eerder](/artikel/kritieke-lekken-in-veeam-service-provider-console-nu-actief-misbruikt/).\n\nHet is niet de eerste keer deze week dat zorgsoftware in het vizier ligt: ook in [Mirth Connect werden kritieke lekken gevonden](/artikel/kritieke-lekken-in-zorgsoftware-mirth-connect-standaardwachtwoord-geeft-controle/). Zijn er patiëntgegevens ingezien, lees dan [wat je moet doen bij een datalek](/artikel/datalek-wat-nu/).",
+  "actions": [
+    "Update OpenEMR direct naar versie 8.5.0.",
+    "Zorg dat de OpenEMR-server niet direct vanaf internet bereikbaar is, of alleen via een VPN.",
+    "Zoek op de server naar onbekende PHP-bestanden (webshells), onbekende SSH-sleutels en verdachte gebruikersaccounts.",
+    "Vervang na een update het databasewachtwoord en andere geheimen als je niet zeker weet dat de server schoon is.",
+    "Meld een inbraak waarbij patiëntgegevens zijn ingezien binnen 72 uur bij de Autoriteit Persoonsgegevens."
+  ],
+  "faq": [
+    {
+      "q": "Wat is OpenEMR?",
+      "a": "OpenEMR is gratis, open source software voor elektronische patiëntdossiers, afspraken en declaraties. Het wordt wereldwijd gebruikt door praktijken en klinieken."
+    },
+    {
+      "q": "Welke versie is veilig?",
+      "a": "Versie 8.5.0 dicht alle acht lekken die nu worden misbruikt. Oudere versies, ook 8.3.0, zijn nog kwetsbaar voor een deel van de lekken."
+    },
+    {
+      "q": "Hoe weet ik of mijn server is aangevallen?",
+      "a": "Kijk naar onbekende bestanden in de webmap, nieuwe SSH-sleutels of accounts en vreemde verbindingen. Twijfel je, laat dan een specialist meekijken."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "MKB"
+    ],
+    "sector": [
+      "Zorg"
+    ],
+    "technologie": [
+      "Open source"
+    ]
+  },
+  "keywords": [
+    "OpenEMR",
+    "zorgsoftware",
+    "patiëntdossier",
+    "VulnCheck",
+    "actief misbruikt",
+    "webshell"
+  ],
+  "image_query": "hospital computer",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+    },
+    {
+      "name": "The Hacker News",
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+    }
+  ],
+  "published": "2026-12-05T12:24:27+00:00",
+  "model": "redactie"
+}
