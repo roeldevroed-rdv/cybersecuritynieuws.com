@@ -1,0 +1,79 @@
+{
+  "id": "20261205-openai-en-anthropic-ai-modellen-vonden-zwakke-plekken-in-internetversleuteling",
+  "slug": "openai-en-anthropic-ai-modellen-vonden-zwakke-plekken-in-internetversleuteling",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "OpenAI en Anthropic: AI-modellen vonden zwakke plekken in versleuteling van het internet",
+  "tldr": "OpenAI en Anthropic bevestigen dat hun onderzoekers, los van elkaar, zwakke plekken hebben gevonden in cryptografie waar het internet op leunt. Dat gebeurde tijdens tests van nog niet uitgebrachte AI-modellen. Volgens de bedrijven is er geen directe dreiging voor het publiek, en zijn de nieuwe kwantumveilige standaarden niet geraakt. Welke versleuteling precies zwak is, zeggen ze niet.",
+  "meta_description": "OpenAI en Anthropic bevestigen dat AI-modellen zwakke plekken vonden in internetversleuteling. Geen directe dreiging, wel extra haast met kwantumveilige crypto.",
+  "body": "Onderzoekers van **OpenAI** en **Anthropic** hebben los van elkaar zwakke plekken gevonden in cryptografie die het internet gebruikt om verbindingen en gegevens te beveiligen. Dat maakten de twee AI-bedrijven zaterdag in een gezamenlijke verklaring bekend, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/). De ontdekkingen liggen ten grondslag aan de waarschuwing die de Amerikaanse overheid deze week gaf.\n\n## Wat hebben de bedrijven gevonden?\n\nDe zwakke plekken kwamen de afgelopen maanden aan het licht tijdens tests van AI-modellen die nog niet zijn uitgebracht. \"De zwakheden zitten in de onderliggende wiskunde en hebben altijd bestaan\", schrijven de bedrijven volgens [The Hacker News](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html). Ze meldden de bevindingen aan de Amerikaanse overheid en overlegden daarna over wat ze wanneer naar buiten zouden brengen.\n\nWelke vorm van versleuteling precies zwak is, staat niet in de verklaring. Er worden geen namen genoemd van bijvoorbeeld RSA of elliptische-curvecryptografie. In de beveiligingswereld wordt wel gespeculeerd over de veelgebruikte elliptische curve P-256, maar dat is niet bevestigd. Google kondigde eerder deze week aan dat Chrome vanaf maart 2027 [geen certificaten van CA's met P-256-sleutels meer vertrouwt](/artikel/chrome-vertrouwt-vanaf-maart-geen-certificaten-van-p-256-ca-sleutels-meer/); of dat met deze ontdekking samenhangt, is niet bevestigd.\n\n## Is mijn versleuteling nu onveilig?\n\nVolgens OpenAI en Anthropic vormen de zwakke plekken geen directe dreiging voor het publiek. Ook de nieuwe standaarden voor kwantumveilige cryptografie van het Amerikaanse NIST zijn volgens de bedrijven niet geraakt. Beide bedrijven willen hun eigen systemen in de eerste helft van 2027 overzetten op kwantumveilige versleuteling.\n\nVoor thuisgebruikers verandert er voorlopig niets: houd je browser, besturingssysteem en apps up-to-date, dan krijg je nieuwe versleuteling vanzelf. Voor organisaties is het wel een extra reden om haast te maken met de overstap waar ook het NCSC al op aandrong: [bereid je voor op kwantumcomputers die huidige versleuteling kraken](/artikel/ncsc-bereid-je-voor-op-kwantumcomputers-die-huidige-versleuteling-kraken/).",
+  "actions": [
+    "Houd browsers, besturingssystemen en apps up-to-date; zo krijg je nieuwe versleuteling automatisch.",
+    "Breng als organisatie in kaart waar je cryptografie gebruikt: certificaten, VPN's, SSH, e-mail en koppelingen met leveranciers.",
+    "Controleer of je certificaatketens P-256-sleutels van CA's gebruiken, met het oog op de Chrome-deadline van maart 2027.",
+    "Vraag leveranciers naar hun planning voor kwantumveilige cryptografie (NIST-standaarden).",
+    "Volg de adviezen van het NCSC over de overstap naar kwantumveilige versleuteling."
+  ],
+  "faq": [
+    {
+      "q": "Welke versleuteling is zwak?",
+      "a": "Dat hebben OpenAI en Anthropic niet bekendgemaakt. Er wordt gespeculeerd over de elliptische curve P-256, maar dat is niet bevestigd."
+    },
+    {
+      "q": "Moet ik als thuisgebruiker iets doen?",
+      "a": "Nee, niet direct. Volgens de bedrijven is er geen directe dreiging. Houd je apparaten en browser wel up-to-date."
+    },
+    {
+      "q": "Zijn kwantumveilige standaarden ook geraakt?",
+      "a": "Nee. Volgens OpenAI en Anthropic zijn de kwantumveilige standaarden van NIST niet geraakt door de gevonden zwakheden."
+    }
+  ],
+  "category": "ai",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": [
+      "Browsers",
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "OpenAI",
+    "Anthropic",
+    "cryptografie",
+    "versleuteling",
+    "P-256",
+    "kwantumveilig",
+    "post-quantum"
+  ],
+  "image_query": "encryption padlock digital",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+    },
+    {
+      "name": "The Hacker News",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+    }
+  ],
+  "published": "2026-12-05T20:24:49+00:00",
+  "model": "redactie",
+  "linkedin": true,
+  "linkedin_tekst": "OpenAI en Anthropic bevestigen dat hun onderzoekers, los van elkaar, zwakke plekken hebben gevonden in cryptografie waar het internet op leunt, tijdens tests van nog niet uitgebrachte AI-modellen. Volgens de bedrijven is er geen directe dreiging en zijn de kwantumveilige NIST-standaarden niet geraakt. Wel een duidelijk signaal om de overstap naar kwantumveilige versleuteling te versnellen. Alle details:"
+}
