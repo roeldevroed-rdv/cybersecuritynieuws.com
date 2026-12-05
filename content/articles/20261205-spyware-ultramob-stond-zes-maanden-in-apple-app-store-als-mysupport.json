@@ -52,7 +52,15 @@
     "iPhone"
   ],
   "image_query": "smartphone app store",
-  "image": null,
+  "image": {
+    "id": 6977552,
+    "file": "spyware-ultramob-stond-zes-maanden-in-apple-app-store-als-mysupport.jpg",
+    "alt": "Spyware UltraMob stond zes maanden in Apples App Store als app 'MySupport'",
+    "credit": "Sunriseforever",
+    "credit_url": "https://pixabay.com/users/Sunriseforever-6314823/",
+    "page_url": "https://pixabay.com/photos/smartphone-mobile-phone-google-games-6977552/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
