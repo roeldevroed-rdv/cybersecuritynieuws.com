@@ -53,7 +53,15 @@
     "post-quantum"
   ],
   "image_query": "encryption padlock digital",
-  "image": null,
+  "image": {
+    "id": 2890762,
+    "file": "openai-en-anthropic-ai-modellen-vonden-zwakke-plekken-in-internetversleuteling.jpg",
+    "alt": "OpenAI en Anthropic: AI-modellen vonden zwakke plekken in versleuteling van het internet",
+    "credit": "Tumisu",
+    "credit_url": "https://pixabay.com/users/Tumisu-148124/",
+    "page_url": "https://pixabay.com/photos/ssl-https-safety-computers-lock-2890762/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
