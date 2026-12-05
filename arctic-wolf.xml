@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Arctic Wolf</title>
+	<atom:link href="https://arcticwolf.com/feed/" rel="self" type="application/rss+xml" />
+	<link>https://arcticwolf.com/</link>
+	<description>The Leaders in Security Operations</description>
+	<lastBuildDate>Thu, 03 Dec 2026 19:26:58 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.1.5</generator>
+
+<image>
+	<url>https://arcticwolf.com/wp-content/uploads/2019/11/aw-favicon-rebrand-150x150.png</url>
+	<title>Arctic Wolf</title>
+	<link>https://arcticwolf.com/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Why QKS Group Named Arctic Wolf a Leader in AI SOC Automation</title>
+		<link>https://arcticwolf.com/resources/video/why-qks-group-named-arctic-wolf-a-leader-in-ai-soc-automation/</link>
+		
+		<dc:creator><![CDATA[Arctic Wolf]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 18:36:23 +0000</pubDate>
+				<category><![CDATA[Video]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=142387</guid>
+
+					<description><![CDATA[Dr. Andrew Aken of QKS Group explains why Arctic Wolf was named a Leader in the Q4 2026 QKS SPARK Matrix™ for AI SOC Automation.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Zero Trust</title>
+		<link>https://arcticwolf.com/resources/glossary-uk/what-is-zero-trust/</link>
+		
+		<dc:creator><![CDATA[Arctic Wolf]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 17:48:30 +0000</pubDate>
+				<category><![CDATA[Glossary - UK]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=66950</guid>
+
+					<description><![CDATA[What Is Zero Trust? Zero Trust security is a cybersecurity approach that grants no user, device, or application implicit trust. Systems verify every access request against identity, device health, and context before allowing it. Systems limit access to the minimum needed and repeat verification throughout each session. Key Points at a Glance Zero Trust removes <a href="https://arcticwolf.com/resources/glossary-uk/what-is-zero-trust/" class="more-link">...<span class="screen-reader-text">  Zero Trust</span></a>]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Zero Trust</title>
+		<link>https://arcticwolf.com/resources/glossary/zero-trust/</link>
+		
+		<dc:creator><![CDATA[Arctic Wolf]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 17:20:08 +0000</pubDate>
+				<category><![CDATA[Glossary]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=66740</guid>
+
+					<description><![CDATA[What Is Zero Trust? Zero Trust security is a cybersecurity approach that grants no user, device, or application implicit trust. Systems verify every access request against identity, device health, and context before allowing it. Systems limit access to the minimum needed and repeat verification throughout each session. Key Points at a Glance Zero Trust removes <a href="https://arcticwolf.com/resources/glossary/zero-trust/" class="more-link">...<span class="screen-reader-text">  Zero Trust</span></a>]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Aurora® Adaptive Threat Protection is Now Generally Available</title>
+		<link>https://arcticwolf.com/resources/blog/aurora-adaptive-threat-protection-is-now-generally-available/</link>
+		
+		<dc:creator><![CDATA[Mike McCleary]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 20:26:38 +0000</pubDate>
+				<category><![CDATA[Blog]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=142337</guid>
+
+					<description><![CDATA[Built to meet the moment, with AI-powered intent detection that is designed to disrupt attacks mid-flight and reverse them Ask a security practitioner how the work feels right now. You won&#8217;t hear fear. You&#8217;ll hear that they&#8217;re overwhelmed. Alerts are arriving faster than anyone can read them, new exploits are being published every day, and <a href="https://arcticwolf.com/resources/blog/aurora-adaptive-threat-protection-is-now-generally-available/" class="more-link">...<span class="screen-reader-text">  Aurora® Adaptive Threat Protection is Now Generally Available</span></a>]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Agentic Intrusions in the Wild: Familiar Tactics at an Unprecedented Speed</title>
+		<link>https://arcticwolf.com/resources/blog/agentic-intrusions-in-the-wild/</link>
+		
+		<dc:creator><![CDATA[Arctic Wolf Labs]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 19:17:57 +0000</pubDate>
+				<category><![CDATA[Blog]]></category>
+		<category><![CDATA[Adversary Research]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=142334</guid>
+
+					<description><![CDATA[Summary Agentic penetration testing frameworks are changing the economics and tempo of offensive cyber operations. From October 2026 to present, Arctic Wolf tracked threat actors using these frameworks to probe and exploit internet-facing applications, move laterally in compromised environments, and access sensitive data. The initial access methods and subsequent techniques we observed were not new; <a href="https://arcticwolf.com/resources/blog/agentic-intrusions-in-the-wild/" class="more-link">...<span class="screen-reader-text">  Agentic Intrusions in the Wild: Familiar Tactics at an Unprecedented Speed</span></a>]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Honeypot</title>
+		<link>https://arcticwolf.com/resources/glossary/honeypot/</link>
+		
+		<dc:creator><![CDATA[Arctic Wolf]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 20:29:43 +0000</pubDate>
+				<category><![CDATA[Glossary]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=142312</guid>
+
+					<description><![CDATA[What Is a Honeypot? A honeypot is a decoy computer system, service, or piece of data that security teams set up to attract attackers. It looks like a real target but serves no business purpose. Any interaction with it is a strong sign of malicious activity. Defenders use honeypots to detect intrusions early, study attacker <a href="https://arcticwolf.com/resources/glossary/honeypot/" class="more-link">...<span class="screen-reader-text">  Honeypot</span></a>]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>How Arctic Wolf’s Shadow AI Discovery Reports Your Organization’s AI Service Usage</title>
+		<link>https://arcticwolf.com/resources/technical-videos/how-arctic-wolfs-shadow-ai-discovery-reports-your-organizations-ai-service-usage/</link>
+		
+		<dc:creator><![CDATA[Arctic Wolf]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 20:10:30 +0000</pubDate>
+				<category><![CDATA[Technical Videos]]></category>
+		<category><![CDATA[Managed Detection and Response]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=142315</guid>
+
+					<description><![CDATA[This demo will illustrate how the Shadow AI Discovery Report provides an inventory of AI services, how they are being used and the associated risk using the telemetry already collected for Arctic Wolf’s MDR solution.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Meet the New Arctic Wolf Portal, Built for the AI Era</title>
+		<link>https://arcticwolf.com/resources/blog/meet-the-new-arctic-wolf-portal-built-for-the-ai-era/</link>
+		
+		<dc:creator><![CDATA[Arctic Wolf]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 15:00:33 +0000</pubDate>
+				<category><![CDATA[Blog]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=142265</guid>
+
+					<description><![CDATA[It’s never been harder to be a security practitioner. Organizations are being flooded with what feels like a tsunami of AI headlines and new risks while being asked to support their own organization’s safe use of AI. They must simultaneously protect their organization from AI, while also helping their organization leverage AI. The new Arctic <a href="https://arcticwolf.com/resources/blog/meet-the-new-arctic-wolf-portal-built-for-the-ai-era/" class="more-link">...<span class="screen-reader-text">  Meet the New Arctic Wolf Portal, Built for the AI Era</span></a>]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Shadow AI Discovery</title>
+		<link>https://arcticwolf.com/resources/datasheet/shadow-ai-discovery/</link>
+		
+		<dc:creator><![CDATA[Arctic Wolf]]></dc:creator>
+		<pubDate>Mon, 30 Nov 2026 22:34:52 +0000</pubDate>
+				<category><![CDATA[Datasheet]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=142261</guid>
+
+					<description><![CDATA[Discover and assess shadow AI usage across your organization. Shadow AI Discovery helps identify unmanaged AI tools, evaluate potential data exposure risks, and build a trusted AI inventory using telemetry already collected through Aurora® MDR.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Identity Threat Detection and Response (ITDR)</title>
+		<link>https://arcticwolf.com/resources/datasheet/identity-threat-detection-and-response-itdr/</link>
+		
+		<dc:creator><![CDATA[Arctic Wolf]]></dc:creator>
+		<pubDate>Mon, 30 Nov 2026 22:25:34 +0000</pubDate>
+				<category><![CDATA[Datasheet]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=142258</guid>
+
+					<description><![CDATA[Detect and respond to identity-based threats with the tools you already own. Arctic Wolf ITDR combines 24&#215;7 investigation, cross-domain correlation, and Active Response to help contain compromised accounts faster.]]></description>
+		
+		
+		
+			</item>
+	</channel>
+</rss>

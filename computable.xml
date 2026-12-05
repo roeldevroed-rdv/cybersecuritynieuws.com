@@ -1,0 +1,960 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	 xmlns:media="http://search.yahoo.com/mrss/" >
+
+<channel>
+	<title>Computable.nl</title>
+	<atom:link href="https://www.computable.nl/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.computable.nl</link>
+	<description>Computable.nl is het platform voor ict-professionals, met ondermeer dagelijks ict-nieuws, tienduizenden ict-achtergrondartikelen en expert-opinies.</description>
+	<lastBuildDate>Fri, 04 Dec 2026 16:11:34 +0000</lastBuildDate>
+	<language>nl-NL</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://www.computable.nl/wp-content/uploads/2023/06/cropped-favicon-55x55.png</url>
+	<title>Computable.nl</title>
+	<link>https://www.computable.nl</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Van hulp tot hallucinatie: dit zijn de kansen en risico’s van chatbots</title>
+		<link>https://www.computable.nl/2026/12/04/van-hulp-tot-hallucinatie-dit-zijn-de-kansen-en-risicos-van-chatbots/</link>
+					<comments>https://www.computable.nl/2026/12/04/van-hulp-tot-hallucinatie-dit-zijn-de-kansen-en-risicos-van-chatbots/#respond</comments>
+		
+		<dc:creator><![CDATA[Pim van der Beek]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
+				<category><![CDATA[Data & AI]]></category>
+		<category><![CDATA[AI & Automation]]></category>
+		<category><![CDATA[AI Governance]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Data & AI Governance]]></category>
+		<category><![CDATA[Data Quality]]></category>
+		<category><![CDATA[Generative AI]]></category>
+		<category><![CDATA[Overheid]]></category>
+		<category><![CDATA[chatbot]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=463618</guid>
+
+					<description><![CDATA[Van een besparing van tachtig procent op klantenservicepersoneel tot slechts tien procent van de gesprekken waarin een gemeentechatbot het juiste antwoord geeft. De kansen en risico’s van chatbots zijn enorm.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><strong>Van een besparing van tachtig procent op klantenservicepersoneel tot slechts tien procent van de gesprekken waarin een gemeentechatbot het juiste antwoord geeft. De kansen en risico’s van chatbots zijn enorm. Aan de hand van een publicatie van toezichthouders ACM en AP sommen we vijf kansen en acht risico’s op.</strong></p>
+
+
+
+<p class="wp-block-paragraph">Onlangs publiceerden toezichthouders ACM en AP een conceptversie van <a href="https://www.computable.nl/2026/11/30/chatbots-schieten-tekort-acm-en-ap-komen-met-leidraad/" data-type="link" data-id="https://www.computable.nl/2026/11/30/chatbots-schieten-tekort-acm-en-ap-komen-met-leidraad/">een leidraad voor chatbots</a>. Volgens de mededingingsautoriteit en de privacytoezichthouder schieten deze geautomatiseerde gesprekspartners namelijk nog vaak tekort. Nu deze digitale assistenten steeds meer worden ingezet voor klantcontact en dienstverlening, vragen de toezichthouders de markt om mee te denken om de kwaliteit van chatbots te verbeteren. Hier zijn de vijf belangrijke kansen en acht risico&#8217;s van chatbots die de toezichthouders zien.</p>
+
+
+
+<h5 class="wp-block-heading"><strong>Kansen van chatbots</strong></h5>
+
+
+
+<p class="wp-block-paragraph"><strong>#1 Chatbots kunnen tijd en kosten besparen</strong><br>De inschattingen voor de productiviteitswinst die chatbots kunnen opleveren, lopen uiteen van 30 tot 60 procent. Hierdoor is minder personeel nodig. Een Nederlands bedrijf rapporteert zelfs een besparing van 80 procent op klantenservicepersoneel dankzij chatbots (bron TNO).</p>
+
+
+
+<p class="wp-block-paragraph"><strong>#2 Meer aandacht voor moeilijkere vragen</strong><br>Medewerkers hebben minder tijd nodig voor het beantwoorden van routinematige vragen die geschikt zijn voor afhandeling door chatbots. Voorwaarde is wel dat de behaalde efficiëntiewinst niet volledig wordt vertaald in een vermindering van personeel. Bovendien kunnen chatbots het werk leuker maker doordat medewerkers minder eentonige, niet-routinematige vragen hoeven af te handelen.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>#3 Chatbots kunnen medewerkers ondersteunen</strong><br>Als een chatbot een vraag doorzet naar een medewerker, kan deze alvast een samenvatting van het gesprek geven. Dit voorkomt dat burgers of consumenten opnieuw dezelfde vragen moeten beantwoorden. Daarnaast kan de chatbot vragen gericht routeren naar medewerkers met specifieke kennis of expertise.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>#4 Toegang tot chatbots is laagdrempelig (voor sommigen)</strong>.<br>-Geen openingstijden en altijd beschikbaar<br>-Direct antwoord, zonder wachttijd.<br>-Beschikbaar in meerdere talen.<br>-Geschikt voor mensen die, om welke reden dan ook, geen menselijk contact wensen.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>#5</strong> <strong>Regie op informatie</strong><br>Een overheidsorganisatie waarmee de ACM en de AP hebben gesproken, noemde regie op informatie als beweegreden om een eigen chatbot te ontwikkelen. Daarmee wil de organisatie een eigen chatbot bieden die ze in eigen beheer hebben, als alternatief voor algemene chatbots, zoals ChatGPT of Gemini. De bezoekersaantallen op overheidswebsites laten recent een flinke daling zien, die in verband wordt gebracht met de komst van dit soort chatbots.</p>
+
+
+
+<h5 class="wp-block-heading">Risico’s van chatbots</h5>
+
+
+
+<p class="wp-block-paragraph"><strong>#1</strong> <strong>Chatbots geven lang niet altijd goede antwoorden</strong><br>Het is een bekend probleem dat chatbots verkeerde informatie kunnen geven (hallucineren) en de neiging hebben altijd een antwoord te geven, ook als dat fout is. Uit onderzoek naar chatbots van gemeenten blijkt zelfs dat chatbots slechts tien procent van de vragen correct beantwoorden. Onderzoek van de Klantenservice Federatie laat niet een veel beter resultaat zien: twaalf procent goed</p>
+
+
+
+<p class="wp-block-paragraph"><strong>#2 Chatbots kunnen ongepast en onrechtmatig handelen</strong><br>Zo bleek uit een experiment van een Amsterdamse onderzoeksgroep dat een chatbot kwetsbare ouderen herhaaldelijk probeerde over te halen een duurder abonnement te nemen. Een ander voorbeeld is een Zweeds bedrijf dat een boete kreeg van de mededingingsautoriteit voor misleiding, omdat een klantenservicechatbot weigerde een telefoonnummer te geven, terwijl de beschikbaarheid daarvan wettelijk verplicht was. Ook zijn voorbeelden bekend waarbij chatbots consumenten uitschelden.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>#3</strong> <strong>Chatbots kunnen onnodige obstakels (sludges) opwerpen</strong><br>Regelmatig komen meldingen binnen over chatbots waarbij mensen in een oneindige cirkel van dezelfde vragen of antwoorden (<em>loops</em>) van chatbots terechtkomen, zonder de mogelijkheid om een medewerker te spreken. Ook kunnen chatbots, bedoeld of onbedoeld, een extra drempel opwerpen om een medewerker te spreken, bijvoorbeeld doordat zij eerst heel veel informatie vragen. Dit soort onnodige frictie wordt in de literatuur <em>sludge</em> genoemd.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>#4</strong> <strong>Chatbots kunnen bias en discriminatie veroorzaken</strong><br>De achterliggende taalmodellen kunnen bijvoorbeeld impliciet of expliciet vooroordelen bevatten over bepaalde groepen mensen. Dit kan doorwerken in de antwoorden die ze geven en ertoe leiden dat verschillende personen op ongelijke wijze worden behandeld.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>#5 Chatbots zijn niet voor iedereen toegankelijk</strong><br>Sommige mensen kunnen minder goed overweg met digitale middelen. Denk bijvoorbeeld aan mensen met een beperking, ouderen of jongeren.<br><br><strong>#6</strong> <strong>Chatbots kunnen gemanipuleerd worden</strong><br>Dit geldt met name voor chatbots die gebruik maken van een taalmodel met weinig veiligheidsbeperkingen (guardrails). Door slimme instructies kan een chatbot worden beïnvloed (<em>prompt injection of adversarial prompting</em>). Recent hebben hackers daarmee de chatbot van Meta overgehaald toegang te geven tot ruim 20.000 Instagram-accounts, waaronder dat van Barack Obama. Ook is het mogelijk om ai zelf te gebruiken voor het manipuleren van chatbots (<em>ai-assisted prompt injection</em>).</p>
+
+
+
+<p class="wp-block-paragraph"><strong>#7</strong> <strong>Chatbots kunnen (onnodig) persoonsgegevens verwerken en persoons- en organisatiegegevens lekken</strong><br>Consumenten kunnen bijvoorbeeld, gevraagd of ongevraagd, hun volledige medische geschiedenis delen met chatbots, wat haaks staat op de bescherming van bijzondere persoonsgegevens en het principe van dataminimalisatie. Ook is het mogelijk om chatbots te manipuleren zodat zij informatie van consumenten of het bedrijf te lekken, zoals bij Meta gebeurde (zie het vorige punt). Bovendien kan de aanbieder van het onderliggende ai-model toegang krijgen tot persoonsgegevens wanneer persoonlijke informatie in een chatbot wordt ingevoerd.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>#8</strong> <strong>Voicebots kunnen het risico op voice cloning verhogen</strong><br>Wanneer oplichters toegang krijgen tot audio-opnames van een stem, kunnen zij daarmee ai-voicemodellen trainen. Met slechts een kort geluidsfragment kan een computergestuurde stem worden gegenereerd die exact klinkt als de stem uit de audio-opname. Uit onderzoek van de Rijksoverheid blijkt dat meer dan de helft van de Nederlanders het verschil niet hoort tussen echte en gekloonde stemmen van bekenden.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/04/van-hulp-tot-hallucinatie-dit-zijn-de-kansen-en-risicos-van-chatbots/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2025/10/shutterstock_2661462875.jpg" medium="image" />	</item>
+		<item>
+		<title>Kort: PostNL zet ai in voor extra pakketautomaten, drone verbindt ziekenhuizen over landsgrenzen (en meer)</title>
+		<link>https://www.computable.nl/2026/12/04/kort-postnl-zet-ai-in-voor-extra-pakketautomaten-drone-verbindt-ziekenhuizen-over-landsgrenzen-en-meer/</link>
+					<comments>https://www.computable.nl/2026/12/04/kort-postnl-zet-ai-in-voor-extra-pakketautomaten-drone-verbindt-ziekenhuizen-over-landsgrenzen-en-meer/#respond</comments>
+		
+		<dc:creator><![CDATA[Cees Visser]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 11:30:00 +0000</pubDate>
+				<category><![CDATA[Logistiek]]></category>
+		<category><![CDATA[Application Architecture]]></category>
+		<category><![CDATA[Onderwijs]]></category>
+		<category><![CDATA[Overheid]]></category>
+		<category><![CDATA[Security & Risk]]></category>
+		<category><![CDATA[Zorg]]></category>
+		<category><![CDATA[Drone]]></category>
+		<category><![CDATA[Kort]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=464749</guid>
+
+					<description><![CDATA[PostNL voorspelt met ai waar 5.600 nieuwe pakketautomaten nodig zijn, Isaca dicht kloof tussen cybersecuritykennis en praktijk, app vergelijkt tank- en laadprijzen inclusief omrijkosten, en Yorizon breidt werkplekonderzoek uit via Coppa Group.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><strong>In dit nieuwsoverzicht: PostNL voorspelt met ai waar 5.600 nieuwe pakketautomaten nodig zijn, Isaca dicht kloof tussen cybersecuritykennis en praktijk, app vergelijkt tank- en laadprijzen inclusief omrijkosten, en Yorizon breidt werkplekonderzoek uit via Coppa Group.</strong></p>
+
+
+
+<h5 class="wp-block-heading">PostNL zet ai in voor uitbreiding pakketautomaten</h5>
+
+
+
+<p class="wp-block-paragraph">PostNL gebruikt ai en geografische software van het technologiebedrijf <a href="https://www.esri.nl/nl-nl/home" target="_blank" rel="noopener">Esri Nederland</a> om te bepalen waar de komende jaren duizenden nieuwe pakketautomaten nodig zijn. Met behulp van consumentendata en voorspellende modellen brengt het postbedrijf toekomstige pakketvolumes en capaciteitsbehoeften op wijk- en postcodeniveau in kaart.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://www.postnl.nl/" target="_blank" rel="noopener">PostNL </a>beschikt over ruim 1.900 pakketautomaten, maar wil dat aantal uitbreiden naar circa 7.500. Het bedrijf verwacht dat in 2031 ongeveer veertig procent van alle pakketten via zogeheten out-of-homebezorging wordt afgehandeld. Het ai-model voorspelt toekomstige pakketvolumes en rekent verschillende scenario&#8217;s door. De geografische software ArcGIS vertaalt die gegevens naar kaarten en dashboards. Medewerkers kunnen daarmee zien waar tekorten dreigen en wat het effect is van nieuwe of verdwijnende locaties. Ook seizoenspieken, zoals rond de feestdagen, worden meegenomen.</p>
+
+
+
+<p class="wp-block-paragraph">Tussen 2024 en 2026 groeide het netwerk van pakketautomaten al met 65 procent. Volgens PostNL daalden tegelijkertijd de operationele kosten.</p>
+
+
+
+<h5 class="wp-block-heading">Ziekenhuizen testen internationaal transport medische goederen per drone</h5>
+
+
+
+<p class="wp-block-paragraph">Drie ziekenhuizen in Nederland, België en Duitsland starten in het eerste kwartaal van 2027 pilots met grensoverschrijdend dronevervoer van medische goederen. <a href="https://zuyderland.nl/" target="_blank" rel="noopener">Zuyderland</a>, Universitätsklinikum Aachen en Ziekenhuis Oost-Limburg onderzoeken binnen het project Eden-Medical hoe medicijnen, bloedproducten en medische hulpmiddelen sneller tussen ziekenhuizen kunnen worden vervoerd.</p>
+
+
+
+<p class="wp-block-paragraph">De proeven richten zich op specialistische geneesmiddelen, katheters, bloedproducten en menselijk weefsel. Doel is ook de logistieke, organisatorische en juridische voorwaarden voor internationaal dronevervoer in kaart te brengen. De technologie moet ziekenhuizen in de Euregio Maas-Rijn (grofweg rond de driehoek Maastricht, Aken en Luik) ook tijdens crises, zoals overstromingen en pandemieën, van essentiële medische goederen kunnen voorzien.</p>
+
+
+
+<p class="wp-block-paragraph">Aan het project doen naast de ziekenhuizen diverse kennisinstellingen en bedrijven uit Nederland, België en Duitsland mee, waaronder RWTH Aachen University en Maastricht University. Eden-Medical ontving eind oktober nog de Interreg Impactmaker Award 2026. Het project wordt mede gefinancierd door de Europese Unie via het Interreg Maas-Rijn-programma.</p>
+
+
+
+<h5 class="wp-block-heading">Isaca introduceert cybersecuritycertificaat voor starters</h5>
+
+
+
+<p class="wp-block-paragraph">Isaca heeft een nieuwe <a href="https://www.isaca.org/resources/cybersecurity" target="_blank" rel="noopener">cybersecuritycertificering</a> gelanceerd voor beginnende beveiligingsspecialisten en it-professionals die willen overstappen naar een securityfunctie. Met de Certified Cybersecurity Specialist (CCS) wil de internationale beroepsorganisatie het gat tussen theoretische kennis en praktische inzetbaarheid verkleinen. De certificering richt zich op praktische vaardigheden, risicobeoordeling en het beveiligen van systemen vanaf het ontwerp (<em>secure by design</em>). Ook dreigingsanalyse, privacy, gegevensbescherming en communicatie bij incidenten komen aan bod.</p>
+
+
+
+<p class="wp-block-paragraph">Aanleiding is dat bijna een derde van de informatiebeveiligingsprofessionals vindt dat recent afgestudeerden onvoldoende zijn voorbereid op cybersecurityuitdagingen in organisaties. CCS moet werkgevers meer zekerheid bieden over de praktische vaardigheden van nieuwe medewerkers. Voor de certificering is minimaal één jaar ervaring op het gebied van cybersecurity vereist. Isaca biedt daarnaast online-lesmateriaal, oefenvragen en een studiemanual aan.</p>
+
+
+
+<h5 class="wp-block-heading">Studenten-app rekent goedkoop tanken en laden door</h5>
+
+
+
+<p class="wp-block-paragraph">Vijf studenten Commerciële Economie van Hogeschool Leiden hebben de app Rijvoordeel gelanceerd. Die vergelijkt niet alleen brandstof- en stroomprijzen bij tankstations en laadpunten, maar rekent ook de extra kilometers mee die nodig zijn om er te komen. Een goedkoper tankstation kan door de omweg immers alsnog duurder uitpakken.</p>
+
+
+
+<p class="wp-block-paragraph">Gebruikers kunnen zoeken in hun omgeving of langs een geplande route. De app biedt drie opties: Snel, Goedkoop en Slim. Daarbij worden de brandstof- of laadkosten, extra rijafstand en benodigde reistijd meegewogen. De berekeningen zijn gebaseerd op beschikbare prijsgegevens en het opgegeven of geschatte autoverbruik.</p>
+
+
+
+<p class="wp-block-paragraph">Rijvoordeel ontstond in september van dit jaar als studieproject. Initiatiefnemer Boaz van Dijk ontwikkelde de app met ondersteuning van ai, zonder externe ontwikkelaars. De andere oprichters zijn Daan van Straalen, Rens Brantjes, Floris Soede en Quinten van der Hoorn. De <a href="https://apps.apple.com/nl/app/rijvoordeel/id6839412304" target="_blank" rel="noopener">gratis app</a> is beschikbaar voor iPhone via de Nederlandse App Store.</p>
+
+
+
+<h5 class="wp-block-heading">Yorizon sluit zich aan bij Coppa Group</h5>
+
+
+
+<p class="wp-block-paragraph">Het Rotterdamse onderzoeksbureau Yorizon wordt <a href="https://www.yorizongroup.com/nl/blog/yorizon-sluit-zich-aan-bij-coppa-group" target="_blank" rel="noopener">onderdeel</a> van Coppa Group. Met de aansluiting wil Yorizon zijn expertise in onderzoek naar de digitale werkplek uitbreiden naar de totale werkomgeving, inclusief huisvesting, facilitaire dienstverlening en organisatieontwikkeling.</p>
+
+
+
+<p class="wp-block-paragraph">Yorizon onderzoekt sinds vijftien jaar hoe medewerkers hun werkomgeving ervaren. Het bureau combineert medewerkerstevredenheidsonderzoek met data-analyse en benchmarking. Tot dusver lag de nadruk vooral op de digitale werkplek en it-tevredenheid. Binnen Coppa Group kan Yorizon deze expertise verbinden met kennis van fysieke werkplekken, facilitair management en organisatieadvies. Daarmee wil het organisaties helpen de samenhang tussen technologie, huisvesting en dienstverlening te verbeteren. Yorizon is sinds eind vorige maand onderdeel van Coppa Group, maar blijft onder eigen naam opereren.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/04/kort-postnl-zet-ai-in-voor-extra-pakketautomaten-drone-verbindt-ziekenhuizen-over-landsgrenzen-en-meer/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2026/12/shutterstock_2497610423-Wolf-photography-16x9-1.jpg" medium="image" />	</item>
+		<item>
+		<title>Elon Musk wappert bij ASML met lange bestellijst</title>
+		<link>https://www.computable.nl/2026/12/04/elon-musk-wappert-bij-asml-met-lange-bestellijst/</link>
+					<comments>https://www.computable.nl/2026/12/04/elon-musk-wappert-bij-asml-met-lange-bestellijst/#respond</comments>
+		
+		<dc:creator><![CDATA[Alfred Monterie]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 10:16:13 +0000</pubDate>
+				<category><![CDATA[Overheid]]></category>
+		<category><![CDATA[AI & Automation]]></category>
+		<category><![CDATA[Cloud & Infrastructure]]></category>
+		<category><![CDATA[Data & AI]]></category>
+		<category><![CDATA[Datacenter & Infrastructure]]></category>
+		<category><![CDATA[Chips]]></category>
+		<category><![CDATA[Datacenter]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=464731</guid>
+
+					<description><![CDATA[Elon Musk heeft bij ASML aangeklopt met een order van enkele tientallen miljarden dollars voor de levering van honderd EUV-systemen voor de vervaardiging van chips. Die zouden tussen komend jaar en 2030 moeten worden afgeleverd.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><strong>Elon Musk heeft bij ASML aangeklopt met een order van enkele tientallen miljarden dollars voor de levering van honderd EUV-systemen voor de vervaardiging van chips. Die zouden tussen komend jaar en 2030 moeten worden afgeleverd.</strong></p>
+
+
+
+<p class="wp-block-paragraph">De rijkste man ter wereld schermde al eerder met een megadeal die zelfs voor de Veldhovense fabrikant ongekend groot is. In het gunstigste geval kan de waarde ervan oplopen tot veertig miljard dollar. Dat meldt The Information, een doorgaans goed ingevoerde nieuwsbron. Een concrete opdracht ligt er evenwel nog niet. Het is bovendien onzeker of ASML zo&#8217;n omvangrijke bestelling aankan. Ook andere afnemers willen immers snel de meest geavanceerde chipmachines in huis hebben.</p>
+
+
+
+<p class="wp-block-paragraph">Volgens The Information houdt ASML in zijn capaciteitsplanning beperkt rekening met een bestelling van TeraFab, de megafabriek voor chips die Musk samen met Tesla en SpaceX/xAI in Texas wil realiseren. Een woordvoerster van ASML onthoudt zich desgevraagd van commentaar op de berichtgeving over Musks ambitieuze plannen.</p>
+
+
+
+<h5 class="wp-block-heading">Denkbeelden</h5>
+
+
+
+<p class="wp-block-paragraph">Afgelopen juni sprak Musk online tijdens een ASML-evenement in Den Bosch. Voor een aantal medewerkers was dat toen <a href="https://www.computable.nl/2026/06/08/deel-asml-engineers-pruimt-elon-musk-niet/?utm_source=chatgpt.com">reden</a> om een deel van de bijeenkomst over te slaan vanwege Musks omstreden denkbeelden en nauwe banden met president Trump.</p>
+
+
+
+<p class="wp-block-paragraph">In een <em>fireside chat</em> met ASML-topman Christophe Fouquet ontvouwde Musk zijn plannen voor een gigantisch ai-datacenter en de bijbehorende TeraFab. Het project werd aanvankelijk geraamd op 25 miljard dollar. Inmiddels wordt gesproken over een initiële investering van 55 miljard dollar, oplopend tot 119 miljard dollar. Musks honger naar chips is gigantisch.</p>
+
+
+
+<p class="wp-block-paragraph">Aanvankelijk dacht Musk met de minder complexe DUV-machines te kunnen volstaan, die bovendien sneller leverbaar zijn. Inmiddels zet hij in op EUV-technologie. Tesla heeft de chips nodig voor zijn auto&#8217;s en robots, terwijl SpaceX/xAI zeer krachtige chips wil inzetten in datacenters op aarde en in de ruimte.</p>
+
+
+
+<p class="wp-block-paragraph">Volgens bronnen zou ASML de plannen van Musk intern als uitzonderlijk ambitieus beoordelen. Het welslagen ervan hangt af van tal van technische en financiële mijlpalen. Ook de economische haalbaarheid is nog onzeker. De vraag is of Musk voldoende productievolume kan realiseren om zo&#8217;n megachipfabriek rendabel te maken. Anderzijds heeft een strategisch partnerschap met Musk ook aantrekkelijke kanten. De potentiële orderwaarde is immers enorm.</p>
+
+
+
+<h5 class="wp-block-heading">Dringen</h5>
+
+
+
+<p class="wp-block-paragraph">De bottleneck is de productiecapaciteit van ASML. Vorig jaar leverde de fabrikant 48 EUV-systemen af, ongeveer de helft van wat Musk nodig heeft. Dit jaar zullen dat er naar verwachting zo&#8217;n 65 zijn. Hoewel ASML de productiecapaciteit zo veel mogelijk opschaalt, is het nu al lastig om aan de totale vraag te voldoen. Voor 2029 en 2030 zijn al veel <a href="https://www.computable.nl/2026/10/14/asml-klanten-plaatsen-al-bestellingen-voor-2029-en-2030/?utm_source=chatgpt.com">vooruitbestellingen</a> geplaatst. Als daar een megaorder van Musk bijkomt, wordt het helemaal dringen.</p>
+
+
+
+<p class="wp-block-paragraph">Een onzekere factor is de export van de veel minder geavanceerde DUV-machines naar China. Het Amerikaanse Congres wil met de Match Act, die extraterritoriale werking heeft, deze uitvoer verder aan banden leggen. De Nederlandse regering en het parlement proberen de VS daarvan op alle mogelijke manieren te weerhouden.</p>
+
+
+
+<p class="wp-block-paragraph">Nederland wil een <a href="https://www.computable.nl/2026/11/27/kabinet-zint-op-harde-reactie-op-us-match-act/?utm_source=chatgpt.com">harde reactie</a> op deze wet. De <a href="https://www.computable.nl/2026/11/20/grote-zorgen-over-amerikaanse-exportcontroles-op-chipmachines/?utm_source=chatgpt.com">zorgen</a> zijn groot. Afgelopen maandag wist minister Sjoerd Sjoerdsma (Buitenlandse Handel) zich binnen de EU van steun te verzekeren. Premier Rob Jetten besprak de kwestie in Parijs met de Franse president Macron. Het kabinet wil Washington een hardere boodschap meegeven. De Tweede Kamer stuurde alvast een <a href="https://www.tweedekamer.nl/kamerstukken/kamervragen/detail?id=2026D62893&amp;did=2026D62893&amp;utm_source=chatgpt.com" target="_blank" rel="noopener">brief</a> aan Amerikaanse volksvertegenwoordigers. Daarin waarschuwt de Kamer dat de gewraakte wet de eeuwenlange samenwerking met de VS onder druk zet. De wet wordt gezien als een vorm van dwang, waarbij Amerika Nederland zijn wil oplegt. Dat is volgens de Kamer onaanvaardbaar.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/04/elon-musk-wappert-bij-asml-met-lange-bestellijst/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2025/12/shutterstock_2335919117-ASML.jpg" medium="image" />	</item>
+		<item>
+		<title>Op zoek naar de softwarebug die niemand zag</title>
+		<link>https://www.computable.nl/2026/12/04/op-zoek-naar-de-softwarebug-die-niemand-zag/</link>
+					<comments>https://www.computable.nl/2026/12/04/op-zoek-naar-de-softwarebug-die-niemand-zag/#respond</comments>
+		
+		<dc:creator><![CDATA[William Visterin]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 06:15:00 +0000</pubDate>
+				<category><![CDATA[Software & Development]]></category>
+		<category><![CDATA[Data & AI]]></category>
+		<category><![CDATA[IT Industry news]]></category>
+		<category><![CDATA[IT Strategy & Governance]]></category>
+		<category><![CDATA[Software Development]]></category>
+		<category><![CDATA[Software Engineering]]></category>
+		<category><![CDATA[Ai-model]]></category>
+		<category><![CDATA[bug]]></category>
+		<category><![CDATA[testen]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=464656</guid>
+
+					<description><![CDATA[AWS heeft tijdens zijn gebruikersconferentie re:Invent in Las Vegas Project Code Confidence, kortweg Project C2, aangekondigd. De techniek koppelt grote taalmodellen aan automated reasoning, een vakgebied dat wiskundige logica gebruikt. Volgens AWS spoort dat zeldzame bugs op.]]></description>
+										<content:encoded><![CDATA[
+<h3 class="wp-block-heading">AWS combineert ai met bewijsvoering om verborgen softwarefouten op te sporen</h3>
+
+
+
+<p class="wp-block-paragraph"><strong>AWS heeft tijdens zijn gebruikersconferentie re:Invent in Las Vegas Project Code Confidence, kortweg Project C2, aangekondigd. De techniek koppelt grote taalmodellen aan automated reasoning, een vakgebied dat wiskundige logica gebruikt. Volgens AWS spoort dat zeldzame bugs op die ook de beste ai-modellen over het hoofd zien.</strong></p>
+
+
+
+<p class="wp-block-paragraph">Naar eigen zeggen vond AWS zowat 800 bugs in 22 populaire opensourceprojecten en ontwikkelde het oplossingen voor de belangrijkste bugs, in samenwerking met de opensourcegemeenschappen. Het gaat om fouten die vooral opduiken wanneer veel onderdelen tegelijk werken of wanneer iets misgaat. De gevolgen lopen uiteen van een paar verloren bits data tot een volledig systeem dat uitvalt. &#8216;Nu agents steeds meer van onze code schrijven, is er meer code te controleren dan welk team ook handmatig kan nakijken&#8217;, stelde Marc Brooker van AWS tijdens zijn keynote op re:Invent<br><br>Daarnaast past AWS de techniek toe op Amazon Aurora (een relationele clouddatabase), Amazon DynamoDB (een nosql-database voor toepassingen op grote schaal) en Amazon Elastic Block Store (virtuele harde schijven voor cloudservers).<br><br>Het belang zit volgens AWS in de schaal. In 2015 zag het bedrijf een fout met een kans van één op een miljoen een paar keer per seconde optreden, omdat zeldzaam bij miljarden handelingen toch vaak voorkomt. Inmiddels gebeurt dat naar eigen zeggen duizenden keren per seconde, en met ai-agents zou dat aantal verder stijgen.</p>
+
+
+
+<h5 class="wp-block-heading">Bewijzen in plaats van proberen</h5>
+
+
+
+<p class="wp-block-paragraph">&#8216;Onze ervaring suggereert dat agents, zelfs met frontiermodellen, de problemen veroorzaakt door subtiele bugs in gedistribueerde systemen niet kunnen diagnosticeren en oplossen’, aldus Brooker. Er zijn simpelweg te veel mogelijke volgordes van gebeurtenissen om ze allemaal te testen. Project C2 kiest voor een andere aanpak: het gebruikt wiskundige logica om na te gaan of de software onder uiteenlopende omstandigheden correct functioneert.</p>
+
+
+
+<p class="wp-block-paragraph">Het systeem leest code en documentatie en leidt daaruit af wat de software hoort te doen. Vindt het een afwijking, dan bouwt het een test die de bug in de echte code aantoont, beoordeelt het de ernst en ontwikkelt en test het een oplossing.</p>
+
+
+
+<p class="wp-block-paragraph">Project C2 wordt in eerste instantie opengesteld voor een beperkt aantal klanten. Onafhankelijke bevestiging van de resultaten ontbreekt vooralsnog. Ook over prijs en beschikbaarheid in Europa is niets bekend.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/04/op-zoek-naar-de-softwarebug-die-niemand-zag/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2026/12/RIV26_D2_Keynote_2736a-1536x1024-1.jpg" medium="image" />	</item>
+		<item>
+		<title>Maak haast met post-quantumcryptografie</title>
+		<link>https://www.computable.nl/2026/12/04/maak-haast-met-post-quantumcryptografie/</link>
+					<comments>https://www.computable.nl/2026/12/04/maak-haast-met-post-quantumcryptografie/#respond</comments>
+		
+		<dc:creator><![CDATA[Alfred Monterie]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+				<category><![CDATA[Cryptography & Quantum Security]]></category>
+		<category><![CDATA[IT Industry news]]></category>
+		<category><![CDATA[IT Strategy & Governance]]></category>
+		<category><![CDATA[Post-Quantum Cryptography]]></category>
+		<category><![CDATA[Security & Risk]]></category>
+		<category><![CDATA[Cryptografie]]></category>
+		<category><![CDATA[Quantum computing]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=464668</guid>
+
+					<description><![CDATA[De overgang naar post-quantumcryptografie moet onmiddellijk worden versneld. De Amerikaanse geheime dienst NSA waarschuwt dat de bescherming van nationale veiligheidssystemen gevaar loopt als daar te lang mee wordt gewacht.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><strong>De overgang naar post-quantumcryptografie moet onmiddellijk worden versneld. De Amerikaanse geheime dienst NSA waarschuwt dat de bescherming van nationale veiligheidssystemen gevaar loopt als daar te lang mee wordt gewacht. Uitstellen van modernisering brengt gevoelige informatie bloot, verhoogt de kosten en verstoort kritieke missiesystemen. Ook het NCSC maakt zich zorgen.</strong></p>
+
+
+
+<p class="wp-block-paragraph">Ontwikkelingen op het gebied van ai verkorten mogelijk de duur waarmee bestaande beveiligingsmethoden in de toekomst kwetsbaar kunnen worden, stelt ook het Nationaal Cyber Security Centrum (NCSC). Hierdoor is het nog belangrijker dat organisaties werk maken van hun digitale beveiliging, aldus het NCSC. ‘Hoewel quantumcomputers de huidige beveiliging op dit moment nog niet kunnen doorbreken, is het niet verstandig om hiermee te wachten. De overstap naar nieuwe beveiliging kost namelijk tijd.’</p>
+
+
+
+<p class="wp-block-paragraph">Het is niet de eerste keer dat de Amerikaanse dienst NSA op deze risico’s <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" data-type="link" data-id="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank" rel="noopener">wijst</a>, maar dit keer liggen daar ontdekkingen aan ten grondslag die ai-bedrijven bij de Amerikaanse overheid hebben gemeld. Wat die ontdekkingen precies zijn, blijft onvermeld. Het gaat ook niet om een acute en wijdverbreide dreiging.</p>
+
+
+
+<h5 class="wp-block-heading">Ontsleutelen</h5>
+
+
+
+<p class="wp-block-paragraph">Volgens cybersecurity-expert Ronald Prins, medeoprichter van Hunt &amp; Hackett, zou je uit het NSA-alarm kunnen afleiden dat een aanvaller met veel middelen heel dichtbij het kraken van een bepaald systeem zit.</p>
+
+
+
+<p class="wp-block-paragraph">Het risico ligt bij vertrouwelijke data die lang waardevol blijft en die vandaag al kan worden onderschept om later te ontsleutelen. Prins: ‘En bij handtekeningen en ‘roots’ of ‘trust’ die je niet even snel vervangt. Daar moet je nu mee aan de slag, niet over vijf jaar.</p>
+
+
+
+<p class="wp-block-paragraph">De NSA die is gespecialiseerd in cryptografie, wijst erop dat niet alleen kritieke infrastructuur maar ook vrijwel elk aspect van moderne technologie afhankelijk is van cryptografie voor veilige communicatie en vertrouwde systemen.</p>
+
+
+
+<h5 class="wp-block-heading">Hardware-roots</h5>
+
+
+
+<p class="wp-block-paragraph">Firmware-handtekeningen en hardware-roots van vertrouwen brengen extra uitdagingen met zich mee, omdat hun cryptografische algoritmen gedurende de operationele levensduur van een apparaat moeilijk bij te werken zijn. Het niet implementeren van quantumbestendige beschermingen tijdens de ingebruikname kan blijvende kwetsbaarheden veroorzaken en kostbare vervanging van hardware vereisen. Organisaties moeten prioriteit geven aan de overgang naar post-quantumcryptografie voordat verouderde systemen kunnen worden uitgebuit.</p>
+
+
+
+<p class="wp-block-paragraph">Eigenaren, operators en leveranciers van National Security Systems (NSS) moeten snel overgaan tot de implementatie van de Commercial National Security Algorithm Suite 2.0 (CNSA 2.0), aldus de NSA. Verder dienen zij cryptografische afhankelijkheden &#8211; die straks kwetsbaar worden &#8211; te identificeren en moderniseringsplannen op te stellen.</p>
+
+
+
+<h5 class="wp-block-heading">Wiskunde</h5>
+
+
+
+<p class="wp-block-paragraph">In <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/" data-type="link" data-id="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/" target="_blank" rel="noopener">een tweede bericht</a> wijst de NSA erop dat de laatste ai-modellen in staat blijken om enkele van de meest complexe en voorheen onopgeloste vraagstukken in de wiskunde op te lossen. Dit probleemoplossend vermogen heeft concrete gevolgen voor de digitale beveiligingssystemen – vaak aangeduid als &#8216;cryptografische&#8217; systemen – die communicatienetwerken en andere digitale infrastructuur beschermen.</p>
+
+
+
+<p class="wp-block-paragraph">Ruim een jaar geleden wees Jan-Pieter D’Anvers, postdoctoraal onderzoeker aan KU Leuven, <a href="https://www.computable.nl/2025/08/21/als-we-data-veilig-willen-houden-moeten-we-ons-haasten/" data-type="link" data-id="https://www.computable.nl/2025/08/21/als-we-data-veilig-willen-houden-moeten-we-ons-haasten/">tijdens Cybersec Europe</a> erop dat traditionele encryptiemethoden straks niet meer veilig zijn. Hij noemde daarbij het asymmetrisch encryptiealgoritme RSA en de elliptische curve-cryptografie. Volledig homomorfe encryptie (FHE) is wel post-quantumveilig.</p>
+
+
+
+<p class="wp-block-paragraph">Het NCSC en het programma Quantumveilige Cryptografie NL (QvC-NL) onderschrijven <a href="https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography" data-type="link" data-id="https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography" target="_blank" rel="noopener">het stappenplan</a> voor de overgang naar quantumveilige cryptografie, zoals beschreven door de Europese Commissie. Voor de rijksovereid is de uitwerking van dit stappenplan in de <a href="https://open.overheid.nl/details/e5ed8acc-e60c-49b0-bda9-fc32fd24b457" data-type="link" data-id="https://open.overheid.nl/details/e5ed8acc-e60c-49b0-bda9-fc32fd24b457" target="_blank" rel="noopener">Rijksbrede Quantumstrategie</a> richtinggevend.  </p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/04/maak-haast-met-post-quantumcryptografie/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2026/12/shutterstock_2728992681.jpg" medium="image" />	</item>
+		<item>
+		<title>Huawei bouwt een ai-fabriek met tot wel een miljoen npu&#8217;s </title>
+		<link>https://www.computable.nl/2026/12/03/huawei-bouwt-een-ai-fabriek-met-tot-wel-een-miljoen-npus/</link>
+					<comments>https://www.computable.nl/2026/12/03/huawei-bouwt-een-ai-fabriek-met-tot-wel-een-miljoen-npus/#respond</comments>
+		
+		<dc:creator><![CDATA[Teus Molenaar]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[Datacenter & Infrastructure]]></category>
+		<category><![CDATA[Cloud & Infrastructure]]></category>
+		<category><![CDATA[Data & AI]]></category>
+		<category><![CDATA[Data Infrastructure]]></category>
+		<category><![CDATA[Datacenter]]></category>
+		<category><![CDATA[High Performance Computing]]></category>
+		<category><![CDATA[Hybrid & Multi-Cloud]]></category>
+		<category><![CDATA[IT Industry news]]></category>
+		<category><![CDATA[IT Strategy & Governance]]></category>
+		<category><![CDATA[IT Strategy & Transformation]]></category>
+		<category><![CDATA[Networking & Connectivity]]></category>
+		<category><![CDATA[Storage]]></category>
+		<category><![CDATA[ai-fabriek]]></category>
+		<category><![CDATA[Chips]]></category>
+		<category><![CDATA[Innovatie]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=464626</guid>
+
+					<description><![CDATA[De cijfers zijn duizelingwekkend: een SuperPoD (Point of Delivery) die kan opschalen tot een geïntegreerde ai-fabriek met een miljoen npu's (Neural Processing Units). Het gaat hier om de Atlas 960E SuperPoD, die Huawei afgelopen september 2026 onthulde tijdens de Huawei Connect-conferentie.]]></description>
+										<content:encoded><![CDATA[
+<h3 class="wp-block-heading">SuperPoD&#8217;s voor rekenkracht&nbsp;</h3>
+
+
+
+<p class="wp-block-paragraph"><strong>De cijfers zijn duizelingwekkend: een SuperPoD (Point of Delivery) die kan opschalen tot een geïntegreerde ai-fabriek met een miljoen npu&#8217;s (Neural Processing Units). Het gaat hier om de Atlas 960E SuperPoD, die Huawei afgelopen&nbsp;september 2026 onthulde tijdens de Huawei Connect-conferentie in Shanghai. &#8216;Samen zetten we de volgende stap richting de intelligente wereld&#8217;, zei David Wang, vicevoorzitter van de raad van bestuur en roterend voorzitter, verwijzend naar de opensourcegemeenschap.&nbsp;</strong></p>
+
+
+
+<p class="wp-block-paragraph">Tijdens Connect wordt het niet hardop gezegd, maar de Chinese techgigant neemt het op tegen het Amerikaanse Nvidia, de&nbsp;toonaangevende leverancier van ai-chips. De Amerikaanse overheid heeft Nvidia verboden zijn meest geavanceerde chips naar China te exporteren, uit angst dat het &#8216;land van de draak&#8217; de Verenigde Staten zal inhalen. Geen probleem, moet Wang gedacht hebben; dan bouwen we toch gewoon onze eigen slimme chips? Zo ontstonden in 2018 de Ascend-chips. Ze zijn gebaseerd op de Da Vinci-architectuur, Huawei&#8217;s eigen ai-chiparchitectuur die is ontworpen voor machine learning en deep learning. De Aziatische it-gigant heeft sindsdien niet stilgezeten.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Nvidia mag dan slimmere technologie gebruiken, Huawei pareert dit met grotere aantallen chips die als één geheel samenwerken dankzij zelfontwikkelde communicatietechnologie. De aanpak verschilt, maar het resultaat is hetzelfde: een moderne supercomputer die ai aandrijft.&nbsp;</p>
+
+
+
+<h5 class="wp-block-heading">Machinepark&nbsp;</h5>
+
+
+
+<p class="wp-block-paragraph">Wang betreedt dan ook trots het podium om de Atlas 960E SuperPoD te presenteren. Het is een machinepark (zo mag je het gerust noemen) dat opschaalt tot 4.096 npu&#8217;s, met een rekenkracht van 8 Eflops bij FP8-precisie en 16 Eflops bij FP4-precisie. FP4 is een uiterst compacte manier om getallen op te slaan voor ai-berekeningen. Traditionele computers gebruiken wellicht 32 bits (FP32) of 16 bits (FP16), terwijl FP4 slechts 4 bits per getal gebruikt. Het nieuwe systeem is ontwikkeld om de training en inferentie van ai-modellen met maximaal tien biljoen parameters te versnellen.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Maar de Ascend-chip is slechts een deel van het geheel. Om een ​​cluster goed te laten presteren, is ook een bus nodig die bits en bytes razendsnel heen en weer kan verplaatsen: de UnifiedBus. Hiermee kunnen duizenden Ascend-chips samenwerken alsof ze één grote ai-computer vormen. In plaats van dat elke npu uitsluitend via standaard Ethernet communiceert, maakt UnifiedBus gebruik van een hogesnelheids-interconnectarchitectuur die is ontworpen voor nauw geïntegreerde communicatie tussen rekencomponenten.&nbsp;</p>
+
+
+<div class="wp-block-image">
+<figure class="alignleft size-full is-resized"><img fetchpriority="high" decoding="async" width="863" height="647" src="https://www.computable.nl/wp-content/uploads/2026/12/Huawei-2-comp-afb-2.jpg" alt="" class="wp-image-464641" style="width:348px;height:auto" srcset="https://www.computable.nl/wp-content/uploads/2026/12/Huawei-2-comp-afb-2.jpg 863w, https://www.computable.nl/wp-content/uploads/2026/12/Huawei-2-comp-afb-2-300x225.jpg 300w, https://www.computable.nl/wp-content/uploads/2026/12/Huawei-2-comp-afb-2-767x575.jpg 767w, https://www.computable.nl/wp-content/uploads/2026/12/Huawei-2-comp-afb-2-730x547.jpg 730w" sizes="(max-width: 863px) 100vw, 863px" /><figcaption class="wp-element-caption">David Wang tijdens zijn presentatie.</figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">Dataverkeer verloopt niet alleen tussen chips; ook het geheugen maakt deel uit van het traject. Hiervoor heeft Huawei Hi-ONE ontworpen, een optische interconnect die enorme hoeveelheden data via glasvezel tussen onderdelen van het cluster verplaatst. Volgens Wang heeft Hi-ONE een transmissiecapaciteit van 7,2 Tbit/s en is het momenteel de enige NPO-oplossing in de sector met een geïntegreerde lichtbron. Near Packaged Optics (NPO) is een techniek waarbij optische (glasvezel)verbindingen direct naast de ai-chip worden geplaatst, zodat elektrische signalen een zo kort mogelijke afstand hoeven af ​​te leggen.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Door de integratie van 5.500 Hi-ONE-units heeft het systeem niet langer de 48.000 optische 800G-modules nodig die traditioneel vereist&nbsp;zijn om alle npu&#8217;s met elkaar te verbinden. Dit verlaagt het energieverbruik met meer dan 550 kilowatt. Tegelijkertijd verdubbelt de storingsvrije bedrijfstijd en bereikt het systeem een ​​beschikbaarheid van 99,8 procent.&nbsp;</p>
+
+
+
+<blockquote class="wp-block-quote has-text-align-center is-layout-flow wp-block-quote-is-layout-flow">
+<h5 class="wp-block-heading">&#8216;Geheugen vormt vaak de werkelijke flessenhals voor moderne ai-modellen&#8217;</h5>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph">Tijdens Connect maken de sprekers duidelijk dat ook het geheugen van de SuperPoD opmerkelijk is. De Atlas 960E beschikt over maximaal 1 PB aan HBM-geheugen (High-Bandwidth Memory); daarnaast past Huawei &#8216;unified memory addressing&#8217; toe, waardoor duizenden npu&#8217;s verspreid over meerdere fysieke nodes toegang hebben tot een gedeelde geheugenadresruimte.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Huawei maakt gebruik van unified memory addressing, waardoor meerdere fysieke nodes voor de software zichtbaar zijn als één enkel logisch systeem. UnifiedBus koppelt geheugen, opslag en rekenkracht aan elkaar, waardoor grote ai-modellen niet langer continu data tussen afzonderlijke servers hoeven te kopiëren.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Geheugen vormt vaak de werkelijke flessenhals voor moderne ai-modellen. Een model met biljoenen parameters past niet in het geheugen van een enkele chip. Het idee van Huawei is dat duizenden Ascend-npu&#8217;s hun HBM veel efficiënter kunnen delen via UnifiedBus en Hi-ONE. Het cluster gedraagt ​​zich vervolgens als één gigantische computer met één grote geheugenpool in plaats van als een traditioneel cluster van losse servers.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Huawei heeft de Atlas 960E SuperPoD aangekondigd als onderdeel van zijn productroadmap voor 2027 in China. Het is nog niet duidelijk wanneer het systeem in Europa op de markt komt.&nbsp;Je hoeft de SuperPoD niet daadwerkelijk aan te schaffen om hem te kunnen gebruiken. Je zou de rekenkracht via de cloud kunnen huren, vergelijkbaar met hoe men vroeger rekentijd op een mainframe inkocht. Ook is nog niet bekend wanneer die optie in Europa beschikbaar zal zijn.&nbsp;</p>
+
+
+
+<h5 class="wp-block-heading">OceanStor M900&nbsp;</h5>
+
+
+
+<p class="wp-block-paragraph">Het bedrijf had meer te tonen tijdens Huawei Connect: de OceanStor M900 Context Memory Storage. In zijn keynote &#8216;Advancing the Agentic World, Building a Solid Silicon Foundation&#8217; presenteerde&nbsp;David Wang&nbsp;dit opslagsysteem als een oplossing voor de toenemende geheugenbehoeften van grootschalige ai-inferentie. Traditioneel gpu-geheugen en dram lopen tegen beperkingen aan qua capaciteit en kosten. De OceanStor M900 Context Memory Storage is bedoeld om die grens te doorbreken door een gedeelde geheugenruimte op petabyteschaal te creëren, waarin on-chip geheugen, DRAM en SSD-opslag samenwerken.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">De boodschap van roterend voorzitter David Wang: de toekomst van ai wordt niet alleen beperkt door rekenkracht, maar vooral door geheugen en datatransport. De OceanStor M900 moet die geheugenbarrière doorbreken door opslag in te zetten als verlengstuk van het ai-geheugen.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">&#8216;Dit markeert een verschuiving in de ai-infrastructuur: van een rekenkrachtgericht model naar een nauwe samenwerking tussen rekenkracht, netwerken en opslag. Het zal helpen om de rekenkracht van SuperPoDs volledig te benutten,&#8217; aldus David Wang.&nbsp;</p>
+
+
+<div class="wp-block-image">
+<figure class="alignright size-large is-resized"><img decoding="async" width="1024" height="576" src="https://www.computable.nl/wp-content/uploads/2026/12/huawei-2-comp-afb-3-1024x576.jpg" alt="" class="wp-image-464635" style="aspect-ratio:1.7778110373353653;width:372px;height:auto" srcset="https://www.computable.nl/wp-content/uploads/2026/12/huawei-2-comp-afb-3-1024x576.jpg 1024w, https://www.computable.nl/wp-content/uploads/2026/12/huawei-2-comp-afb-3-300x169.jpg 300w, https://www.computable.nl/wp-content/uploads/2026/12/huawei-2-comp-afb-3-768x432.jpg 768w, https://www.computable.nl/wp-content/uploads/2026/12/huawei-2-comp-afb-3-1536x864.jpg 1536w, https://www.computable.nl/wp-content/uploads/2026/12/huawei-2-comp-afb-3-375x211.jpg 375w, https://www.computable.nl/wp-content/uploads/2026/12/huawei-2-comp-afb-3-800x450.jpg 800w, https://www.computable.nl/wp-content/uploads/2026/12/huawei-2-comp-afb-3-970x546.jpg 970w, https://www.computable.nl/wp-content/uploads/2026/12/huawei-2-comp-afb-3.jpg 1600w" sizes="(max-width: 1024px) 100vw, 1024px" /><figcaption class="wp-element-caption">Van Acht Logistics heeft fors geïnvesteerd in duurzame energie [Foto: Van Acht Logistics].</figcaption></figure>
+</div>
+
+
+<p class="has-jbu-info-light-color-background-color has-background wp-block-paragraph"><strong>Waarom Nederland belangrijk is</strong><br><br>Gert Jan van Eck en Victor Qian, leden van de directie van Huawei Benelux &amp; Ierland, geven aan dat de Benelux-regio van groot belang is voor de Chinese it-leverancier. Qian wijst erop dat ai niet alleen om chips draait, maar een &#8216;vijflaagse taart&#8217; is – zoals de inmiddels omstreden&nbsp;Jensen Huang, ceo van Nvidia, het omschreef: energie onderop, gevolgd door chips, infrastructuur, modellen en daarboven de applicaties. &#8216;Huawei boekt op al deze lagen snelle vooruitgang.&#8217;<br><br>Van Eck merkt op dat Nederland voor diverse maatschappelijke en economische uitdagingen staat, zoals netcongestie. Huawei kan hierbij helpen met expertise en producten voor energieopwekking, -opslag en -distributie. Hij noemt Kwetters, een Nederlands familiebedrijf dat deel uitmaakt van de Hardeman Egg Group. Het is een van Europa&#8217;s grootste leveranciers van consumptie-eieren en levert aan supermarkten, de voedingsmiddelenindustrie en eierverwerkende bedrijven. &#8216;Dankzij onze oplossingen beschikken zij over het eerste industriële microgrid van Nederland en opereren ze grotendeels onafhankelijk van het elektriciteitsnet.&#8217; De installatie, die in februari 2025 werd voltooid, bestaat uit zes batterijcontainers met een totale opslagcapaciteit van 12 MWh en een vermogen van 6 MW. Het systeem helpt het bedrijf de energievraag te beheren en de afhankelijkheid van het elektriciteitsnet te verminderen.<br><br>Van Acht Logistics heeft ook fors geïnvesteerd in eigen energieopwekking en -opslag. Het is een Nederlands familiebedrijf in de logistieke sector dat zich voornamelijk richt op opslag, warehousing, koel- en vriesopslag en transportdiensten, en het bedrijf is al sinds 1930 actief. Het energieopslagsysteem in Veghel is het grootste batterijopslagsysteem van Huawei in de Benelux. <br><br>Van Eck verwijst naar <a href="https://www-file.huawei.com/dam/asset/view/5e206f0dd3134fe287673302bf93fe01.pdf" data-type="link" data-id="https://www-file.huawei.com/dam/asset/view/5e206f0dd3134fe287673302bf93fe01.pdf" target="_blank" rel="noopener">een recent rapport</a> van SEO Amsterdam Economics over Huawei Nederland. De belangrijkste conclusie is dat Huawei in de periode 2020-2024 ongeveer 1,2 miljard euro heeft bijgedragen aan de Nederlandse economie en jaarlijks gemiddeld 1.630 voltijdbanen heeft ondersteund. Het rapport omschrijft Huawei als een belangrijke speler in de Nederlandse ict-sector en concludeert dat het bedrijf niet alleen direct banen creëert, maar ook aanzienlijke economische effecten teweegbrengt via toeleveranciers en consumentenbestedingen.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Lees ook het magazine-artikel <a href="https://computable.nl/e-magazine/editie-09-2026/huawei-in-beeld-0906/" data-type="link" data-id="https://computable.nl/e-magazine/editie-09-2026/huawei-in-beeld-0906/" target="_blank" rel="noopener">Huawei in beeld &#8211; ‘Wie ons kent vertrouwt ons’</a>.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/03/huawei-bouwt-een-ai-fabriek-met-tot-wel-een-miljoen-npus/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2026/12/Huawei-2-comp-afb-1.jpg" medium="image" />	</item>
+		<item>
+		<title>AWS is meer dan ooit een se­cu­ri­ty­be­drijf</title>
+		<link>https://www.computable.nl/2026/12/03/aws-is-meer-dan-ooit-een-securitybedrijf/</link>
+					<comments>https://www.computable.nl/2026/12/03/aws-is-meer-dan-ooit-een-securitybedrijf/#respond</comments>
+		
+		<dc:creator><![CDATA[William Visterin]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 15:30:00 +0000</pubDate>
+				<category><![CDATA[IT Strategy & Governance]]></category>
+		<category><![CDATA[Cloud & Infrastructure]]></category>
+		<category><![CDATA[Data & AI]]></category>
+		<category><![CDATA[Datacenter & Infrastructure]]></category>
+		<category><![CDATA[IT Industry news]]></category>
+		<category><![CDATA[Security & Risk]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[ai-agents]]></category>
+		<category><![CDATA[cloud]]></category>
+		<category><![CDATA[Cybercrime]]></category>
+		<category><![CDATA[data]]></category>
+		<category><![CDATA[Datacenter]]></category>
+		<category><![CDATA[weerbaarheid]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=464569</guid>
+
+					<description><![CDATA[Hoe kunnen we ai-agenten vertrouwen? Hoe houden we hun kosten onder controle? En hoe beveiligen we ze? Die vragen stonden centraal tijdens re:Invent van AWS. De cloudgigant investeert verder in rekenkracht, maar legt steeds meer nadruk op de beheersbaarheid van artificiële intelligentie.]]></description>
+										<content:encoded><![CDATA[
+<h3 class="wp-block-heading">Event | AWS re:Invent</h3>
+
+
+
+<p class="wp-block-paragraph"><strong>Hoe kunnen we ai-agenten vertrouwen? Hoe houden we hun kosten onder controle? En hoe beveiligen we ze? Die drie vragen stonden centraal tijdens de openingskeynote van re:Invent, de gebruikersconferentie van AWS in Las Vegas. De cloudgigant investeert verder in rekenkracht, maar legt steeds meer nadruk op de beheersbaarheid van artificiële intelligentie.</strong></p>
+
+
+
+<p class="wp-block-paragraph">AWS pakt traditiegetrouw uit met nieuwe chips en krachtigere infrastructuur, waaronder de vijfde generatie van zijn Graviton-processor en de vierde generatie van zijn Trainium-ai-chip.</p>
+
+
+
+<p class="wp-block-paragraph">Ook de samenwerking met Nvidia wordt verder uitgebouwd. Maar in wat AWS-ceo Matt Garman omschrijft als het jaar van de ai-agenten, springen vooral vier andere ontwikkelingen en aankondigingen in het oog.</p>
+
+
+
+<h5 class="wp-block-heading">1. Ai-agenten moeten binnen de lijntjes kleuren</h5>
+
+
+
+<p class="wp-block-paragraph">Hoe meer autonomie bedrijven aan ai-agenten geven, hoe belangrijker het wordt om hun gedrag te kunnen controleren. AWS schuift hiervoor een raamwerk naar voren onder de noemer <em>trust in depth</em>. ‘Een aanpak die securityteams al jaren gebruiken’, benadrukt Garman. <em>Scope</em>, <em>know</em>, <em>bound</em> en <em>observe</em> vormen hierbij de vier sleutelbegrippen: de opdracht afbakenen, de agent kennen, grenzen opleggen en zijn gedrag monitoren.</p>
+
+
+
+<p class="wp-block-paragraph">Ook het zogenaamde <em>automated reasoning</em> speelt hierbij een belangrijke rol. Met AWS Greenlight introduceert het bedrijf een dienst die via wiskundige logica controleert of ai-agenten zich aan vooraf bepaalde regels houden. ‘Het helpt vliegmaatschappij Delta Air Lines bijvoorbeeld om ervoor te zorgen dat elke boeking de regels volgt. En dat alle leden van een gezin bij een herboeking op hetzelfde vliegtuig zitten.’</p>
+
+
+
+<p class="wp-block-paragraph">Cruciaal is dat die regels buiten de agent zelf worden afgedwongen. Dat moet bedrijven toelaten om ook gevoelige taken, zoals financiële transacties, aan autonome agenten toe te vertrouwen.</p>
+
+
+
+<h5 class="wp-block-heading"><strong>2. Cybersecurity op machinesnelheid</strong></h5>
+
+
+
+<p class="wp-block-paragraph">Omdat cybercriminelen eveneens ai inzetten, moet ook de verdediging sneller. ‘Het securitylandschap is de voorbije negen maanden grondig veranderd’, aldus Garman, die onder meer verwijst naar de opkomst van krachtige ai-modellen van Anthropic. ‘Voor dat nieuwe landschap heb je een nieuwe aanpak nodig.’<br><br>AWS breidt zijn autonome securitydienst Continuum uit op drie fronten: de beveiliging van de softwaretoeleveringsketen, het detecteren en afweren van cyberaanvallen en de beveiliging van ai-agenten zelf.<br><br>Samen met de bestaande functionaliteiten voor het opsporen van softwarelekken en het uitvoeren van penetratietests wil AWS zo de volledige levenscyclus van software beveiligen, van ontwikkeling tot productie.</p>
+
+
+
+<p class="wp-block-paragraph">Opvallend is dat Continuum ook zogenoemde <em>shadow agents</em> opspoort: ai-agenten die buiten het medeweten van de it-afdeling actief zijn. Dat gebeurt niet alleen binnen AWS, maar ook in de cloudomgevingen van Microsoft en Google.</p>
+
+
+
+<h5 class="wp-block-heading">3. Een rem op de ai-factuur</h5>
+
+
+
+<p class="wp-block-paragraph">Autonome agenten voeren soms tientallen opdrachten uit om één taak te voltooien. Dat maakt hun kosten moeilijk voorspelbaar. ‘Kosten is een van de belangrijkste factoren die organisaties verhinderen om ai in productie in te zetten’, aldus Matt Garman.</p>
+
+
+
+<p class="wp-block-paragraph">Met Amazon Bedrock Gateway kunnen bedrijven bepalen welke ai-modellen hun medewerkers mogen gebruiken en budgetlimieten per gebruiker of team instellen. Het aanbod van modellen bij AWS breidt intussen verder uit.<br><br>Naast modellen van onder meer Anthropic, Meta, OpenAI en DeepSeek lanceert AWS nu ook Amazon Ergo, een eigen model dat specifiek is ontwikkeld voor softwareontwikkeling en complexe professionele taken. Omdat de modelgewichten vrij beschikbaar zijn, kunnen bedrijven het ook op hun eigen infrastructuur draaien en aanpassen met eigen data.</p>
+
+
+
+<p class="wp-block-paragraph">Daarnaast introduceert AWS <em>smart routing</em>, waarbij automatisch een geschikt ai-model per opdracht wordt geselecteerd. Volgens eerste tests van AWS kan dat de kosten van modelgebruik tot de helft terugbrengen, bij een vergelijkbare kwaliteit.</p>
+
+
+
+<p class="wp-block-paragraph">De aankondigingen passen in de groeiende aandacht voor de economische aspecten van ai- en tokengebruik, ook wel <em>tokenomics</em> genoemd.</p>
+
+
+
+<h5 class="wp-block-heading">4. Agenten worden grootverbruikers van data</h5>
+
+
+<div class="wp-block-image">
+<figure class="alignright is-resized"><img decoding="async" src="https://www.computable.be/wp-content/uploads/sites/2/2026/12/RIV26_D3_GarmanKeynote_3489a-1024x683.jpg" alt="" class="wp-image-90451" style="width:344px;height:auto"/><figcaption class="wp-element-caption">AWS-ceo Matt Garman tijdens AWS re:Invent 2026<br>[Foto: Noah Berger]</figcaption></figure>
+</div>
+
+
+<p class="wp-block-paragraph">Ook de data-infrastructuur wordt aangepast aan ai-agenten. ‘Agents zijn de supergebruikers van data’, stelt Matt Garman in zijn keynote. ‘Eenvoudige querying, snelheid, efficiëntie en begrip van data vormen de bouwstenen van een ideale datafundering’, zo somt hij op.</p>
+
+
+
+<p class="wp-block-paragraph">Voor de eerste drie vereisten omarmt AWS de opensource-analysetechnologie DuckDB om data sneller en goedkoper te bevragen. ‘DuckDB is de volgende generatie van analytics op AWS’, zo klinkt het.</p>
+
+
+
+<p class="wp-block-paragraph">Maar agenten hebben ook context nodig. Met AWS Context, dat eerder werd aangekondigd en nu algemeen beschikbaar is, helpt AWS agenten om bedrijfsgegevens, bedrijfsregels en onderlinge verbanden beter te begrijpen. Bij de Spaanse bank BBVA steeg de nauwkeurigheid van antwoorden bij het inschatten van kredietrisico’s volgens AWS bij eerste tests van 54 naar 89 procent.<br><br>Hoewel verschillende aangekondigde diensten en functionaliteiten zich nog in de previewfase bevinden, is de rode draad duidelijk: de volgende fase van ai draait niet alleen om wat agenten kunnen, maar vooral om wat bedrijven hen verantwoord kunnen laten doen. ‘Er is geen betere tijd om een builder te zijn’, besluit Garman.<br></p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/03/aws-is-meer-dan-ooit-een-securitybedrijf/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2026/12/RIV26_D2_General_0420a-1536x1024-1.jpg" medium="image" />	</item>
+		<item>
+		<title>Nederlandse R&#038;D Top 50: ASML grote ster, daarna weinig gefonkel</title>
+		<link>https://www.computable.nl/2026/12/03/nederlandse-rd-top-50-asml-grote-ster-daarna-weinig-gefonkel/</link>
+					<comments>https://www.computable.nl/2026/12/03/nederlandse-rd-top-50-asml-grote-ster-daarna-weinig-gefonkel/#respond</comments>
+		
+		<dc:creator><![CDATA[Alfred Monterie]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 15:00:00 +0000</pubDate>
+				<category><![CDATA[IT Strategy & Governance]]></category>
+		<category><![CDATA[IT Governance & Control]]></category>
+		<category><![CDATA[IT Industry news]]></category>
+		<category><![CDATA[IT Leadership]]></category>
+		<category><![CDATA[IT Strategy & Transformation]]></category>
+		<category><![CDATA[Leadership & organisation]]></category>
+		<category><![CDATA[Marktbewegingen]]></category>
+		<category><![CDATA[Operating Models]]></category>
+		<category><![CDATA[Innovatie]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=464542</guid>
+
+					<description><![CDATA[In Nederland doen steeds minder bedrijven aan onderzoek en ontwikkeling. De groei in research &#038; development-uitgaven werd in 2025 met name gedreven door een beperkt aantal grote spelers. ASML domineert daarbij sterk.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><strong>In Nederland doen steeds minder bedrijven aan onderzoek en ontwikkeling. De groei in research &amp; development-uitgaven werd in 2025 met name gedreven door een beperkt aantal grote spelers. ASML domineert daarbij sterk.</strong></p>
+
+
+
+<p class="wp-block-paragraph">Dat blijkt uit een nieuwe <a href="http://tno.nl/nl/newsroom/2026/12/top-50-meest-intensieve-bedrijven/" data-type="link" data-id="http://tno.nl/nl/newsroom/2026/12/top-50-meest-intensieve-bedrijven/" target="_blank" rel="noopener">TNO-analyse</a> bij de R&amp;D Top 50 van Technisch Weekblad, VNO-NCW en TNO. In internationaal perspectief blijft Nederland achterlopen. We investeren minder in R&amp;D dan vergelijkbare economieën, aldus TNO.</p>
+
+
+
+<p class="wp-block-paragraph">De vijftig grootste private r&amp;d-investeerders uit <a href="https://tw.nl/wp-content/uploads/2026/12/TW-RD-Top-50-2026-1.pdf" data-type="link" data-id="https://tw.nl/wp-content/uploads/2026/12/TW-RD-Top-50-2026-1.pdf" target="_blank" rel="noopener">de R&amp;D Top 50</a> gaven in 2025 samen bijna 9 miljard euro uit aan onderzoek en ontwikkeling in Nederland. Bij de bedrijven met cijfers over zowel 2024 als 2025 stegen de uitgaven met 5,5 procent.</p>
+
+
+
+<h5 class="wp-block-heading">Geflatteerd&nbsp;</h5>
+
+
+
+<p class="wp-block-paragraph">Dat lijkt heel gezond, maar de enorme r&amp;d-inspanningen van ASML flatteren <a href="https://tw.nl/rd-top-50/" data-type="link" data-id="https://tw.nl/rd-top-50/" target="_blank" rel="noopener">het beeld</a> enorm. De chipmachine-maker is veruit de grootste r&amp;d-investeerder van Nederland. Het bedrijf verhoogde zijn Nederlandse r&amp;d-uitgaven met 11,7 procent (350 miljoen euro) tot bijna 3,4 miljard euro. Dat is meer dan de nummers twee tot en met twaalf samen.</p>
+
+
+
+<p class="wp-block-paragraph">Booking.com passeert Philips en staat met 641 miljoen euro op de tweede plaats. Nieuwkomers in de lijst MSD (farma) en chipfabrikant NXP komen direct binnen op respectievelijk plaats vijf en zes.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">De groei is minder breed gedragen dan een jaar geleden. Ongeveer <a href="https://tw.nl/rd-top-50/bedrijfskaarten/" data-type="link" data-id="https://tw.nl/rd-top-50/bedrijfskaarten/" target="_blank" rel="noopener">de helft van de bedrijven</a> verhoogde zijn r&amp;d-uitgaven, tegenover 80 procent in de vorige editie. In absolute bedragen is ASML bovendien veruit de grootste groeier: de toename van ruim 350 miljoen euro is groter dan de gezamenlijke 333 miljoen euro van de 24 andere bedrijven waarvan de uitgaven stegen.</p>
+
+
+
+<h5 class="wp-block-heading">Weinig opwekkend</h5>
+
+
+
+<p class="wp-block-paragraph">TNO is bezorgd over deze trend. ‘ASML mag de grote ster zijn, daarachter gebeurt niet zoveel,&#8217; zegt hoofdeconoom Marcel de Heide. Zonder ASML is het beeld weinig opwekkend. De Heide vergelijkt als voorbeeld de top tien uit 2025 met die uit 2015, en ziet weinig verschillen. &#8216;Er staan maar drie nieuwe noteringen in de top tien. Kijk je naar de groei in r&amp;d-uitgaven binnen die top tien, dan is er ongeveer 2,7 miljard meer uitgegeven in die tien jaar. Probleem is alleen dat daarvan 2,6 miljard door ASML is uitgegeven.&#8217;</p>
+
+
+
+<p class="wp-block-paragraph">Twaalf bedrijven verhoogden hun uitgaven voor onderzoek en ontwikkeling percentueel harder dan ASML. Daaronder zijn digitale dienstverleners als Uber en Booking.com, technologie- en machinebouwbedrijven als Damen Shipyards, Vanderlande, Lely en Sioux Technologies en de scale-up Nearfield Instruments, maker van meetapparatuur voor de chipindustrie.</p>
+
+
+
+<h5 class="wp-block-heading">Nieuwe generatie</h5>
+
+
+
+<p class="wp-block-paragraph">TNO ziet wel een nieuwe generatie r&amp;d-intensieve ondernemingen opkomen. Tien start- en scale-ups uit de analyse investeren samen ongeveer 92 miljoen euro in innovatie en hebben bijna zeshonderd medewerkers in Nederland. Negen van de tien verwachten hun uitgaven op dit vlak de komende drie jaar verder te verhogen. Hun technologiepositie ontwikkelt zich snel. Sinds 2020 is de patentbasis van de start- en scale-ups in de Top 50 bijna achttien keer zo groot geworden, tegenover een factor vijf voor de gehele Top 50.</p>
+
+
+
+<p class="wp-block-paragraph">Nederland scoort internationaal relatief goed op fundamenteel en toegepast onderzoek. De uitdaging is daarmee niet alleen om méér kennis te ontwikkelen, maar vooral ook om die kennis in Nederland om te zetten in producten, processen en nieuwe bedrijvigheid, aldus het onderzoeksinstituut.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/03/nederlandse-rd-top-50-asml-grote-ster-daarna-weinig-gefonkel/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2026/12/shutterstock_2573012429.jpg" medium="image" />	</item>
+		<item>
+		<title>Kort: Icecat sleept OpenAI voor de rechter, ruim 7 miljoen voor InSpace (en meer)</title>
+		<link>https://www.computable.nl/2026/12/03/kort-icecat-sleept-openai-voor-de-rechter-ruim-7-miljoen-voor-inspace-en-meer/</link>
+					<comments>https://www.computable.nl/2026/12/03/kort-icecat-sleept-openai-voor-de-rechter-ruim-7-miljoen-voor-inspace-en-meer/#respond</comments>
+		
+		<dc:creator><![CDATA[Rik Sanders]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 11:00:00 +0000</pubDate>
+				<category><![CDATA[Data & AI]]></category>
+		<category><![CDATA[Business Applications]]></category>
+		<category><![CDATA[Cloud & Infrastructure]]></category>
+		<category><![CDATA[Data Analytics]]></category>
+		<category><![CDATA[Datacenter & Infrastructure]]></category>
+		<category><![CDATA[Insights & BI]]></category>
+		<category><![CDATA[IT Industry news]]></category>
+		<category><![CDATA[IT Strategy & Governance]]></category>
+		<category><![CDATA[Overheid]]></category>
+		<category><![CDATA[Security & Risk]]></category>
+		<category><![CDATA[Software & Development]]></category>
+		<category><![CDATA[ChatGPT]]></category>
+		<category><![CDATA[Datacenter]]></category>
+		<category><![CDATA[Hack]]></category>
+		<category><![CDATA[HR-software]]></category>
+		<category><![CDATA[Investering]]></category>
+		<category><![CDATA[Kort]]></category>
+		<category><![CDATA[Phishing]]></category>
+		<category><![CDATA[Rechtszaak]]></category>
+		<category><![CDATA[SEO]]></category>
+		<category><![CDATA[startup]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=464455</guid>
+
+					<description><![CDATA[In dit nieuwsoverzicht: Icecat pakt OpenAI aan, nieuwe cyberincidenten gemeld, ontheffing voor datacenter Aalsmeer, Homerun haalt banden aan met Jobtoolz en InSpace haalt 7,5 miljoen op.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><strong>In dit nieuwsoverzicht: Icecat pakt OpenAI aan, nieuwe cyberincidenten gemeld, ontheffing voor datacenter Aalsmeer, Homerun haalt banden aan met Jobtoolz en InSpace haalt 7,5 miljoen op.</strong></p>
+
+
+
+<h5 class="wp-block-heading">Icecat pakt OpenAI aan</h5>
+
+
+
+<p class="wp-block-paragraph">Icecat, een leverancier van productgegevens voor e-commerce, gaat OpenAI juridisch aanpakken. <a href="https://icecat.com/" data-type="link" data-id="https://icecat.com/" target="_blank" rel="noopener">Het bedrijf</a> uit Nieuwegein eist in een rechtszaak 155 miljoen euro schadevergoeding voor het vermeend ‘plunderen’ van zijn database. </p>
+
+
+
+<p class="wp-block-paragraph">OpenAI wordt beschuldigd van onrechtmatige ‘scraping’ van data en hergebruik voor het trainen van ChatGPT. Icecat eist ook dat de inbreuken onmiddellijk worden gestaakt en dat de data uit de taalmodellen worden verwijderd. Het bedrijf zegt veel licentie-inkomsten te zijn misgelopen. Icecat beheert een database met meer dan 31 miljoen unieke productinformatiebladen en ruim een biljoen datapunten. De &#8216;GPTbot&#8217; van OpenAI zou soms wel 1,4 miljoen url-verzoeken per dag doen.&nbsp;[Alfred Monterie]</p>
+
+
+
+<h5 class="wp-block-heading">Nieuwe hackgolf treft Nederlandse organisaties</h5>
+
+
+
+<p class="wp-block-paragraph">Nederland is deze week opnieuw opgeschrikt door een reeks cyberincidenten. Bij <a href="https://beveiligingnieuws.nl/hackers-sturen-valse-betaalverzoeken-aan-klanten-restaurants/" data-type="link" data-id="https://beveiligingnieuws.nl/hackers-sturen-valse-betaalverzoeken-aan-klanten-restaurants/" target="_blank" rel="noopener">restaurants</a> die gebruikmaken van de reserveringsplatformen Zenchef en Formitable kregen klanten frauduleuze WhatsApp-berichten met het verzoek om tweehonderd euro aan te betalen voor hun reservering. Onder meer sterrenrestaurant De Librije uit Zwolle waarschuwde gasten voor de oplichtingspoging.</p>
+
+
+
+<p class="wp-block-paragraph">Verder onderzoekt informatie- en softwarespecialist <a href="https://www.wolterskluwer.com/en/incident-november-2026" data-type="link" data-id="https://www.wolterskluwer.com/en/incident-november-2026" target="_blank" rel="noopener">Wolters Kluwer</a> een ernstig cyberincident. Ransomwaregroep DireWolf claimt achttien terabyte aan data, waaronder broncode en klantgegevens, te hebben buitgemaakt. Het bedrijf heeft die claims vooralsnog niet bevestigd.</p>
+
+
+
+<p class="wp-block-paragraph">Daarnaast meldde <a href="https://www.rtl.nl/nieuws/binnenland/artikel/5668254/hema-gegevens-gelekt-hack" data-type="link" data-id="https://www.rtl.nl/nieuws/binnenland/artikel/5668254/hema-gegevens-gelekt-hack" target="_blank" rel="noopener">Hema</a> dat persoonsgegevens van circa 500.000 klanten zijn gelekt na een hack bij leverancier Bazaarvoice. Daarbij zouden namen, e-mailadressen, woonplaatsen en bestelgegevens zijn buitgemaakt. Bazaarvoice levert review- en klantfeedbackdiensten aan grote internationale retailers en merken.</p>
+
+
+
+<h5 class="wp-block-heading">Noord-Holland verleent ontheffing datacenter</h5>
+
+
+
+<p class="wp-block-paragraph">De provincie Noord-Holland heeft <a href="https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_verleent_ontheffing_voor_datacenter_in_Aalsmeer" data-type="link" data-id="https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_verleent_ontheffing_voor_datacenter_in_Aalsmeer" target="_blank" rel="noopener">een ontheffing</a> verleend voor een datacenter in Aalsmeer. De gemeente kan nu de aanvraag voor een omgevingsvergunning verder behandelen. De ontheffing is nog geen toestemming om te bouwen. </p>
+
+
+
+<p class="wp-block-paragraph">Op de locatie staat momenteel nog een leegstaand bedrijfsgebouw. Eastenders, de partij achter het datacenter-project, wil dit vervangen door een datacenter met een vloeroppervlak van circa tienduizend vierkante meter.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">De gemeenteraad moet uiteindelijk nog een verklaring van geen bezwaar afgeven voordat het project definitief kan doorgaan. Volgende week donderdag neemt <a href="https://www.meerbode.nl/commissie-en-extra-raad-over-vergunning-datacentrum/" data-type="link" data-id="https://www.meerbode.nl/commissie-en-extra-raad-over-vergunning-datacentrum/" target="_blank" rel="noopener">de gemeenteraad</a> een besluit over dit project. [Alfred Monterie]</p>
+
+
+
+<h5 class="wp-block-heading">Homerun en Jobtoolz trekken samen op met Benelux-groei als doel</h5>
+
+
+
+<p class="wp-block-paragraph">Het Amsterdamse hr-techbedrijf Homerun gaat operationeel <a href="https://www.homerun.co/news/homerun-and-jobtoolz-are-joining-forces-to-build-a-next-generation-ats" data-type="link" data-id="https://www.homerun.co/news/homerun-and-jobtoolz-are-joining-forces-to-build-a-next-generation-ats" target="_blank" rel="noopener">nauw samenwerken</a> met zusterbedrijf en branchegenoot Jobtoolz uit het Belgische Kortrijk. Beide bedrijven, onderdeel van investeringsmaatschappij Invincible Software Holdings (ISH), ondersteunen samen circa 1.700 klanten bij vacaturebeheer en het volgen van sollicitatieprocedures. De innniger samenwerking moet hun positie in de Benelux verder versterken.</p>
+
+
+
+<p class="wp-block-paragraph">De dagelijkse leiding komt in handen van Jobtoolz-ceo Cedric van Aerde. Oliver Pollard, die Homerun leidde, stapt over naar een functie binnen ISH. Volgens de bedrijven gaat het niet om een overname, maar om een samenwerking waarbij gezamenlijk nieuwe producten worden ontwikkeld, onder meer met functionaliteit voor medewerkersbehoud en ai-tools om personeelwervers administratief werk uit handen te nemen.</p>
+
+
+
+<p class="wp-block-paragraph">Beide bedrijven zullen op termijn wel onder één naam verdergaan. Jobtoolz wordt daarom nu al als Jobtoolz by Homerun gemerkt. Homerun blijft Homerun.</p>
+
+
+
+<h5 class="wp-block-heading">InSpace haalt 7,5 miljoen op voor ai-platform Nova</h5>
+
+
+
+<p class="wp-block-paragraph">Technologiebedrijf InSpace uit Eindhoven heeft 7,5 miljoen euro aan groeikapitaal <a href="https://inspace.io/nl-nl/blog/inspace-haalt-7-5-miljoen-euro-groeikapitaal-op" data-type="link" data-id="https://inspace.io/nl-nl/blog/inspace-haalt-7-5-miljoen-euro-groeikapitaal-op" target="_blank" rel="noopener">opgehaald</a>. De financieringsronde werd geleid door Allsafe Group en Rabobank. Het geld is bedoeld voor de verdere ontwikkeling en internationale uitbreiding van het ai-platform Nova voor seo (search engine optimization) en geo (generative engine optimization). Afgelopen juni wist de startup ook al financiering te regelen via Rabobank Scale-up Banking. </p>
+
+
+
+<p class="wp-block-paragraph">Medeoprichter Jelle Engels zegt dat ai de manier verandert waarop klanten bedrijven vinden. InSpace ontwikkelt software die bedrijven helpt zichtbaar te worden in zoekmachines en in ai-gegenereerde antwoorden op platforms als ChatGPT. Met de aanvullende dienst Aura kunnen bedrijven ook automatisch content publiceren op sociale media.</p>
+
+
+
+<p class="wp-block-paragraph">Het bedrijf (120 man) telt inmiddels zo&#8217;n vijfhonderd klanten, met name mkb, en breidde uit naar België, Duitsland, Noorwegen en de Verenigde Staten.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/03/kort-icecat-sleept-openai-voor-de-rechter-ruim-7-miljoen-voor-inspace-en-meer/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2025/09/shutterstock_2478909667.jpg" medium="image" />	</item>
+		<item>
+		<title>Ai verdringt webontwikkelaar en tester, vraag naar security-expert explodeert</title>
+		<link>https://www.computable.nl/2026/12/03/ai-verdringt-webontwikkelaar-en-tester-vraag-naar-security-expert-explodeert/</link>
+					<comments>https://www.computable.nl/2026/12/03/ai-verdringt-webontwikkelaar-en-tester-vraag-naar-security-expert-explodeert/#respond</comments>
+		
+		<dc:creator><![CDATA[Alfred Monterie]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 09:58:28 +0000</pubDate>
+				<category><![CDATA[Data & AI]]></category>
+		<category><![CDATA[Carrière]]></category>
+		<category><![CDATA[Security & Risk]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[ict-banen]]></category>
+		<category><![CDATA[security]]></category>
+		<category><![CDATA[testen]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=464437</guid>
+
+					<description><![CDATA[Wereldwijd verandert bijna 8 op de 10 banen, vooral onder invloed van ai. Ai zet ook de it-arbeidsmarkt op zijn kop. Nederlandse ict'ers kunnen de komende jaren rekenen op een ingrijpende herschikking van hun werk. Zo blijkt uit het Future of Jobs rapport van World Economic Forum.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><strong>Wereldwijd verandert bijna 8 op de 10 banen, vooral onder invloed van kunstmatige intelligentie. Ai zet ook de it-arbeidsmarkt op zijn kop. Nederlandse ict&#8217;ers kunnen de komende jaren rekenen op een ingrijpende herschikking van hun werk. Zo blijkt uit het<a href="https://smartpr.sdkhosting.net/pub/yu4e/agn8x4of/mtv/ald/aph/Kernbevindingen%20Future%20of%20Jobs%20Report%202027%20WEF%20-%20onder%20embargo.pdf" data-type="link" data-id="https://smartpr.sdkhosting.net/pub/yu4e/agn8x4of/mtv/ald/aph/Kernbevindingen%20Future%20of%20Jobs%20Report%202027%20WEF%20-%20onder%20embargo.pdf" target="_blank" rel="noopener"> Future of Jobs rapport</a> van World Economic Forum (WEF)</strong> <strong>waarin werkgevers voorpellen hoe de arbeirdmarkt er in 2032 voor staat. </strong></p>
+
+
+
+<p class="wp-block-paragraph">Met name ai zorgt voor grote verschuivingen in taken, vaardigheden en carrièrepaden. Massaal is het baanverlies onder kassamedewerkers (wereldwijd 11 miljoen), voorraadbeheerders en administratieve assistenten (beide 5 miljoen). Ook beroepen binnen de digitalisering worden getroffen: het aantal web-ontwikkelaars daalt naar verwachting met 22 procent en het aantal software-testers met 16 procent. Beide functies zitten zelfs in de top 15 van snelst krimpende beroepen (zie overzicht in dit artikel). Daar staat tegenover dat de top 15 van snelst groeiende beroepen gedomineerd wordt door ict’ers.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Het snelst groeit de vraag naar specialisten in beveiligingsmanagement, gevolgd door procesautomatiseerders, specialisten in ai en machine learning, IoT-experts en specialisten in datawarehousing. Ook analisten op gebied van informatiebeveiliging, wiskundigen, actuarissen en statistici zijn erg in trek alsmede full-stack ontwikkelaars en big data-specialisten. Data-analisten en datawetenschappers zitten ook in de top 15.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" width="648" height="649" src="https://www.computable.nl/wp-content/uploads/2026/12/illustratie-bij-Future-of-Work.jpg" alt="" class="wp-image-464440" srcset="https://www.computable.nl/wp-content/uploads/2026/12/illustratie-bij-Future-of-Work.jpg 648w, https://www.computable.nl/wp-content/uploads/2026/12/illustratie-bij-Future-of-Work-150x150.jpg 150w, https://www.computable.nl/wp-content/uploads/2026/12/illustratie-bij-Future-of-Work-300x300.jpg 300w, https://www.computable.nl/wp-content/uploads/2026/12/illustratie-bij-Future-of-Work-546x547.jpg 546w" sizes="(max-width: 648px) 100vw, 648px" /></figure>
+
+
+
+<p class="wp-block-paragraph">Werkgevers verwachten tegen 2032 wereldwijd 217 miljoen nieuwe banen (15 procenr), terwijl 128 miljoen banen (9 procent) verdwijnen. Dat resulteert in een nettogroei van 89 miljoen banen (6 procent). Veel werknemers zullen echter niet over de vaardigheden of mogelijkheden beschikken om deze nieuwe banen te vervullen.&nbsp;</p>
+
+
+
+<h5 class="wp-block-heading">Nederland</h5>
+
+
+
+<p class="wp-block-paragraph">De dataverzameling in Nederland is uitgevoerd door het Amsterdam Centre for Business Innovation (ACBI) van de Universiteit van Amsterdam (UvA), partnerinstituut van het WEF. Henk Volberda, UvA-hoogleraar en directeur van het ACBI, die het Nederlandse deel van het onderzoek leidde, denkt niet dat een tekort aan banen de belangrijkste uitdaging is. Een groter probleem is de groeiende mismatch tussen de vaardigheden van werknemers en de behoeften van werkgevers. ‘Technologie verandert de arbeidsmarkt in een ongekend tempo, terwijl scholing en omscholing onvoldoende gelijke tred houden.’</p>
+
+
+
+<p class="wp-block-paragraph">Wereldwijd verwacht zes op de tien werkgevers dat ai tegen 2032 invloed heeft op de groei van hun organisatie, meer dan welke andere trend ook. Ai zal naar verwachting in 79 procent van de functies worden ingezet en in meer dan de helft leiden tot productiviteitswinst: in ongeveer 40 procent van de functies zal ai ter ondersteuning van menselijke werkzaamheden worden ingezet en in 38 procent in een meer autonome vorm. Ai creëert wereldwijd circa 19 miljoen banen, maar verdringt tegelijkertijd circa 18 miljoen banen.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Opvallend is dat Nederlandse werkgevers verwachten dat ai en nieuwe vaardigheden hier een nog grotere impact zullen hebben dan wereldwijd. In Nederland noemt 72 procent ai als belangrijke groeitrend, tegenover 60 procent wereldwijd. 92 procent verwacht toenemend gebruik van ai-geletterdheid (wereldwijd 82 procent). De verwachte verandering in vaardigheden is 43 procent versus 40 procent, terwijl de structurele banenverschuiving lager wordt geraamd (18 procent versus 23 procent).</p>
+
+
+
+<h5 class="wp-block-heading">&#8216;Niet minder werk maar andere banen&#8217;</h5>
+
+
+
+<p class="wp-block-paragraph">Volberda: ‘Ai leidt per saldo niet tot minder werkgelegenheid, maar wel tot een fundamentele herverdeling van werk. De grootste uitdaging is ervoor te zorgen dat werknemers kunnen meebewegen met deze transformatie.’ Overstappen is moeilijk. Volberda: ‘Juist werknemers van wie de baan het meest onder druk staat, hebben de minste alternatieven. Nieuwsgierigheid, een leven lang leren, creatief en analytisch denken worden daarom steeds belangrijker voor duurzame inzetbaarheid.’&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">De scholingskloof wordt groter. Tegen 2032 verandert naar verwachting 40 procent van de kernvaardigheden van werknemers. Ai-geletterdheid staat bovenaan, maar zeven van de tien belangrijkste kernvaardigheden zijn niet-technisch. Van elke honderd werknemers hebben er wereldwijd 64 scholing nodig: 31 worden bijgeschoold, 19 omgeschoold en herplaatst, terwijl 14 waarschijnlijk niet de benodigde scholing krijgen. Voor Nederland wordt de scholingsopgave nog omvangrijker geacht. Per honderd werknemers hebben er 78 scholing nodig, van wie 39 bijscholing, 23 omscholing en herplaatsing en 16 waarschijnlijk niet de benodigde scholing ontvangen.</p>
+
+
+
+<p class="wp-block-paragraph">Volgens Volberda moeten we voorkomen dat werknemers steeds afhankelijker worden van ai en tegelijkertijd hun eigen vaardigheden verliezen. De kunst is om met ai het menselijk denkvermogen te versterken in plaats van uit te hollen. ‘Bedrijven die tegelijkertijd investeren in technologie, talentontwikkeling en nieuwe organisatievormen, zijn het best gepositioneerd om duurzame productiviteitsgroei te realiseren’, concludeert Volberda.</p>
+
+
+
+<p class="has-jbu-info-light-color-background-color has-background wp-block-paragraph"><strong><br>Ai en menselijke vaardigheden </strong><br><br>Het Future of Jobs Report 2027 bundelt inzichten over de toekomst van werk van meer dan 1.500 grote werkgevers, samen goed voor ruim 24 miljoen werknemers, verspreid over 28 bedrijfstakken en 55 economieën wereldwijd. Het WEF verrijkt de enquête met analyses van ADP, BetterUp, Coursera, Handshake, Indeed, LinkedIn Pulse, Nvidia en Workhuman.<br><br>Bijna zes op de tien werkgevers wil functies herontwerpen en de helft wil personeel intern laten overstappen naar groeiende functies. Slechts een kwart verwacht meer werknemers in vaste dienst aan te nemen. Om het productiviteitspotentieel van ai te benutten, geeft 44 procent van de werkgevers prioriteit aan het ontwikkelen van ai-vaardigheden. Daarnaast ziet 26 procent het herontwerpen van werkprocessen en organisatievormen als de meest kansrijke strategie.<br><br>Tegelijkertijd dreigt het gebruik van ai te leiden tot verlies van menselijke vaardigheden. Hoewel 53 procent van de werkgevers dit risico signaleert, neemt slechts 29 procent actief maatregelen om het tegen te gaan. Werkgevers zijn actiever in het bestrijden van misbruik van ai (47 procent) en onbetrouwbare ai-uitkomsten (43 procent).</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/03/ai-verdringt-webontwikkelaar-en-tester-vraag-naar-security-expert-explodeert/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2026/01/0825-09-1920x1080-1.jpg" medium="image" />	</item>
+	</channel>
+</rss>

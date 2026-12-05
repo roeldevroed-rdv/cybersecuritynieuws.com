@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" >
+    <channel>
+        <copyright>Copyright 1998 - 2026 DPG Media B.V.</copyright>
+        <pubDate>Sat, 05 Dec 2026 22:46:01 +0100</pubDate>
+        <lastBuildDate>Sat, 05 Dec 2026 22:46:01 +0100</lastBuildDate>
+        <description>Tweakers: tech-community, nieuws, reviews en de Pricewatch</description>
+        <image>
+            <link>https://tweakers.net/</link>
+            <title>Tweakers</title>
+            <url>https://tweakers.net/icon-192.png</url>
+            <width>192</width>
+            <height>192</height>
+            <description>Tweakers: tech-community, nieuws, reviews en de Pricewatch</description>
+        </image>
+        <language>nl-NL</language>
+        <link>https://tweakers.net/nieuws/</link>
+        <title>Tweakers Nieuws</title>
+        <webMaster>gathering@tweakers.net</webMaster>
+        <item>
+            <title>W4 Games maakt consoleporttechnologie beschikbaar voor Godot-ontwikkelaars</title>
+            <link>https://tweakers.net/nieuws/255318/w4-games-maakt-consoleporttechnologie-beschikbaar-voor-godot-ontwikkelaars.html</link>
+            <description>De stichting achter opensourcegame-engine Godot mag gratis gebruikmaken van de commerciële consoleportingtechnologie van W4 Games. Het gaat om technologie waarmee ontwikkelaars games op basis van Godot naar consoles kunnen overbrengen. W4 Games werd juist opgericht door Godot-ontwikkelaars.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / IT Pro / Software development</category>
+            <comments>https://tweakers.net/nieuws/255318/w4-games-maakt-consoleporttechnologie-beschikbaar-voor-godot-ontwikkelaars.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255318</guid>
+            <pubDate>Sat, 05 Dec 2026 12:42:44 +0100</pubDate>
+        </item>
+        <item>
+            <title>Bitcoin daalt snel in waarde door geruchten over zwakke encryptie</title>
+            <link>https://tweakers.net/nieuws/255316/bitcoin-daalt-snel-in-waarde-door-geruchten-over-zwakke-encryptie.html</link>
+            <description>De prijs van de bitcoin is gezakt tot zo&#039;n 40.000 euro, waarschijnlijk vanwege recente geruchten dat encryptie sneller zou kunnen worden gekraakt dan gedacht. Daar zijn nog geen bewijzen voor, maar cryptovaluta hebben doorgaans meer last van zulke sentimenten.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / IT Pro / Economie en maatschappij</category>
+            <comments>https://tweakers.net/nieuws/255316/bitcoin-daalt-snel-in-waarde-door-geruchten-over-zwakke-encryptie.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255316</guid>
+            <pubDate>Sat, 05 Dec 2026 12:19:42 +0100</pubDate>
+        </item>
+        <item>
+            <title>SK hynix gaat toch geen NAND-geheugenfabriek in New York bouwen</title>
+            <link>https://tweakers.net/nieuws/255314/sk-hynix-gaat-toch-geen-nand-geheugenfabriek-in-new-york-bouwen.html</link>
+            <description>SK hynix gaat toch geen geheugenchipfabriek in New York bouwen. Het bedrijf wilde Amerikaanse apparatuur ook naar China kunnen sturen, maar dat mag niet van de Amerikaanse regering. Dat is voor SK hynix reden de bouw in de Amerikaanse staat, ter waarde van 45 miljard dollar, niet door te laten gaan.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / IT Pro / Economie en maatschappij</category>
+            <comments>https://tweakers.net/nieuws/255314/sk-hynix-gaat-toch-geen-nand-geheugenfabriek-in-new-york-bouwen.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255314</guid>
+            <pubDate>Sat, 05 Dec 2026 11:39:52 +0100</pubDate>
+        </item>
+        <item>
+            <title>Google geeft eerste bèta van Android 18 vrij met andere geheugenlimieten</title>
+            <link>https://tweakers.net/nieuws/255312/google-geeft-eerste-beta-van-android-18-vrij-met-andere-geheugenlimieten.html</link>
+            <description>Google heeft de eerste bètabuild voor Android 18 uitgebracht. Die is alleen beschikbaar voor Pixel-telefoons. In de eerste bèta krijgen apps andere limieten op het geheugen dat ze op de achtergrond kunnen gebruiken. Ook Android 17 kende zulke limieten, maar Android 18 breidt die regels verder uit.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / Tablets en telefoons / Mobiele besturingssystemen</category>
+            <comments>https://tweakers.net/nieuws/255312/google-geeft-eerste-beta-van-android-18-vrij-met-andere-geheugenlimieten.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255312</guid>
+            <pubDate>Sat, 05 Dec 2026 11:13:38 +0100</pubDate>
+        </item>
+        <item>
+            <title>G.Skill haalt downloads offline nadat website malware leek te verspreiden</title>
+            <link>https://tweakers.net/nieuws/255310/g-punt-skill-haalt-downloads-offline-nadat-website-malware-leek-te-verspreiden.html</link>
+            <description>G.Skill heeft de meeste downloads van zijn website verwijderd, waarschijnlijk nadat die eerder leken te zijn gekaapt en malware verspreidden. Bleeping Computer meldde eerder dat de downloadlinks verwezen naar een extern domein en dat de downloads virussen leken te bevatten.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / Computers / Beveiliging en antivirus</category>
+            <comments>https://tweakers.net/nieuws/255310/g-punt-skill-haalt-downloads-offline-nadat-website-malware-leek-te-verspreiden.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255310</guid>
+            <pubDate>Sat, 05 Dec 2026 10:00:00 +0100</pubDate>
+        </item>
+        <item>
+            <title>Eigen Huis: helft van Nederlanders sluit thuisbatterij onveilig aan</title>
+            <link>https://tweakers.net/nieuws/255306/eigen-huis-helft-van-nederlanders-sluit-thuisbatterij-onveilig-aan.html</link>
+            <description>Slechts de helft van de Nederlanders met een thuisbatterij heeft die veilig aangesloten, blijkt uit een peiling van Vereniging Eigen Huis. Zij hebben hun thuisbatterij aangesloten op een stopcontact op een aparte groep, maar een bijna net zo grote groep doet dat niet.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / Beeld en geluid / Thuisbatterijen</category>
+            <comments>https://tweakers.net/nieuws/255306/eigen-huis-helft-van-nederlanders-sluit-thuisbatterij-onveilig-aan.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255306</guid>
+            <pubDate>Fri, 04 Dec 2026 20:37:54 +0100</pubDate>
+        </item>
+        <item>
+            <title>Nog meer sinterklaasstress: cadeaukaarten zijn door hack niet te verzilveren</title>
+            <link>https://tweakers.net/nieuws/255304/nog-meer-sinterklaasstress-cadeaukaarten-zijn-door-hack-niet-te-verzilveren.html</link>
+            <description>Een groot platform waar Nederlanders cadeaukaarten kunnen inleveren, is op zijn vroegst na het weekend beschikbaar. Het bedrijf achter het platform, Intersolve, zegt dat het nog zeker dit weekend nodig heeft om beveiligingscontroles uit te voeren, nadat het eerder deze week werd gehackt. Als Sinterklaas dit weekend nog last-minute een cadeaukaart wil kopen, kan dat niet altijd. Ook het inwisselen is niet mogelijk.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / Computers / Beveiliging en antivirus</category>
+            <comments>https://tweakers.net/nieuws/255304/nog-meer-sinterklaasstress-cadeaukaarten-zijn-door-hack-niet-te-verzilveren.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255304</guid>
+            <pubDate>Fri, 04 Dec 2026 20:20:22 +0100</pubDate>
+        </item>
+        <item>
+            <title>Chrome en Firefox accepteren &#039;oude&#039; certs vanwege quantumveiligheid niet meer</title>
+            <link>https://tweakers.net/nieuws/255302/chrome-en-firefox-accepteren-oude-certs-vanwege-quantumveiligheid-niet-meer.html</link>
+            <description>Chrome en Firefox vertrouwen vanaf 15 maart geen TLS-certificaten meer met een bepaalde vorm van elliptic curve cryptografie. Het gaat om P-256-certificaten. Die zijn niet verouderd en worden nog veel gebruikt, maar Google en Mozilla willen versneld toewerken naar postquantumveilige verbindingen. P-256 is nu nog veilig, maar kan in theorie snel onveilig worden.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / Computers / Beveiliging en antivirus</category>
+            <comments>https://tweakers.net/nieuws/255302/chrome-en-firefox-accepteren-oude-certs-vanwege-quantumveiligheid-niet-meer.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255302</guid>
+            <pubDate>Fri, 04 Dec 2026 19:55:39 +0100</pubDate>
+        </item>
+        <item>
+            <title>Shelly brengt RGB-lampen in de vorm van driehoeken, touwen en een stok uit</title>
+            <link>https://tweakers.net/nieuws/255298/shelly-brengt-rgb-lampen-in-de-vorm-van-driehoeken-touwen-en-een-stok-uit.html</link>
+            <description>Shelly, dat vooral bekend is van verbonden switches, heeft meerdere nieuwe verlichtingsapparaten uitgebracht onder de Nolu-naam. Dat zijn geen normale lampen, maar onder meer zeshoekige panelen die samen een patroon kunnen vormen, een stokvormige vloerlamp, een bouwwerk met meerdere stangen en een lichtslang. Die hebben allemaal rgb-verlichting.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / Beeld en geluid / Verlichting</category>
+            <comments>https://tweakers.net/nieuws/255298/shelly-brengt-rgb-lampen-in-de-vorm-van-driehoeken-touwen-en-een-stok-uit.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255298</guid>
+            <pubDate>Fri, 04 Dec 2026 19:03:19 +0100</pubDate>
+        </item>
+        <item>
+            <title>Qwen4-AI-model heeft veel parameters, maar draait goed op consumentenhardware</title>
+            <link>https://tweakers.net/nieuws/255296/qwen4-ai-model-heeft-veel-parameters-maar-draait-goed-op-consumentenhardware.html</link>
+            <description>Alibaba heeft een nieuwe versie van het AI-model Qwen uitgebracht die in theorie op een consumenten-pc kan draaien. Qwen4-35B heeft 35 miljard parameters en een contextvenster van een miljoen tokens. Het gaat om een mixture-of-expertsmodel, wat betekent dat het model niet alle parameters tegelijk gebruikt. Daardoor is het model wel groot, maar relatief weinig geheugen en rekenkracht nodig heeft.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / IT Pro / Internettoegang</category>
+            <comments>https://tweakers.net/nieuws/255296/qwen4-ai-model-heeft-veel-parameters-maar-draait-goed-op-consumentenhardware.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255296</guid>
+            <pubDate>Fri, 04 Dec 2026 18:41:30 +0100</pubDate>
+        </item>
+        <item>
+            <title>VK verbiedt betalen van ransomwarelosgeld, ondanks scepsis van experts</title>
+            <link>https://tweakers.net/nieuws/255294/vk-verbiedt-betalen-van-ransomwarelosgeld-ondanks-scepsis-van-experts.html</link>
+            <description>Britse overheidsinstanties en publieke instellingen mogen geen losgeld meer betalen voor ransomware. Het gaat ook om scholen en ziekenhuizen. Bedrijven moeten ransomwareaanvallen daarnaast verplicht melden. De Cabinet Office in het VK wil daarmee het verdienmodel van criminelen terugdringen. Er is al jaren discussie over de voor- en nadelen van losgeldverboden, maar experts denken over het algemeen dat die weinig effect hebben.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / Computers / Beveiliging en antivirus</category>
+            <comments>https://tweakers.net/nieuws/255294/vk-verbiedt-betalen-van-ransomwarelosgeld-ondanks-scepsis-van-experts.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255294</guid>
+            <pubDate>Fri, 04 Dec 2026 17:30:06 +0100</pubDate>
+        </item>
+        <item>
+            <title>Lebara onderzoekt mogelijk datalek nadat klanten spammails ontvingen</title>
+            <link>https://tweakers.net/nieuws/255074/lebara-onderzoekt-mogelijk-datalek-nadat-klanten-spammails-ontvingen.html</link>
+            <description>De Nederlandse mobiele provider Lebara doet onderzoek naar een datalek. Meerdere gebruikers melden aan Tweakers dat zij spammails krijgen op een e-mailadres dat alleen geregistreerd is bij die provider. Lebara heeft geen signalen dat er verdere gegevens zijn uitgelekt. Het bedrijf zoekt nog naar de oorzaak.</description>
+            <author>Lumen Heijdendael</author>
+            <category>Nieuws / IT Pro / Economie en maatschappij</category>
+            <comments>https://tweakers.net/nieuws/255074/lebara-onderzoekt-mogelijk-datalek-nadat-klanten-spammails-ontvingen.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255074</guid>
+            <pubDate>Fri, 04 Dec 2026 17:00:00 +0100</pubDate>
+        </item>
+        <item>
+            <title>Cloudflare vervroegt volledige overstap naar postquantumcryptografie naar 2027</title>
+            <link>https://tweakers.net/nieuws/255268/cloudflare-vervroegt-volledige-overstap-naar-postquantumcryptografie-naar-2027.html</link>
+            <description>Internetdienstverlener Cloudflare vervroegt de volledige overstap naar postquantumcryptografie van 2029 naar 2027. Dat doet het bedrijf naar aanleiding van waarschuwingen van zowel inlichtingendiensten als AI-bedrijven. Die hintten er deze week op dat versleuteling niet meer veilig zou zijn, al zijn daar nog geen concrete signalen voor.</description>
+            <author>Lumen Heijdendael</author>
+            <category>Nieuws / IT Pro / Economie en maatschappij</category>
+            <comments>https://tweakers.net/nieuws/255268/cloudflare-vervroegt-volledige-overstap-naar-postquantumcryptografie-naar-2027.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255268</guid>
+            <pubDate>Fri, 04 Dec 2026 16:47:19 +0100</pubDate>
+        </item>
+        <item>
+            <title>MediaMarkt verkocht mogelijk neppe EarPods, klanten mogen die ruilen</title>
+            <link>https://tweakers.net/nieuws/255288/mediamarkt-verkocht-mogelijk-neppe-earpods-klanten-mogen-die-ruilen.html</link>
+            <description>MediaMarkt heeft in Nederland en België mogelijk neppe Apple EarPods verkocht. De winkel begint een terugroepactie.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / Beeld en geluid / Hoofdtelefoons</category>
+            <comments>https://tweakers.net/nieuws/255288/mediamarkt-verkocht-mogelijk-neppe-earpods-klanten-mogen-die-ruilen.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255288</guid>
+            <pubDate>Fri, 04 Dec 2026 16:23:49 +0100</pubDate>
+        </item>
+        <item>
+            <title>Infrastructuur achter .be-domeinen draait in 2027 op Franse Scaleway-servers</title>
+            <link>https://tweakers.net/nieuws/255284/infrastructuur-achter-be-domeinen-draait-in-2027-op-franse-scaleway-servers.html</link>
+            <description>DNS Belgium, de organisatie die onder andere het .be-domein beheert, gaat zijn infrastructuur weghalen bij AWS en onderbrengen bij het Franse Scaleway. De organisatie wil daarmee minder afhankelijk worden van Amerikaanse tech. De migratie begint volgend jaar. In Nederland koos tegenhanger SIDN juist wel voor AWS omdat er geen goed alternatief zou zijn.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / Computers / Serversoftware</category>
+            <comments>https://tweakers.net/nieuws/255284/infrastructuur-achter-be-domeinen-draait-in-2027-op-franse-scaleway-servers.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255284</guid>
+            <pubDate>Fri, 04 Dec 2026 15:51:11 +0100</pubDate>
+        </item>
+        <item>
+            <title>WhatsApp-gebruikers kunnen nu ook groepsgesprekken voeren met thirdpartyapps</title>
+            <link>https://tweakers.net/nieuws/255286/whatsapp-gebruikers-kunnen-nu-ook-groepsgesprekken-voeren-met-thirdpartyapps.html</link>
+            <description>WhatsApp laat gebruikers vanaf vrijdag ook groepschats voeren met thirdpartyapps. Voorheen kon dat alleen met 1-op-1-chats. Balsio, vroeger bekend als BirdyChat, is de eerste thirdpartychatapp die dit kan. Andere diensten volgen volgens Meta later.</description>
+            <author>Hayte Hugo</author>
+            <category>Nieuws / Computers / Software</category>
+            <comments>https://tweakers.net/nieuws/255286/whatsapp-gebruikers-kunnen-nu-ook-groepsgesprekken-voeren-met-thirdpartyapps.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255286</guid>
+            <pubDate>Fri, 04 Dec 2026 15:32:05 +0100</pubDate>
+        </item>
+        <item>
+            <title>Meta&#039;s Tamagotchi-achtige AI-gadget Muse Charm kost 299 dollar in de VS</title>
+            <link>https://tweakers.net/nieuws/255274/metas-tamagotchi-achtige-ai-gadget-muse-charm-kost-299-dollar-in-de-vs.html</link>
+            <description>Facebook- en Instagram-gebruikers kunnen in de VS de Muse Charm kopen. Het apparaat kost 299 dollar. De Muse Charm is een klein apparaatje met een oledscherm waarmee gebruikers laagdrempelig met slimme assistent Muse kunnen praten. Het apparaat heeft wat weg van een Tamagotchi en is bijvoorbeeld makkelijk als sleutelhanger te gebruiken.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / Beeld en geluid / Gadgets</category>
+            <comments>https://tweakers.net/nieuws/255274/metas-tamagotchi-achtige-ai-gadget-muse-charm-kost-299-dollar-in-de-vs.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255274</guid>
+            <pubDate>Fri, 04 Dec 2026 15:06:10 +0100</pubDate>
+        </item>
+        <item>
+            <title>Flexibele provider Stern Mobile maakt doorstart en levert ook energiecontracten</title>
+            <link>https://tweakers.net/nieuws/255276/flexibele-provider-stern-mobile-maakt-doorstart-en-levert-ook-energiecontracten.html</link>
+            <description>Mobiele provider Stern Mobile maakt een doorstart. De provider laat gebruikers maandelijks hun abonnement aanpassen. Stern stopte er in 2024 mee, maar gaat nu door. De provider gaat naast mobiele abonnementen ook vastinternet- en tv-pakketten verkopen en zelfs energie aanbieden.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / Tablets en telefoons / Mobiele netwerken</category>
+            <comments>https://tweakers.net/nieuws/255276/flexibele-provider-stern-mobile-maakt-doorstart-en-levert-ook-energiecontracten.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255276</guid>
+            <pubDate>Fri, 04 Dec 2026 14:17:41 +0100</pubDate>
+        </item>
+        <item>
+            <title>Frankrijk steunt Tesla TAD en brengt Europese goedkeuring binnen handbereik</title>
+            <link>https://tweakers.net/nieuws/255272/frankrijk-steunt-tesla-tad-en-brengt-europese-goedkeuring-binnen-handbereik.html</link>
+            <description>Frankrijk gaat voor Europese goedkeuring van Tesla TAD – voorheen FSD – stemmen. Daarmee is Europese goedkeuring een grote stap dichterbij. Als Spanje, Polen of Roemenië ook voor stemmen, mag het systeem in heel de Europese Unie gebruikt worden. De stemming staat vooralsnog gepland voor 15 december.</description>
+            <author>Hayte Hugo</author>
+            <category>Nieuws / IT Pro / Politiek en recht</category>
+            <comments>https://tweakers.net/nieuws/255272/frankrijk-steunt-tesla-tad-en-brengt-europese-goedkeuring-binnen-handbereik.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255272</guid>
+            <pubDate>Fri, 04 Dec 2026 13:24:53 +0100</pubDate>
+        </item>
+        <item>
+            <title>WhatsApp test chatverzoeken om makkelijker naar locatie te vragen</title>
+            <link>https://tweakers.net/nieuws/255270/whatsapp-test-chatverzoeken-om-makkelijker-naar-locatie-te-vragen.html</link>
+            <description>Een WhatsApp-bètaversie bevat een functie waarmee gebruikers kunnen vragen naar de locatie van de gesprekspartner. Zo kan die gesprekspartner makkelijker de locatie delen. WABetaInfo ontdekte de functie in de testversie van de Android-app.</description>
+            <author>Hayte Hugo</author>
+            <category>Nieuws / Computers / Software</category>
+            <comments>https://tweakers.net/nieuws/255270/whatsapp-test-chatverzoeken-om-makkelijker-naar-locatie-te-vragen.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255270</guid>
+            <pubDate>Fri, 04 Dec 2026 12:57:29 +0100</pubDate>
+        </item>
+        <item>
+            <title>Ceo van gezondheidstechbedrijf Verily wordt nieuwe ceo van Twitch</title>
+            <link>https://tweakers.net/nieuws/255264/ceo-van-gezondheidstechbedrijf-verily-wordt-nieuwe-ceo-van-twitch.html</link>
+            <description>Twitch heeft een nieuwe ceo gevonden: Stephen Gillett. Hij volgt in januari Dan Clancy op, die eerder deze week bekendmaakte iets anders te willen doen. Gillett is nu nog ceo bij Verily, een gezondheidstechbedrijf van Alphabet.</description>
+            <author>Hayte Hugo</author>
+            <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+            <comments>https://tweakers.net/nieuws/255264/ceo-van-gezondheidstechbedrijf-verily-wordt-nieuwe-ceo-van-twitch.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255264</guid>
+            <pubDate>Fri, 04 Dec 2026 12:11:23 +0100</pubDate>
+        </item>
+        <item>
+            <title>Stichting eist schadevergoeding voor diefstal gegevens van 1,2 miljoen Vlamingen</title>
+            <link>https://tweakers.net/nieuws/255266/stichting-eist-schadevergoeding-voor-diefstal-gegevens-van-1-komma-2-miljoen-vlamingen.html</link>
+            <description>De Belgische stichting Ministry of Privacy gaat een massaclaim starten tegen de overheden en organisaties die nalatig zouden zijn geweest in het beveiligen van persoonsgegevens. Vorige maand heeft de hackergroep Ghost Hunters gegevens van 1,2 miljoen Vlamingen gestolen via een server van een dienstverlener van Vlaamse milieustraten.</description>
+            <author>Lumen Heijdendael</author>
+            <category>Nieuws / IT Pro / Economie en maatschappij</category>
+            <comments>https://tweakers.net/nieuws/255266/stichting-eist-schadevergoeding-voor-diefstal-gegevens-van-1-komma-2-miljoen-vlamingen.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255266</guid>
+            <pubDate>Fri, 04 Dec 2026 12:04:01 +0100</pubDate>
+        </item>
+        <item>
+            <title>Gameontwikkelaars kunnen bestaande XBOX-consoles als devkits gebruiken</title>
+            <link>https://tweakers.net/nieuws/255260/gameontwikkelaars-kunnen-bestaande-xbox-consoles-als-devkits-gebruiken.html</link>
+            <description>Gamedevelopers kunnen een XBOX die ze in winkels kopen inzetten als devkit. Ze hoeven dus geen aparte devkit meer te kopen via Microsoft. XBOX wil het ontwikkelen van games daarmee laagdrempeliger maken. XBOX-consoles zijn niet zomaar om te zetten naar devkits.</description>
+            <author>Hayte Hugo</author>
+            <category>Nieuws / Gaming / Consoles</category>
+            <comments>https://tweakers.net/nieuws/255260/gameontwikkelaars-kunnen-bestaande-xbox-consoles-als-devkits-gebruiken.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255260</guid>
+            <pubDate>Fri, 04 Dec 2026 10:59:09 +0100</pubDate>
+        </item>
+        <item>
+            <title>ASML ontslaat &#039;slechts&#039; 441 werknemers in Nederland in plaats van 1400</title>
+            <link>https://tweakers.net/nieuws/255262/asml-ontslaat-slechts-441-werknemers-in-nederland-in-plaats-van-1400.html</link>
+            <description>Chipmachinefabrikant ASML ontslaat &#039;slechts&#039; 441 werknemers in Nederland. Eerder kondigde het bedrijf nog aan 1400 banen in Nederland te schrappen. Ruim honderd medewerkers zijn al vrijwillig vertrokken. ASML kondigde de ontslagronde begin dit jaar aan. Vooral managers moeten weg bij het bedrijf.</description>
+            <author>Hayte Hugo</author>
+            <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+            <comments>https://tweakers.net/nieuws/255262/asml-ontslaat-slechts-441-werknemers-in-nederland-in-plaats-van-1400.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255262</guid>
+            <pubDate>Fri, 04 Dec 2026 10:06:48 +0100</pubDate>
+        </item>
+        <item>
+            <title>Sony stelt PlayStation Link open voor Razer, JBL en Turtle Beach</title>
+            <link>https://tweakers.net/nieuws/255256/sony-stelt-playstation-link-open-voor-razer-jbl-en-turtle-beach.html</link>
+            <description>Bedrijven als Audeze, Backbone, JBL, Nacon, Razer en Turtle Beach gaan de PlayStation Link-techniek gebruiken voor hun producten. Deze techniek zorgt voor een draadloze verbinding met weinig vertraging en kan bijvoorbeeld voor lossless audio gebruikt worden. Sony bracht in 2023 de eerste audioproducten met Link uit.</description>
+            <author>Hayte Hugo</author>
+            <category>Nieuws / Gaming / Gaming headsets</category>
+            <comments>https://tweakers.net/nieuws/255256/sony-stelt-playstation-link-open-voor-razer-jbl-en-turtle-beach.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255256</guid>
+            <pubDate>Fri, 04 Dec 2026 09:27:05 +0100</pubDate>
+        </item>
+        <item>
+            <title>Onbekend bedrijf Smirks and Pangs koopt Character.ai voor 32 miljoen dollar</title>
+            <link>https://tweakers.net/nieuws/255258/onbekend-bedrijf-smirks-and-pangs-koopt-character-punt-ai-voor-32-miljoen-dollar.html</link>
+            <description>Het onbekende bedrijf Smirks and Pangs neemt Character.ai over voor 32 miljoen dollar. Dit bedrijf wil het AI-chatbotplatform voortzetten. Character.ai ontkent dat Smirks and Pangs alleen de chatdata overneemt en zegt dat accounts van minderjarigen niet naar de overnemende partij gaan.</description>
+            <author>Hayte Hugo</author>
+            <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+            <comments>https://tweakers.net/nieuws/255258/onbekend-bedrijf-smirks-and-pangs-koopt-character-punt-ai-voor-32-miljoen-dollar.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255258</guid>
+            <pubDate>Fri, 04 Dec 2026 08:13:09 +0100</pubDate>
+        </item>
+        <item>
+            <title>Odido verhoogt prijs van Klik&amp;Klaar naar 27,50 euro voor nieuwe klanten</title>
+            <link>https://tweakers.net/nieuws/255254/odido-verhoogt-prijs-van-klik-en-klaar-naar-27-komma-50-euro-voor-nieuwe-klanten.html</link>
+            <description>Odido Klik&amp;Klaar kost vanaf december 27,50 euro per maand. Dit is 1,50 euro meer dan voorheen. Bij introductie kostte het 5G-thuisinternetabonnement nog 25 euro. De verhoogde prijs geldt alleen voor nieuwe klanten. Het tarief voor bestaande klanten blijft gelijk.</description>
+            <author>Hayte Hugo</author>
+            <category>Nieuws / IT Pro / Internettoegang</category>
+            <comments>https://tweakers.net/nieuws/255254/odido-verhoogt-prijs-van-klik-en-klaar-naar-27-komma-50-euro-voor-nieuwe-klanten.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255254</guid>
+            <pubDate>Fri, 04 Dec 2026 07:44:06 +0100</pubDate>
+        </item>
+        <item>
+            <title>Google brengt tool uit voor het maken van games met Gemini 4</title>
+            <link>https://tweakers.net/nieuws/255252/google-brengt-tool-uit-voor-het-maken-van-games-met-gemini-4.html</link>
+            <description>Google heeft een tool uitgebracht voor het maken van games met Gemini 4. Daarbij kunnen gebruikers niet alleen via tekstprompts, maar ook met krabbels op het scherm om aanpassingen vragen.</description>
+            <author>Kevin Krikhaar</author>
+            <category>Nieuws / Gaming / Gameontwikkeling</category>
+            <comments>https://tweakers.net/nieuws/255252/google-brengt-tool-uit-voor-het-maken-van-games-met-gemini-4.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255252</guid>
+            <pubDate>Thu, 03 Dec 2026 21:33:17 +0100</pubDate>
+        </item>
+        <item>
+            <title>Consortium met SURF en TU/e geeft eerste taalmodel Prelude 9B vrij</title>
+            <link>https://tweakers.net/nieuws/255250/consortium-met-surf-en-tu-e-geeft-eerste-taalmodel-prelude-9b-vrij.html</link>
+            <description>Het Europese consortium OpenEuroLLM, bestaande uit onder meer ict-coöperatie SURF en de Technische Universiteit Eindhoven, heeft zijn eerste volledige taalmodel uitgebracht: Prelude 9B. Het model wordt onder een opensourcelicentie vrijgegeven.</description>
+            <author>Kevin Krikhaar</author>
+            <category>Nieuws / IT Pro / Wetenschap</category>
+            <comments>https://tweakers.net/nieuws/255250/consortium-met-surf-en-tu-e-geeft-eerste-taalmodel-prelude-9b-vrij.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255250</guid>
+            <pubDate>Thu, 03 Dec 2026 20:46:58 +0100</pubDate>
+        </item>
+        <item>
+            <title>Activision neemt nieuwe studio over om volgende Halo-game te maken</title>
+            <link>https://tweakers.net/nieuws/255246/activision-neemt-nieuwe-studio-over-om-volgende-halo-game-te-maken.html</link>
+            <description>XBOX-dochterbedrijf Activision heeft Methodical Games overgenomen om aan Halo te werken. Deze kersverse gamestudio is opgericht door oudgedienden van onder meer Epic Games, Respawn en Infinity Ward. Het overnamebedrag is niet bekend.</description>
+            <author>Kevin Krikhaar</author>
+            <category>Nieuws / Gaming / Games</category>
+            <comments>https://tweakers.net/nieuws/255246/activision-neemt-nieuwe-studio-over-om-volgende-halo-game-te-maken.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255246</guid>
+            <pubDate>Thu, 03 Dec 2026 19:43:45 +0100</pubDate>
+        </item>
+        <item>
+            <title>Rapidus stelt massaproductie van geavanceerdste 2nm-chips uit tot 2028 of later</title>
+            <link>https://tweakers.net/nieuws/255244/rapidus-stelt-massaproductie-van-geavanceerdste-2nm-chips-uit-tot-2028-of-later.html</link>
+            <description>Rapidus stelt de start van de massaproductie van sommige 2nm-chips uit. De massaproductie van zijn geavanceerdste 2nm-chips begint nu pas op zijn vroegst in het boekjaar 2028. Eerder was het de bedoeling om in boekjaar 2027 te beginnen met de volledige 2nm-productie.</description>
+            <author>Kevin Krikhaar</author>
+            <category>Nieuws / Computers / Processors</category>
+            <comments>https://tweakers.net/nieuws/255244/rapidus-stelt-massaproductie-van-geavanceerdste-2nm-chips-uit-tot-2028-of-later.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255244</guid>
+            <pubDate>Thu, 03 Dec 2026 18:52:43 +0100</pubDate>
+        </item>
+        <item>
+            <title>EA&#039;s Iron Man-game laat spelers in 2027 vrijuit rondvliegen door Chicago</title>
+            <link>https://tweakers.net/nieuws/255242/eas-iron-man-game-laat-spelers-in-2027-vrijuit-rondvliegen-door-chicago.html</link>
+            <description>Electronic Arts heeft de eerste beelden getoond van zijn Iron Man-game. Het gaat om een thirdperson-singleplayergame waarin spelers vrijuit door Chicago kunnen rondvliegen als de Marvel-held. Iron Man moet volgend jaar verschijnen.</description>
+            <author>Kevin Krikhaar</author>
+            <category>Nieuws / Gaming / Games</category>
+            <comments>https://tweakers.net/nieuws/255242/eas-iron-man-game-laat-spelers-in-2027-vrijuit-rondvliegen-door-chicago.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255242</guid>
+            <pubDate>Thu, 03 Dec 2026 17:31:16 +0100</pubDate>
+        </item>
+        <item>
+            <title>Delta verhoogt prijzen van glasvezelabonnementen per 1 februari 2027</title>
+            <link>https://tweakers.net/nieuws/255240/delta-verhoogt-prijzen-van-glasvezelabonnementen-per-1-februari-2027.html</link>
+            <description>Delta verhoogt per 1 februari 2027 de prijzen van zijn abonnementen. Het gaat om een inflatiecorrectie van 2,9 procent. De prijswijzigingen gelden voor alle klanten van de provider, behalve voor sommige klanten met een actietarief.</description>
+            <author>Kevin Krikhaar</author>
+            <category>Nieuws / IT Pro / Internettoegang</category>
+            <comments>https://tweakers.net/nieuws/255240/delta-verhoogt-prijzen-van-glasvezelabonnementen-per-1-februari-2027.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255240</guid>
+            <pubDate>Thu, 03 Dec 2026 16:55:26 +0100</pubDate>
+        </item>
+        <item>
+            <title>Apple heeft niet genoeg onderdelen om gebroken iPhone Duo-schermen te vervangen</title>
+            <link>https://tweakers.net/nieuws/255238/apple-heeft-niet-genoeg-onderdelen-om-gebroken-iphone-duo-schermen-te-vervangen.html</link>
+            <description>Apple heeft niet voldoende vervangende onderdelen van de iPhone Duo om alle defecte toestellen te kunnen repareren. Dat meldt Bloomberg. Er zijn vooral veel klachten over gebroken schermen.</description>
+            <author>Kevin Krikhaar</author>
+            <category>Nieuws / Tablets en telefoons / Smartphones</category>
+            <comments>https://tweakers.net/nieuws/255238/apple-heeft-niet-genoeg-onderdelen-om-gebroken-iphone-duo-schermen-te-vervangen.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255238</guid>
+            <pubDate>Thu, 03 Dec 2026 16:18:43 +0100</pubDate>
+        </item>
+        <item>
+            <title>Voor het eerst gebruikt meer dan helft van Nederlanders generatieve AI</title>
+            <link>https://tweakers.net/nieuws/255236/voor-het-eerst-gebruikt-meer-dan-helft-van-nederlanders-generatieve-ai.html</link>
+            <description>Meer dan de helft van de Nederlanders van tenminste 12 jaar oud heeft in 2026 generatieve AI gebruikt, meldt het CBS. Dat is meer dan in vorige jaren. In 2025 ging het bijvoorbeeld nog om 41 procent. De adoptie is het grootst in de leeftijdsgroep 18 tot 25 jaar.</description>
+            <author>Kevin Krikhaar</author>
+            <category>Nieuws / IT Pro / Economie en maatschappij</category>
+            <comments>https://tweakers.net/nieuws/255236/voor-het-eerst-gebruikt-meer-dan-helft-van-nederlanders-generatieve-ai.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255236</guid>
+            <pubDate>Thu, 03 Dec 2026 15:07:24 +0100</pubDate>
+        </item>
+        <item>
+            <title>Fritz! vindt met AI vijfduizend mogelijke kwetsbaarheden in zijn routerfirmware</title>
+            <link>https://tweakers.net/nieuws/255210/fritz-vindt-met-ai-vijfduizend-mogelijke-kwetsbaarheden-in-zijn-routerfirmware.html</link>
+            <description>De Duitse routerfabrikant Fritz! heeft de firmware van zijn netwerkapparaten geanalyseerd met AI en daarbij vijfduizend mogelijke kwetsbaarheden gevonden. Een deel daarvan is bevestigd en gefixt in de recent verschenen versie 8.50, maar het bedrijf zegt nog maanden uitzoekwerk te hebben aan de bugs.</description>
+            <author>Jasper Bakker</author>
+            <category>Nieuws / IT Pro / Software development</category>
+            <comments>https://tweakers.net/nieuws/255210/fritz-vindt-met-ai-vijfduizend-mogelijke-kwetsbaarheden-in-zijn-routerfirmware.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255210</guid>
+            <pubDate>Thu, 03 Dec 2026 14:44:42 +0100</pubDate>
+        </item>
+        <item>
+            <title>EC: Meta moet meer doen om gebruikers te beschermen tegen frauduleuze ads</title>
+            <link>https://tweakers.net/nieuws/255234/ec-meta-moet-meer-doen-om-gebruikers-te-beschermen-tegen-frauduleuze-ads.html</link>
+            <description>Meta beschermt gebruikers mogelijk niet goed genoeg tegen frauduleuze advertenties. De Europese Commissie vermoedt dat het bedrijf daarmee de Digital Services Act (DSA) schendt. Dit is lang niet de eerste keer dat het bedrijf in overtreding zou zijn van deze Europese consumentenwet.</description>
+            <author>Kevin Krikhaar</author>
+            <category>Nieuws / IT Pro / Politiek en recht</category>
+            <comments>https://tweakers.net/nieuws/255234/ec-meta-moet-meer-doen-om-gebruikers-te-beschermen-tegen-frauduleuze-ads.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255234</guid>
+            <pubDate>Thu, 03 Dec 2026 14:13:02 +0100</pubDate>
+        </item>
+        <item>
+            <title>NSA, CISA, NCSC en techreuzen roepen op tot overstap naar postquantumencryptie</title>
+            <link>https://tweakers.net/nieuws/255232/nsa-cisa-ncsc-en-techreuzen-roepen-op-tot-overstap-naar-postquantumencryptie.html</link>
+            <description>Grote techbedrijven, AI-aanbieders, de Amerikaanse inlichtingendienst NSA en het Britse cybersecurityorgaan NCSC roepen op tot een versnelde overgang naar postquantumencryptie. Sommige bestaande encryptiemethodes zouden op relatief korte termijn door AI niet meer veilig genoeg zijn.</description>
+            <author>Jasper Bakker</author>
+            <category>Nieuws / IT Pro / Marktontwikkelingen</category>
+            <comments>https://tweakers.net/nieuws/255232/nsa-cisa-ncsc-en-techreuzen-roepen-op-tot-overstap-naar-postquantumencryptie.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255232</guid>
+            <pubDate>Thu, 03 Dec 2026 12:44:14 +0100</pubDate>
+        </item>
+        <item>
+            <title>YouTube slaat Nederland en België over bij jaaroverzicht Terugblik 2026</title>
+            <link>https://tweakers.net/nieuws/255230/youtube-slaat-nederland-en-belgie-over-bij-jaaroverzicht-terugblik-2026.html</link>
+            <description>YouTube onthult zijn Terugblik 2026, maar biedt die &#039;op dit moment&#039; niet aan gebruikers in diverse Europese landen waaronder Nederland en België. Het is niet bekend of het dochterbedrijf van Google het jaaroverzicht voor gebruikers van zijn videoplatform later alsnog biedt in deze landen.</description>
+            <author>Jasper Bakker</author>
+            <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+            <comments>https://tweakers.net/nieuws/255230/youtube-slaat-nederland-en-belgie-over-bij-jaaroverzicht-terugblik-2026.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255230</guid>
+            <pubDate>Thu, 03 Dec 2026 11:47:58 +0100</pubDate>
+        </item>
+        <item>
+            <title>Anker mag door patentzaak Philips diverse draadloze laders niet meer verkopen</title>
+            <link>https://tweakers.net/nieuws/255224/anker-mag-door-patentzaak-philips-diverse-draadloze-laders-niet-meer-verkopen.html</link>
+            <description>Anker mag in acht Europese landen, waaronder Nederland en Duitsland, diverse draadloze laders niet meer verkopen. Dit bepaalt de Duitse afdeling van het Unified Patent Court (UPC) in een rechtszaak van Philips. Het gaat om de draadlooslaadtechnieken Qi 1.2, Qi 1.3, Qi2 en Apples MagSafe.</description>
+            <author>Jasper Bakker</author>
+            <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+            <comments>https://tweakers.net/nieuws/255224/anker-mag-door-patentzaak-philips-diverse-draadloze-laders-niet-meer-verkopen.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255224</guid>
+            <pubDate>Thu, 03 Dec 2026 10:59:37 +0100</pubDate>
+        </item>
+    </channel>
+</rss>
