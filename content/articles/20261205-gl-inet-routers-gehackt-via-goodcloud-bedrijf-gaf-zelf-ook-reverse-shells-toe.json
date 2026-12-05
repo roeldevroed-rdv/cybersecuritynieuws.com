@@ -54,7 +54,15 @@
     "malware"
   ],
   "image_query": "wifi router",
-  "image": null,
+  "image": {
+    "id": 1371030,
+    "file": "gl-inet-routers-gehackt-via-goodcloud-bedrijf-gaf-zelf-ook-reverse-shells-toe.jpg",
+    "alt": "Routers van GL.iNet gehackt via cloudbeheer, en bedrijf gebruikte zelf ook reverse shells",
+    "credit": "tejasp",
+    "credit_url": "https://pixabay.com/users/tejasp-2488189/",
+    "page_url": "https://pixabay.com/photos/wifi-wireless-device-wi-fi-1371030/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": true,
   "patch_available": true,
