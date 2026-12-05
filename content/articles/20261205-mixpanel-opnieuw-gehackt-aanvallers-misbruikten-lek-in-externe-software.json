@@ -1,0 +1,72 @@
+{
+  "id": "20261205-mixpanel-opnieuw-gehackt-aanvallers-misbruikten-lek-in-externe-software",
+  "slug": "mixpanel-opnieuw-gehackt-aanvallers-misbruikten-lek-in-externe-software",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Mixpanel opnieuw gehackt: aanvallers misbruikten lek in externe software",
+  "tldr": "Analyseplatform Mixpanel meldt een nieuwe inbraak. Aanvallers kwamen binnen via een lek in open source software die de webapplicatie gebruikt. Een deel van de klanten is geraakt. Mixpanel zette API-sleutels voor export en query's uit en trok OAuth-koppelingen van externe apps in. Welke gegevens zijn ingezien, is niet bekend.",
+  "meta_description": "Mixpanel meldt een nieuwe inbraak via een lek in externe software. Een deel van de klanten is geraakt; API-sleutels en OAuth-koppelingen zijn ingetrokken.",
+  "body": "Analyseplatform **Mixpanel** heeft een nieuw beveiligingsincident gemeld, [schrijft BleepingComputer](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/). Aanvallers misbruikten een kwetsbaarheid in open source software van een derde partij die de webapplicatie van Mixpanel gebruikt, en kregen zo onbevoegd toegang tot systemen. Het incident begon eerder deze week en raakt een deel van de klanten.\n\n## Wat heeft Mixpanel gedaan?\n\nMixpanel heeft de inlogmethode met een project-API-geheim uitgezet voor de export- en query-API's. Die API's werken nu alleen nog met zogeheten serviceaccounts. Ook heeft het bedrijf de toegang ingetrokken van externe apps die via OAuth waren gekoppeld. Getroffen klanten zijn rechtstreeks ingelicht en gewaarschuwd voor phishing.\n\nWelk lek precies is misbruikt, hoeveel klanten zijn geraakt en welke gegevens mogelijk zijn ingezien, maakt Mixpanel niet bekend. Op vragen daarover wilde het bedrijf niet ingaan.\n\n## Waarom is dit relevant?\n\nMixpanel wordt door veel bedrijven gebruikt om het gedrag van gebruikers in apps en op websites te meten. Daardoor kan het platform gegevens bevatten over klanten van die bedrijven, zoals namen, e-mailadressen of gebruiksgegevens. Het is niet de eerste keer: ruim een jaar geleden, in november 2025, had Mixpanel ook al een datalek na een phishingaanval via sms.\n\n## Wat betekent dit voor bedrijven die Mixpanel gebruiken?\n\nDe maatregelen van Mixpanel kunnen gevolgen hebben voor je eigen koppelingen. Scripts, dashboards of datapijplijnen die gegevens via de export- of query-API ophalen met een project-API-geheim werken niet meer totdat je overstapt op een serviceaccount. Ook gekoppelde tools die via OAuth toegang hadden, moet je opnieuw autoriseren. Dat is een goed moment om kritisch te kijken welke koppelingen je echt nodig hebt en welke rechten ze krijgen. Een inbraak via software van een derde partij laat bovendien zien hoe kwetsbaar de keten van leveranciers is: ook als je eigen beveiliging op orde is, kunnen gegevens via een dienstverlener uitlekken.\n\nGetroffen bedrijven kunnen te maken krijgen met gerichte phishing. Lees [hoe je phishing herkent](/artikel/wat-is-phishing/) en [wat je doet na een datalek](/artikel/datalek-wat-nu/).",
+  "actions": [
+    "Controleer als Mixpanel-klant of je een melding van Mixpanel hebt ontvangen.",
+    "Stap voor de export- en query-API's over op serviceaccounts en vervang oude project-API-geheimen.",
+    "Koppel externe apps die via OAuth waren verbonden opnieuw en alleen als ze echt nodig zijn.",
+    "Waarschuw medewerkers voor phishingmails die over Mixpanel of je analysegegevens gaan.",
+    "Ga na welke persoonsgegevens je naar Mixpanel stuurt en beperk dat tot wat nodig is."
+  ],
+  "faq": [
+    {
+      "q": "Wat is Mixpanel?",
+      "a": "Mixpanel is een platform waarmee bedrijven meten hoe gebruikers hun apps en websites gebruiken."
+    },
+    {
+      "q": "Welke gegevens zijn gestolen?",
+      "a": "Dat is niet bekend. Mixpanel heeft niet gezegd welke gegevens mogelijk zijn ingezien of hoeveel klanten zijn geraakt."
+    },
+    {
+      "q": "Moet ik als consument iets doen?",
+      "a": "Niet direct. Wees wel alert op phishingmails die zich voordoen als een app of dienst die je gebruikt."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Cloud",
+      "Open source"
+    ]
+  },
+  "keywords": [
+    "Mixpanel",
+    "datalek",
+    "API",
+    "OAuth",
+    "supply chain",
+    "analytics"
+  ],
+  "image_query": "data analytics dashboard",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+    }
+  ],
+  "published": "2026-12-05T22:24:39+00:00",
+  "model": "redactie"
+}
