@@ -1,0 +1,83 @@
+{
+  "id": "20261205-gl-inet-routers-gehackt-via-goodcloud-bedrijf-gaf-zelf-ook-reverse-shells-toe",
+  "slug": "gl-inet-routers-gehackt-via-goodcloud-bedrijf-gaf-zelf-ook-reverse-shells-toe",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Routers van GL.iNet gehackt via cloudbeheer, en bedrijf gebruikte zelf ook reverse shells",
+  "tldr": "Aanvallers misbruikten in november een lek in GoodCloud, de cloudbeheerdienst van GL.iNet, om malware op routers en KVM-apparaten te zetten. Nu geeft GL.iNet toe dat het tijdens het onderzoek zelf ook verbindingen met rootrechten naar routers van klanten heeft opgezet. Werk je firmware bij en installeer een besmet apparaat opnieuw.",
+  "meta_description": "GL.iNet-routers zijn via cloudbeheerdienst GoodCloud gehackt, en het bedrijf gaf zelf ook reverse shells toe. Update je firmware en controleer je router.",
+  "body": "Fabrikant **GL.iNet**, bekend van compacte reisrouters en KVM-apparaten, geeft toe dat het zelf verbindingen met rootrechten naar routers van klanten heeft opgezet. Dat gebeurde op 20 en 21 november, tijdens het onderzoek naar een inbraak via de eigen clouddienst, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/). Onderzoekers hadden het IP-adres waar die verbindingen vandaan kwamen eerder als verdacht aangemerkt.\n\n## Wat is er gebeurd?\n\nOp 20 november ontdekte GL.iNet een lek in **GoodCloud**, de dienst waarmee je routers op afstand beheert. Een onbevoegde partij gebruikte dat lek om malware te installeren op een deel van de routers en KVM-apparaten, [schreef The Hacker News](https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html). Volgens GL.iNet ging het om meerdere fouten tegelijk, waaronder een fout in de controle van berichten aan apparaten en een command-injectionlek in de AstroWarp/SD-WAN-functie van routers. Dat lek werkte ook als AstroWarp uit stond.\n\nHoeveel apparaten zijn getroffen, heeft GL.iNet niet gezegd. Het adviesbureau RemoteToHome Consulting vond in een eigen steekproef op 152 van de 183 routers die het beheert sporen van verdachte activiteit, waarvan 24 met een reverse shell met rootrechten. RemoteToHome houdt [een overzicht met controle- en herstelstappen](https://github.com/RemoteToHome-io/gl-security-incident-2026) bij.\n\n## Wat heeft GL.iNet zelf gedaan?\n\nIn een update van 4 december schrijft GL.iNet dat de verbindingen vanaf het verdachte IP-adres, inclusief de reverse shells, onderdeel waren van het eigen onderzoek en herstel. Het bedrijf heeft niet uitgelegd hoe het die verbindingen opzette, welke opdrachten het uitvoerde, hoeveel apparaten het benaderde en of eigenaren daar toestemming voor gaven. RemoteToHome denkt dat GL.iNet daarvoor hetzelfde lek gebruikte als de aanvallers; GL.iNet heeft dat niet bevestigd.\n\nGL.iNet laat de firmware, clouddiensten en broncode nu onderzoeken door een onafhankelijk beveiligingsbedrijf en heeft beveiligingsupdates uitgebracht. Gebruik je de router ook voor wachtwoorden of accounts, kijk dan in onze gids [wat je doet als je account is gehackt](/artikel/account-gehackt/).",
+  "actions": [
+    "Installeer de nieuwste firmware van GL.iNet op je router of KVM-apparaat.",
+    "Controleer of er een proces draait met 'crond -i /tmp/.log'; dat wijst volgens GL.iNet op besmetting.",
+    "Is je apparaat (mogelijk) besmet, installeer de firmware dan opnieuw zonder instellingen te bewaren.",
+    "Wijzig het beheerderswachtwoord, wifi-wachtwoorden en VPN-sleutels die op het apparaat stonden.",
+    "Gebruik je GoodCloud-beheer op afstand niet echt, schakel het dan uit."
+  ],
+  "faq": [
+    {
+      "q": "Welke apparaten zijn getroffen?",
+      "a": "Routers en KVM-apparaten van GL.iNet die via de clouddienst GoodCloud bereikbaar waren."
+    },
+    {
+      "q": "Waarom is het opvallend dat GL.iNet zelf reverse shells gebruikte?",
+      "a": "Een reverse shell geeft volledige controle over een apparaat. GL.iNet heeft niet uitgelegd hoe en met welke toestemming het die verbindingen opzette, en onderzoekers zagen dat sommige routers daarna nog bleven verbinden."
+    },
+    {
+      "q": "Hoe herstel ik een besmette router?",
+      "a": "Werk de firmware bij en installeer die opnieuw zonder instellingen te bewaren. Stel daarna nieuwe wachtwoorden en sleutels in."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Firewalls & VPN",
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "GL.iNet",
+    "GoodCloud",
+    "router",
+    "reverse shell",
+    "AstroWarp",
+    "KVM",
+    "malware"
+  ],
+  "image_query": "wifi router",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": true,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
+    },
+    {
+      "name": "The Hacker News",
+      "title": "Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices",
+      "url": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html"
+    },
+    {
+      "name": "RemoteToHome Consulting",
+      "title": "GL.iNet cloud remote-management incident of November 2026",
+      "url": "https://github.com/RemoteToHome-io/gl-security-incident-2026"
+    }
+  ],
+  "published": "2026-12-05T16:24:25+00:00",
+  "model": "redactie"
+}
