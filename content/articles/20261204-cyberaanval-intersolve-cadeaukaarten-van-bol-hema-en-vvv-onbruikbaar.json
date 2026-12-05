@@ -87,6 +87,11 @@
       "name": "NOS",
       "title": "Onduidelijk of pakjes via Actie Pepernoot op tijd komen na hack cadeaukaarten",
       "url": "https://nos.nl/l/2642223"
+    },
+    {
+      "name": "RTV Utrecht",
+      "title": "Cadeaukaarten voorlopig nog niet te gebruiken na hack",
+      "url": "https://www.rtvutrecht.nl/nieuws/4129251/cadeaukaarten-voorlopig-nog-niet-te-gebruiken-na-hack"
     }
   ],
   "published": "2026-12-04T15:09:45+00:00",
@@ -95,5 +100,7 @@
   "ig_highlight": "Cadeaukaarten",
   "linkedin_tekst": "Intersolve, de partij achter ruim 80 procent van de Nederlandse cadeaukaarten, heeft na een cyberaanval zijn platform offline gehaald. Kaarten van onder meer bol, HEMA, VVV en Albert Heijn werken tijdelijk niet; volgens Intersolve zijn de tegoeden veilig. Een pijnlijk voorbeeld van concentratierisico in de keten, vlak voor de feestdagen. Alle details:",
   "linkedin": true,
-  "instagram": true
+  "instagram": true,
+  "updated": "2026-12-05T08:45:00+00:00",
+  "update_note": "Intersolve meldt dat de cadeaukaarten in elk geval tot na dit weekend niet te gebruiken zijn. Wanneer ze weer werken, is nog niet bekend. De tegoeden zijn volgens het bedrijf nog steeds veilig."
 }

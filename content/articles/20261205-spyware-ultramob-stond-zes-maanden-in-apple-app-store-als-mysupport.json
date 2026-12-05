@@ -1,0 +1,81 @@
+{
+  "id": "20261205-spyware-ultramob-stond-zes-maanden-in-apple-app-store-als-mysupport",
+  "slug": "spyware-ultramob-stond-zes-maanden-in-apple-app-store-als-mysupport",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Spyware UltraMob stond zes maanden in Apples App Store als app 'MySupport'",
+  "tldr": "Een spionage-app uit Italië stond ongeveer een half jaar in de App Store van Apple. De app heette MySupport en deed zich voor als hulpmiddel om je internetsnelheid te testen. Na het invoeren van een code werd het een spion die kon meeluisteren en je locatie kon volgen. De app is verwijderd.",
+  "meta_description": "Spyware UltraMob stond zes maanden in de App Store als MySupport en kon meeluisteren en locaties volgen. Apple verwijderde de app. Dit moet je weten.",
+  "body": "Een spionage-app heeft ongeveer zes maanden in de App Store van Apple gestaan, zonder dat Apple het doorhad. Dat blijkt uit onderzoek van de Italiaanse digitale-rechtenorganisatie Osservatorio Nessuno, [meldt The Hacker News](https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html). De onderzoekers noemen de spyware **UltraMob** en koppelen die aan Robco, een weinig bekend Italiaans bedrijf dat surveillancesoftware lijkt te verkopen aan overheidsklanten in Italië.\n\n## Hoe kwam de spyware op iPhones terecht?\n\nDe app heette **MySupport** en beloofde Italiaanse gebruikers te helpen met snelheidstests van hun internetverbinding, problemen met netwerkdekking en de geluidskwaliteit van gesprekken, [schrijft Security Affairs](https://securityaffairs.com/204381/malware/ultramob-italian-spyware-that-got-onto-apples-app-store.html). Op zich deed de app dus niets verdachts. Pas als iemand een code invoerde om een 'Pro'-versie te activeren, werd de spionagefunctie aangezet. Volgens de onderzoekers is dat een manier om alleen een specifiek doelwit te bespioneren en niet iedereen die de app downloadt.\n\nVoor Android werd een versie verspreid via nepwebsites die zich voordeden als Italiaanse telecomproviders, niet via de Play Store.\n\n## Wat kon UltraMob?\n\nEenmaal actief kon de spyware via de microfoon gesprekken opnemen, de locatie van de telefoon volgen en contacten, foto's en video's inzien. In sommige gevallen had de app ook toegang tot gegevens van WhatsApp, [meldt CyberInsider](https://cyberinsider.com/ultramob-iphone-android-spyware-app-store/).\n\nVolgens analysebureau Sensor Tower is de app minder dan 5.000 keer gedownload. De onderzoekers konden geen gevallen bevestigen waarin de spyware ook echt is geactiveerd. Apple heeft MySupport verwijderd, omdat de app gegevens verzamelde zonder dat te melden. Over de precieze periode lopen de berichten iets uiteen: de app stond grofweg van eind maart of april tot eind september 2026 in de winkel.\n\n## Loop ik als Nederlander risico?\n\nDe app richtte zich op Italiaanse gebruikers en is gemaakt om gericht enkele personen te bespioneren. Voor de gemiddelde Nederlandse iPhone-gebruiker is het risico dus klein. Het voorval laat wel zien dat ook apps uit de officiële App Store niet altijd te vertrouwen zijn. Eerder deze week moesten iPhone-gebruikers al [WhatsApp en iOS bijwerken na aanvallen via websites](/artikel/whatsapp-dwingt-iphone-gebruikers-ios-bij-te-werken-na-aanvallen-via-websites/). Vermoed je dat iemand meekijkt op je account, lees dan [wat je doet als je account is gehackt](/artikel/account-gehackt/).",
+  "actions": [
+    "Controleer in je instellingen of er onbekende apps op je iPhone staan en verwijder apps die je niet meer gebruikt.",
+    "Bekijk onder Instellingen > Privacy en beveiliging welke apps toegang hebben tot je microfoon, locatie en foto's, en trek overbodige toegang in.",
+    "Wees wantrouwig als iemand je vraagt een app te installeren en daarin een code in te voeren.",
+    "Installeer Android-apps alleen uit de Play Store, niet via links of websites die zich voordoen als je provider.",
+    "Ben je journalist, activist of om een andere reden een mogelijk doelwit, overweeg dan de Lockdown-modus van iOS."
+  ],
+  "faq": [
+    {
+      "q": "Wat is UltraMob?",
+      "a": "UltraMob is commerciële spyware die volgens onderzoekers van Osservatorio Nessuno is gemaakt door het Italiaanse bedrijf Robco. Op de iPhone zat de spyware verstopt in de app MySupport."
+    },
+    {
+      "q": "Staat MySupport nog in de App Store?",
+      "a": "Nee. Apple heeft de app verwijderd omdat die gegevens verzamelde zonder dat te melden."
+    },
+    {
+      "q": "Hoe weet ik of ik getroffen ben?",
+      "a": "Kijk of de app MySupport op je telefoon staat. De spyware werd alleen actief na het invoeren van een speciale code, dus het risico voor gewone gebruikers is klein."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Europa"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": [
+      "Apple",
+      "Android"
+    ]
+  },
+  "keywords": [
+    "UltraMob",
+    "spyware",
+    "MySupport",
+    "App Store",
+    "Apple",
+    "Robco",
+    "iPhone"
+  ],
+  "image_query": "smartphone app store",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Hacker News",
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
+    },
+    {
+      "name": "Security Affairs",
+      "title": "UltraMob: Italian Spyware That Got Onto Apple's App Store",
+      "url": "https://securityaffairs.com/204381/malware/ultramob-italian-spyware-that-got-onto-apples-app-store.html"
+    },
+    {
+      "name": "CyberInsider",
+      "title": "UltraMob spyware hid in Apple's App Store for six months",
+      "url": "https://cyberinsider.com/ultramob-iphone-android-spyware-app-store/"
+    }
+  ],
+  "published": "2026-12-05T08:26:08+00:00",
+  "model": "redactie"
+}
