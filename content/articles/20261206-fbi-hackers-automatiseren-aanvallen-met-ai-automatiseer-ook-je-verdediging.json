@@ -52,7 +52,15 @@
     "agentic AI"
   ],
   "image_query": "artificial intelligence network",
-  "image": null,
+  "image": {
+    "id": 3157431,
+    "file": "fbi-hackers-automatiseren-aanvallen-met-ai-automatiseer-ook-je-verdediging.jpg",
+    "alt": "FBI: hackers automatiseren aanvallen met AI, automatiseer ook je verdediging",
+    "credit": "geralt",
+    "credit_url": "https://pixabay.com/users/geralt-9301/",
+    "page_url": "https://pixabay.com/photos/trace-circuit-board-technology-3157431/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
