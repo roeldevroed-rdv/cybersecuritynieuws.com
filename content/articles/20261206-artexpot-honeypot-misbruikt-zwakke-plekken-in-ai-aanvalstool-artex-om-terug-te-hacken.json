@@ -50,7 +50,15 @@
     "AI-aanvalstool"
   ],
   "image_query": "honey jar",
-  "image": null,
+  "image": {
+    "id": 5043708,
+    "file": "artexpot-honeypot-misbruikt-zwakke-plekken-in-ai-aanvalstool-artex-om-terug-te-hacken.jpg",
+    "alt": "Honeypot ArtexPot misbruikt zwakke plekken in AI-aanvalstool Artex om aanvallers terug te hacken",
+    "credit": "Lolame",
+    "credit_url": "https://pixabay.com/users/Lolame-37761/",
+    "page_url": "https://pixabay.com/photos/honey-beekeeper-beekeeping-glass-5043708/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,

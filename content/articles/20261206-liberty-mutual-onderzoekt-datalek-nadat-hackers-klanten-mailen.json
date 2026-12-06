@@ -50,7 +50,15 @@
     "leverancier"
   ],
   "image_query": "house insurance",
-  "image": null,
+  "image": {
+    "id": 6688945,
+    "file": "liberty-mutual-onderzoekt-datalek-nadat-hackers-klanten-mailen.jpg",
+    "alt": "Liberty Mutual onderzoekt datalek nadat hackers klanten mailen",
+    "credit": "OleksandrPidvalnyi",
+    "credit_url": "https://pixabay.com/users/OleksandrPidvalnyi-4638469/",
+    "page_url": "https://pixabay.com/photos/real-estate-homeownership-homebuying-6688945/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
