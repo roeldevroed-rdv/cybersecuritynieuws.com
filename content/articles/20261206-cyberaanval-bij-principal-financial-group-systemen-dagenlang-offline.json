@@ -48,7 +48,15 @@
     "verzekeraar"
   ],
   "image_query": "office building finance",
-  "image": null,
+  "image": {
+    "id": 6133971,
+    "file": "cyberaanval-bij-principal-financial-group-systemen-dagenlang-offline.jpg",
+    "alt": "Cyberaanval bij Principal Financial Group: website, app en klantenservice dagenlang offline",
+    "credit": "fietzfotos",
+    "credit_url": "https://pixabay.com/users/fietzfotos-6795508/",
+    "page_url": "https://pixabay.com/photos/stairs-building-businessmen-6133971/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
