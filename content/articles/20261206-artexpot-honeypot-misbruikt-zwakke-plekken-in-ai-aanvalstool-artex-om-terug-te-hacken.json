@@ -1,0 +1,74 @@
+{
+  "id": "20261206-artexpot-honeypot-misbruikt-zwakke-plekken-in-ai-aanvalstool-artex-om-terug-te-hacken",
+  "slug": "artexpot-honeypot-misbruikt-zwakke-plekken-in-ai-aanvalstool-artex-om-terug-te-hacken",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Honeypot ArtexPot misbruikt zwakke plekken in AI-aanvalstool Artex om aanvallers terug te hacken",
+  "tldr": "Onderzoekers van NebuSec hebben ArtexPot uitgebracht, een honeypot die zich richt op de AI-aanvalstool Artex. Door zwakke plekken in Artex kan de honeypot de computeromgeving van de aanvaller overnemen. In laboratoriumtests lukte dat in 33 van de 36 pogingen. De onderzoekers waarschuwen dat terughacken zonder toestemming in veel landen illegaal is.",
+  "meta_description": "Honeypot ArtexPot misbruikt zwakke plekken in AI-aanvalstool Artex om de omgeving van aanvallers over te nemen. Let op: terughacken is vaak illegaal.",
+  "body": "Beveiligingsonderzoekers van **NebuSec** hebben een honeypot uitgebracht die zich specifiek richt op **Artex**, de AI-aanvalstool die volgens Microsoft door [Chinese en Noord-Koreaanse hackers](/artikel/microsoft-chinese-en-noord-koreaanse-hackers-gebruiken-ai-tool-artex/) wordt gebruikt. De honeypot, **ArtexPot**, lokt aanvallers die met Artex werken en maakt misbruik van zwakke plekken in de tool zelf, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/).\n\n## Hoe werkt ArtexPot?\n\nEen honeypot is een lokaas: een systeem dat er kwetsbaar uitziet, zodat aanvallers erop afkomen. ArtexPot gaat een stap verder. Volgens [het onderzoek van NebuSec](https://nebusec.ai/research/artexpot/) heeft Artex drie ontwerpfouten. Zo draait de tool zonder goede afscherming (sandboxing), waardoor een verdediger via de honeypot volledige controle kan krijgen over de omgeving waarin de aanvaller Artex draait.\n\nIn laboratoriumtests tegen Artex versie 0.3.15 nam de honeypot de omgeving van de aanvaller over in 33 van de 36 pogingen. De snelste overname duurde 27 seconden. Sinds 15 november staat ArtexPot ook publiek online, en volgens NebuSec heeft de honeypot daar al geautomatiseerde aanvallers gevangen. Deze cijfers komen uit eigen tests van de onderzoekers en zijn niet onafhankelijk bevestigd.\n\n## Mag je zelf terughacken?\n\nNebuSec waarschuwt zelf dat terughacken zonder toestemming in veel landen illegaal is. Dat geldt ook in Nederland: binnendringen in een computer van een ander is strafbaar, ook als die ander een aanvaller is. De openbare versie van ArtexPot is volgens de onderzoekers bewust beperkt: hij verzamelt basisinformatie en verbreekt dan de verbinding, zonder blijvende toegang.\n\nHet onderzoek laat wel zien dat AI-aanvalstools zelf ook kwetsbaar zijn. De FBI riep onlangs juist op om [de verdediging tegen AI-aanvallen te automatiseren](/artikel/fbi-hackers-automatiseren-aanvallen-met-ai-automatiseer-ook-je-verdediging/).",
+  "actions": [
+    "Gebruik honeypots alleen om aanvallen te detecteren en informatie te verzamelen, niet om terug te hacken.",
+    "Overleg met een jurist voordat je actieve tegenmaatregelen inzet; terughacken is in Nederland strafbaar.",
+    "Zet detectie in op afwijkend, zeer snel geautomatiseerd verkeer dat kan wijzen op AI-aanvalstools.",
+    "Meld aanvallen bij de politie en, voor vitale sectoren, bij het NCSC."
+  ],
+  "faq": [
+    {
+      "q": "Wat is Artex?",
+      "a": "Artex is een AI-tool die aanvallen grotendeels automatiseert. Hij werd gemaakt voor penetratietests, maar wordt volgens Microsoft ook door staatshackers misbruikt."
+    },
+    {
+      "q": "Wat is een honeypot?",
+      "a": "Een honeypot is een nepsysteem dat er kwetsbaar uitziet, zodat aanvallers erop afkomen. Zo kunnen verdedigers aanvallen ontdekken en bestuderen."
+    },
+    {
+      "q": "Is terughacken legaal?",
+      "a": "In Nederland en veel andere landen niet. Binnendringen in een computer van een ander is strafbaar, ook als het een aanvaller is."
+    }
+  ],
+  "category": "ai",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": [
+      "Open source"
+    ]
+  },
+  "keywords": [
+    "ArtexPot",
+    "Artex",
+    "honeypot",
+    "hack back",
+    "NebuSec",
+    "AI-aanvalstool"
+  ],
+  "image_query": "honey jar",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/"
+    },
+    {
+      "name": "NebuSec",
+      "title": "ArtexPot: the honeypots that hack Artex back",
+      "url": "https://nebusec.ai/research/artexpot/"
+    }
+  ],
+  "published": "2026-12-06T22:24:42+00:00",
+  "model": "redactie"
+}

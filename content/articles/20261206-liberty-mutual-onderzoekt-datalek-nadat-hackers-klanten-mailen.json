@@ -1,0 +1,69 @@
+{
+  "id": "20261206-liberty-mutual-onderzoekt-datalek-nadat-hackers-klanten-mailen",
+  "slug": "liberty-mutual-onderzoekt-datalek-nadat-hackers-klanten-mailen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Liberty Mutual onderzoekt datalek nadat hackers klanten mailen",
+  "tldr": "De Amerikaanse verzekeraar Liberty Mutual onderzoekt een datalek bij een leverancier die foto's verwerkt voor schadeclaims op woningen. Een nieuwe afpersingsgroep, Redwire, mailde klanten zelf en claimt 165.014 dossiers en 257.063 foto's van woningen te hebben gestolen. Liberty Mutual heeft de omvang nog niet bevestigd.",
+  "meta_description": "Liberty Mutual onderzoekt een datalek bij een leverancier na mails van afpersingsgroep Redwire aan klanten. De groep claimt honderdduizenden foto's van woningen.",
+  "body": "De Amerikaanse verzekeraar **Liberty Mutual** onderzoekt een datalek bij een externe leverancier, nadat hackers klanten rechtstreeks een e-mail stuurden, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/). Achter de mails zit een nieuwe afpersingsgroep die zich **Redwire** noemt.\n\n## Wat is er gebeurd?\n\nVolgens Liberty Mutual gaat het om een leverancier die in de mobiele app foto's verwerkt voor schadeclaims op woningen. Foto's die klanten via sms of e-mail stuurden, zijn volgens de verzekeraar niet geraakt. Welke leverancier het is, maakt Liberty Mutual niet bekend.\n\nRedwire claimt 165.014 dossiers en 257.063 foto's van woningen van klanten te hebben buitgemaakt, en zegt 47 GB aan gegevens op zijn website op het dark web te hebben gezet. In de mails aan klanten vroeg de groep geen geld, maar verwees ze naar die publicatie. Zo proberen afpersers druk te zetten op het bedrijf. Liberty Mutual heeft niet bevestigd hoeveel klanten zijn getroffen of welke gegevens zijn gestolen. De claims van Redwire zijn dus nog niet bevestigd.\n\n## Waarom mailen hackers klanten zelf?\n\nAfpersingsgroepen benaderen steeds vaker de klanten van een getroffen bedrijf rechtstreeks. Daarmee willen ze het bedrijf onder druk zetten om te betalen, en tegelijk angst zaaien bij klanten. Foto's van woningen kunnen gevoelig zijn: ze laten zien hoe een huis eruitziet, welke spullen er staan en soms waar beveiliging ontbreekt.\n\nHet incident laat opnieuw zien dat een datalek vaak via een leverancier ontstaat. Ook bij [Mixpanel](/artikel/mixpanel-opnieuw-gehackt-aanvallers-misbruikten-lek-in-externe-software/) ging het onlangs mis via software van een derde partij. Krijg je zelf zo'n mail van hackers? Lees [wat je doet na een datalek](/artikel/datalek-wat-nu/).",
+  "actions": [
+    "Krijg je een mail van hackers die zeggen je gegevens te hebben, klik dan niet op links en betaal nooit.",
+    "Meld zo'n mail bij het bedrijf in kwestie via de officiële contactgegevens.",
+    "Organisaties: controleer welke leveranciers klantgegevens of foto's verwerken en welke beveiligingseisen je stelt.",
+    "Leg in contracten vast dat leveranciers een datalek direct melden."
+  ],
+  "faq": [
+    {
+      "q": "Wie is Redwire?",
+      "a": "Een nieuwe afpersingsgroep die claimt gegevens van klanten van Liberty Mutual te hebben gestolen en die klanten zelf heeft gemaild."
+    },
+    {
+      "q": "Welke gegevens zijn gestolen?",
+      "a": "Redwire claimt dossiers en foto's van woningen bij schadeclaims. Liberty Mutual heeft de omvang nog niet bevestigd."
+    },
+    {
+      "q": "Moet ik betalen als hackers me mailen?",
+      "a": "Nee. Betaal nooit, klik niet op links en meld het bij het getroffen bedrijf en eventueel de politie."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Liberty Mutual",
+    "Redwire",
+    "datalek",
+    "verzekeraar",
+    "afpersing",
+    "leverancier"
+  ],
+  "image_query": "house insurance",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
+    }
+  ],
+  "published": "2026-12-06T22:24:42+00:00",
+  "model": "redactie"
+}
