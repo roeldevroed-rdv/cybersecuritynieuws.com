@@ -1,0 +1,94 @@
+{
+  "id": "20261206-datalek-turnitin-raakt-nederlandse-universiteiten-en-hogescholen-ook-plagiaatscores-gelekt",
+  "slug": "datalek-turnitin-raakt-nederlandse-universiteiten-en-hogescholen-ook-plagiaatscores-gelekt",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalek bij Turnitin raakt Nederlandse universiteiten en hogescholen: ook plagiaatscores gelekt",
+  "tldr": "Het datalek bij plagiaatsoftware Turnitin treft ook veel Nederlandse universiteiten en hogescholen, waaronder de VU, UvA, TU Eindhoven, Radboud Universiteit en Hogeschool Utrecht. Naast namen en e-mailadressen zijn ook titels en plagiaatscores van ingeleverd werk buitgemaakt. Studenten moeten alert zijn op phishing.",
+  "meta_description": "Datalek bij Turnitin treft ook Nederlandse universiteiten en hogescholen. Namen, e-mailadressen en plagiaatscores gelekt. Let op phishing, zeker als student.",
+  "body": "Het datalek bij plagiaatsoftware **Turnitin**, waarover we [eerder schreven](/artikel/turnitin-hackers-hadden-ruim-anderhalve-maand-toegang-namen-en-e-mailadressen-gelekt/), raakt ook een groot aantal Nederlandse universiteiten en hogescholen. Dat meldt [Security.NL](https://www.security.nl/posting/964640/Nederlandse+universiteiten+getroffen+door+datalek+bij+plagiaatsoftware+Turnitin). Aanvallers hadden van 1 oktober tot 23 november toegang tot systemen achter onder meer Similarity, iThenticate en Feedback Studio.\n\n## Welke instellingen zijn getroffen?\n\nOnder meer de Vrije Universiteit Amsterdam, de Universiteit van Amsterdam, TU Eindhoven, Hogeschool Rotterdam en De Haagse Hogeschool kregen een waarschuwing, [schrijft Folia](https://www.folia.nl/actueel/179362/datalek-bij-turnitin-namen-emails-en-plagiaatscores-buitgemaakt). Ook de [Radboud Universiteit](https://www.ru.nl/over-ons/nieuws/datalek-bij-plagiaatsoftware-turnitin) en [De Haagse Hogeschool](https://www.dehaagsehogeschool.nl/over-de-haagse/nieuws/datalek-turnitin) melden het datalek op hun eigen website. In Oost-Nederland gaat het om Windesheim, Saxion en de Universiteit Twente, [meldt RTV Focus Zwolle](https://www.rtvfocuszwolle.nl/hack-windesheim-zwolle-datalek-studenten/). Bij de [Hogeschool Utrecht](https://trajectum.hu.nl/plagiaat-gepleegd-die-informatie-ligt-mogelijk-op-straat-door-een-hack/) zijn volgens het hogeschoolblad Trajectum ook plagiaatscores gelekt. Hoeveel studenten en medewerkers precies zijn getroffen, is nog niet bekend.\n\n## Welke gegevens zijn gelekt?\n\nHet gaat om meer dan alleen namen en e-mailadressen. Volgens de instellingen zijn ook technische sleutels, de titels van ingeleverde werkstukken en de bijbehorende **plagiaatscores** buitgemaakt. Volgens Turnitin is er geen aanwijzing dat de werkstukken zelf zijn ingezien. De aanvallers misbruikten een kwetsbaarheid in de software, die inmiddels is gedicht. Welk lek het was, is niet bekendgemaakt.\n\nOnderzoeksbureau Kroll stuurt elke getroffen instelling uiterlijk 14 december een formele melding. Instellingen zoals de Radboud Universiteit hebben het datalek gemeld bij de Autoriteit Persoonsgegevens.\n\n## Waarom zijn plagiaatscores gevoelig?\n\nEen hoge plagiaatscore zegt niet automatisch dat iemand fraude heeft gepleegd; vaak gaat het om bronvermeldingen of standaardzinnen. Toch kunnen oplichters zulke gegevens gebruiken om studenten onder druk te zetten, bijvoorbeeld met een nepmail over een 'plagiaatonderzoek' waarvoor je moet inloggen of betalen. Lees hoe je [phishing herkent](/artikel/wat-is-phishing/).",
+  "actions": [
+    "Wees extra alert op mails over plagiaat, beoordelingen of Turnitin, ook als ze je naam en de titel van je werkstuk noemen.",
+    "Log niet in via links in zo'n mail; ga zelf naar de website of leeromgeving van je onderwijsinstelling.",
+    "Twijfel je over een bericht, vraag dan je opleiding of de servicedesk van je instelling of het echt is.",
+    "Gebruik je hetzelfde wachtwoord ook elders, verander het en zet tweestapsverificatie aan."
+  ],
+  "faq": [
+    {
+      "q": "Zijn mijn werkstukken gelekt?",
+      "a": "Volgens Turnitin is er geen aanwijzing dat ingeleverde werkstukken zijn ingezien. Wel zijn titels en plagiaatscores van ingeleverd werk buitgemaakt."
+    },
+    {
+      "q": "Hoe weet ik of ik getroffen ben?",
+      "a": "Je onderwijsinstelling informeert studenten en medewerkers. Kroll stuurt getroffen instellingen uiterlijk 14 december een formele melding."
+    },
+    {
+      "q": "Welke Nederlandse instellingen zijn geraakt?",
+      "a": "Onder meer de VU, UvA, TU Eindhoven, Radboud Universiteit, Universiteit Twente, Hogeschool Rotterdam, De Haagse Hogeschool, Hogeschool Utrecht, Saxion en Windesheim."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Onderwijs"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Turnitin",
+    "datalek",
+    "universiteit",
+    "hogeschool",
+    "plagiaatscore",
+    "studenten",
+    "phishing"
+  ],
+  "image_query": "university library students",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Nederlandse universiteiten getroffen door datalek bij plagiaatsoftware Turnitin",
+      "url": "https://www.security.nl/posting/964640/Nederlandse+universiteiten+getroffen+door+datalek+bij+plagiaatsoftware+Turnitin"
+    },
+    {
+      "name": "Folia",
+      "title": "Datalek bij Turnitin: namen, e-mails en plagiaatscores buitgemaakt",
+      "url": "https://www.folia.nl/actueel/179362/datalek-bij-turnitin-namen-emails-en-plagiaatscores-buitgemaakt"
+    },
+    {
+      "name": "Radboud Universiteit",
+      "title": "Datalek bij plagiaatsoftware Turnitin",
+      "url": "https://www.ru.nl/over-ons/nieuws/datalek-bij-plagiaatsoftware-turnitin"
+    },
+    {
+      "name": "De Haagse Hogeschool",
+      "title": "Datalek Turnitin",
+      "url": "https://www.dehaagsehogeschool.nl/over-de-haagse/nieuws/datalek-turnitin"
+    },
+    {
+      "name": "RTV Focus Zwolle",
+      "title": "Windesheim, Saxion en Universiteit Twente getroffen door datalek bij Turnitin",
+      "url": "https://www.rtvfocuszwolle.nl/hack-windesheim-zwolle-datalek-studenten/"
+    },
+    {
+      "name": "Trajectum",
+      "title": "Plagiaat gepleegd? Die informatie ligt mogelijk op straat door een hack",
+      "url": "https://trajectum.hu.nl/plagiaat-gepleegd-die-informatie-ligt-mogelijk-op-straat-door-een-hack/"
+    }
+  ],
+  "published": "2026-12-06T10:24:31+00:00",
+  "model": "redactie"
+}
