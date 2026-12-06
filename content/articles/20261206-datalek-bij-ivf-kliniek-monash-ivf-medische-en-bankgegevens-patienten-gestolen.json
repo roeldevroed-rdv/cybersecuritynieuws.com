@@ -50,7 +50,15 @@
     "Australië"
   ],
   "image_query": "laboratory microscope",
-  "image": null,
+  "image": {
+    "id": 2030265,
+    "file": "datalek-bij-ivf-kliniek-monash-ivf-medische-en-bankgegevens-patienten-gestolen.jpg",
+    "alt": "Datalek bij ivf-kliniek Monash IVF: medische en bankgegevens van patiënten gestolen",
+    "credit": "Kost9n4",
+    "credit_url": "https://pixabay.com/users/Kost9n4-2105326/",
+    "page_url": "https://pixabay.com/photos/analysis-biochemistry-biologist-2030265/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
