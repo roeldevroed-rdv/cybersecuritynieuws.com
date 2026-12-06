@@ -50,7 +50,15 @@
     "phishing"
   ],
   "image_query": "university library students",
-  "image": null,
+  "image": {
+    "id": 927394,
+    "file": "datalek-turnitin-raakt-nederlandse-universiteiten-en-hogescholen-ook-plagiaatscores-gelekt.jpg",
+    "alt": "Datalek bij Turnitin raakt Nederlandse universiteiten en hogescholen: ook plagiaatscores gelekt",
+    "credit": "WOKANDAPIX",
+    "credit_url": "https://pixabay.com/users/WOKANDAPIX-614097/",
+    "page_url": "https://pixabay.com/photos/books-student-studying-learn-read-927394/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,
