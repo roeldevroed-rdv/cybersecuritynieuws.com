@@ -52,7 +52,15 @@
     "Hayete Gallot"
   ],
   "image_query": "security operations center",
-  "image": null,
+  "image": {
+    "id": 1807541,
+    "file": "microsoft-security-wie-zijn-ze-en-wat-doen-ze.jpg",
+    "alt": "Microsoft Security: wie zijn ze en wat doen ze?",
+    "credit": "sasint",
+    "credit_url": "https://pixabay.com/users/sasint-3639875/",
+    "page_url": "https://pixabay.com/photos/surgery-hospital-1807541/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
