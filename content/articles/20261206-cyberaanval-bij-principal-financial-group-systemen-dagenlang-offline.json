@@ -1,0 +1,67 @@
+{
+  "id": "20261206-cyberaanval-bij-principal-financial-group-systemen-dagenlang-offline",
+  "slug": "cyberaanval-bij-principal-financial-group-systemen-dagenlang-offline",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Cyberaanval bij Principal Financial Group: website, app en klantenservice dagenlang offline",
+  "tldr": "De Amerikaanse financiële dienstverlener Principal Financial Group heeft al zijn systemen offline gehaald na verdachte activiteit in zijn netwerk. Klanten konden dagenlang niet bij hun online rekeningen en ook het callcenter was onbereikbaar. Wat voor aanval het was en of er gegevens zijn gestolen, is niet bekend.",
+  "meta_description": "Principal Financial Group haalde na een cyberaanval al zijn systemen offline. Website, app en callcenter lagen dagenlang plat. Of er data is gestolen, is onbekend.",
+  "body": "De Amerikaanse financiële dienstverlener **Principal Financial Group** is getroffen door een cyberaanval. Het bedrijf zag laat op 2 december verdachte activiteit in zijn IT-omgeving, startte direct een onderzoek en haalde uit voorzorg **alle systemen offline**, bevestigt Principal tegenover [BleepingComputer](https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/). Principal is een grote aanbieder van pensioenen, verzekeringen en vermogensbeheer.\n\n## Wat merkten klanten ervan?\n\nDe storing raakte de website, de online klantportalen, de mobiele app en de callcenters. Klanten konden dagenlang niet bij hun online rekeningen. Opvallend: in eerste instantie meldde Principal op de website alleen een storing in meerdere systemen, zonder te zeggen dat het om een beveiligingsincident ging.\n\nInmiddels zegt Principal de activiteit te hebben ingedamd en de systemen stap voor stap weer online te brengen. Volgens het bedrijf heeft het onderzoek tot nu toe geen gevolgen voor klantgegevens of rekeningen aangetoond. Dat is de eigen verklaring van Principal; onafhankelijke bevestiging is er niet.\n\n## Wat is nog onduidelijk?\n\nPrincipal heeft niet gezegd wat voor aanval het was, hoe de aanvallers binnenkwamen en of er gegevens zijn buitgemaakt. Het volledig uitzetten van alle systemen is een ingrijpende stap die bedrijven vaak nemen bij ransomware, maar of daar hier sprake van is, is niet bevestigd.\n\nDe aanval laat zien hoe groot de impact kan zijn als een financiële instelling haar systemen moet uitzetten: klanten kunnen niet bij hun geld of gegevens en het callcenter is onbereikbaar. Lees in onze gids [wat ransomware is](/artikel/wat-is-ransomware/) en hoe je je organisatie voorbereidt.",
+  "actions": [
+    "Ben je klant van Principal, wees dan alert op phishing die inspeelt op de storing en log alleen in via de officiële app of website.",
+    "Klik niet op links in berichten over 'herstel van je account' of 'verificatie na de storing'.",
+    "Organisaties: zorg voor een draaiboek om systemen snel en gecontroleerd offline te halen bij een aanval.",
+    "Bereid een plan voor klantcommunicatie bij een incident voor, inclusief een alternatieve manier om bereikbaar te blijven."
+  ],
+  "faq": [
+    {
+      "q": "Wat is Principal Financial Group?",
+      "a": "Een grote Amerikaanse financiële dienstverlener voor pensioenen, verzekeringen en vermogensbeheer."
+    },
+    {
+      "q": "Zijn er gegevens gestolen?",
+      "a": "Dat is niet bekend. Principal zegt dat het onderzoek tot nu toe geen gevolgen voor klantgegevens of rekeningen heeft aangetoond, maar heeft niet bekendgemaakt hoe de aanval verliep."
+    },
+    {
+      "q": "Was het ransomware?",
+      "a": "Dat is niet bevestigd. Principal heeft niet gezegd wat voor aanval het was."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Principal Financial Group",
+    "cyberaanval",
+    "storing",
+    "financiële sector",
+    "verzekeraar"
+  ],
+  "image_query": "office building finance",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
+    }
+  ],
+  "published": "2026-12-06T20:24:21+00:00",
+  "model": "redactie"
+}
