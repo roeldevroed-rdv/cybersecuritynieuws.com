@@ -1,0 +1,76 @@
+{
+  "id": "20261206-fbi-hackers-automatiseren-aanvallen-met-ai-automatiseer-ook-je-verdediging",
+  "slug": "fbi-hackers-automatiseren-aanvallen-met-ai-automatiseer-ook-je-verdediging",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "FBI: hackers automatiseren aanvallen met AI, automatiseer ook je verdediging",
+  "tldr": "De FBI waarschuwt dat hackers wereldwijd AI-tools inzetten om aanvallen op overheden, politie, vitale infrastructuur en bedrijven te automatiseren, van verkenning tot het stelen van gegevens. De campagnes lopen sinds ten minste oktober. De FBI roept verdedigers op om ook hun reactie te automatiseren, zodat ze de snelheid van zulke aanvallen bijhouden.",
+  "meta_description": "FBI waarschuwt: hackers zetten AI in om aanvallen te automatiseren, van verkenning tot datadiefstal. Advies: automatiseer ook je eigen reactie op incidenten.",
+  "body": "De Amerikaanse FBI waarschuwt dat hackers kunstmatige intelligentie gebruiken om cyberaanvallen te automatiseren. Het gaat om aanvallen op overheden, politiediensten, vitale infrastructuur en bedrijven over de hele wereld, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/). De campagnes lopen volgens de FBI sinds ten minste oktober.\n\n## Wat doen de aanvallers met AI?\n\nDe AI-tools nemen volgens de FBI een groot deel van een inbraak over: van het verkennen van een netwerk tot het stelen van gegevens, [schrijft The Hacker News](https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html). Er zitten wel nog steeds mensen achter de knoppen die de tools aansturen. Het grote verschil met vroeger is de snelheid: stappen waar een aanvaller eerder uren of dagen over deed, gaan nu veel sneller.\n\nDe waarschuwing sluit aan bij eerdere signalen. Eind november meldde Microsoft dat staatshackers [de AI-tool Artex gebruiken](/artikel/microsoft-chinese-en-noord-koreaanse-hackers-gebruiken-ai-tool-artex/), en kort daarna waarschuwde ook de Amerikaanse cyberdienst CISA voor [AI-aanvalstools tegen overheden en vitale infrastructuur](/artikel/cisa-aanvallers-zetten-ai-aanvalstools-in-tegen-overheden-en-vitale-infrastructuur/). Wat de FBI-waarschuwing precies toevoegt aan die eerdere meldingen, en welke tools en aantallen erin staan, wordt in de berichtgeving niet eenduidig beschreven.\n\n## Wat adviseert de FBI?\n\nDe belangrijkste boodschap: als aanvallers automatiseren, moeten verdedigers dat ook doen. Wie elke melding met de hand moet beoordelen, is te laat. De FBI raadt aan om de reactie op incidenten zoveel mogelijk te automatiseren, bijvoorbeeld door gestolen inloggegevens en sessies automatisch in te trekken en verdachte systemen automatisch te isoleren van het netwerk.\n\nVoor kleinere organisaties zonder eigen securityteam kan een beheerde dienst (MDR) helpen, waarbij een aanbieder dag en nacht meekijkt en direct ingrijpt. Basismaatregelen blijven daarnaast belangrijk: [tweestapsverificatie](/artikel/tweestapsverificatie/) op alle accounts en snel updaten.",
+  "actions": [
+    "Automatiseer waar mogelijk je reactie op incidenten, zoals het intrekken van inloggegevens en sessies bij verdachte activiteit.",
+    "Zorg dat besmette of verdachte systemen automatisch of met één klik van het netwerk kunnen worden losgekoppeld.",
+    "Heb je geen eigen securityteam, overweeg dan een beheerde detectie- en responsdienst (MDR).",
+    "Zet tweestapsverificatie aan op alle accounts, te beginnen bij beheerders.",
+    "Installeer updates snel, vooral voor systemen die vanaf internet bereikbaar zijn."
+  ],
+  "faq": [
+    {
+      "q": "Werken de AI-tools helemaal zelfstandig?",
+      "a": "Nee. Volgens de FBI automatiseren de tools veel stappen van een inbraak, maar sturen mensen ze nog steeds aan."
+    },
+    {
+      "q": "Wie zijn het doelwit?",
+      "a": "Volgens de FBI overheden, politiediensten, vitale infrastructuur en bedrijven, wereldwijd."
+    },
+    {
+      "q": "Wat kan een klein bedrijf doen?",
+      "a": "Zorg voor de basis (tweestapsverificatie, updates, back-ups) en overweeg een beheerde dienst die dag en nacht meekijkt en snel ingrijpt."
+    }
+  ],
+  "category": "ai",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "MKB",
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "FBI",
+    "AI-aanvallen",
+    "automatisering",
+    "incidentrespons",
+    "Artex",
+    "agentic AI"
+  ],
+  "image_query": "artificial intelligence network",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+    },
+    {
+      "name": "The Hacker News",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+    }
+  ],
+  "published": "2026-12-06T18:24:26+00:00",
+  "model": "redactie"
+}
