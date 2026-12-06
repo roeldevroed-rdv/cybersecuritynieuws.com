@@ -156,3 +156,23 @@
     if (e.key === "Escape" && head.classList.contains("menu-open")) { head.classList.remove("menu-open"); btn.setAttribute("aria-expanded", "false"); btn.focus(); }
   });
 })();
+
+// Deelbalk: link kopiëren en native delen (telefoon, o.a. Instagram)
+(function () {
+  var done = document.querySelector('.share__done');
+  function melding(t) { if (done) { done.textContent = t; setTimeout(function () { done.textContent = ''; }, 2500); } }
+  document.querySelectorAll('.share__btn[data-copy]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var u = b.getAttribute('data-copy');
+      if (navigator.clipboard) { navigator.clipboard.writeText(u).then(function () { melding('Link gekopieerd'); }, function () { melding(u); }); }
+      else { melding(u); }
+    });
+  });
+  document.querySelectorAll('.share__native').forEach(function (b) {
+    if (!navigator.share) return;
+    b.hidden = false;
+    b.addEventListener('click', function () {
+      navigator.share({ title: b.getAttribute('data-share-title'), url: b.getAttribute('data-share-url') }).catch(function () {});
+    });
+  });
+})();

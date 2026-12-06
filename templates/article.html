@@ -163,6 +163,18 @@
     {% endif %}
     {% if a.type not in ("partner", "interview") %}<p class="ai-line">Dit artikel is met behulp van AI geschreven{% if a.sources %} op basis van de genoemde bronnen{% endif %}. <a href="/over/">Hoe we werken</a></p>{% endif %}
 
+    {% set share_url = site.url ~ a.url %}
+    <div class="share" aria-label="Deel dit artikel">
+      <span class="share__label">Delen:</span>
+      <a class="share__btn" href="https://www.linkedin.com/sharing/share-offsite/?url={{ share_url | urlencode }}" target="_blank" rel="noopener" aria-label="Deel op LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></a>
+      <a class="share__btn" href="https://wa.me/?text={{ (a.title ~ ' ' ~ share_url) | urlencode }}" target="_blank" rel="noopener" aria-label="Deel via WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2z" fill="currentColor"/></svg></a>
+      <a class="share__btn" href="https://www.facebook.com/sharer/sharer.php?u={{ share_url | urlencode }}" target="_blank" rel="noopener" aria-label="Deel op Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M14 8h2V4.5h-2.5A3.5 3.5 0 0 0 10 8v2.5H8V14h2v6.5h3.5V14h2.3l.5-3.5h-2.8V8.6c0-.4.2-.6.5-.6z" fill="currentColor"/></svg></a>
+      <a class="share__btn" href="mailto:?subject={{ a.title | urlencode }}&amp;body={{ share_url | urlencode }}" aria-label="Deel via e-mail" title="E-mail"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 6l8.5 7 8.5-7" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+      <button type="button" class="share__btn" data-copy="{{ share_url }}" aria-label="Kopieer link" title="Kopieer link"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      <button type="button" class="share__btn share__native" data-share-url="{{ share_url }}" data-share-title="{{ a.title }}" aria-label="Delen via je telefoon, bijvoorbeeld Instagram" title="Meer (bijv. Instagram)" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Delen</span></button>
+      <span class="share__done small muted" role="status" aria-live="polite"></span>
+    </div>
+
     {% if site.newsletter_action %}
     <section class="panel panel--newsletter nb-inline" aria-labelledby="nb-art-h">
       <h2 class="panel__title" id="nb-art-h">Elke maand het belangrijkste in je inbox</h2>
