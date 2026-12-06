@@ -1,0 +1,81 @@
+{
+  "id": "20261206-microsoft-security-wie-zijn-ze-en-wat-doen-ze",
+  "slug": "microsoft-security-wie-zijn-ze-en-wat-doen-ze",
+  "type": "gids",
+  "topic_id": null,
+  "title": "Microsoft Security: wie zijn ze en wat doen ze?",
+  "tldr": "Microsoft Security is de beveiligingstak van Microsoft, met producten als Defender, Entra, Intune, Purview en Sentinel. Begin 2023 meldde Microsoft dat de securitytak meer dan 20 miljard dollar per jaar omzet. Sinds februari 2026 leidt Hayete Gallot de afdeling; zij volgde Charlie Bell op.",
+  "meta_description": "Microsoft Security uitgelegd: Defender, Entra, Sentinel en Security Copilot. Wie leidt de afdeling, hoe groot is ze en welke securitybedrijven kocht Microsoft?",
+  "body": "Microsoft is vooral bekend van Windows en Office, maar het bedrijf is ook een van de grootste aanbieders van cybersecurity ter wereld. Onder de naam **Microsoft Security** verkoopt het beveiliging voor computers, accounts, gegevens en cloudomgevingen. Begin 2023 maakte topman Satya Nadella bekend dat de securitytak meer dan **20 miljard dollar** per jaar omzet, [meldde Cybersecurity Dive](https://www.cybersecuritydive.com/news/microsoft-20b-security-revenue/641498/). Nieuwere cijfers geeft Microsoft niet apart; security is geen aparte divisie in de jaarcijfers.\n\nSinds februari 2026 leidt **Hayete Gallot** de securityorganisatie als executive vice president, [schrijft Redmondmag](https://redmondmag.com/articles/2026/02/04/gallot-returns-to-microsoft-to-lead-security-as-bell-takes-on-quality-initiative.aspx). Zij werkte van 2009 tot 2024 al bij Microsoft en kwam terug van Google Cloud. Haar voorganger **Charlie Bell**, die de afdeling opbouwde en het Secure Future Initiative mee leidde, werkt nu aan de kwaliteit van Microsofts software. Ales Holecek werd chief security architect.\n\n## Wat doet Microsoft Security precies?\n\nHet aanbod bestaat uit een reeks producten die op elkaar aansluiten:\n\n- **Microsoft Defender**: beveiliging van computers, servers, e-mail en cloudomgevingen (XDR);\n- **Microsoft Entra**: beheer van identiteiten en inloggen, de opvolger van Azure Active Directory;\n- **Microsoft Intune**: beheer en beveiliging van laptops en telefoons;\n- **Microsoft Purview**: bescherming en beheer van gegevens, onder meer tegen datalekken;\n- **Microsoft Sentinel**: een SIEM-platform in de cloud om meldingen te verzamelen en aanvallen op te sporen;\n- **Security Copilot**: een AI-assistent die securityteams helpt meldingen te onderzoeken.\n\nVoor veel Nederlandse bedrijven zit een deel hiervan al in hun Microsoft 365-licentie, bijvoorbeeld in Business Premium of E5. Daarnaast doet Microsoft veel dreigingsonderzoek, bijvoorbeeld naar staatshackers. Zo meldde het eind november dat Chinese en Noord-Koreaanse hackers [de AI-tool Artex gebruiken](/artikel/microsoft-chinese-en-noord-koreaanse-hackers-gebruiken-ai-tool-artex/).\n\n## Welke securitybedrijven kocht Microsoft?\n\nMicrosoft bouwde zijn securityaanbod deels op met overnames. In 2020 kocht het **CyberX**, gespecialiseerd in beveiliging van IoT- en industriële systemen. In 2021 volgden **RiskIQ**, voor dreigingsinformatie en het in kaart brengen van aanvalsoppervlak, en **CloudKnox**, voor het beheren van rechten in de cloud. In 2022 kocht Microsoft **Miburo**, dat buitenlandse beïnvloedingscampagnes onderzoekt, [meldde MSSP Alert](https://www.msspalert.com/news/microsoft-acquires-miburo-for-threat-intelligence-detection-and-response-security).\n\n## Waarom is Microsoft ook kritisch bekeken?\n\nOmdat zoveel organisaties op Microsoft draaien, hebben lekken in Microsoft-software grote gevolgen. Na een reeks ernstige incidenten startte Microsoft eind 2023 het Secure Future Initiative om de eigen beveiliging te verbeteren. Lekken in Microsoft-producten blijven geregeld actief misbruikt worden, zoals onlangs in [Azure API Management](/artikel/lek-in-azure-api-management-actief-misbruikt-vervang-geheimen/).\n\nVergelijk ook onze profielen van [CrowdStrike](/artikel/crowdstrike-wie-zijn-ze-en-wat-doen-ze/) en [SentinelOne](/artikel/sentinelone-wie-zijn-ze-en-wat-doen-ze/), die met Microsoft concurreren op het gebied van endpointbeveiliging.",
+  "actions": [
+    "Kijk welke beveiligingsfuncties al in je Microsoft 365-licentie zitten voordat je losse producten koopt.",
+    "Zet meervoudige verificatie aan voor alle accounts in Microsoft Entra.",
+    "Installeer de maandelijkse Microsoft-updates (Patch Tuesday) snel, vooral voor lekken die actief worden misbruikt.",
+    "Vergelijk Microsoft Defender met andere aanbieders op dekking, beheer en ondersteuning."
+  ],
+  "faq": [
+    {
+      "q": "Wie leidt Microsoft Security?",
+      "a": "Sinds februari 2026 is Hayete Gallot executive vice president van security bij Microsoft. Zij volgde Charlie Bell op."
+    },
+    {
+      "q": "Hoe groot is Microsoft Security?",
+      "a": "Begin 2023 meldde Microsoft dat de securitytak meer dan 20 miljard dollar per jaar omzet. Recentere cijfers maakt Microsoft niet apart bekend."
+    },
+    {
+      "q": "Wat zijn concurrenten van Microsoft Security?",
+      "a": "Bekende concurrenten zijn onder meer CrowdStrike, SentinelOne, Palo Alto Networks en Google, dat in 2026 Wiz overnam."
+    }
+  ],
+  "category": "markt",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft",
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Microsoft Security",
+    "Microsoft Defender",
+    "Entra",
+    "Sentinel",
+    "Security Copilot",
+    "Hayete Gallot"
+  ],
+  "image_query": "security operations center",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Cybersecurity Dive",
+      "title": "Microsoft security revenue tops $20B",
+      "url": "https://www.cybersecuritydive.com/news/microsoft-20b-security-revenue/641498/"
+    },
+    {
+      "name": "Redmondmag",
+      "title": "Gallot Returns to Microsoft to Lead Security as Bell Takes on Quality Initiative",
+      "url": "https://redmondmag.com/articles/2026/02/04/gallot-returns-to-microsoft-to-lead-security-as-bell-takes-on-quality-initiative.aspx"
+    },
+    {
+      "name": "MSSP Alert",
+      "title": "Microsoft Acquires Miburo",
+      "url": "https://www.msspalert.com/news/microsoft-acquires-miburo-for-threat-intelligence-detection-and-response-security"
+    }
+  ],
+  "published": "2026-12-06T06:25:19+00:00",
+  "model": "redactie"
+}
