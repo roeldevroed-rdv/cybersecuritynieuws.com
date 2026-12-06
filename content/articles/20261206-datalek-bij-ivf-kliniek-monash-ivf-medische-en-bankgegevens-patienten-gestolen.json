@@ -1,0 +1,74 @@
+{
+  "id": "20261206-datalek-bij-ivf-kliniek-monash-ivf-medische-en-bankgegevens-patienten-gestolen",
+  "slug": "datalek-bij-ivf-kliniek-monash-ivf-medische-en-bankgegevens-patienten-gestolen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalek bij ivf-kliniek Monash IVF: medische en bankgegevens van patiënten gestolen",
+  "tldr": "De Australische vruchtbaarheidskliniek Monash IVF meldt dat aanvallers gegevens van patiënten hebben gekopieerd, waaronder medische en behandelgegevens, geboortedata, Medicare-nummers en bankrekeninggegevens. Hoeveel mensen zijn getroffen, is nog niet bekend. Opgeslagen embryo's, eicellen en sperma zijn niet geraakt.",
+  "meta_description": "Aanvallers stalen medische gegevens, geboortedata en bankgegevens van patiënten van ivf-kliniek Monash IVF. Hoeveel mensen getroffen zijn, is nog onbekend.",
+  "body": "De Australische vruchtbaarheidskliniek **Monash IVF** heeft een ernstig datalek gemeld. Aanvallers hebben gevoelige gegevens van patiënten gekopieerd, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/). Het gaat volgens het bedrijf om medische gegevens en gegevens over behandelingen, maar mogelijk ook om bankrekeninggegevens.\n\n## Welke gegevens zijn gestolen?\n\nVolgens de Australische omroep [ABC](https://www.abc.net.au/news/2026-12-04/monash-ivf-data-breach/107460716) bevestigt Monash IVF dat een derde partij de volgende gegevens heeft ingezien en gekopieerd:\n\n- gezondheids- en behandelgegevens;\n- geboortedata;\n- Medicare-nummers (het Australische nummer voor de zorgverzekering);\n- bankrekeninggegevens.\n\nHet bedrijf ontdekte de inbraak op 1 en 2 december. Volgens berichtgeving kwamen de aanvallers binnen via social engineering in combinatie met een kwetsbaarheid in de website. Hoeveel patiënten zijn getroffen, is nog niet bekend; externe specialisten onderzoeken welke mensen en welke gegevens het precies betreft. Er zijn nog geen aanwijzingen dat de gegevens zijn gepubliceerd. Opgeslagen embryo's, eicellen en sperma zijn volgens Monash IVF niet geraakt.\n\n## Waarom is dit zo ernstig?\n\nGegevens over vruchtbaarheidsbehandelingen behoren tot de meest gevoelige persoonsgegevens die er zijn. Criminelen kunnen ze gebruiken voor afpersing of gerichte oplichting, bijvoorbeeld met berichten die zich voordoen als de kliniek. De Australische privacytoezichthouder OAIC is ingelicht en gaat onderzoeken of het bedrijf zijn systemen goed genoeg beveiligde.\n\nHet is niet de eerste keer: begin 2025 werd ook de Australische vruchtbaarheidsaanbieder Genea gehackt, waarna gestolen patiëntgegevens op het dark web verschenen. Ook in Nederland zijn zorginstellingen geregeld doelwit, zoals recent [Zorggroep Lelie](/artikel/zorggroep-lelie-gehackt-mogelijk-gegevens-clienten-en-medewerkers-gestolen/). Ben je zelf slachtoffer van een datalek, lees dan [wat je kunt doen](/artikel/datalek-wat-nu/).",
+  "actions": [
+    "Ben je patiënt van Monash IVF, wacht dan op een bericht van de kliniek en reageer alleen via officiële contactgegevens.",
+    "Wees alert op berichten die dreigen gegevens openbaar te maken of om betaling vragen; betaal nooit en meld het bij de politie.",
+    "Controleer je bankrekening op onbekende afschrijvingen en waarschuw je bank bij twijfel.",
+    "Zorginstellingen: train medewerkers tegen social engineering en houd websites en webapplicaties actueel."
+  ],
+  "faq": [
+    {
+      "q": "Wat is Monash IVF?",
+      "a": "Monash IVF is een grote Australische aanbieder van vruchtbaarheidsbehandelingen, waaronder ivf."
+    },
+    {
+      "q": "Hoeveel mensen zijn getroffen?",
+      "a": "Dat is nog niet bekend. Externe specialisten onderzoeken welke patiënten en gegevens precies zijn geraakt."
+    },
+    {
+      "q": "Zijn embryo's of eicellen in gevaar?",
+      "a": "Nee. Volgens Monash IVF zijn opgeslagen embryo's, eicellen en sperma niet geraakt door de aanval."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Zorg"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Monash IVF",
+    "datalek",
+    "ivf",
+    "vruchtbaarheidskliniek",
+    "patiëntgegevens",
+    "Australië"
+  ],
+  "image_query": "laboratory microscope",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
+    },
+    {
+      "name": "ABC News",
+      "title": "Sensitive data including bank details and health records stolen in Monash IVF hack",
+      "url": "https://www.abc.net.au/news/2026-12-04/monash-ivf-data-breach/107460716"
+    }
+  ],
+  "published": "2026-12-06T16:24:19+00:00",
+  "model": "redactie"
+}
