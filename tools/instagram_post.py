@@ -6,7 +6,7 @@
       (Instagram haalt media op via een openbare URL).
   python -m tools.instagram_post ronde [--uren 24] [--max 1]
       Plaatst per ronde maximaal 1 nieuwsbericht (tegen spamblokkades van Meta), alleen berichten met
-      `instagram: true` (grote namen), max. 2 per dag, gepauzeerd tot PAUZE_TOT. Kiest het ernstigste nog niet geplaatste
+      `instagram: true` (grote namen), max. 1 per dag, gepauzeerd tot PAUZE_TOT. Kiest het ernstigste nog niet geplaatste
       bericht van de laatste 24 uur (actief misbruikt > kritiek > hoog ...; bij gelijke ernst het nieuwste):
       klaarzetten (alleen slides), committen + pushen, wachten tot het online staat, carrousel plaatsen,
       log committen. Hoort bij elke nieuwsronde (stap 7 in CLAUDE.md).
@@ -142,7 +142,7 @@ def _push(msg: str) -> None:
 
 
 PAUZE_TOT = "2026-12-11T18:00:00+00:00"  # na spamblokkade Meta (30 nov, opnieuw 4 dec 2026): niets automatisch plaatsen
-PER_DAG = 2                               # max. automatische posts per dag (UTC)
+PER_DAG = 1                               # max. automatische posts per dag (UTC); eigenaar 7 dec 2026: 1 per dag
 
 
 def ronde(uren: float = 24, maximum: int = 1) -> None:
