@@ -1,0 +1,75 @@
+{
+  "id": "20261207-kritieke-lekken-in-pingidm-actief-misbruikt-identiteitsbeheer-direct-bijwerken",
+  "slug": "kritieke-lekken-in-pingidm-actief-misbruikt-identiteitsbeheer-direct-bijwerken",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Kritieke lekken in PingIDM actief misbruikt: identiteitsbeheer direct bijwerken",
+  "tldr": "Twee kritieke lekken in PingIDM, software voor identiteitsbeheer van Ping Identity, worden actief misbruikt. Een ingelogde aanvaller kan er scripts mee uitvoeren op de server en zijn rechten verhogen. CISA zette beide op de KEV-lijst. Updates zijn beschikbaar.",
+  "meta_description": "Twee kritieke lekken in PingIDM worden misbruikt om scripts uit te voeren en rechten te verhogen. CISA waarschuwt. Werk bij naar 8.1.2, 8.0.3 of 7.5.4.",
+  "body": "Aanvallers misbruiken twee kritieke kwetsbaarheden in PingIDM, de software voor identiteitsbeheer van Ping Identity. De Amerikaanse cyberdienst CISA heeft beide lekken op 4 december toegevoegd aan haar lijst van actief misbruikte kwetsbaarheden. Dat meldt [SecurityWeek](https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/).\n\n## Wat is PingIDM en waarom is dit ernstig?\n\nPingIDM regelt in grote organisaties wie welke accounts en rechten krijgt. Het systeem maakt gebruikers aan, koppelt ze aan applicaties en trekt toegang weer in. Wie zo'n systeem overneemt, kan in principe zichzelf toegang geven tot veel andere systemen. Een aanval op identiteitsbeheer is daardoor vaak een opstap naar de rest van het netwerk.\n\n## Om welke lekken gaat het?\n\nHet eerste lek, CVE-2026-80325, zit in de policymodule. Een aanvaller die al is ingelogd, kan via de validatie van policy-objecten eigen scripts laten uitvoeren op de server. Het tweede lek, CVE-2026-80326, zit in de verwerking van zogeheten managed objects. Een gebruiker met beperkte rechten kan door objecten te kopiëren de toegangscontrole op velden omzeilen en zo meer rechten krijgen. Beide lekken krijgen een score van 9.3 op 10.\n\nVoor beide lekken is dus een account nodig. Dat lijkt een drempel, maar inloggegevens van medewerkers worden vaak buitgemaakt via [phishing](/artikel/wat-is-phishing/) of gekocht van criminelen. Wie welke aanvallen uitvoert en hoeveel organisaties zijn getroffen, is niet bekend gemaakt.\n\n## Welke versies moet je installeren?\n\nPing Identity heeft de problemen opgelost in PingIDM 8.1.2, 8.0.3 en 7.5.4. Voor CVE-2026-80325 is naast de update ook een aanpassing van de configuratie nodig. Bronnen verschillen over welke oudere versies precies kwetsbaar zijn; voor versie 7.4 en ouder is nog geen openbare update gemeld. Amerikaanse overheidsinstanties moesten de lekken uiterlijk 7 december dichten.",
+  "actions": [
+    "Werk PingIDM bij naar versie 8.1.2, 8.0.3 of 7.5.4 en voer ook de aanbevolen configuratiewijziging door.",
+    "Gebruik je versie 7.4 of ouder? Neem contact op met Ping Identity over een oplossing of plan een upgrade.",
+    "Controleer de logs van PingIDM sinds begin december op onverwachte scripts en wijzigingen in rechten.",
+    "Beperk wie de beheeromgeving van PingIDM kan bereiken en verplicht [tweestapsverificatie](/artikel/tweestapsverificatie/) voor alle accounts."
+  ],
+  "faq": [
+    {
+      "q": "Kan een aanvaller zonder account misbruik maken van de PingIDM-lekken?",
+      "a": "Nee, voor beide lekken is een account nodig. Gestolen inloggegevens zijn echter makkelijk te krijgen, dus de lekken zijn alsnog ernstig."
+    },
+    {
+      "q": "Welke PingIDM-versies zijn veilig?",
+      "a": "Versie 8.1.2, 8.0.3 en 7.5.4 bevatten de oplossing. Voor CVE-2026-80325 is ook een configuratiewijziging nodig."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "PingIDM",
+    "Ping Identity",
+    "identiteitsbeheer",
+    "CVE-2026-80325",
+    "CVE-2026-80326",
+    "KEV"
+  ],
+  "image_query": "server room access",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": true,
+  "cves": [
+    "CVE-2026-80325",
+    "CVE-2026-80326"
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-80325",
+      "product": "Ping Identity PingIDM"
+    },
+    {
+      "cve": "CVE-2026-80326",
+      "product": "Ping Identity PingIDM"
+    }
+  ],
+  "sources": [
+    {
+      "name": "SecurityWeek",
+      "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/"
+    }
+  ],
+  "published": "2026-12-07T12:26:51+00:00",
+  "model": "redactie"
+}

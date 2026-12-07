@@ -1,0 +1,71 @@
+{
+  "id": "20261207-wordpress-sites-gehackt-via-besmette-meldingen-in-plug-ins-van-extendthemes",
+  "slug": "wordpress-sites-gehackt-via-besmette-meldingen-in-plug-ins-van-extendthemes",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "WordPress-sites gehackt via besmette meldingen in plug-ins van ExtendThemes",
+  "tldr": "Aanvallers hebben de meldingenfeeds van WordPress-maker ExtendThemes gekaapt. Via acht plug-ins, waaronder Kubio AI Page Builder (80.000+ installaties), voerden ze code uit bij beheerders en maakten ze verborgen beheerdersaccounts aan. WordPress.org heeft de plug-ins offline gehaald.",
+  "meta_description": "Aanvallers kaapten meldingenfeeds van ExtendThemes en maakten via plug-ins als Kubio verborgen beheerders aan op WordPress-sites. Zo controleer je je website.",
+  "body": "Een onbekend aantal WordPress-websites is gehackt via een supplychain-aanval op plug-inmaker ExtendThemes. Aanvallers pasten niet de code van de plug-ins aan, maar de promotiemeldingen die de plug-ins ophalen bij de servers van ExtendThemes. Dat meldt [Security.NL](https://www.security.nl/posting/964725/WordPress-sites+gehackt+via+supplychain-aanval+op+plug-in-aanbieder) op basis van onderzoek van [Wordfence](https://www.wordfence.com/blog/2026/12/extendthemes-supply-chain-compromise/).\n\n## Hoe werkte de aanval?\n\nAcht plug-ins van ExtendThemes tonen in het WordPress-dashboard meldingen die ze van de server van de maker ophalen. Die meldingen werden zonder controle op het scherm gezet. Daardoor kon JavaScript in een melding worden uitgevoerd zodra een ingelogde beheerder het dashboard opende. Vier oudere plug-ins haalden de meldingen bovendien op via onversleuteld HTTP, waardoor ook onderweg geknoeid kon worden.\n\nBij aanvallen via Kubio AI Page Builder, met meer dan 80.000 actieve installaties, maakte het script een zichtbaar én een verborgen beheerdersaccount aan. Daarnaast installeerde het een nep-plug-in (map wp-object-cache-ext) en een zogeheten must-use-plug-in als achterdeur. Inloggegevens werden naar een server van de aanvallers gestuurd. Hoe de aanvallers de feeds in handen kregen en wie erachter zit, is nog niet bekend.\n\n## Wat heeft WordPress gedaan?\n\nHet Plugins Team van WordPress.org heeft op 6 december alle acht plug-ins uit de Plugin Directory gehaald en een beveiligingsupdate voor Kubio doorgevoerd. De plug-ins zijn voorlopig niet te downloaden. Let op: een update verwijdert geen accounts of achterdeuren die al zijn geplaatst. Wie getroffen is, moet de site dus zelf opschonen.\n\n## Hoe zie je of jouw website is getroffen?\n\nKijk in Gebruikers of er beheerders zijn die je niet kent. Omdat één account verborgen is, is het verstandig ook direct in de database (tabel wp_users en wp_usermeta) te kijken of een beveiligingsplug-in te laten scannen. Controleer verder de mappen wp-content/plugins en wp-content/mu-plugins op onbekende bestanden. Vorige week schreven we over een [actief misbruikt lek in WP Rocket](/artikel/kritiek-lek-wordpress-plugin-wp-rocket-actief-misbruikt-update-naar-3-24-2/): beheerders van WordPress-sites doen er goed aan hun plug-ins kritisch na te lopen.",
+  "actions": [
+    "Controleer of je een plug-in van ExtendThemes gebruikt, zoals Kubio AI Page Builder, en werk Kubio bij naar de nieuwste versie.",
+    "Zoek naar onbekende beheerdersaccounts, ook in de database, en verwijder ze.",
+    "Controleer wp-content/plugins en wp-content/mu-plugins op onbekende bestanden, zoals de map wp-object-cache-ext.",
+    "Wijzig de wachtwoorden van alle beheerders en zet [tweestapsverificatie](/artikel/tweestapsverificatie/) aan.",
+    "Blokkeer verbindingen naar extendthemes.com en kiingxross.com als je de plug-ins nog even moet laten staan."
+  ],
+  "faq": [
+    {
+      "q": "Welke plug-in is het meest getroffen?",
+      "a": "Kubio AI Page Builder van ExtendThemes, met meer dan 80.000 actieve installaties. In totaal gaat het om acht plug-ins van deze maker."
+    },
+    {
+      "q": "Is mijn site veilig na de update?",
+      "a": "Niet per se. De update stopt nieuwe aanvallen, maar verwijdert geen beheerdersaccounts of achterdeuren die al zijn geplaatst. Controleer je site daarom zelf."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "MKB",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Open source"
+    ]
+  },
+  "keywords": [
+    "WordPress",
+    "ExtendThemes",
+    "Kubio",
+    "supplychain-aanval",
+    "plug-in",
+    "achterdeur"
+  ],
+  "image_query": "website code screen",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "WordPress-sites gehackt via supplychain-aanval op plug-in-aanbieder",
+      "url": "https://www.security.nl/posting/964725/WordPress-sites+gehackt+via+supplychain-aanval+op+plug-in-aanbieder"
+    },
+    {
+      "name": "Wordfence",
+      "title": "PSA: Supply Chain Compromise in ExtendThemes Ecosystem via Poisoned Notification Feeds",
+      "url": "https://www.wordfence.com/blog/2026/12/extendthemes-supply-chain-compromise/"
+    }
+  ],
+  "published": "2026-12-07T12:26:51+00:00",
+  "model": "redactie"
+}

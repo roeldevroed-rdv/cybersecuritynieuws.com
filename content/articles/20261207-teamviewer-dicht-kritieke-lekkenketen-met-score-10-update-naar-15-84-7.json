@@ -1,0 +1,70 @@
+{
+  "id": "20261207-teamviewer-dicht-kritieke-lekkenketen-met-score-10-update-naar-15-84-7",
+  "slug": "teamviewer-dicht-kritieke-lekkenketen-met-score-10-update-naar-15-84-7",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "TeamViewer dicht kritieke lekkenketen met score 10: update direct naar 15.84.7",
+  "tldr": "TeamViewer waarschuwt gebruikers om meteen bij te werken. Een keten van kwetsbaarheden (CVE-2026-125690, CVSS 10.0) laat een aanvaller zonder inloggegevens code uitvoeren op een computer met TeamViewer. Versie 15.84.7 lost het op. Misbruik is volgens TeamViewer nog niet gezien.",
+  "meta_description": "TeamViewer dicht een lekkenketen met de maximale score 10.0 waarmee aanvallers op afstand code uitvoeren. Update direct naar versie 15.84.7. Dit moet je doen.",
+  "body": "TeamViewer roept klanten op om hun software direct bij te werken. In beveiligingsbulletin TV-2026-1017 meldt het bedrijf een keten van kwetsbaarheden waarmee een aanvaller zonder in te loggen code kan uitvoeren op een systeem waarop TeamViewer draait. De keten heeft het nummer CVE-2026-125690 en krijgt de hoogst mogelijke score: 10.0. Dat meldt [BleepingComputer](https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/).\n\n## Welke versies van TeamViewer zijn kwetsbaar?\n\nHet gaat om de clients van TeamViewer Remote, TeamViewer Tensor en TeamViewer ONE. Versie 15.84.7 bevat de oplossing. Voor een aantal QuickSupport-pakketten en de Android-SDK verschijnen aparte, latere builds. TeamViewer DEX, Frontline en Engage zijn volgens het bedrijf niet getroffen.\n\nTeamViewer zegt geen aanwijzingen te hebben dat de lekken al worden misbruikt. Het probleem was ook niet openbaar bekend voordat het bulletin verscheen. Technische details houdt het bedrijf voorlopig achter, zodat gebruikers eerst tijd hebben om bij te werken.\n\n## Waarom is dit lek zo gevaarlijk?\n\nTeamViewer is software voor beheer op afstand. Wie het programma overneemt, heeft in één keer toegang tot de computer en vaak ook tot het netwerk erachter. Daarom is TeamViewer al jaren een geliefd doelwit van criminelen, onder wie [ransomwarebendes](/artikel/wat-is-ransomware/). Zodra technische details of een proof-of-concept opduiken, is de kans groot dat aanvallers snel gaan zoeken naar systemen die niet zijn bijgewerkt. Dat zagen we eerder bij beheersoftware zoals [JetBrains TeamCity](/artikel/jetbrains-teamcity-lek-dag-na-patch-misbruikt-update-direct/), waar misbruik een dag na de patch begon.\n\nVolgens TeamViewer accepteren niet-bijgewerkte apparaten alleen verbindingen van partners die eerder al verbinding hebben gemaakt. Het bedrijf benadrukt dat dit geen vervanging is voor de update.\n\n## Wat als ik niet meteen kan bijwerken?\n\nKun je de update niet direct installeren, beperk dan wie het systeem kan bereiken. Stop TeamViewer op computers waar je het niet nodig hebt, of zet het achter een firewall of VPN. Controleer daarna ook of er onbekende apparaten of partners aan je TeamViewer-account zijn gekoppeld.\n\nThuisgebruikers die TeamViewer ooit hebben geïnstalleerd voor hulp van een familielid of helpdesk, doen er goed aan te controleren of het programma nog op hun computer staat. Gebruik je het niet meer, verwijder het dan.",
+  "actions": [
+    "Werk TeamViewer Remote, Tensor en ONE direct bij naar versie 15.84.7 of nieuwer.",
+    "Gebruik je QuickSupport of de Android-SDK, controleer dan in bulletin TV-2026-1017 welke build je nodig hebt.",
+    "Verwijder TeamViewer van computers waar je het niet meer gebruikt.",
+    "Kun je niet direct bijwerken? Stop de TeamViewer-dienst of beperk de toegang met een firewall of VPN.",
+    "Controleer je TeamViewer-account op onbekende apparaten en zet [tweestapsverificatie](/artikel/tweestapsverificatie/) aan."
+  ],
+  "faq": [
+    {
+      "q": "Wordt het TeamViewer-lek al misbruikt?",
+      "a": "Volgens TeamViewer zijn er geen aanwijzingen voor misbruik. Omdat de score 10.0 is, kan dat snel veranderen zodra technische details bekend worden."
+    },
+    {
+      "q": "Welke TeamViewer-versie is veilig?",
+      "a": "Versie 15.84.7 of nieuwer van TeamViewer Remote, Tensor en ONE. Voor sommige QuickSupport-pakketten en de Android-SDK zijn aparte builds uitgebracht."
+    },
+    {
+      "q": "Moet ik als thuisgebruiker ook iets doen?",
+      "a": "Ja. Staat TeamViewer op je computer, werk het dan bij. Gebruik je het niet meer, verwijder het dan helemaal."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "MKB",
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "TeamViewer",
+    "CVE-2026-125690",
+    "remote code execution",
+    "beheer op afstand",
+    "update"
+  ],
+  "image_query": "laptop remote desktop",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-125690"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "TeamViewer urges customers to patch max severity RCE chain",
+      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
+    }
+  ],
+  "published": "2026-12-07T12:26:51+00:00",
+  "model": "redactie"
+}
