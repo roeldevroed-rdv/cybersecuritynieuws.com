@@ -1,0 +1,85 @@
+{
+  "id": "20261207-zero-day-in-microsoft-exchange-actief-misbruikt-nog-geen-patch-controleer-mitigatie",
+  "slug": "zero-day-in-microsoft-exchange-actief-misbruikt-nog-geen-patch-controleer-mitigatie",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Zero-day in Microsoft Exchange actief misbruikt, nog geen patch: controleer de tijdelijke bescherming",
+  "tldr": "Aanvallers misbruiken een onbekend lek (CVE-2026-145693) in Outlook Web Access van on-premises Exchange Server. Met een speciaal gemaakte e-mail kunnen ze kwaadaardige code in de webmail van het slachtoffer uitvoeren. Er is nog geen patch; Microsoft heeft een tijdelijke maatregel uit mei opnieuw aangezet. Exchange Online is niet getroffen.",
+  "meta_description": "Zero-day CVE-2026-145693 in Exchange Outlook Web Access wordt actief misbruikt en heeft nog geen patch. Check of de tijdelijke maatregel actief is.",
+  "body": "Aanvallers misbruiken een nog onbekend lek in **Outlook Web Access (OWA)**, de webmail van on-premises Microsoft Exchange Server. Dat heeft Microsoft zondag bekendgemaakt, [meldt The Hacker News](https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html). Er is nog **geen patch**. Exchange Online, de clouddienst van Microsoft 365, is niet getroffen.\n\n## Hoe werkt de aanval?\n\nHet lek heeft het kenmerk **CVE-2026-145693** en een ernstscore van 9,3 uit 10. Met een speciaal gemaakte e-mail kan een aanvaller JavaScript laten uitvoeren in de webmailsessie van de ontvanger, zodra die de mail opent en aan bepaalde andere voorwaarden is voldaan. Volgens [SecurityWeek](https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/) kan een aanvaller zonder inloggegevens zo de e-mail van de ontvanger lezen of namens hem of haar mail versturen.\n\nHet lek zit in Exchange Server Subscription Edition, ongeacht het updateniveau. Exchange 2016 en 2019 worden niet meer ondersteund en krijgen geen update; Microsoft raadt aan die als blijvend kwetsbaar te beschouwen.\n\n## Wat kun je nu doen?\n\nMicrosoft heeft een tijdelijke maatregel opnieuw aangezet die in mei werd uitgebracht voor een eerder lek (CVE-2026-42897). Servers waarop die maatregel nog actief is, zijn volgens Microsoft ook tegen het nieuwe lek beschermd. Op servers met de update van juni 2026 of later zet de Exchange Emergency Mitigation Service de maatregel automatisch aan. Handmatig kan het met het script EOMT van Microsoft.\n\nLet op: volgens [computingforgeeks](https://computingforgeeks.com/exchange-server-cve-2026-145693-owa-zero-day/) en andere berichtgeving kan de maatregel ontbreken of geblokkeerd zijn op servers waar beheerders hem eerder dit jaar op advies weer hebben verwijderd. Controleer dus zelf of hij actief is, bijvoorbeeld met de Exchange Health Checker. De maatregel kan wel bijwerkingen hebben, zoals problemen met het afdrukken van agenda's en afbeeldingen in mails.\n\nEen definitieve update volgt later; een datum heeft Microsoft niet gegeven. Houd onze [Patch Tuesday-pagina](/patch-tuesday/) in de gaten.",
+  "actions": [
+    "Controleer of de Exchange Emergency Mitigation Service draait en of de maatregel voor CVE-2026-42897 actief is (bijvoorbeeld met de Exchange Health Checker).",
+    "Ontbreekt de maatregel, zet hem dan handmatig aan met het EOMT-script van Microsoft.",
+    "Overweeg OWA tijdelijk alleen via VPN bereikbaar te maken.",
+    "Draai je nog Exchange 2016 of 2019, plan dan op korte termijn een migratie naar een ondersteunde versie of Exchange Online.",
+    "Installeer de definitieve update zodra Microsoft die uitbrengt."
+  ],
+  "faq": [
+    {
+      "q": "Is Exchange Online (Microsoft 365) getroffen?",
+      "a": "Nee. Het lek zit alleen in on-premises Exchange Server, in de webmail Outlook Web Access."
+    },
+    {
+      "q": "Is er een patch?",
+      "a": "Nog niet. Microsoft heeft een tijdelijke maatregel opnieuw aangezet en belooft later een definitieve update, zonder datum."
+    },
+    {
+      "q": "Wat als ik Exchange 2016 of 2019 gebruik?",
+      "a": "Die versies worden niet meer ondersteund en krijgen geen update. Microsoft raadt aan ze als blijvend kwetsbaar te beschouwen."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "MKB",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft"
+    ]
+  },
+  "keywords": [
+    "Microsoft Exchange",
+    "zero-day",
+    "CVE-2026-145693",
+    "Outlook Web Access",
+    "OWA",
+    "mitigatie"
+  ],
+  "image_query": "email server",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": true,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-145693"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Hacker News",
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+    },
+    {
+      "name": "SecurityWeek",
+      "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+      "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
+    },
+    {
+      "name": "computingforgeeks",
+      "title": "Exchange CVE-2026-145693 OWA Zero-Day: Versions and Mitigation",
+      "url": "https://computingforgeeks.com/exchange-server-cve-2026-145693-owa-zero-day/"
+    }
+  ],
+  "published": "2026-12-07T08:24:34+00:00",
+  "model": "redactie",
+  "linkedin_tekst": "Aanvallers misbruiken een nieuw lek (CVE-2026-145693) in Outlook Web Access van on-premises Exchange Server, en er is nog geen patch. Microsoft heeft een tijdelijke maatregel opnieuw aangezet; controleer of die op je servers actief is. Exchange Online is niet getroffen. Alle details:",
+  "linkedin": true
+}
