@@ -45,7 +45,15 @@
     "ransomware"
   ],
   "image_query": "power lines electricity",
-  "image": null,
+  "image": {
+    "id": 3387882,
+    "file": "amerikaans-energiebedrijf-nrg-meldt-diefstal-van-klantgegevens-lockbit-claimt-dochter.jpg",
+    "alt": "Amerikaans energiebedrijf NRG meldt diefstal van klantgegevens, LockBit claimt dochterbedrijf",
+    "credit": "analogicus",
+    "credit_url": "https://pixabay.com/users/analogicus-8164369/",
+    "page_url": "https://pixabay.com/photos/transmission-tower-electric-tower-3387882/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

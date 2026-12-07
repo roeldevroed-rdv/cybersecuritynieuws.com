@@ -51,7 +51,15 @@
     "datalek"
   ],
   "image_query": "smartphone message",
-  "image": null,
+  "image": {
+    "id": 410324,
+    "file": "fraudehelpdesk-krijgt-vier-keer-zoveel-meldingen-van-valse-mails-en-sms-jes.jpg",
+    "alt": "Fraudehelpdesk krijgt vier keer zoveel meldingen van valse mails en sms'jes",
+    "credit": "JESHOOTS-com",
+    "credit_url": "https://pixabay.com/users/JESHOOTS-com-264599/",
+    "page_url": "https://pixabay.com/photos/iphone-smartphone-apps-apple-inc-410324/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
