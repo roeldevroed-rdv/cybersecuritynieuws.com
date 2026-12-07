@@ -66,6 +66,10 @@ def load_articles() -> list[dict]:
     arts = []
     for p in files:
         a = json.loads(p.read_text(encoding="utf-8"))
+        # Ingepland artikel (publicatiedatum in de toekomst): pas bouwen zodra die datum is bereikt
+        if "offset_hours" not in a and a.get("published") and datetime.fromisoformat(a["published"]) > datetime.now(timezone.utc):
+            print(f"Ingepland, nog niet gepubliceerd: {a['slug']} ({a['published']})")
+            continue
         if "offset_hours" in a:  # voorbeeldartikelen: datum relatief aan het bouwmoment
             dt = datetime.now(timezone.utc) - timedelta(hours=a["offset_hours"])
             a["published"] = dt.isoformat(timespec="seconds")
@@ -100,6 +104,8 @@ def clean_links(a: dict, valid_urls: set[str], trusted: set[str]) -> None:
     de bronnen van het artikel of naar betrouwbare domeinen. Andere links worden gewone tekst."""
     from urllib.parse import urlparse
     allowed = set(trusted) | {urlparse(s["url"]).netloc.lower().removeprefix("www.") for s in a.get("sources", [])}
+    # Interviews e.d.: extra toegestane domeinen per artikel (bijv. website en LinkedIn van de geïnterviewde)
+    allowed |= {d.lower().removeprefix("www.") for d in a.get("link_domeinen", [])}
     if a.get("sponsor", {}).get("url"):
         allowed.add(urlparse(a["sponsor"]["url"]).netloc.lower().removeprefix("www."))
     ext_rel = "sponsored noopener" if a.get("type") == "partner" else "noopener"

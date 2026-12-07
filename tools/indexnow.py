@@ -27,7 +27,7 @@ def main() -> None:
     for p in (ROOT / "content" / "articles").glob("*.json"):
         a = json.loads(p.read_text(encoding="utf-8"))
         changed = datetime.fromisoformat(a.get("updated") or a["published"])
-        if changed > cutoff:
+        if cutoff < changed <= datetime.now(timezone.utc):  # ingeplande artikelen nog niet aanmelden
             urls.append(f"{site}/{'interview' if a.get('type') == 'interview' else 'artikel'}/{a['slug']}/")
     body = json.dumps({"host": host, "key": key, "keyLocation": f"{site}/{key}.txt", "urlList": urls}).encode()
     req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,

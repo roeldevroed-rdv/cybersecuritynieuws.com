@@ -1,0 +1,56 @@
+{
+  "id": "20261207-patrick-goedhart-van-mimecast-aanvallers-richten-zich-op-mensen",
+  "slug": "patrick-goedhart-van-mimecast-aanvallers-richten-zich-op-mensen",
+  "type": "interview",
+  "topic_id": null,
+  "title": "Patrick Goedhart van Mimecast: \"Aanvallers richten zich op mensen, dus bescherming moet dat ook\"",
+  "tldr": "E-mail is na al die jaren nog altijd de belangrijkste aanvalsroute, en AI maakt nepmails steeds lastiger te herkennen. Patrick Goedhart, Senior Manager Channel Sales Benelux bij Mimecast, vertelt hoe het bedrijf zich van e-mailbeveiliger ontwikkelt tot beschermer van mensen, data en AI, en wat organisaties morgen al kunnen doen.",
+  "meta_description": "Interview met Patrick Goedhart van Mimecast over human risk management, phishing met AI, bewustwordingstrainingen en wat organisaties morgen kunnen doen.",
+  "geinterviewde": {
+    "naam": "Patrick Goedhart",
+    "functie": "Senior Manager Channel Sales Benelux bij Mimecast",
+    "foto": "/static/img/interviews/patrick-goedhart.jpg",
+    "beeld": "/static/img/interviews/patrick-goedhart-cover.jpg"
+  },
+  "body": "## Over Mimecast\n\n### Hoe zou je Mimecast in een paar zinnen uitleggen aan iemand die het bedrijf niet kent?\n\n\"We beschermen organisaties op de plekken waar mensen, data en tegenwoordig ook AI samenkomen. Groot geworden zijn we met e-mailbeveiliging, maar inmiddels doen we meer. We helpen organisaties ook om de risico's van menselijk gedrag te verkleinen en hun gevoelige data te beschermen, waar die ook naartoe gaat. Kort gezegd: *we secure Humans, Data & AI.*\"\n\n### Mimecast begon als e-mailbeveiliger en spreekt nu veel over \"human risk management\". Wat betekent dat, en waarom die koerswijziging?\n\n\"Ik zie het eigenlijk niet als koerswijziging, maar als een logische verbreding. Aanvallers richten zich op mensen, dus je bescherming moet dat ook doen. Bij human risk management blokkeer je niet alleen dreigingen, je begrijpt ook waar het menselijke risico zit en stuurt daar gericht op. Dat gaat over phishing, maar ook over data die weglekt via tools en kanalen die niet zijn goedgekeurd, of over medewerkers die gevoelige informatie in AI-tools plakken. E-mail blijft de basis, we kijken er alleen breder naar.\"\n\n### Wat maakt Mimecast anders dan concurrenten, bijvoorbeeld de ingebouwde beveiliging van [Microsoft 365](/artikel/microsoft-security-wie-zijn-ze-en-wat-doen-ze/)?\n\n\"Microsoft 365 heeft een prima basis, laat ik dat voorop stellen. Maar als je je beveiliging volledig belegt bij dezelfde leverancier als je platform, heb je één laag en één set aannames. Een onafhankelijke laag geeft je extra zicht en extra weerbaarheid, ook als er bij het platform zelf iets misgaat. Daarnaast bouwen wij onze beveiliging rond mensen en data, niet alleen rond de mailbox. Dat is echt een andere invalshoek dan \"de beveiliging die er toch al bij zit\".\"\n\n### Hoe ziet de Nederlandse en Belgische markt eruit voor Mimecast, en voor welke organisaties zijn jullie het meest geschikt?\n\n\"De Benelux is een volwassen markt. Er is veel aandacht voor compliance, denk aan [NIS2](https://www.ncsc.nl/cyberbeveiligingswet-nis2), de AVG en DORA, en er is een sterk partnerlandschap. Wij werken volledig via partners, dus de lokale kennis zit bij de securityspecialisten die klanten al kennen en vertrouwen. Daardoor kunnen we organisaties van elke omvang bedienen, van een bedrijf met een handvol medewerkers tot grote enterprises.\"\n\n### Wat mogen we het komende jaar van Mimecast verwachten?\n\n\"Nog meer aandacht voor de combinatie van mensen, data en AI. Organisaties nemen AI-tools en -agents razendsnel in gebruik, en daar horen nieuwe risico's bij. Daar bouwen we op voort, onder meer met ons [Agent Risk Center](https://www.mimecast.com/resources/press-releases/black-hat-2026/). Verder zetten we in op databescherming en compliance, en willen we onze rol samen met partners in Nederland en België verder versterken.\"\n\n## Over het vak\n\n### E-mail is nog altijd de belangrijkste aanvalsroute. Waarom is dat na al die jaren nog steeds zo?\n\n\"Omdat het werkt. E-mail is overal, iedereen gebruikt het en één klik is genoeg. Het is een open deur naar mensen, en mensen blijven de makkelijkste route naar systemen en data. Zolang aanvallers er goed aan verdienen, blijven ze het proberen.\"\n\n### Hoe verandert [phishing](/artikel/wat-is-phishing/) door AI? Zijn nepmails nog van echt te onderscheiden?\n\n\"De klassieke tips, zoals \"let op taalfouten\", werken steeds minder goed. AI schrijft foutloos Nederlands, past de toon aan op de afzender en doet dat op grote schaal. Voor een medewerker wordt een nepmail dus steeds lastiger te herkennen. Daarom moet je niet alleen op oplettendheid vertrouwen, maar ook op techniek die context en gedrag analyseert. Medewerkers blijven een belangrijke schakel, maar je kunt niet van ze verwachten dat ze alles opvangen.\"\n\n### In december en rond de feestdagen pieken de [nepmails](/artikel/fraudehelpdesk-krijgt-vier-keer-zoveel-meldingen-van-valse-mails-en-sms-jes/). Wat zien jullie nu?\n\n\"Het patroon is bekend: nepwebshops, pakketmeldingen, nepkortingsacties en berichten als \"uw bestelling is vertraagd\". In deze periode hebben mensen het druk, en dan klik je sneller.\"\n\n### Werken bewustwordingstrainingen echt? Wat werkt wel en wat niet?\n\n\"Eén keer per jaar een lange training waar iedereen snel doorheen klikt, dat werkt matig. Wat wel werkt, is kort, relevant en op het juiste moment. Dus leren van een echte situatie, in plaats van een slide die je na een week alweer vergeten bent. Het helpt ook als je weet waar het risico écht zit, zodat je mensen gericht kunt ondersteunen in plaats van iedereen hetzelfde te geven. En cultuur telt mee: als medewerkers durven te melden dat ze ergens op hebben geklikt, ben je al een heel eind.\"\n\n### Wat is de belangrijkste maatregel die een organisatie morgen kan nemen?\n\n\"Begin met inzicht. Weet waar je gevoelige data staat, waar die naartoe gaat en waar je grootste menselijke risico's zitten. Zet daarnaast overal waar het kan [MFA](/artikel/tweestapsverificatie/) aan, en maak het melden van een verdachte mail zo makkelijk mogelijk. Dat kost weinig en voorkomt veel ellende.\"\n\n## Mimecast in het kort\n\n[Mimecast](https://www.mimecast.com/) is een Brits securitybedrijf, in 2003 opgericht door Peter Bauer en Neil Murray. Het hoofdkantoor staat in Londen. Sinds 2022 is Mimecast in handen van investeringsmaatschappij Permira, die het bedrijf voor 5,8 miljard dollar overnam en van de beurs haalde. Volgens eigen opgave heeft Mimecast meer dan 42.000 klanten. In de Benelux verkoopt het bedrijf volledig via partners.\n\n[Patrick Goedhart](https://www.linkedin.com/in/patrick-goedhart/) is Senior Manager Channel Sales Benelux bij Mimecast.",
+  "actions": [],
+  "faq": [],
+  "category": "markt",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "België"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft"
+    ]
+  },
+  "keywords": [
+    "Patrick Goedhart",
+    "Mimecast",
+    "interview",
+    "e-mailbeveiliging",
+    "human risk management",
+    "phishing",
+    "AI"
+  ],
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [],
+  "published": "2026-12-10T07:00:00+00:00",
+  "model": "redactie",
+  "link_domeinen": [
+    "mimecast.com",
+    "linkedin.com"
+  ],
+  "uitgelicht_tot": "2026-12-16T23:00:00+00:00"
+}
