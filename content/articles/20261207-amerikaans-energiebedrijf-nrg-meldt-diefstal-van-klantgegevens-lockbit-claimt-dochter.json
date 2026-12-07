@@ -1,0 +1,69 @@
+{
+  "id": "20261207-amerikaans-energiebedrijf-nrg-meldt-diefstal-van-klantgegevens-lockbit-claimt-dochter",
+  "slug": "amerikaans-energiebedrijf-nrg-meldt-diefstal-van-klantgegevens-lockbit-claimt-dochter",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Amerikaans energiebedrijf NRG meldt diefstal van klantgegevens, LockBit claimt dochterbedrijf",
+  "tldr": "Energiebedrijf NRG Energy meldt dat aanvallers namen, adressen en geboortedata van een beperkt aantal klanten hebben gestolen. Kort daarvoor zette ransomwaregroep LockBit NRG-dochter Direct Energy op zijn lekwebsite. Of beide zaken samenhangen, is niet bevestigd.",
+  "meta_description": "NRG Energy meldt diefstal van namen, adressen en geboortedata van klanten. LockBit claimt dochter Direct Energy, maar het verband is niet bevestigd.",
+  "body": "Het Amerikaanse energiebedrijf NRG Energy, een van de grootste stroomleveranciers van de Verenigde Staten, heeft een datalek gemeld. In een melding aan de Amerikaanse beurswaakhond SEC schrijft het bedrijf dat een onbevoegde partij gegevens van huidige en mogelijke klanten heeft bemachtigd. Dat melden [BleepingComputer](https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/) en [SecurityWeek](https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/).\n\n## Welke gegevens zijn gestolen?\n\nVolgens NRG gaat het om namen, adressen en geboortedata van een beperkt aantal klanten en potentiële klanten. Het bedrijf heeft geen aanwijzingen dat financiële of andere zeer gevoelige gegevens zijn buitgemaakt. De stroomproductie en dienstverlening zijn volgens NRG niet geraakt. Hoeveel mensen getroffen zijn, zegt het bedrijf niet. Het onderzoek loopt nog.\n\n## Wat heeft LockBit ermee te maken?\n\nEind november zette de ransomwaregroep LockBit Direct Energy, een dochterbedrijf van NRG dat stroom en gas levert in de VS en Canada, op zijn lekwebsite. De groep dreigt gestolen gegevens op 15 december te publiceren. Bewijs, zoals voorbeeldbestanden, heeft LockBit niet getoond. NRG noemt in zijn melding geen ransomware en geen Direct Energy. Of de claim van LockBit en het gemelde datalek over hetzelfde incident gaan, is dus niet bevestigd.\n\nLockBit was jarenlang een van de actiefste [ransomwaregroepen](/artikel/wat-is-ransomware/) ter wereld. Na een internationale politieactie in 2024 verloor de groep aan invloed, maar inmiddels is een nieuwe versie actief.\n\n## Waarom is dit ook buiten de VS relevant?\n\nEnergiebedrijven zijn een aantrekkelijk doelwit, omdat ze veel klantgegevens hebben en tot de vitale infrastructuur horen. Ook als alleen namen, adressen en geboortedata worden gestolen, kunnen criminelen daarmee geloofwaardige nepberichten maken, bijvoorbeeld over een openstaande energierekening of een 'terugbetaling'. Wat je moet doen als je gegevens zijn gelekt, lees je in onze gids [Datalek: wat nu?](/artikel/datalek-wat-nu/)",
+  "actions": [
+    "Ben je klant van NRG of Direct Energy? Wees alert op berichten over rekeningen, terugbetalingen of contractwijzigingen.",
+    "Klik niet op links in zulke berichten, maar log zelf in via de website of app van je energieleverancier.",
+    "Organisaties in de energiesector: controleer of leveranciers en dochterbedrijven hun beveiliging en incidentmelding goed geregeld hebben.",
+    "Houd 15 december in de gaten: dan dreigt LockBit gegevens te publiceren."
+  ],
+  "faq": [
+    {
+      "q": "Welke gegevens zijn bij NRG Energy gestolen?",
+      "a": "Namen, adressen en geboortedata van een beperkt aantal huidige en mogelijke klanten. Volgens NRG zijn er geen financiële gegevens buitgemaakt."
+    },
+    {
+      "q": "Heeft LockBit NRG gehackt?",
+      "a": "Dat is niet bevestigd. LockBit claimt dochterbedrijf Direct Energy, maar NRG noemt in zijn melding geen ransomware en geen Direct Energy."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Energie"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "NRG Energy",
+    "Direct Energy",
+    "LockBit",
+    "datalek",
+    "energiebedrijf",
+    "ransomware"
+  ],
+  "image_query": "power lines electricity",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "NRG Energy discloses data breach exposing customer information",
+      "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"
+    },
+    {
+      "name": "SecurityWeek",
+      "title": "US Power Giant NRG Reveals Customer Data Theft",
+      "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/"
+    }
+  ],
+  "published": "2026-12-07T14:25:07+00:00",
+  "model": "redactie"
+}

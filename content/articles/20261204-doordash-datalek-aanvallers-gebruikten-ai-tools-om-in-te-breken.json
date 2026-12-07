@@ -70,8 +70,20 @@
       "name": "BleepingComputer",
       "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
       "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+    },
+    {
+      "name": "Security.NL",
+      "title": "Maaltijdbezorgdienst DoorDash lekt gegevens van 274 miljoen gebruikers",
+      "url": "https://www.security.nl/posting/964749/Maaltijdbezorgdienst+DoorDash+lekt+gegevens+van+274+miljoen+gebruikers"
+    },
+    {
+      "name": "Have I Been Pwned",
+      "title": "DoorDash (2026) Data Breach",
+      "url": "https://haveibeenpwned.com/Breach/DoorDash2026"
     }
   ],
   "published": "2026-12-04T16:25:36+00:00",
-  "model": "redactie"
+  "model": "redactie",
+  "updated": "2026-12-07T14:45:00+00:00",
+  "update_note": "Datalekzoekdienst Have I Been Pwned heeft 7 december bijna 274 miljoen unieke e-mailadressen uit dit datalek toegevoegd. Oprichter Troy Hunt zegt er veel vertrouwen in te hebben dat de gegevens echt van DoorDash komen. DoorDash heeft het aantal zelf niet bevestigd. Via haveibeenpwned.com kun je controleren of jouw e-mailadres erbij zit."
 }

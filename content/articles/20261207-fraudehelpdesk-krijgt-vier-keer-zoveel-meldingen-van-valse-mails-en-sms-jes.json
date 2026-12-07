@@ -1,0 +1,75 @@
+{
+  "id": "20261207-fraudehelpdesk-krijgt-vier-keer-zoveel-meldingen-van-valse-mails-en-sms-jes",
+  "slug": "fraudehelpdesk-krijgt-vier-keer-zoveel-meldingen-van-valse-mails-en-sms-jes",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Fraudehelpdesk krijgt vier keer zoveel meldingen van valse mails en sms'jes",
+  "tldr": "De Fraudehelpdesk kreeg dit jaar tot en met november 22.539 meldingen van fraudepogingen via e-mail, sms en WhatsApp, tegen 5925 in heel 2025. De piek lag in maart, kort na het grote datalek bij Odido. Criminelen doen zich vooral voor als Belastingdienst, DigiD, banken en telecomaanbieders.",
+  "meta_description": "De Fraudehelpdesk kreeg in 2026 bijna vier keer zoveel meldingen van valse mails, sms'jes en WhatsApp-berichten. Datalekken zoals bij Odido spelen een rol.",
+  "body": "Het aantal meldingen van fraudepogingen via e-mail, sms en WhatsApp bij de Fraudehelpdesk is dit jaar bijna verviervoudigd. Tot en met november kwamen er 22.539 meldingen binnen, tegen 5925 in heel 2025. De stichting bevestigde de cijfers aan de [NOS](https://nos.nl/artikel/2642727-vier-keer-meer-meldingen-fraude-met-valse-e-mails-en-sms-jes-dan-vorig-jaar), na berichtgeving van De Stentor en het AD.\n\n## Waarom is phishing zo sterk toegenomen?\n\nDe Fraudehelpdesk wijst vooral naar grote datalekken. In maart kwamen er alleen al 5419 meldingen binnen, bijna evenveel als in heel 2025. Dat was kort nadat bij Odido gegevens van miljoenen klanten waren gestolen. Volgens de stichting is het waarschijnlijk dat die gegevens zijn gebruikt voor nepberichten. Over de gevolgen van dat lek loopt inmiddels ook [een rechtszaak tegen Odido](/artikel/stichting-sleept-odido-voor-rechter-om-datalek-minimaal-500-euro-per-persoon/).\n\nMet een naam, telefoonnummer en klantgegevens kunnen oplichters veel geloofwaardigere berichten maken. In september meldde de [Fraudehelpdesk](https://www.fraudehelpdesk.nl/wp-content/uploads/2026/09/Persbericht-halfjaarcijfers-final-03092026.pdf) al dat de benadering steeds persoonlijker wordt. In de eerste helft van 2026 kwamen er ruim 15.000 phishingmeldingen binnen, tegen 2776 in dezelfde periode een jaar eerder.\n\n## Voor wie doen oplichters zich uit?\n\nCriminelen doen zich voor als een bekende organisatie. Veelgebruikte namen zijn de Belastingdienst, DigiD, banken en telecombedrijven zoals Ziggo en Odido. Het bericht bevat meestal een link naar een nagemaakte website, waar je wordt gevraagd in te loggen, gegevens te bevestigen of een klein bedrag te betalen. Lees in onze gids [Wat is phishing?](/artikel/wat-is-phishing/) hoe je zulke berichten herkent.\n\n## Wat zeggen deze cijfers precies?\n\nHet gaat om meldingen, niet om slachtoffers. Veel mensen melden een verdacht bericht zonder erin te trappen. Het werkelijke aantal phishingberichten ligt veel hoger, omdat lang niet iedereen meldt. De stijging laat wel zien hoe direct een datalek doorwerkt: na elk groot lek volgt een golf aan nepberichten die gebruikmaakt van de gestolen gegevens.",
+  "actions": [
+    "Klik niet op links in onverwachte berichten over betalingen, blokkades of 'verificatie'. Ga zelf naar de website of app van de organisatie.",
+    "Bel bij twijfel de organisatie via het nummer op de officiële website, niet via een nummer uit het bericht.",
+    "Was je klant bij een bedrijf met een datalek? Wees extra alert op berichten die je naam of klantgegevens noemen.",
+    "Meld verdachte berichten bij de Fraudehelpdesk en stuur phishingmails door naar het meldadres van de organisatie die wordt nagedaan.",
+    "Ben je erin getrapt? Bel direct je bank en lees onze gids [Account gehackt?](/artikel/account-gehackt/)"
+  ],
+  "faq": [
+    {
+      "q": "Hoeveel phishingmeldingen kreeg de Fraudehelpdesk in 2026?",
+      "a": "Tot en met november 22.539 meldingen van fraudepogingen via e-mail, sms en WhatsApp. In heel 2025 waren dat er 5925."
+    },
+    {
+      "q": "Waarom waren er in maart zoveel meldingen?",
+      "a": "In maart kwamen 5419 meldingen binnen. Volgens de Fraudehelpdesk hangt dat waarschijnlijk samen met het datalek bij Odido kort daarvoor, waarbij gegevens van miljoenen klanten werden gestolen."
+    },
+    {
+      "q": "Hoe herken ik een nepbericht van een bank of de Belastingdienst?",
+      "a": "Let op haast, dreiging met blokkades en links naar inlogpagina's. Banken en de Belastingdienst vragen je nooit via een link in een sms of mail in te loggen of gegevens te bevestigen."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Telecom",
+      "Financieel"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Fraudehelpdesk",
+    "phishing",
+    "sms-fraude",
+    "WhatsApp-fraude",
+    "Odido",
+    "datalek"
+  ],
+  "image_query": "smartphone message",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NOS",
+      "title": "Vier keer meer meldingen fraude met valse e-mails en sms'jes dan vorig jaar",
+      "url": "https://nos.nl/artikel/2642727-vier-keer-meer-meldingen-fraude-met-valse-e-mails-en-sms-jes-dan-vorig-jaar"
+    },
+    {
+      "name": "Fraudehelpdesk",
+      "title": "Persbericht: Meldingen phishing vervijfvoudigd in eerste helft",
+      "url": "https://www.fraudehelpdesk.nl/wp-content/uploads/2026/09/Persbericht-halfjaarcijfers-final-03092026.pdf"
+    }
+  ],
+  "published": "2026-12-07T14:25:07+00:00",
+  "model": "redactie"
+}
