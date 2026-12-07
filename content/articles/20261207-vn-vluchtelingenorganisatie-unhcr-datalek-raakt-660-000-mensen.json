@@ -46,7 +46,15 @@
     "medische gegevens"
   ],
   "image_query": "refugee camp tents",
-  "image": null,
+  "image": {
+    "id": 4778969,
+    "file": "vn-vluchtelingenorganisatie-unhcr-datalek-raakt-660-000-mensen.jpg",
+    "alt": "Datalek bij VN-vluchtelingenorganisatie UNHCR raakt 660.000 mensen",
+    "credit": "jdblack",
+    "credit_url": "https://pixabay.com/users/jdblack-7956575/",
+    "page_url": "https://pixabay.com/photos/refugee-crisis-idomeni-greece-4778969/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

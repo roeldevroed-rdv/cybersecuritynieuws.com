@@ -51,7 +51,15 @@
     "ransomware"
   ],
   "image_query": "server rack data center",
-  "image": null,
+  "image": {
+    "id": 7483084,
+    "file": "veeam-dicht-reeks-lekken-in-backup-replication-update-naar-13-1-2.jpg",
+    "alt": "Veeam dicht reeks lekken in Backup & Replication: update naar 13.1.2",
+    "credit": "RodDIYguy",
+    "credit_url": "https://pixabay.com/users/RodDIYguy-23497168/",
+    "page_url": "https://pixabay.com/photos/network-cabling-installation-7483084/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,
