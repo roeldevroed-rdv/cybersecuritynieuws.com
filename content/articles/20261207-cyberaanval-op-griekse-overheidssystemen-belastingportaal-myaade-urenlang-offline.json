@@ -1,0 +1,69 @@
+{
+  "id": "20261207-cyberaanval-op-griekse-overheidssystemen-belastingportaal-myaade-urenlang-offline",
+  "slug": "cyberaanval-op-griekse-overheidssystemen-belastingportaal-myaade-urenlang-offline",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Cyberaanval op Griekse overheidssystemen: belastingportaal myAADE urenlang offline",
+  "tldr": "Griekenland onderzoekt een cyberaanval op de IT-systemen achter het online belastingportaal myAADE en honderden andere overheidsapplicaties. Het portaal lag zaterdag bijna drie uur plat. Volgens de overheid zijn er geen aanwijzingen dat persoonsgegevens van burgers zijn gelekt; wie erachter zit, is niet bekend.",
+  "meta_description": "Griekenland onderzoekt een cyberaanval op overheidssystemen; belastingportaal myAADE lag bijna drie uur plat. Of er gegevens zijn gestolen, is onduidelijk.",
+  "body": "De Griekse overheid onderzoekt een cyberaanval op de IT-systemen die het online belastingportaal myAADE en honderden andere overheidsapplicaties draaien. De aanval werd vrijdag ontdekt. Zaterdag lag myAADE bijna drie uur uit de lucht. Dat meldt [The Record](https://therecord.media/greece-tax-portal-myaade-disruption).\n\n## Wat is er gebeurd?\n\nHet gaat om systemen van het Griekse secretariaat-generaal voor informatiesystemen, dat een groot deel van de digitale overheidsdiensten beheert. Na de ontdekking van de aanval zijn extra beveiligingsmaatregelen genomen op overheidssystemen. Het secretariaat schreef de storing van zaterdag toe aan werkzaamheden aan de infrastructuur en legde zelf geen direct verband met de aanval.\n\nSecretaris-generaal Dimosthenis Anagnostopoulos zei zondag tegen de publieke omroep ERT dat de aanval nog gaande was. De nationale cyberautoriteit en de Griekse inlichtingendienst EYP onderzoeken het incident. Daarbij kijken ze ook of de aanvallers nog in de systemen zitten.\n\n## Zijn er gegevens van burgers gestolen?\n\nDat is niet duidelijk. Officieel zijn er geen aanwijzingen dat persoonsgegevens van burgers zijn gelekt. De Griekse krant [Protothema](https://en.protothema.gr/2026/12/07/four-days-of-cyberwar-at-the-general-secretariat-for-information-systems-an-unprecedented-attack-but-were-still-standing-say-officials-battling-the-hackers/) meldt op basis van anonieme bronnen wel dat er gegevens zijn buitgemaakt, waaronder inloggegevens van belastingplichtigen. Dat is niet bevestigd. Wie achter de aanval zit, heeft de overheid niet bekendgemaakt; in de media circuleren verschillende vermoedens die niet zijn bevestigd.\n\n## Wat kunnen andere landen hiervan leren?\n\nVeel landen bundelen hun digitale overheidsdiensten op een centrale infrastructuur, zoals Nederland met DigiD en MijnOverheid. Dat is efficiënt, maar maakt zo'n omgeving ook een aantrekkelijk doelwit: één aanval kan honderden diensten raken. Voor burgers is de les vooral dat een sterk, uniek wachtwoord en [tweestapsverificatie](/artikel/tweestapsverificatie/) ook bij overheidsaccounts belangrijk zijn. Na zo'n incident volgen bovendien vaak [phishingberichten](/artikel/wat-is-phishing/) die inspelen op het nieuws.",
+  "actions": [
+    "Woon of werk je in Griekenland? Wijzig je wachtwoord voor TAXISnet en myAADE, zoals de Griekse overheid adviseert.",
+    "Gebruik voor overheidsaccounts een uniek wachtwoord en zet tweestapsverificatie aan waar dat kan.",
+    "Wees alert op mails en sms'jes die verwijzen naar een 'beveiligingsincident' bij de belastingdienst en vragen om in te loggen.",
+    "Overheidsorganisaties: controleer of centrale platforms goed gescheiden zijn, zodat één inbraak niet alle diensten raakt."
+  ],
+  "faq": [
+    {
+      "q": "Zijn bij de aanval op Griekenland persoonsgegevens gestolen?",
+      "a": "Officieel zijn daar geen aanwijzingen voor. Een Griekse krant meldt op basis van anonieme bronnen wel datadiefstal, maar dat is niet bevestigd."
+    },
+    {
+      "q": "Wie zit achter de cyberaanval op de Griekse overheid?",
+      "a": "Dat is niet bekendgemaakt. De Griekse inlichtingendienst EYP en de nationale cyberautoriteit doen onderzoek."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Europa"
+    ],
+    "doelgroep": [
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Griekenland",
+    "myAADE",
+    "TAXISnet",
+    "cyberaanval",
+    "overheid",
+    "belastingdienst"
+  ],
+  "image_query": "greece flag building",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Record",
+      "title": "Greece takes tax portal offline amid investigation into cyberattack",
+      "url": "https://therecord.media/greece-tax-portal-myaade-disruption"
+    },
+    {
+      "name": "Protothema",
+      "title": "Four days of Cyberwar at the General Secretariat for Information Systems",
+      "url": "https://en.protothema.gr/2026/12/07/four-days-of-cyberwar-at-the-general-secretariat-for-information-systems-an-unprecedented-attack-but-were-still-standing-say-officials-battling-the-hackers/"
+    }
+  ],
+  "published": "2026-12-07T16:24:24+00:00",
+  "model": "redactie"
+}
