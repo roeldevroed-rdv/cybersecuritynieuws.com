@@ -1,0 +1,71 @@
+{
+  "id": "20261207-zuid-koreaanse-cloudaanbieder-nhn-cloud-gehackt-via-lekken-in-nvidia-gpu-drivers",
+  "slug": "zuid-koreaanse-cloudaanbieder-nhn-cloud-gehackt-via-lekken-in-nvidia-gpu-drivers",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Zuid-Koreaanse cloudaanbieder NHN Cloud gehackt via lekken in NVIDIA-gpu-drivers",
+  "tldr": "Hackers zijn binnengedrongen bij NHN Cloud, een grote Zuid-Koreaanse cloudaanbieder, door kwetsbaarheden in NVIDIA-gpu-drivers te misbruiken. Ze installeerden malware en kwamen bij een hypervisor waarop klantservers draaiden. Of er persoonsgegevens zijn gestolen, is nog niet bevestigd. Welk NVIDIA-lek precies is gebruikt, is niet bekend.",
+  "meta_description": "NHN Cloud uit Zuid-Korea is gehackt via lekken in NVIDIA-gpu-drivers. Aanvallers installeerden malware op een hypervisor. Houd ook je eigen gpu-drivers bij.",
+  "body": "De Zuid-Koreaanse cloudaanbieder **NHN Cloud** bevestigt dat hackers zijn infrastructuur zijn binnengedrongen via kwetsbaarheden in **gpu-drivers van NVIDIA**. Dat schrijft [BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/) op basis van een [melding van het bedrijf](https://www.nhncloud.com/kr/support/notice/10363). NHN Cloud heeft ruim 7200 klanten, onder wie de Zuid-Koreaanse centrale bank, webwinkel Coupang en overheidsinstellingen.\n\n## Wat is er gebeurd?\n\nVolgens NHN Cloud hebben de aanvallers via de driverlekken containers in de regio Gwangju doorbroken. Ze kregen zonder toestemming toegang en installeerden malware. De eerste inbraakpoging is gezien op 29 november; wanneer de aanvallers precies binnenkwamen, wordt nog onderzocht. Het bedrijf heeft de aanval gemeld bij KISA, de Zuid-Koreaanse instantie voor internetveiligheid.\n\nOp de getroffen **hypervisor** (de software die virtuele servers van verschillende klanten op één machine draait) vond NHN Cloud sporen van verkeer naar buiten vanuit enkele klantservers. Diefstal van persoonsgegevens is nog niet vastgesteld. Getroffen klanten krijgen een aparte melding.\n\n## Welke maatregelen zijn genomen?\n\nNHN Cloud blokkeerde de IP-adressen van de aanvallers, zette de API van het misbruikte beheerprogramma uit, isoleerde de gebruikte servers en trok rechten in die mogelijk waren uitgelekt. Na extra herstelwerk is de API in alle regio's weer beschikbaar. Klanten moeten controleren of hun systemen contact hadden met de IP-adressen **84.32.70.155** en **66.165.226.43**.\n\nWelk NVIDIA-lek is misbruikt, is niet bekend. Eind september dichtte NVIDIA vijf lekken met een hoge ernst in zijn gpu-driver voor Linux en Windows, waarmee code kan worden uitgevoerd en rechten kunnen worden verhoogd. Of de aanvallers een daarvan gebruikten, heeft NHN Cloud niet gezegd.\n\n## Waarom is dit belangrijk?\n\nGpu's worden steeds vaker gedeeld tussen klanten, onder meer voor AI-toepassingen. Een lek in de driver kan dan de scheiding tussen klanten doorbreken. Ook in andere beheersoftware duiken zulke lekken op: vandaag nog dichtte [Veeam een reeks lekken in Backup & Replication](/artikel/veeam-dicht-reeks-lekken-in-backup-replication-update-naar-13-1-2/) waarmee gebruikers met weinig rechten de server kunnen overnemen.",
+  "actions": [
+    "Werk NVIDIA-gpu-drivers op servers en werkstations bij naar de nieuwste versie uit het NVIDIA-beveiligingsbulletin.",
+    "Gebruik je gedeelde gpu's of containers met gpu-toegang? Beperk wie er code op mag draaien.",
+    "Klant van NHN Cloud? Controleer je logs op verkeer naar 84.32.70.155 en 66.165.226.43.",
+    "Vraag je cloudaanbieder hoe klanten op gedeelde gpu-servers van elkaar gescheiden zijn."
+  ],
+  "faq": [
+    {
+      "q": "Welk NVIDIA-lek is bij NHN Cloud misbruikt?",
+      "a": "Dat is niet bekend. NHN Cloud zegt alleen dat lekken in NVIDIA-gpu-drivers zijn gebruikt."
+    },
+    {
+      "q": "Zijn er klantgegevens gestolen bij NHN Cloud?",
+      "a": "Er zijn sporen van verkeer naar buiten vanuit enkele klantservers, maar diefstal van persoonsgegevens is nog niet bevestigd."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "NHN Cloud",
+    "NVIDIA",
+    "gpu-driver",
+    "hypervisor",
+    "Zuid-Korea",
+    "cloud",
+    "malware"
+  ],
+  "image_query": "server room cloud computing",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
+    },
+    {
+      "name": "NHN Cloud",
+      "title": "Melding beveiligingsincident",
+      "url": "https://www.nhncloud.com/kr/support/notice/10363"
+    }
+  ],
+  "published": "2026-12-07T22:24:21+00:00",
+  "model": "redactie"
+}
