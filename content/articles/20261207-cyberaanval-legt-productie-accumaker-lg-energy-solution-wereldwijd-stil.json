@@ -1,0 +1,76 @@
+{
+  "id": "20261207-cyberaanval-legt-productie-accumaker-lg-energy-solution-wereldwijd-stil",
+  "slug": "cyberaanval-legt-productie-accumaker-lg-energy-solution-wereldwijd-stil",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Cyberaanval legt productie van accumaker LG Energy Solution wereldwijd stil",
+  "tldr": "De Zuid-Koreaanse accufabrikant LG Energy Solution heeft na een cyberaanval de productie in al zijn fabrieken wereldwijd stilgelegd. Inmiddels draait een deel van de fabrieken weer. Wat voor aanval het was en of er gegevens of technologie zijn gestolen, is niet bekendgemaakt.",
+  "meta_description": "Accumaker LG Energy Solution legde na een cyberaanval de productie in al zijn fabrieken stil. Een deel draait weer; het type aanval is nog niet bekendgemaakt.",
+  "body": "De Zuid-Koreaanse accufabrikant **LG Energy Solution**, leverancier van grote autofabrikanten, heeft na een cyberaanval de productie in al zijn fabrieken wereldwijd stilgelegd. Dat maakte het bedrijf bekend in een beursmelding, [meldt Tweakers](https://tweakers.net/nieuws/255334/acculeverancier-van-grote-autofabrikanten-legt-productie-stil-na-cyberaanval.html). De aanval werd op zondag 6 december ontdekt.\n\n## Wat is er gebeurd?\n\nLG Energy Solution heeft uit voorzorg zijn netwerksystemen uitgeschakeld, waardoor de productie in alle fabrieken stopte, [schrijft Energy-Storage.news](https://www.energy-storage.news/cyberattack-on-lg-energy-solution-triggers-immediate-global-production-halt/). Het bedrijf heeft fabrieken in onder meer Zuid-Korea, de Verenigde Staten, Canada, China, Indonesië en Polen.\n\nOp maandag was de controle van de systemen in zeven van de vijftien fabrieken afgerond en draaide daar de productie weer. De overige fabrieken volgen stap voor stap, na veiligheidscontroles per locatie. Een datum voor volledig herstel is niet genoemd. De stilgelegde productie was vorig jaar goed voor ongeveer een derde van de omzet; het aandeel daalde maandag in Seoul.\n\n## Wat is er bekend over de aanval?\n\nWeinig. LG Energy Solution heeft niet gezegd wat voor aanval het was. Volgens IT-dienstverlener LG CNS richtten cybercriminelen zich op de clouddiensten voor pc's van het bedrijf, en waren ook andere bedrijven binnen de LG-groep doelwit. Of er gegevens of bedrijfsgeheimen zijn gestolen, en of productiesystemen zelf zijn aangetast, is niet bekend.\n\nHet incident laat zien hoe kwetsbaar productiebedrijven zijn: als de IT uit voorzorg plat moet, staat ook de fabriek stil. Dat zagen we eerder ook bij aanvallen met [ransomware](/artikel/wat-is-ransomware/), al is niet bevestigd dat het daar hier om gaat.",
+  "actions": [
+    "Zorg dat productie- en kantoornetwerken goed van elkaar gescheiden zijn, zodat een aanval op de IT niet direct de fabriek raakt.",
+    "Maak een draaiboek voor het gecontroleerd uitzetten en weer opstarten van systemen bij een aanval.",
+    "Test regelmatig of back-ups van zowel IT- als productiesystemen te herstellen zijn.",
+    "Controleer de beveiliging van clouddiensten en werkplekken die door een externe IT-dienstverlener worden beheerd."
+  ],
+  "faq": [
+    {
+      "q": "Wat is LG Energy Solution?",
+      "a": "Een Zuid-Koreaanse fabrikant van accu's, onder meer voor elektrische auto's van grote autofabrikanten."
+    },
+    {
+      "q": "Was het ransomware?",
+      "a": "Dat is niet bekendgemaakt. LG Energy Solution heeft niet gezegd wat voor aanval het was."
+    },
+    {
+      "q": "Draaien de fabrieken weer?",
+      "a": "Gedeeltelijk. Op maandag draaide de productie weer in zeven van de vijftien fabrieken; de rest volgt stap voor stap."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [
+      "Industrie & OT"
+    ],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "LG Energy Solution",
+    "cyberaanval",
+    "productiestop",
+    "accu",
+    "LG CNS",
+    "industrie"
+  ],
+  "image_query": "battery factory",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Tweakers",
+      "title": "Acculeverancier van grote autofabrikanten legt productie stil na cyberaanval",
+      "url": "https://tweakers.net/nieuws/255334/acculeverancier-van-grote-autofabrikanten-legt-productie-stil-na-cyberaanval.html"
+    },
+    {
+      "name": "Energy-Storage.news",
+      "title": "Cyberattack on LG Energy Solution triggers global production halt",
+      "url": "https://www.energy-storage.news/cyberattack-on-lg-energy-solution-triggers-immediate-global-production-halt/"
+    }
+  ],
+  "published": "2026-12-07T10:25:07+00:00",
+  "model": "redactie"
+}

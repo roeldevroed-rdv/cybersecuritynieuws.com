@@ -1,0 +1,78 @@
+{
+  "id": "20261207-tenable-wie-zijn-ze-en-wat-doen-ze",
+  "slug": "tenable-wie-zijn-ze-en-wat-doen-ze",
+  "type": "gids",
+  "topic_id": null,
+  "title": "Tenable: wie zijn ze en wat doen ze?",
+  "tldr": "Tenable is een Amerikaans securitybedrijf uit Columbia (Maryland) dat organisaties helpt kwetsbaarheden en zwakke plekken in hun IT op te sporen. Het is bekend van de kwetsbaarheidsscanner Nessus. Het bedrijf wordt geleid door twee topmannen en verwacht over 2026 een omzet van ruim 1 miljard dollar.",
+  "meta_description": "Tenable uitgelegd: het Amerikaanse securitybedrijf achter Nessus en Tenable One. Wie leidt het, hoe groot is het en welke bedrijven kocht Tenable?",
+  "body": "Tenable is een Amerikaans cybersecuritybedrijf met het hoofdkantoor in Columbia, in de staat Maryland, en een internationaal hoofdkantoor in Dublin. Het werd in 2002 opgericht door Ron Gula, Jack Huffard en Renaud Deraison. In juli 2018 ging het bedrijf naar de Nasdaq-beurs, [meldde Tenable](https://www.tenable.com/press-releases/tenable-announces-closing-of-initial-public-offering-and-full-exercise-of).\n\nTenable wordt geleid door twee topmannen: **Steve Vintz** en **Mark Thurmond** zijn samen co-CEO. In het [derde kwartaal van 2026](https://www.sec.gov/Archives/edgar/data/1660280/000166028026000050/q32026financialresults-ear.htm) groeide de omzet met 9,5 procent tot 276,4 miljoen dollar. Voor heel 2026 verwacht het bedrijf een omzet van ongeveer 1,08 miljard dollar.\n\n## Wat doet Tenable precies?\n\nTenable is gespecialiseerd in wat het **exposure management** noemt: in kaart brengen waar een organisatie kwetsbaar is en bepalen welke zwakke plekken het eerst moeten worden opgelost.\n\n- **Nessus**: de bekende kwetsbaarheidsscanner, oorspronkelijk in 1998 gemaakt door medeoprichter Renaud Deraison. Veel beheerders en beveiligers gebruiken Nessus om netwerken te controleren op lekken.\n- **Tenable One**: een platform dat kwetsbaarheden in netwerken, cloud, identiteiten, webapplicaties en industriële systemen (OT) samenbrengt.\n- **AI-functies**: in 2026 introduceerde Tenable onder meer Hexa AI, dat securitytaken automatiseert, en producten om de risico's van AI-toepassingen in kaart te brengen.\n\n## Welke bedrijven kocht Tenable?\n\nTenable breidde zijn aanbod uit met overnames. In 2025 kocht het **Vulcan Cyber**, gespecialiseerd in het beheren van cyberrisico's, en **Apex Security**, dat zich richt op de beveiliging van AI-toepassingen, blijkt uit de [kwartaalcijfers](https://www.sec.gov/Archives/edgar/data/1660280/000166028026000020/q12026financialresults-ear.htm).\n\nVoor kleinere bedrijven is Tenable vooral bekend via Nessus. Wie wil weten waarom snel patchen zo belangrijk is: veel aanvallen beginnen met een bekend lek dat niet is gedicht, zoals onlangs bij het [datalek bij de Belgische recyclageparken](/artikel/datalek-recyclageparken-belgie-meer-dan-150-gemeenten-getroffen/). Vergelijk ook ons profiel van [Rapid7](/artikel/rapid7-wie-zijn-ze-en-wat-doen-ze/), een directe concurrent.",
+  "actions": [
+    "Laat je netwerk regelmatig scannen op kwetsbaarheden, bijvoorbeeld met een scanner als Nessus.",
+    "Pak eerst de lekken aan die actief worden misbruikt of vanaf internet bereikbaar zijn.",
+    "Vergelijk aanbieders van kwetsbaarheidsbeheer op prijs, dekking (cloud, OT, identiteiten) en ondersteuning."
+  ],
+  "faq": [
+    {
+      "q": "Is Nessus van Tenable?",
+      "a": "Ja. Nessus werd in 1998 gemaakt door Renaud Deraison, die in 2002 medeoprichter van Tenable werd. Tenable ontwikkelt en verkoopt Nessus."
+    },
+    {
+      "q": "Wie leidt Tenable?",
+      "a": "Steve Vintz en Mark Thurmond leiden Tenable samen als co-CEO."
+    },
+    {
+      "q": "Wat zijn concurrenten van Tenable?",
+      "a": "Bekende andere aanbieders van kwetsbaarheidsbeheer zijn onder meer Rapid7 en Qualys."
+    }
+  ],
+  "category": "markt",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Tenable",
+    "Nessus",
+    "Tenable One",
+    "exposure management",
+    "kwetsbaarheidsscanner"
+  ],
+  "image_query": "network security scan",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Tenable",
+      "title": "Tenable Announces Third Quarter 2026 Financial Results (SEC)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1660280/000166028026000050/q32026financialresults-ear.htm"
+    },
+    {
+      "name": "Tenable",
+      "title": "Tenable Announces First Quarter 2026 Financial Results (SEC)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1660280/000166028026000020/q12026financialresults-ear.htm"
+    },
+    {
+      "name": "Tenable",
+      "title": "Tenable announces closing of initial public offering",
+      "url": "https://www.tenable.com/press-releases/tenable-announces-closing-of-initial-public-offering-and-full-exercise-of"
+    }
+  ],
+  "published": "2026-12-07T10:25:07+00:00",
+  "model": "redactie"
+}

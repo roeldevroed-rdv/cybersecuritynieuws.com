@@ -87,6 +87,11 @@
       "name": "Tweakers",
       "title": "Stichting eist schadevergoeding voor diefstal gegevens van 1,2 miljoen Vlamingen",
       "url": "https://tweakers.net/nieuws/255266/stichting-eist-schadevergoeding-voor-diefstal-gegevens-van-1-komma-2-miljoen-vlamingen.html"
+    },
+    {
+      "name": "Security.NL",
+      "title": "'Data 1,2 miljoen Belgen gelekt door niet geïnstalleerde update uit 2023'",
+      "url": "https://www.security.nl/posting/964710/%27Data+1%2C2+miljoen+Belgen+gelekt+door+niet+ge%C3%AFnstalleerde+update+uit+2023%27"
     }
   ],
   "published": "2026-11-30T12:26:02+00:00",
@@ -95,6 +100,6 @@
   "ig_highlight": "150 gemeenten",
   "linkedin": true,
   "linkedin_tekst": "Het datalek bij de Belgische recyclageparken is groter dan gedacht: inmiddels zijn meer dan 150 gemeenten getroffen. Inwoners die hun gegevens bij een recyclagepark hebben opgegeven, moeten alert zijn op gerichte phishing. Wat er gelekt is en wat je nu kunt doen:",
-  "updated": "2026-12-04T12:00:00+01:00",
-  "update_note": "De Belgische stichting Ministry of Privacy start een massaclaim voor de getroffen Vlamingen. Volgens de stichting heeft hackersgroep Ghost Hunters gegevens van 1,2 miljoen mensen gestolen."
+  "updated": "2026-12-07T10:45:00+00:00",
+  "update_note": "Volgens De Tijd, op basis van het Belgische securitybedrijf Secutec, misbruikte de aanvaller een kwetsbaarheid waarvoor al sinds 2023 een beveiligingsupdate beschikbaar was, die niet was geïnstalleerd. Het genoemde aantal van 1,2 miljoen betreft volgens berichtgeving het aantal inwoners van de getroffen gemeenten, niet het aantal mensen van wie zeker gegevens zijn gestolen; het CCB kon dat cijfer nog niet bevestigen. Eerder startte de stichting Ministry of Privacy een massaclaim."
 }
