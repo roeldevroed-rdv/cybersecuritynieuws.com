@@ -51,7 +51,15 @@
     "ondertekeningssleutel"
   ],
   "image_query": "code programming screen",
-  "image": null,
+  "image": {
+    "id": 2620118,
+    "file": "hashicorp-gehackt-via-github-sleutels-voor-ondertekenen-van-terraform-en-vault-gestolen.jpg",
+    "alt": "HashiCorp gehackt via GitHub: sleutels voor ondertekenen van Terraform en Vault mogelijk gestolen",
+    "credit": "StockSnap",
+    "credit_url": "https://pixabay.com/users/StockSnap-894430/",
+    "page_url": "https://pixabay.com/photos/laptop-macbook-codes-coding-2620118/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
