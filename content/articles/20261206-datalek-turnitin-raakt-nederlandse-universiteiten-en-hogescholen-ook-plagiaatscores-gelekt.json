@@ -98,5 +98,7 @@
     }
   ],
   "published": "2026-12-06T10:24:31+00:00",
-  "model": "redactie"
+  "model": "redactie",
+  "linkedin": true,
+  "linkedin_tekst": "Het datalek bij plagiaatsoftware Turnitin raakt ook veel Nederlandse universiteiten en hogescholen, waaronder de VU, UvA, TU Eindhoven, Radboud Universiteit en Hogeschool Utrecht. Naast namen en e-mailadressen zijn ook titels en plagiaatscores van ingeleverd werk buitgemaakt. Studenten en docenten doen er goed aan extra alert te zijn op phishing. Alle details:"
 }
