@@ -52,7 +52,15 @@
     "mitigatie"
   ],
   "image_query": "email server",
-  "image": null,
+  "image": {
+    "id": 938765,
+    "file": "zero-day-in-microsoft-exchange-actief-misbruikt-nog-geen-patch-controleer-mitigatie.jpg",
+    "alt": "Zero-day in Microsoft Exchange actief misbruikt, nog geen patch: controleer de tijdelijke bescherming",
+    "credit": "gryzoon",
+    "credit_url": "https://pixabay.com/users/gryzoon-1404072/",
+    "page_url": "https://pixabay.com/photos/serving-spoon-dessert-spoon-cake-938765/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": true,
   "patch_available": false,
