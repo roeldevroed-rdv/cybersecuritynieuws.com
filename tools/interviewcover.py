@@ -6,7 +6,8 @@ naam, quote, functie en bedrijfslogo (wit); rechts de foto groot, met verloop. E
   → static/img/interviews/<slug-naam>-cover.jpg
 
 --crop: uitsnede uit de foto (linksboven x,y, breedte w, hoogte h), standaard de hele foto.
---focus: horizontale positie van het gezicht in de foto (0 = links, 1 = rechts), standaard 0,5.
+--focus: horizontale positie van het gezicht in de foto (0 = links, 1 = rechts); standaard automatisch via
+         gezichtsherkenning (OpenCV), zodat de persoon midden in het fotovlak staat.
 --logo: bedrijfslogo voor donkere achtergrond (wit/licht, transparant PNG).
 """
 from __future__ import annotations
@@ -25,8 +26,27 @@ FOTO_X = 640   # foto begint hier (verloop loopt nog 200 px door)
 TEKST_B = 540  # maximale tekstbreedte links (56 + 540 < FOTO_X)
 
 
+def _gezicht_x(img: Image.Image) -> float:
+    """Horizontale positie (0-1) van het grootste gezicht, zodat de persoon midden in het fotovlak staat.
+    Gebruikt OpenCV als dat geïnstalleerd is (pip install opencv-python-headless); anders het midden."""
+    try:
+        import cv2
+        import numpy as np
+    except ImportError:
+        print("OpenCV niet gevonden: persoon wordt niet automatisch gecentreerd (gebruik --focus).")
+        return 0.5
+    grijs = cv2.cvtColor(np.array(img.convert("RGB")), cv2.COLOR_RGB2GRAY)
+    cascade = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
+    faces = cascade.detectMultiScale(grijs, scaleFactor=1.1, minNeighbors=6, minSize=(60, 60))
+    if len(faces) == 0:
+        print("Geen gezicht gevonden: midden van de foto gebruikt (gebruik --focus om bij te sturen).")
+        return 0.5
+    x, y, w, h = max(faces, key=lambda f: f[2] * f[3])
+    return (x + w / 2) / img.width
+
+
 def make(out: Path, naam: str, quote: str, functie: str, foto: Path, logo: Path | None = None,
-         crop: tuple[int, ...] | None = None, focus: float = 0.5) -> None:
+         crop: tuple[int, ...] | None = None, focus: float | None = None) -> None:
     W, H = 1200, 675
     img = Image.new("RGBA", (W, H), BG + (255,))
     src = Image.open(foto).convert("RGB")
@@ -38,6 +58,8 @@ def make(out: Path, naam: str, quote: str, functie: str, foto: Path, logo: Path 
     p = src.resize((pw, H), Image.LANCZOS)
     if src.height < H / 2:  # kleine foto: iets verscherpen na vergroten
         p = p.filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
+    if focus is None:
+        focus = _gezicht_x(p)
     # foto begint nooit vóór FOTO_X, zodat naam en quote volledig op de donkere achtergrond staan
     if pw > W - FOTO_X:
         keep = W - FOTO_X
@@ -91,7 +113,7 @@ def main() -> None:
     logo = crop = None
     if "--logo" in args:
         i = args.index("--logo"); logo = Path(args[i + 1]); del args[i:i + 2]
-    focus = 0.5
+    focus = None
     if "--focus" in args:
         i = args.index("--focus"); focus = float(args[i + 1]); del args[i:i + 2]
     if "--crop" in args:

@@ -4,3 +4,4 @@ jinja2
 markdown
 pyyaml
 pillow
+opencv-python-headless<5  # tools/interviewcover.py: persoon centreren (optioneel; 5.x mist CascadeClassifier)
