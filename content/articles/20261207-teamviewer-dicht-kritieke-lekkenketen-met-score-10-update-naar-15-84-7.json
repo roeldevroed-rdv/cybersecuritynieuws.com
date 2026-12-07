@@ -49,7 +49,15 @@
     "update"
   ],
   "image_query": "laptop remote desktop",
-  "image": null,
+  "image": {
+    "id": 820390,
+    "file": "teamviewer-dicht-kritieke-lekkenketen-met-score-10-update-naar-15-84-7.jpg",
+    "alt": "TeamViewer dicht kritieke lekkenketen met score 10: update direct naar 15.84.7",
+    "credit": "fancycrave1",
+    "credit_url": "https://pixabay.com/users/fancycrave1-1115284/",
+    "page_url": "https://pixabay.com/photos/office-home-workspace-820390/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,

@@ -47,7 +47,15 @@
     "achterdeur"
   ],
   "image_query": "website code screen",
-  "image": null,
+  "image": {
+    "id": 647013,
+    "file": "wordpress-sites-gehackt-via-besmette-meldingen-in-plug-ins-van-extendthemes.jpg",
+    "alt": "WordPress-sites gehackt via besmette meldingen in plug-ins van ExtendThemes",
+    "credit": "lawrence_monk",
+    "credit_url": "https://pixabay.com/users/lawrence_monk-731125/",
+    "page_url": "https://pixabay.com/photos/website-code-html-coding-647013/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,

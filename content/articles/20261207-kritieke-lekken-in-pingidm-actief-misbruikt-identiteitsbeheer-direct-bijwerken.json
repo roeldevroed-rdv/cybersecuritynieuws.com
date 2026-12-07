@@ -44,7 +44,15 @@
     "KEV"
   ],
   "image_query": "server room access",
-  "image": null,
+  "image": {
+    "id": 2181919,
+    "file": "kritieke-lekken-in-pingidm-actief-misbruikt-identiteitsbeheer-direct-bijwerken.jpg",
+    "alt": "Kritieke lekken in PingIDM actief misbruikt: identiteitsbeheer direct bijwerken",
+    "credit": "Pexels",
+    "credit_url": "https://pixabay.com/users/Pexels-2286921/",
+    "page_url": "https://pixabay.com/photos/chairs-conference-room-empty-2181919/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,
