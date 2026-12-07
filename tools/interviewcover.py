@@ -2,10 +2,11 @@
 naam, quote, functie en bedrijfslogo (wit); rechts de foto groot, met verloop. Eén opmaak voor alle interviews
 (wens eigenaar 7 dec 2026).
 
-  python -m tools.interviewcover <slug-naam> "<Naam>" "<quote>" "<functie>" <foto> [--logo pad] [--crop x,y,w,h]
+  python -m tools.interviewcover <slug-naam> "<Naam>" "<quote>" "<functie>" <foto> [--logo pad] [--crop x,y,w,h] [--focus 0-1]
   → static/img/interviews/<slug-naam>-cover.jpg
 
 --crop: uitsnede uit de foto (linksboven x,y, breedte w, hoogte h), standaard de hele foto.
+--focus: horizontale positie van het gezicht in de foto (0 = links, 1 = rechts), standaard 0,5.
 --logo: bedrijfslogo voor donkere achtergrond (wit/licht, transparant PNG).
 """
 from __future__ import annotations
@@ -20,10 +21,12 @@ from pipeline.covers import BG, BLUE, INK, MUTED, _font, _wrap, draw_logo
 ROOT = Path(__file__).resolve().parent.parent
 LIGHT = (205, 210, 218)
 QUOTE = (120, 190, 255)
+FOTO_X = 640   # foto begint hier (verloop loopt nog 200 px door)
+TEKST_B = 540  # maximale tekstbreedte links (56 + 540 < FOTO_X)
 
 
 def make(out: Path, naam: str, quote: str, functie: str, foto: Path, logo: Path | None = None,
-         crop: tuple[int, ...] | None = None) -> None:
+         crop: tuple[int, ...] | None = None, focus: float = 0.5) -> None:
     W, H = 1200, 675
     img = Image.new("RGBA", (W, H), BG + (255,))
     src = Image.open(foto).convert("RGB")
@@ -35,12 +38,18 @@ def make(out: Path, naam: str, quote: str, functie: str, foto: Path, logo: Path 
     p = src.resize((pw, H), Image.LANCZOS)
     if src.height < H / 2:  # kleine foto: iets verscherpen na vergroten
         p = p.filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
-    px = W - pw + 20
+    # foto begint nooit vóór FOTO_X, zodat naam en quote volledig op de donkere achtergrond staan
+    if pw > W - FOTO_X:
+        keep = W - FOTO_X
+        left = min(max(0, round(focus * pw - keep / 2)), pw - keep)
+        p = p.crop((left, 0, left + keep, H))
+        pw = keep
+    px = W - pw
     img.alpha_composite(p.convert("RGBA"), (px, 0))
     grad = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     g = ImageDraw.Draw(grad)
-    for xx in range(px, px + 260):
-        g.line([(xx, 0), (xx, H)], fill=BG + (int(255 * (1 - (xx - px) / 260)),))
+    for xx in range(px, px + 200):
+        g.line([(xx, 0), (xx, H)], fill=BG + (int(255 * (1 - (xx - px) / 200)),))
     img.alpha_composite(grad)
 
     d = ImageDraw.Draw(img)
@@ -50,15 +59,17 @@ def make(out: Path, naam: str, quote: str, functie: str, foto: Path, logo: Path 
     d.rounded_rectangle([56, 170, 56 + tw + 28, 208], radius=19, fill=BLUE)
     d.text((70, 174), "INTERVIEW", font=pf, fill="white")
     d.text((56, 232), "In gesprek met", font=_font("Carlito-Regular.ttf", 32), fill=LIGHT)
-    nf = _font("Caladea-Bold.ttf", 62)
-    if d.textlength(naam, font=nf) > min(560, px + 60):
-        nf = _font("Caladea-Bold.ttf", 52)
+    size = 62
+    nf = _font("Caladea-Bold.ttf", size)
+    while d.textlength(naam, font=nf) > TEKST_B and size > 40:
+        size -= 2
+        nf = _font("Caladea-Bold.ttf", size)
     d.text((56, 270), naam, font=nf, fill=INK)
     qf = _font("Caladea-Bold.ttf", 36)
-    lines = _wrap(d, f"“{quote}”", qf, 560)
+    lines = _wrap(d, f"“{quote}”", qf, TEKST_B)
     if len(lines) > 3:
         qf = _font("Caladea-Bold.ttf", 31)
-        lines = _wrap(d, f"“{quote}”", qf, 560)
+        lines = _wrap(d, f"“{quote}”", qf, TEKST_B)
     y = 362
     for ln in lines:
         d.text((56, y), ln, font=qf, fill=QUOTE)
@@ -80,11 +91,14 @@ def main() -> None:
     logo = crop = None
     if "--logo" in args:
         i = args.index("--logo"); logo = Path(args[i + 1]); del args[i:i + 2]
+    focus = 0.5
+    if "--focus" in args:
+        i = args.index("--focus"); focus = float(args[i + 1]); del args[i:i + 2]
     if "--crop" in args:
         i = args.index("--crop"); crop = tuple(int(v) for v in args[i + 1].split(",")); del args[i:i + 2]
     slug, naam, quote, functie, foto = args
     out = ROOT / "static" / "img" / "interviews" / f"{slug}-cover.jpg"
-    make(out, naam, quote, functie, Path(foto), logo, crop)
+    make(out, naam, quote, functie, Path(foto), logo, crop, focus)
     print(out)
 
 
