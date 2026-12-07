@@ -1,10 +1,11 @@
-"""Vaste cover (1200x675) voor interviews: links logo, label, naam, quote en functie; rechts een rond portret
-met daaronder het bedrijfslogo. Eén opmaak voor alle interviews (wens eigenaar 7 dec 2026).
+"""Vaste cover (1200x675) voor interviews in de opmaak van het interview met Patrick Goedhart: links logo, label,
+naam, quote, functie en bedrijfslogo (wit); rechts de foto groot, met verloop. Eén opmaak voor alle interviews
+(wens eigenaar 7 dec 2026).
 
-  python -m tools.interviewcover <slug-naam> "<Naam>" "<quote>" "<functie>" <foto> [--logo pad] [--crop x,y,w]
+  python -m tools.interviewcover <slug-naam> "<Naam>" "<quote>" "<functie>" <foto> [--logo pad] [--crop x,y,w,h]
   → static/img/interviews/<slug-naam>-cover.jpg
 
---crop: vierkante uitsnede uit de foto (linksboven x,y en breedte w), standaard het midden.
+--crop: uitsnede uit de foto (linksboven x,y, breedte w, hoogte h), standaard de hele foto.
 --logo: bedrijfslogo voor donkere achtergrond (wit/licht, transparant PNG).
 """
 from __future__ import annotations
@@ -22,56 +23,54 @@ QUOTE = (120, 190, 255)
 
 
 def make(out: Path, naam: str, quote: str, functie: str, foto: Path, logo: Path | None = None,
-         crop: tuple[int, int, int] | None = None) -> None:
+         crop: tuple[int, ...] | None = None) -> None:
     W, H = 1200, 675
     img = Image.new("RGBA", (W, H), BG + (255,))
-    # rond portret rechts met blauwe gloed en ring
-    D, cx, cy = 360, 945, 285
-    glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    ImageDraw.Draw(glow).ellipse([cx - 230, cy - 230, cx + 230, cy + 230], fill=BLUE + (80,))
-    img.alpha_composite(glow.filter(ImageFilter.GaussianBlur(70)))
     src = Image.open(foto).convert("RGB")
     if crop:
-        x, y, w = crop
-    else:
-        w = min(src.size); x, y = (src.width - w) // 2, (src.height - w) // 2
-    p = src.crop((x, y, x + w, y + w)).resize((D, D), Image.LANCZOS)
-    mask = Image.new("L", (D * 4, D * 4), 0)
-    ImageDraw.Draw(mask).ellipse([0, 0, D * 4 - 1, D * 4 - 1], fill=255)
-    mask = mask.resize((D, D), Image.LANCZOS)
-    ring = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    ImageDraw.Draw(ring).ellipse([cx - D // 2 - 8, cy - D // 2 - 8, cx + D // 2 + 8, cy + D // 2 + 8], fill=BLUE + (255,))
-    img.alpha_composite(ring)
-    img.paste(p, (cx - D // 2, cy - D // 2), mask)
-    if logo:
-        lg = Image.open(logo).convert("RGBA")
-        lh = 40
-        lw = int(lg.width * lh / lg.height)
-        if lw > 300:
-            lw, lh = 300, int(lg.height * 300 / lg.width)
-        img.alpha_composite(lg.resize((lw, lh), Image.LANCZOS), (cx - lw // 2, cy + D // 2 + 42))
+        x, y, w, h = crop
+        src = src.crop((x, y, x + w, y + h))
+    # grote foto rechts, met verloop naar de donkere achtergrond (opmaak interview Patrick Goedhart)
+    pw = round(src.width * H / src.height)
+    p = src.resize((pw, H), Image.LANCZOS)
+    if src.height < H / 2:  # kleine foto: iets verscherpen na vergroten
+        p = p.filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
+    px = W - pw + 20
+    img.alpha_composite(p.convert("RGBA"), (px, 0))
+    grad = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    g = ImageDraw.Draw(grad)
+    for xx in range(px, px + 260):
+        g.line([(xx, 0), (xx, H)], fill=BG + (int(255 * (1 - (xx - px) / 260)),))
+    img.alpha_composite(grad)
 
     d = ImageDraw.Draw(img)
     draw_logo(img, 56, 56, 0.75)
     pf = _font("Carlito-Bold.ttf", 24)
     tw = d.textlength("INTERVIEW", font=pf)
-    d.rounded_rectangle([56, 160, 56 + tw + 28, 198], radius=19, fill=BLUE)
-    d.text((70, 164), "INTERVIEW", font=pf, fill="white")
-    d.text((56, 222), "In gesprek met", font=_font("Carlito-Regular.ttf", 32), fill=LIGHT)
-    nf = _font("Caladea-Bold.ttf", 58)
-    y = 262
-    for ln in _wrap(d, naam, nf, 620):
-        d.text((56, y), ln, font=nf, fill=INK)
-        y += 64
-    qf = _font("Caladea-Bold.ttf", 34)
-    y += 18
-    for ln in _wrap(d, f"“{quote}”", qf, 600):
+    d.rounded_rectangle([56, 170, 56 + tw + 28, 208], radius=19, fill=BLUE)
+    d.text((70, 174), "INTERVIEW", font=pf, fill="white")
+    d.text((56, 232), "In gesprek met", font=_font("Carlito-Regular.ttf", 32), fill=LIGHT)
+    nf = _font("Caladea-Bold.ttf", 62)
+    if d.textlength(naam, font=nf) > min(560, px + 60):
+        nf = _font("Caladea-Bold.ttf", 52)
+    d.text((56, 270), naam, font=nf, fill=INK)
+    qf = _font("Caladea-Bold.ttf", 36)
+    lines = _wrap(d, f"“{quote}”", qf, 560)
+    if len(lines) > 3:
+        qf = _font("Caladea-Bold.ttf", 31)
+        lines = _wrap(d, f"“{quote}”", qf, 560)
+    y = 362
+    for ln in lines:
         d.text((56, y), ln, font=qf, fill=QUOTE)
-        y += 42
-    ff = _font("Carlito-Regular.ttf", 26)
-    for ln in _wrap(d, functie, ff, 600):
-        d.text((56, y + 14), ln, font=ff, fill=LIGHT)
-        y += 32
+        y += qf.size + 8
+    d.text((56, y + 12), functie, font=_font("Carlito-Regular.ttf", 26), fill=LIGHT)
+    if logo:
+        lg = Image.open(logo).convert("RGBA")
+        lh = 34
+        lw = int(lg.width * lh / lg.height)
+        if lw > 260:
+            lw, lh = 260, int(lg.height * 260 / lg.width)
+        img.alpha_composite(lg.resize((lw, lh), Image.LANCZOS), (56, y + 62))
     d.text((56, 622), "cybersecuritynieuws.com", font=_font("Carlito-Regular.ttf", 22), fill=MUTED)
     img.convert("RGB").save(out, quality=90)
 
