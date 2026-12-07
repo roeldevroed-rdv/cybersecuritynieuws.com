@@ -47,7 +47,15 @@
     "malware"
   ],
   "image_query": "server room cloud computing",
-  "image": null,
+  "image": {
+    "id": 8118380,
+    "file": "zuid-koreaanse-cloudaanbieder-nhn-cloud-gehackt-via-lekken-in-nvidia-gpu-drivers.jpg",
+    "alt": "Zuid-Koreaanse cloudaanbieder NHN Cloud gehackt via lekken in NVIDIA-gpu-drivers",
+    "credit": "cookieone",
+    "credit_url": "https://pixabay.com/users/cookieone-14478386/",
+    "page_url": "https://pixabay.com/photos/technology-network-storage-industry-8118380/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,
