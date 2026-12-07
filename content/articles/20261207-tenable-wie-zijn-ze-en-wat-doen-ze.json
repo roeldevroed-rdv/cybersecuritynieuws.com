@@ -49,7 +49,15 @@
     "kwetsbaarheidsscanner"
   ],
   "image_query": "network security scan",
-  "image": null,
+  "image": {
+    "id": 3374462,
+    "file": "tenable-wie-zijn-ze-en-wat-doen-ze.jpg",
+    "alt": "Tenable: wie zijn ze en wat doen ze?",
+    "credit": "TheDigitalArtist",
+    "credit_url": "https://pixabay.com/users/TheDigitalArtist-202249/",
+    "page_url": "https://pixabay.com/photos/eye-information-technology-digital-3374462/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,

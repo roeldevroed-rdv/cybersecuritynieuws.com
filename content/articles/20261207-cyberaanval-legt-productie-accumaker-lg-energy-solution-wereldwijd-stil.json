@@ -52,7 +52,15 @@
     "industrie"
   ],
   "image_query": "battery factory",
-  "image": null,
+  "image": {
+    "id": 4830248,
+    "file": "cyberaanval-legt-productie-accumaker-lg-energy-solution-wereldwijd-stil.jpg",
+    "alt": "Cyberaanval legt productie van accumaker LG Energy Solution wereldwijd stil",
+    "credit": "AlfLucio",
+    "credit_url": "https://pixabay.com/users/AlfLucio-2085973/",
+    "page_url": "https://pixabay.com/photos/camera-lens-photography-flat-4830248/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
