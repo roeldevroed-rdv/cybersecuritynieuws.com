@@ -1,0 +1,80 @@
+{
+  "id": "20261207-veeam-dicht-reeks-lekken-in-backup-replication-update-naar-13-1-2",
+  "slug": "veeam-dicht-reeks-lekken-in-backup-replication-update-naar-13-1-2",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Veeam dicht reeks lekken in Backup & Replication: update naar 13.1.2",
+  "tldr": "Veeam heeft een groot aantal kwetsbaarheden in Backup & Replication gedicht, waarvan meerdere kritiek. Via de lekken kunnen gebruikers met beperkte rechten code uitvoeren als SYSTEM of root en opgeslagen wachtwoorden uitlezen. Het NCSC schaalt het risico in als middelgroot tot hoog. Misbruik is nog niet gemeld, maar back-upservers zijn een favoriet doelwit van ransomwarebendes.",
+  "meta_description": "Veeam Backup & Replication heeft kritieke lekken waarmee gebruikers met weinig rechten code als SYSTEM uitvoeren. Update naar 13.1.2 (build 13.1.2.57) of later.",
+  "body": "Veeam heeft een reeks kwetsbaarheden verholpen in **Veeam Backup & Replication** en aanverwante onderdelen, zoals de Veeam Agent voor Linux en Mac, Backup Enterprise Manager en de Veeam Software Appliance. Het [NCSC waarschuwt](https://advisories.ncsc.nl/advisory?id=NCSC-2026-0532) voor de lekken en schat de kans op misbruik en de schade beide in als middelgroot tot hoog.\n\n## Wat kan een aanvaller met de lekken?\n\nDe meeste lekken vragen om een account op de back-upserver, maar dan wel een met beperkte rechten, zoals Backup Operator, Backup Viewer of Restore Operator. Volgens het NCSC kan zo'n gebruiker daarmee onder meer:\n\n- code of scripts uitvoeren met **SYSTEM- of root-rechten**;\n- autorisatiecontroles omzeilen en zijn rechten verhogen;\n- opgeslagen **SSH- en NTLM-inloggegevens** uitlezen of aanpassen;\n- instellingen wijzigen, zoals die van de antivirusscan.\n\nEen paar lekken werken zelfs **zonder inloggen** en geven toegang tot gevoelige informatie, zoals certificaatgegevens en interne netwerkdiensten. Een lek in de updatecomponent van de appliance laat commando's als root uitvoeren voordat de digitale handtekening van een update is gecontroleerd.\n\n## Welke versie moet je hebben?\n\nVeeam noemt de lekken in [KB4948](https://www.veeam.com/kb4948). De oplossing voor versie 13 is **Backup & Replication 13.1.2 (build 13.1.2.57)** of nieuwer. Volgens [SecurityOnline](https://securityonline.info/veeam-13-1-2-fixes-20-vulnerabilities/) heeft het zwaarste lek een score van 9,5. Wie nog op versie 12 draait, krijgt niet voor elk lek een oplossing: volgens vakmedia blijft minstens één lek daar open. Controleer daarom in KB4948 welke versie jouw omgeving nodig heeft.\n\n## Waarom haast?\n\nVan misbruik is nog niets bekend. Toch zijn back-upservers geliefd bij criminelen: wie de back-ups wist, maakt herstel onmogelijk en vergroot de druk om losgeld te betalen. Eerder deze week bleken [lekken in de Veeam Service Provider Console actief misbruikt](/artikel/kritieke-lekken-in-veeam-service-provider-console-nu-actief-misbruikt/). Lees ook [wat ransomware is en hoe je je ertegen beschermt](/artikel/wat-is-ransomware/).",
+  "actions": [
+    "Update Veeam Backup & Replication naar 13.1.2 (build 13.1.2.57) of nieuwer.",
+    "Draai je nog versie 12? Controleer in KB4948 welke lekken daar open blijven en plan een overstap naar versie 13.",
+    "Geef zo min mogelijk mensen een rol in Veeam en controleer wie Backup Operator, Viewer of Restore Operator is.",
+    "Houd de back-upserver buiten het gewone domein en maak hem niet bereikbaar vanaf internet.",
+    "Zorg voor een onveranderbare (immutable) of offline kopie van je back-ups."
+  ],
+  "faq": [
+    {
+      "q": "Worden de Veeam-lekken al misbruikt?",
+      "a": "Nee, misbruik is nog niet gemeld. Omdat back-upservers vaak doelwit zijn van ransomwarebendes, is snel updaten wel verstandig."
+    },
+    {
+      "q": "Welke versie lost de lekken op?",
+      "a": "Voor versie 13 is dat Backup & Replication 13.1.2 (build 13.1.2.57) of nieuwer. Voor versie 12 zijn niet alle lekken opgelost; zie Veeam KB4948."
+    },
+    {
+      "q": "Heeft een aanvaller een account nodig?",
+      "a": "Bij de meeste lekken wel, maar een account met beperkte rechten is genoeg. Een paar lekken werken zonder inloggen en lekken gevoelige informatie."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "MKB",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "Veeam",
+    "Backup & Replication",
+    "KB4948",
+    "back-up",
+    "kwetsbaarheid",
+    "NCSC",
+    "ransomware"
+  ],
+  "image_query": "server rack data center",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NCSC",
+      "title": "NCSC-2026-0532 Kwetsbaarheden verholpen in Veeam Backup & Replication",
+      "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0532"
+    },
+    {
+      "name": "Veeam",
+      "title": "KB4948: Vulnerabilities Resolved in Veeam Backup & Replication 13.1.2",
+      "url": "https://www.veeam.com/kb4948"
+    },
+    {
+      "name": "SecurityOnline",
+      "title": "Veeam 13.1.2 fixes 20 vulnerabilities",
+      "url": "https://securityonline.info/veeam-13-1-2-fixes-20-vulnerabilities/"
+    }
+  ],
+  "published": "2026-12-07T18:25:11+00:00",
+  "model": "redactie"
+}

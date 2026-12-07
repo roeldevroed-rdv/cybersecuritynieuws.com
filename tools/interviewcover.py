@@ -99,11 +99,12 @@ def make(out: Path, naam: str, quote: str, functie: str, foto: Path, logo: Path 
     d.text((56, y + 12), functie, font=_font("Carlito-Regular.ttf", 26), fill=LIGHT)
     if logo:
         lg = Image.open(logo).convert("RGBA")
-        lh = 34
-        lw = int(lg.width * lh / lg.height)
-        if lw > 260:
-            lw, lh = 260, int(lg.height * 260 / lg.width)
-        img.alpha_composite(lg.resize((lw, lh), Image.LANCZOS), (56, y + 62))
+        # alle logo's even breed (zoals Mimecast), hoge logo's begrensd op 52 px
+        lw = 210
+        lh = round(lg.height * lw / lg.width)
+        if lh > 52:
+            lh, lw = 52, round(lg.width * 52 / lg.height)
+        img.alpha_composite(lg.resize((lw, lh), Image.LANCZOS), (56, min(y + 56, 612 - lh)))
     d.text((56, 622), "cybersecuritynieuws.com", font=_font("Carlito-Regular.ttf", 22), fill=MUTED)
     img.convert("RGB").save(out, quality=90)
 

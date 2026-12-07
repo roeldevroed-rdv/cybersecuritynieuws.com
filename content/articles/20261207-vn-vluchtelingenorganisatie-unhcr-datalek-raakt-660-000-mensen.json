@@ -1,0 +1,65 @@
+{
+  "id": "20261207-vn-vluchtelingenorganisatie-unhcr-datalek-raakt-660-000-mensen",
+  "slug": "vn-vluchtelingenorganisatie-unhcr-datalek-raakt-660-000-mensen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalek bij VN-vluchtelingenorganisatie UNHCR raakt 660.000 mensen",
+  "tldr": "Bij een cyberaanval op een gezondheidssysteem van UNHCR, de vluchtelingenorganisatie van de Verenigde Naties, zijn gegevens van 660.000 mensen in elf Afrikaanse landen buitgemaakt. Van 140.000 van hen gaat het ook om medische informatie. Wie erachter zit, is niet bekend.",
+  "meta_description": "Hackers kraakten het gezondheidssysteem iRHIS van VN-vluchtelingenorganisatie UNHCR. Gegevens van 660.000 mensen gestolen, bij 140.000 ook medische informatie.",
+  "body": "UNHCR, de vluchtelingenorganisatie van de Verenigde Naties, meldt dat bij een cyberaanval de persoonsgegevens van **660.000 mensen** zijn buitgemaakt. Dat schrijft [The Record](https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees) op basis van een verklaring van de organisatie en een woordvoerder.\n\n## Welk systeem werd gehackt?\n\nDe aanvallers kwamen binnen via een kwetsbaarheid in **iRHIS** (Integrated Refugee Health Information System). Met dat platform houdt UNHCR gezondheids- en voedingsgegevens bij, zodat de organisatie kan inspelen op gezondheidscrises in vluchtelingenkampen. UNHCR zegt niet wanneer de aanval plaatsvond en weet niet wie erachter zit. Geen enkele hackersgroep heeft de aanval opgeëist.\n\n## Welke gegevens zijn gestolen?\n\nHet gaat om namen, e-mailadressen, gegevens over werk en andere persoonlijke informatie. Bij **140.000 mensen** zijn ook gegevens over hun gezondheid en de zorg die ze kregen buitgemaakt. Getroffen zijn mensen in Bangladesh, Burkina Faso, Burundi, Kameroen, Congo-Kinshasa, Congo-Brazzaville, Ethiopië, Kenia, Rwanda, Zuid-Soedan en Tanzania.\n\nUNHCR zegt dat de bescherming van de getroffenen voorop staat, omdat veel van hen als vluchteling al in een kwetsbare positie zitten. De organisatie gaat hen informeren en heeft een website geopend waar zij terechtkunnen met vragen.\n\n## Waarom is dit lek zo ernstig?\n\nMedische gegevens en persoonsgegevens van vluchtelingen zijn extra gevoelig: ze kunnen worden misbruikt voor oplichting, afpersing of zelfs vervolging. Het is niet de eerste keer dat VN-organisaties worden geraakt. Eerder dit jaar meldde het voedselprogramma van de VN een datalek, en het ontwikkelingsprogramma UNDP werd in 2024 getroffen door ransomware. Lees in onze gids [wat je doet na een datalek](/artikel/datalek-wat-nu/).",
+  "actions": [
+    "Heb je via UNHCR hulp of zorg gekregen in een van de genoemde landen? Wees alert op berichten die naar je gegevens of geld vragen.",
+    "Ga niet in op mails of telefoontjes die zeggen namens UNHCR te bellen over het datalek; zoek zelf het contact op via de officiële website.",
+    "Werk je bij een hulporganisatie? Controleer of systemen met gevoelige gegevens bijgewerkt zijn en alleen bereikbaar voor wie ze nodig heeft.",
+    "Bewaar medische gegevens alleen zolang nodig en versleutel ze."
+  ],
+  "faq": [
+    {
+      "q": "Hoeveel mensen zijn getroffen door het UNHCR-datalek?",
+      "a": "660.000 mensen in elf landen. Bij 140.000 van hen gaat het ook om medische gegevens."
+    },
+    {
+      "q": "Wie zit achter de aanval op UNHCR?",
+      "a": "Dat is niet bekend. Geen enkele groep heeft de aanval opgeëist en UNHCR weet niet wie verantwoordelijk is."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Zorg",
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "UNHCR",
+    "Verenigde Naties",
+    "datalek",
+    "vluchtelingen",
+    "iRHIS",
+    "medische gegevens"
+  ],
+  "image_query": "refugee camp tents",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Record",
+      "title": "UN Refugee Agency says 660,000 impacted by data breach",
+      "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees"
+    }
+  ],
+  "published": "2026-12-07T18:25:11+00:00",
+  "model": "redactie"
+}
