@@ -45,7 +45,15 @@
     "belastingdienst"
   ],
   "image_query": "greece flag building",
-  "image": null,
+  "image": {
+    "id": 9312252,
+    "file": "cyberaanval-op-griekse-overheidssystemen-belastingportaal-myaade-urenlang-offline.jpg",
+    "alt": "Cyberaanval op Griekse overheidssystemen: belastingportaal myAADE urenlang offline",
+    "credit": "Surprising_Media",
+    "credit_url": "https://pixabay.com/users/Surprising_Media-11873433/",
+    "page_url": "https://pixabay.com/photos/columns-building-architecture-9312252/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
