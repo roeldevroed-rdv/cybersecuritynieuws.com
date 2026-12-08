@@ -1,0 +1,72 @@
+{
+  "id": "20261208-action-waarschuwt-klanten-voor-datalek-bij-verzendpartner-monta",
+  "slug": "action-waarschuwt-klanten-voor-datalek-bij-verzendpartner-monta",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Action waarschuwt klanten voor datalek bij verzendpartner Monta",
+  "tldr": "Winkelketen Action mailt klanten over een datalek bij verzendbedrijf Monta, dat ook pakketten verstuurt voor onder meer Stoov, Lindt en Dille & Kamille. Onbevoegden kregen toegang tot namen, adressen, e-mailadressen en soms telefoonnummers. Wachtwoorden en betaalgegevens zijn niet gelekt. Verwacht wel phishingmails die op Action of een pakketbezorging lijken.",
+  "meta_description": "Datalek bij verzendpartner Monta raakt klanten van Action: namen, adressen, e-mailadressen en telefoonnummers ingezien. Let op nepmails over pakketten.",
+  "body": "Winkelketen **Action** waarschuwt klanten per e-mail voor een datalek bij zijn verzendpartner **Monta**, [meldt Security.NL](https://www.security.nl/posting/964835/Action+waarschuwt+klanten+voor+datalek+na+incident+bij+verzendpartner). Monta verzorgt de logistiek voor zo'n drieduizend webshops, waaronder Stoov, Lindt en Dille & Kamille.\n\n## Welke gegevens zijn gelekt?\n\nVolgens Action hebben onbevoegden toegang gehad tot persoonsgegevens die Monta voor de winkelketen verwerkt. Het gaat om **naam, adres, woonplaats, e-mailadres en in sommige gevallen een telefoonnummer**. Monta meldt dat het incident op 30 november plaatsvond en dat de aanvaller de contactgegevens 'van buitenaf' kon benaderen, zonder in de interne systemen te komen.\n\nVolgens Monta zijn er **geen wachtwoorden, rekeningnummers, betaalgegevens, kopieën van identiteitsbewijzen of aankoopgegevens** buitgemaakt. De gelekte gegevens zouden ook niet te koppelen zijn aan een webshop of bestelling. Omdat Monta contactgegevens na een vaste termijn anonimiseert, gaat het volgens het bedrijf alleen om gegevens uit een beperkte periode.\n\nHoe de aanvaller binnenkwam, is niet bekend. Monta zegt het lek zelf te hebben ontdekt en gedicht. Action en Monta hebben het datalek gemeld bij de Autoriteit Persoonsgegevens. Het onderzoek loopt nog.\n\n## Wat is het risico voor klanten?\n\nMonta noemt een hoog risico voor consumenten niet waarschijnlijk. Toch zijn naam, adres en e-mailadres precies wat oplichters nodig hebben voor een geloofwaardige **phishingmail of sms**, bijvoorbeeld over een pakket dat niet bezorgd kon worden of een prijsvraag van Action. Zeker rond de feestdagen, als veel mensen online bestellen, vallen zulke berichten minder op.\n\nHet is niet de eerste keer dat een Nederlandse winkelketen via een leverancier wordt geraakt: vorige week bleken bij [HEMA gegevens van mogelijk 500.000 klanten](/artikel/hema-datalek-via-leverancier-bazaarvoice-mogelijk-500000-klanten/) gelekt via een externe partij.",
+  "actions": [
+    "Wees extra alert op mails en sms'jes over pakketten, bezorgproblemen of acties van Action, Stoov, Lindt of Dille & Kamille.",
+    "Klik niet op links in onverwachte berichten; ga zelf naar de website of app van de winkel of bezorger.",
+    "Betaal nooit 'verzendkosten' of 'douanekosten' via een link in een bericht.",
+    "Krijg je verdachte berichten? Meld ze bij de Fraudehelpdesk en stuur phishingmails door naar valse-email@fraudehelpdesk.nl."
+  ],
+  "faq": [
+    {
+      "q": "Welke gegevens zijn gelekt bij het datalek van Action?",
+      "a": "Naam, adres, woonplaats, e-mailadres en soms een telefoonnummer. Wachtwoorden, betaalgegevens en aankoopgegevens zijn volgens verzendbedrijf Monta niet gelekt."
+    },
+    {
+      "q": "Welke webshops gebruiken Monta?",
+      "a": "Monta verzorgt de logistiek voor zo'n drieduizend webshops, waaronder Action, Stoov, Lindt en Dille & Kamille."
+    },
+    {
+      "q": "Moet ik mijn wachtwoord van Action wijzigen?",
+      "a": "Volgens Monta zijn er geen wachtwoorden gelekt. Wel is het verstandig extra op te letten voor phishingberichten."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Retail"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Action",
+    "Monta",
+    "datalek",
+    "verzendpartner",
+    "phishing",
+    "Dille & Kamille",
+    "Stoov"
+  ],
+  "image_query": "parcel delivery boxes",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Action waarschuwt klanten voor datalek na incident bij verzendpartner",
+      "url": "https://www.security.nl/posting/964835/Action+waarschuwt+klanten+voor+datalek+na+incident+bij+verzendpartner"
+    }
+  ],
+  "published": "2026-12-08T10:24:58+00:00",
+  "model": "redactie",
+  "ig_title": "Datalek raakt klanten van Action",
+  "ig_highlight": "Action",
+  "instagram": true
+}

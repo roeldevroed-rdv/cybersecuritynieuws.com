@@ -84,10 +84,22 @@
       "name": "computingforgeeks",
       "title": "Exchange CVE-2026-145693 OWA Zero-Day: Versions and Mitigation",
       "url": "https://computingforgeeks.com/exchange-server-cve-2026-145693-owa-zero-day/"
+    },
+    {
+      "name": "NCSC",
+      "title": "NCSC-2026-0536 Kwetsbaarheden verholpen in Microsoft Exchange Server",
+      "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0536"
+    },
+    {
+      "name": "The Hacker News",
+      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html"
     }
   ],
   "published": "2026-12-07T08:24:34+00:00",
   "model": "redactie",
   "linkedin_tekst": "Aanvallers misbruiken een nieuw lek (CVE-2026-145693) in Outlook Web Access van on-premises Exchange Server, en er is nog geen patch. Microsoft heeft een tijdelijke maatregel opnieuw aangezet; controleer of die op je servers actief is. Exchange Online is niet getroffen. Alle details:",
-  "linkedin": true
+  "linkedin": true,
+  "updated": "2026-12-08T10:45:00+00:00",
+  "update_note": "Het Amerikaanse CISA heeft CVE-2026-145693 op maandag 7 december toegevoegd aan zijn lijst van actief misbruikte kwetsbaarheden. Ook het Nederlandse NCSC waarschuwt in een advies voor het lek (kans en schade: middel tot hoog). Een definitieve update van Microsoft is er nog niet; de tijdelijke maatregel blijft de belangrijkste bescherming."
 }

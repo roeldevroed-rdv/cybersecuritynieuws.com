@@ -1,0 +1,71 @@
+{
+  "id": "20261208-whatsapp-scam-alert-waarschuwt-voor-oplichting-met-ai-op-je-eigen-telefoon",
+  "slug": "whatsapp-scam-alert-waarschuwt-voor-oplichting-met-ai-op-je-eigen-telefoon",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "WhatsApp Scam Alert waarschuwt voor oplichting met AI op je eigen telefoon",
+  "tldr": "WhatsApp introduceert Scam Alert, een optionele functie die berichten van onbekenden controleert op oplichting. Een AI-model op je eigen telefoon zoekt naar bekende fraudepatronen; de inhoud van berichten verlaat het toestel niet. De functie is eerst beschikbaar in Engelstalige landen en moet volgend jaar meer talen krijgen.",
+  "meta_description": "WhatsApp lanceert Scam Alert: AI op je telefoon waarschuwt voor oplichting door onbekenden, met behoud van end-to-end versleuteling. Nog niet in het Nederlands.",
+  "body": "WhatsApp is begonnen met de uitrol van **Scam Alert**, een functie die je waarschuwt als een bericht van een onbekende waarschijnlijk oplichting is, [meldt Security.NL](https://www.security.nl/posting/964844/WhatsApp+lanceert+AI-model+dat+berichten+lokaal+op+fraude+controleert). Ook [The Hacker News](https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html) bericht erover.\n\n## Hoe werkt Scam Alert?\n\nDe functie gebruikt een AI-model dat **op je eigen telefoon** draait. Dat model kijkt of berichten van mensen die niet in je contacten staan overeenkomen met bekende patronen van oplichting. Ziet het een verdacht bericht, dan pauzeert WhatsApp het gesprek en toont het een waarschuwing met extra informatie, zoals uit welk land de afzender berichten stuurt en welke groepen je met die persoon deelt. De afzender ziet die waarschuwing niet.\n\nDaarna kies je zelf: het contact blokkeren, melden bij WhatsApp of het gesprek voortzetten. Scam Alert staat niet standaard aan; je moet het zelf inschakelen.\n\n## Leest WhatsApp nu mijn berichten?\n\nVolgens WhatsApp niet. De controle gebeurt op het toestel en de **end-to-end-versleuteling** blijft intact: de inhoud van berichten verlaat je telefoon niet. WhatsApp houdt wel bij hoe vaak een waarschuwing verschijnt en wat gebruikers daarna doen. Volgens het bedrijf zijn die gegevens niet tot personen te herleiden.\n\n## Wanneer komt het naar Nederland?\n\nScam Alert is nu beschikbaar in landen waar veel Engels wordt gesproken. Volgend jaar moeten meer talen volgen; een datum voor het Nederlands is er nog niet. Tot die tijd blijft het belangrijk zelf alert te zijn op berichten van onbekenden, zoals het bekende 'hoi mam, dit is mijn nieuwe nummer'. De Fraudehelpdesk kreeg dit jaar [vier keer zoveel meldingen van valse berichten](/artikel/fraudehelpdesk-krijgt-vier-keer-zoveel-meldingen-van-valse-mails-en-sms-jes/). Lees ook onze gids over [phishing herkennen](/artikel/wat-is-phishing/).",
+  "actions": [
+    "Zet Scam Alert aan zodra het in jouw taal beschikbaar is (in de privacy-instellingen van WhatsApp).",
+    "Zet tot die tijd tweestapsverificatie aan in WhatsApp en deel nooit de zescijferige code die je per sms krijgt.",
+    "Krijg je een bericht van een 'nieuw nummer' van een bekende die om geld vraagt? Bel de persoon op het oude, bekende nummer.",
+    "Blokkeer en meld verdachte contacten direct in WhatsApp."
+  ],
+  "faq": [
+    {
+      "q": "Is WhatsApp Scam Alert al in het Nederlands beschikbaar?",
+      "a": "Nee. Scam Alert is eerst beschikbaar in Engelstalige landen. Volgend jaar moeten meer talen volgen, maar een datum voor het Nederlands is er nog niet."
+    },
+    {
+      "q": "Leest WhatsApp mijn berichten met Scam Alert?",
+      "a": "Volgens WhatsApp niet: het AI-model draait op je telefoon en de inhoud van berichten verlaat het toestel niet. De end-to-end-versleuteling blijft intact."
+    },
+    {
+      "q": "Staat Scam Alert automatisch aan?",
+      "a": "Nee, het is een optionele functie die je zelf moet inschakelen."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "WhatsApp",
+    "Scam Alert",
+    "oplichting",
+    "AI",
+    "Meta",
+    "end-to-end versleuteling"
+  ],
+  "image_query": "smartphone chat app",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "WhatsApp lanceert AI-model dat berichten lokaal op fraude controleert",
+      "url": "https://www.security.nl/posting/964844/WhatsApp+lanceert+AI-model+dat+berichten+lokaal+op+fraude+controleert"
+    },
+    {
+      "name": "The Hacker News",
+      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+      "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html"
+    }
+  ],
+  "published": "2026-12-08T10:24:58+00:00",
+  "model": "redactie"
+}
