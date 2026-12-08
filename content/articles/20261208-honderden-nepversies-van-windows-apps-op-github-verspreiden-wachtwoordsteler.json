@@ -1,0 +1,76 @@
+{
+  "id": "20261208-honderden-nepversies-van-windows-apps-op-github-verspreiden-wachtwoordsteler",
+  "slug": "honderden-nepversies-van-windows-apps-op-github-verspreiden-wachtwoordsteler",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Honderden nepversies van Windows-apps op GitHub verspreiden wachtwoordsteler",
+  "tldr": "Criminelen zetten honderden nepprojecten op GitHub die zich voordoen als bekende Windows-programma's, zoals ChatGPT, Zoom, WhatsApp Business, Bitwarden en Proton VPN. Wie op 'Download' klikt, krijgt de opdracht een PowerShell-commando te plakken. Dat installeert malware die wachtwoorden steelt en Microsoft Defender probeert uit te schakelen.",
+  "meta_description": "Nepprojecten op GitHub doen zich voor als ChatGPT, Zoom en Bitwarden en laten je een PowerShell-commando plakken. Dat installeert een wachtwoordsteler.",
+  "body": "Criminelen overspoelen GitHub met nepprojecten die zich voordoen als populaire Windows-programma's, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/). De campagne werd ontdekt door onderzoeker MAT Armel, die [zijn bevindingen beschreef](https://dev.to/alone225/214-github-accounts-39-minutes-215-fake-windows-apps-2dl4). De projecten bevatten geen echte software, maar sturen bezoekers naar een nepdownloadpagina.\n\n## Hoe werkt de truc?\n\nOp 22 november werden in 39 minuten **214 GitHub-accounts** aangemaakt, die twee dagen later 215 nepprojecten publiceerden. Met kunstmatig opgeblazen aantallen sterren lijken ze populair en betrouwbaar. GitHub haalde ze binnen enkele dagen weg, maar inmiddels zijn er **270 nieuwe accounts** bij gekomen, en honderden van hun projecten staan nog online.\n\nDe nagemaakte programma's zijn onder meer ChatGPT, Zoom, WhatsApp Business, Adobe Premiere Pro, Docker Desktop en VMware Workstation. Opvallend: ook beveiligingssoftware wordt nagemaakt, zoals Bitdefender, Avast, Kaspersky, Proton VPN, Bitwarden en LastPass.\n\nWie op de downloadknop klikt, komt op een pagina die zegt dat de software 'door GitHub geverifieerd' is. Daar staat de opdracht om een commando in het Windows-venster Uitvoeren of in PowerShell te plakken. Deze aanpak heet **ClickFix**: het slachtoffer installeert de malware zelf.\n\n## Wat doet de malware?\n\nHet script probeert Windows SmartScreen uit te zetten en Microsoft Defender de hele C-schijf te laten overslaan. Het maakt een schermafbeelding, toont een nepscan en wist daarna het klembord en de PowerShell-geschiedenis. Daarna wordt een programma geïnstalleerd dat VirusTotal herkent als **infostealer**: malware die wachtwoorden, cookies en andere gegevens steelt.\n\nVorige week bleek al dat [nepcheats op GitHub en Hugging Face](/artikel/duizenden-nep-gamecheats-op-hugging-face-en-github-verspreiden-wachtwoordsteler/) op dezelfde manier wachtwoorden stelen.",
+  "actions": [
+    "Download software alleen via de officiële website van de maker of de Microsoft Store, niet via een onbekend GitHub-project.",
+    "Plak nooit een commando in PowerShell of het venster Uitvoeren omdat een website daarom vraagt.",
+    "Heb je zo'n commando uitgevoerd? Scan je pc volledig en wijzig al je wachtwoorden vanaf een ander, schoon apparaat.",
+    "Log daarna overal uit (beëindig actieve sessies) en zet tweestapsverificatie aan.",
+    "Gebruik een wachtwoordmanager, zodat een gestolen wachtwoord niet op meerdere plekken werkt."
+  ],
+  "faq": [
+    {
+      "q": "Welke programma's worden op GitHub nagemaakt?",
+      "a": "Onder meer ChatGPT, Zoom, WhatsApp Business, Adobe Premiere Pro, Docker Desktop, VMware Workstation, Bitdefender, Avast, Kaspersky, Proton VPN, Bitwarden en LastPass."
+    },
+    {
+      "q": "Wat is een ClickFix-aanval?",
+      "a": "Een website laat je zelf een commando kopiëren en uitvoeren, vaak met een smoes als verificatie of installatie. Dat commando installeert malware."
+    },
+    {
+      "q": "Wat moet ik doen als ik het commando heb uitgevoerd?",
+      "a": "Ga ervan uit dat je pc besmet is: scan volledig, wijzig je wachtwoorden vanaf een ander apparaat en log overal uit."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft"
+    ]
+  },
+  "keywords": [
+    "GitHub",
+    "ClickFix",
+    "infostealer",
+    "nepsoftware",
+    "PowerShell",
+    "Windows",
+    "malware"
+  ],
+  "image_query": "laptop computer download",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
+    },
+    {
+      "name": "dev.to (MAT Armel)",
+      "title": "214 GitHub accounts, 39 minutes, 215 fake Windows apps",
+      "url": "https://dev.to/alone225/214-github-accounts-39-minutes-215-fake-windows-apps-2dl4"
+    }
+  ],
+  "published": "2026-12-08T06:25:23+00:00",
+  "model": "redactie"
+}

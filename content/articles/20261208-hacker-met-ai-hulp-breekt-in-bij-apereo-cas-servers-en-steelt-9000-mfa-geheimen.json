@@ -1,0 +1,77 @@
+{
+  "id": "20261208-hacker-met-ai-hulp-breekt-in-bij-apereo-cas-servers-en-steelt-9000-mfa-geheimen",
+  "slug": "hacker-met-ai-hulp-breekt-in-bij-apereo-cas-servers-en-steelt-9000-mfa-geheimen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Hacker met AI-hulp breekt in bij Apereo CAS-servers en steelt 9000 MFA-geheimen",
+  "tldr": "Een onbekende aanvaller heeft met hulp van een AI-model ingebroken bij drie bedrijven via Apereo CAS, open-source software voor single sign-on. Hij stal zo'n 9000 geheimen voor tweestapsverificatie. Volgens CrowdStrike werd elke aanval sneller en slimmer. Het gebruikte lek was al in september gedicht: update naar CAS 7.3.8.3 of nieuwer.",
+  "meta_description": "Aanvaller met AI-hulp brak via Apereo CAS in bij drie bedrijven en stal 9000 MFA-geheimen, meldt CrowdStrike. Update CAS naar 7.3.8.3 en vervang sleutels.",
+  "body": "Een onbekende aanvaller heeft met een door AI ondersteunde werkwijze ingebroken bij drie organisaties via **Apereo CAS**, meldt [CrowdStrike](https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/). Apereo CAS is open-source software voor single sign-on: één inlog voor veel systemen. Het wordt veel gebruikt bij onderwijsinstellingen, overheden en financiële organisaties. Volgens [The Hacker News](https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html) stal de aanvaller ongeveer **9000 MFA-geheimen**.\n\n## Wat is er gebeurd?\n\nDe aanvallen vonden plaats tussen 4 en 9 oktober. Slachtoffers waren een Amerikaans logistiek bedrijf en twee verzekeraars. CrowdStrike spreekt van een 'door mensen gestuurde aanval met AI-agents': de aanvaller liet een taalmodel veel werk doen, en elke aanval was sneller en technisch complexer dan de vorige.\n\nDe aanvaller kwam waarschijnlijk binnen via een lek in CAS waarmee zonder inloggen code kan worden uitgevoerd. Apereo had dat lek op 8 september al gedicht, een maand vóór de aanvallen. Naast de MFA-geheimen werden ook sleutels gestolen waarmee CAS inlogbewijzen ondertekent. Daarmee kan een aanvaller zelf geldige inlogtokens maken en tweestapsverificatie omzeilen bij alle systemen die op CAS vertrouwen.\n\n## Wie zit erachter?\n\nCrowdStrike wijst geen dader aan. Sommige sporen wijzen op een Turkssprekende aanvaller. Het bedrijf denkt met redelijke zekerheid dat een aangepast AI-model veel van het werk deed. Het past in een trend: de FBI waarschuwde afgelopen weekend al dat [hackers hun aanvallen automatiseren met AI](/artikel/fbi-hackers-automatiseren-aanvallen-met-ai-automatiseer-ook-je-verdediging/).\n\n## Waarom is dit belangrijk?\n\nWie het inlogsysteem overneemt, heeft de sleutels van het hele huis. Gestolen MFA-geheimen maken [tweestapsverificatie](/artikel/tweestapsverificatie/) waardeloos totdat ze zijn vervangen.",
+  "actions": [
+    "Update Apereo CAS naar versie 7.3.8.3 of nieuwer.",
+    "Controleer CAS-servers op vreemde processen die door het Java-proces van CAS worden gestart.",
+    "Beperk welke internetadressen de CAS-server zelf mag bereiken.",
+    "Vermoed je een inbraak? Vervang de ondertekeningssleutels van CAS en laat gebruikers hun MFA-app opnieuw koppelen."
+  ],
+  "faq": [
+    {
+      "q": "Wat is Apereo CAS?",
+      "a": "Open-source software voor single sign-on, waarmee gebruikers met één inlog toegang krijgen tot veel systemen. Het wordt veel gebruikt in onderwijs, overheid en financiële sector."
+    },
+    {
+      "q": "Welke versie van Apereo CAS is veilig?",
+      "a": "CrowdStrike adviseert versie 7.3.8.3 of nieuwer. Apereo dichtte het lek op 8 september."
+    },
+    {
+      "q": "Wat deed AI bij deze aanval?",
+      "a": "Volgens CrowdStrike liet de aanvaller een AI-model veel van het werk doen, onder menselijke sturing. Daardoor werd elke aanval sneller en complexer."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Onderwijs",
+      "Financieel"
+    ],
+    "technologie": [
+      "Open source"
+    ]
+  },
+  "keywords": [
+    "Apereo CAS",
+    "single sign-on",
+    "MFA",
+    "CrowdStrike",
+    "AI-aanval",
+    "LLM"
+  ],
+  "image_query": "login security keyboard",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "CrowdStrike",
+      "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
+      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/"
+    },
+    {
+      "name": "The Hacker News",
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+    }
+  ],
+  "published": "2026-12-08T06:25:23+00:00",
+  "model": "redactie"
+}
