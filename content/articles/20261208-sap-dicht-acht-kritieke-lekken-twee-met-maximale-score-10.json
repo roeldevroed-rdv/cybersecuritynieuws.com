@@ -46,7 +46,15 @@
     "kwetsbaarheden"
   ],
   "image_query": "server room",
-  "image": null,
+  "image": {
+    "id": 2292982,
+    "file": "sap-dicht-acht-kritieke-lekken-twee-met-maximale-score-10.jpg",
+    "alt": "SAP dicht acht kritieke lekken, twee met de maximale score 10",
+    "credit": "Tobias_Zw",
+    "credit_url": "https://pixabay.com/users/Tobias_Zw-5301527/",
+    "page_url": "https://pixabay.com/photos/emergency-exit-2292982/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,
