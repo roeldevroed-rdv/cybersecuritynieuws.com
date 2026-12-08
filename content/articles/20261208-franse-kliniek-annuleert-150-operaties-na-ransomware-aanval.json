@@ -1,0 +1,65 @@
+{
+  "id": "20261208-franse-kliniek-annuleert-150-operaties-na-ransomware-aanval",
+  "slug": "franse-kliniek-annuleert-150-operaties-na-ransomware-aanval",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Franse kliniek annuleert 150 operaties na ransomware-aanval",
+  "tldr": "Een privékliniek in Parijs, het Centre Médico-Chirurgical Bizet, heeft zo'n 150 operaties geschrapt na een ransomware-aanval. Alle software van het zorgpersoneel en het telefoonsysteem liggen plat, en de aanvallers eisen losgeld. Patiënten moeten de kliniek via een tijdelijk mailadres en telefoonnummer bereiken.",
+  "meta_description": "Ransomware legt kliniek in Parijs plat: zo'n 150 operaties geannuleerd, software en telefoon werken niet. Wat betekent dit en hoe beschermen zorginstellingen zich?",
+  "body": "Een privékliniek in Parijs heeft ongeveer **150 operaties** geannuleerd na een ransomware-aanval, [meldt Security.NL](https://www.security.nl/posting/964927/Franse+kliniek+annuleert+150+operaties+wegens+ransomware-aanval) op basis van Franse media. Het gaat om het **Centre Médico-Chirurgical Bizet**, dat zelf spreekt van een 'groot IT-incident'.\n\n## Wat is er gebeurd?\n\nDe aanval vond plaats in de nacht van zondag op maandag. Volgens Radio France is alle software getroffen die het zorgpersoneel gebruikt, en ook het telefoonsysteem werkt niet. De aanvallers eisen losgeld. Daardoor moest de kliniek op maandag en dinsdag alle operaties schrappen. Patiënten worden gevraagd contact op te nemen via een tijdelijk e-mailadres en telefoonnummer. Of de operaties woensdag weer doorgaan, is nog onbekend.\n\nDe Franse autoriteiten zijn een onderzoek gestart, meldt Le Parisien. Welke ransomwarebende achter de aanval zit en of er patiëntgegevens zijn gestolen, is nog niet bekend.\n\n## Waarom is de zorg zo vaak doelwit?\n\nZiekenhuizen en klinieken zijn een geliefd doelwit van ransomwarebendes. Als systemen uitvallen, komt de patiëntenzorg direct in gevaar, en dat verhoogt de druk om snel te betalen. Bovendien bewaren zorginstellingen zeer gevoelige medische gegevens, waarmee criminelen kunnen dreigen. Vaak draaien er ook oude systemen en medische apparatuur die lastig bij te werken zijn.\n\nOok in Nederland en België is de zorg kwetsbaar. Vorige week bleken [kritieke lekken in zorgsoftware Mirth Connect](/artikel/kritieke-lekken-in-zorgsoftware-mirth-connect-standaardwachtwoord-geeft-controle/) een makkelijke ingang voor aanvallers. Lees in onze gids [wat ransomware is en hoe je je beschermt](/artikel/wat-is-ransomware/).",
+  "actions": [
+    "Zorginstellingen: zorg voor offline of onveranderbare back-ups en test regelmatig of je echt kunt herstellen.",
+    "Maak een noodplan voor zorg zonder IT, inclusief papieren procedures en een reservetelefoonlijn.",
+    "Houd systemen en medische software bijgewerkt en scheid medische apparatuur van het kantoornetwerk.",
+    "Bescherm accounts van personeel met tweestapsverificatie, zeker voor toegang op afstand."
+  ],
+  "faq": [
+    {
+      "q": "Welke kliniek is getroffen door ransomware?",
+      "a": "Het Centre Médico-Chirurgical Bizet, een privékliniek in Parijs. Zo'n 150 operaties werden geannuleerd."
+    },
+    {
+      "q": "Zijn er patiëntgegevens gestolen?",
+      "a": "Dat is nog niet bekend. De kliniek heeft weinig details gegeven en de Franse autoriteiten onderzoeken de aanval."
+    }
+  ],
+  "category": "ransomware",
+  "labels": {
+    "regio": [
+      "Europa"
+    ],
+    "doelgroep": [
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [
+      "Zorg"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "ransomware",
+    "kliniek",
+    "Parijs",
+    "zorg",
+    "operaties",
+    "Bizet"
+  ],
+  "image_query": "hospital corridor",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Franse kliniek annuleert 150 operaties wegens ransomware-aanval",
+      "url": "https://www.security.nl/posting/964927/Franse+kliniek+annuleert+150+operaties+wegens+ransomware-aanval"
+    }
+  ],
+  "published": "2026-12-08T16:24:39+00:00",
+  "model": "redactie"
+}
