@@ -1,0 +1,71 @@
+{
+  "id": "20261208-nestle-onderzoekt-mogelijke-cyberaanval-hackers-claimen-bijna-een-miljoen-records",
+  "slug": "nestle-onderzoekt-mogelijke-cyberaanval-hackers-claimen-bijna-een-miljoen-records",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Nestlé onderzoekt mogelijke cyberaanval, hackers claimen bijna een miljoen records",
+  "tldr": "Nestlé onderzoekt een mogelijke cyberaanval nadat twee hackersgroepen beweren gegevens van bijna een miljoen medewerkers, gasten en partners te hebben gestolen. Eén groep eist 80 miljoen dollar losgeld. Nestlé bevestigt de diefstal niet en zegt dat de bedrijfsvoering normaal doorgaat.",
+  "meta_description": "Nestlé onderzoekt een mogelijke cyberaanval. Twee hackersgroepen claimen bijna een miljoen records van medewerkers en partners en eisen 80 miljoen dollar.",
+  "body": "Voedingsconcern **Nestlé** onderzoekt een mogelijke cyberaanval, [meldt SecurityWeek](https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/). Twee hackersgroepen beweren dat ze gegevens van het bedrijf hebben gestolen. Nestlé heeft dat niet bevestigd.\n\n## Wat claimen de hackers?\n\nDe groep **Emperador** zette Nestlé afgelopen weekend op haar lekwebsite. Ze zegt 51 gigabyte aan gegevens te hebben buitgemaakt uit de Microsoft-omgeving waarmee Nestlé zijn accounts beheert (Azure AD, nu Entra ID). Daarbij zouden bijna 988.000 records van medewerkers zitten, ruim 138.000 pasfoto's, betaalgegevens en informatie over sociale voorzieningen. De groep eist **80 miljoen dollar** in cryptomunten en dreigt de gegevens op 26 december te publiceren.\n\nEen tweede, nieuwe groep, **The Cabal**, zette Nestlé maandag op haar lekwebsite en publiceerde een voorbeeld. Zij claimt ruim 987.000 records van medewerkers, gasten en partners, met namen, e-mailadressen, telefoonnummers, functies en kantoorlocaties. Dezelfde groep claimde eerder ook een hack bij DoorDash. Volgens SecurityWeek kan de overlap betekenen dat de groepen dezelfde tussenpersoon gebruikten, of dat de een de buit van de ander opnieuw publiceert.\n\n## Wat zegt Nestlé?\n\nIn een [verklaring](https://www.nestle.com/ask-nestle/our-company/answers/cyber-security-incident) zegt Nestlé dat het een mogelijke aanval onderzoekt en externe specialisten heeft ingeschakeld. Er is volgens het bedrijf **geen impact op de bedrijfsvoering**; die gaat normaal door. Of er gegevens zijn gestolen en om hoeveel mensen het gaat, is dus nog niet bevestigd.\n\n## Wat betekent dit?\n\nAls de claims kloppen, gaat het vooral om gegevens van medewerkers en zakenpartners, niet van consumenten. Zulke gegevens zijn wel bruikbaar voor gerichte phishing, bijvoorbeeld nepmails die van een collega of leverancier lijken te komen. Lees in onze gids [wat ransomware is](/artikel/wat-is-ransomware/) en [wat je doet na een datalek](/artikel/datalek-wat-nu/).",
+  "actions": [
+    "Werk je bij Nestlé of ben je zakenpartner? Wees extra alert op mails die om inloggegevens, betalingen of gewijzigde rekeningnummers vragen.",
+    "Controleer verzoeken om betalingen of wijzigingen altijd via een bekend telefoonnummer.",
+    "Organisaties: beveilig beheerdersaccounts in Entra ID met phishingbestendige tweestapsverificatie en controleer wie toegang heeft."
+  ],
+  "faq": [
+    {
+      "q": "Is Nestlé gehackt?",
+      "a": "Nestlé onderzoekt een mogelijke cyberaanval, maar heeft niet bevestigd dat er gegevens zijn gestolen. Twee hackersgroepen beweren dat wel."
+    },
+    {
+      "q": "Gaat het om gegevens van consumenten?",
+      "a": "Volgens de claims gaat het om gegevens van medewerkers, gasten en zakenpartners, niet van consumenten."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Retail"
+    ],
+    "technologie": [
+      "Microsoft",
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Nestlé",
+    "datalek",
+    "Emperador",
+    "The Cabal",
+    "losgeld",
+    "Entra ID"
+  ],
+  "image_query": "office building corporate",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "SecurityWeek",
+      "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+      "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/"
+    },
+    {
+      "name": "Nestlé",
+      "title": "Cyber security incident",
+      "url": "https://www.nestle.com/ask-nestle/our-company/answers/cyber-security-incident"
+    }
+  ],
+  "published": "2026-12-08T12:27:12+00:00",
+  "model": "redactie"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "20261208-google-pixel-6-en-6-pro-krijgen-geen-beveiligingsupdates-meer",
+  "slug": "google-pixel-6-en-6-pro-krijgen-geen-beveiligingsupdates-meer",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Google Pixel 6 en 6 Pro krijgen geen beveiligingsupdates meer",
+  "tldr": "Google heeft de Pixel 6 en Pixel 6 Pro op de lijst met niet langer ondersteunde toestellen gezet. Ze krijgen geen Android-updates en geen beveiligingsupdates meer. De telefoons blijven werken, maar nieuwe lekken worden niet meer gedicht. De goedkopere Pixel 6a wordt nog tot medio 2027 bijgewerkt.",
+  "meta_description": "Google stopt met beveiligingsupdates voor de Pixel 6 en 6 Pro. Nieuwe lekken worden niet meer gedicht. Wat betekent dat en wat moet je nu doen?",
+  "body": "De **Google Pixel 6** en **Pixel 6 Pro** krijgen geen updates meer, [meldt Tweakers](https://tweakers.net/nieuws/255386/google-pixel-6-en-6-pro-krijgen-geen-beveiligingsupdates-meer.html). Google heeft de toestellen op zijn lijst met niet langer ondersteunde Pixels gezet. Dat geldt ook voor **beveiligingsupdates**.\n\n## Waarom stopt de ondersteuning nu?\n\nDe Pixel 6 en 6 Pro kwamen in oktober 2021 op de markt. Google beloofde eerst drie jaar Android-updates en vijf jaar beveiligingsupdates. Eind 2024 trok het bedrijf ook de Android-updates op naar vijf jaar, [meldde PhoneArena](https://www.phonearena.com/news/google-extends-os-and-security-updates-window-for-pixel-6-7-series-and-pixel-fold-to-five-5-years_id165574). Die vijf jaar zijn nu voorbij: volgens [Beebom](https://gadgets.beebom.com/news/google-pixel-6-pixel-6-pro-end-of-life-october-2026-update) was de update van oktober 2026 de laatste.\n\nDe **Pixel 6a** kwam later uit en krijgt nog updates tot juli 2027. Voor de Pixel 8 en nieuwere modellen belooft Google zeven jaar updates.\n\n## Is mijn Pixel 6 nu onveilig?\n\nDe telefoon blijft gewoon werken. Maar lekken die vanaf nu in Android worden gevonden, worden op deze toestellen niet meer gedicht. Hoe langer je de telefoon gebruikt, hoe groter het risico. Juist bij Android worden regelmatig lekken misbruikt; de [Android-update van december](/artikel/android-december-update-dicht-85-lekken-waaronder-zero-click/) dichtte bijvoorbeeld nog een lek dat zonder klikken kon worden misbruikt. Die bescherming krijgt een Pixel 6 niet meer.\n\nApps uit de Play Store krijgen nog wel een tijd updates, en Google Play Protect blijft schadelijke apps scannen. Dat vervangt de beveiligingsupdates van het besturingssysteem echter niet.\n\n## Wat kun je met een oude Pixel 6 doen?\n\nWie de telefoon wil blijven gebruiken, beperkt het risico door er geen bankzaken of zakelijke accounts meer op te gebruiken en geen apps van buiten de Play Store te installeren. Een oude telefoon kan ook een tweede leven krijgen zonder gevoelige gegevens, bijvoorbeeld als muziekspeler, wekker of camera voor in huis zonder verbinding met je belangrijkste accounts. Ga je hem verkopen of inleveren? Zet hem dan eerst terug naar de fabrieksinstellingen en haal je Google-account eraf, zodat er geen persoonlijke gegevens achterblijven. Zet bij een nieuwe telefoon meteen [tweestapsverificatie](/artikel/tweestapsverificatie/) aan voor je Google-account.",
+  "actions": [
+    "Controleer in Instellingen > Over de telefoon welk model je hebt; de Pixel 6a krijgt nog updates tot juli 2027.",
+    "Plan de vervanging van je Pixel 6 of 6 Pro, zeker als je er bankiert of zakelijk mee werkt.",
+    "Installeer tot die tijd alleen apps uit de Play Store en houd die bijgewerkt.",
+    "Kies bij een nieuwe telefoon een model met lange updatebelofte, zoals de Pixel 8 of nieuwer (zeven jaar)."
+  ],
+  "faq": [
+    {
+      "q": "Krijgt de Pixel 6 nog beveiligingsupdates?",
+      "a": "Nee. Google heeft de Pixel 6 en 6 Pro op de lijst met niet langer ondersteunde toestellen gezet. De update van oktober 2026 was de laatste."
+    },
+    {
+      "q": "Krijgt de Pixel 6a nog updates?",
+      "a": "Ja, de Pixel 6a krijgt nog updates tot juli 2027."
+    },
+    {
+      "q": "Kan ik mijn Pixel 6 nog gebruiken?",
+      "a": "De telefoon blijft werken, maar nieuwe lekken worden niet meer gedicht. Het risico neemt dus toe naarmate de tijd verstrijkt."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": [
+      "Android",
+      "Google"
+    ]
+  },
+  "keywords": [
+    "Google Pixel 6",
+    "Pixel 6 Pro",
+    "beveiligingsupdates",
+    "Android",
+    "end of life"
+  ],
+  "image_query": "smartphone on desk",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Tweakers",
+      "title": "Google Pixel 6 en 6 Pro krijgen geen beveiligingsupdates meer",
+      "url": "https://tweakers.net/nieuws/255386/google-pixel-6-en-6-pro-krijgen-geen-beveiligingsupdates-meer.html"
+    },
+    {
+      "name": "PhoneArena",
+      "title": "Google extends OS and security updates window for Pixel 6, 7 series and Pixel Fold to five years",
+      "url": "https://www.phonearena.com/news/google-extends-os-and-security-updates-window-for-pixel-6-7-series-and-pixel-fold-to-five-5-years_id165574"
+    },
+    {
+      "name": "Beebom",
+      "title": "Google Pixel 6 and Pixel 6 Pro Reach End of Life with October 2026 Pixel Update",
+      "url": "https://gadgets.beebom.com/news/google-pixel-6-pixel-6-pro-end-of-life-october-2026-update"
+    }
+  ],
+  "published": "2026-12-08T12:27:12+00:00",
+  "model": "redactie"
+}
