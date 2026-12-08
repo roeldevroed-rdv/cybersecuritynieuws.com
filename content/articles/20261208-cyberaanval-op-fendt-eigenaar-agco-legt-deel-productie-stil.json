@@ -1,0 +1,70 @@
+{
+  "id": "20261208-cyberaanval-op-fendt-eigenaar-agco-legt-deel-productie-stil",
+  "slug": "cyberaanval-op-fendt-eigenaar-agco-legt-deel-productie-stil",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Cyberaanval op Fendt-eigenaar AGCO legt deel van productie stil",
+  "tldr": "Landbouwmachinefabrikant AGCO, eigenaar van onder meer Fendt, Massey Ferguson en Valtra, is getroffen door een cyberaanval. Systemen van de precisielandbouwtak PTx zijn geraakt; sommige vestigingen liggen stil en bestellingen lopen vertraging op. Er zijn volgens AGCO tot nu toe geen persoonsgegevens geraakt.",
+  "meta_description": "Cyberaanval op AGCO, eigenaar van Fendt en Massey Ferguson: systemen van precisielandbouwtak PTx liggen deels stil en bestellingen lopen vertraging op.",
+  "body": "De Amerikaanse landbouwmachinefabrikant **AGCO** is getroffen door een cyberaanval die een deel van de productie stillegt, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/). AGCO is onder meer eigenaar van de merken **Fendt, Massey Ferguson en Valtra**, die ook bij Nederlandse en Belgische boeren veel te zien zijn. Het bedrijf heeft 22.000 medewerkers in dertig landen.\n\n## Wat is er geraakt?\n\nDe aanval trof **PTx**, de tak van AGCO voor precisielandbouw. Die maakt onder meer gps-navigatie, automatische besturing en systemen voor autonoom zaaien en spuiten. AGCO ontdekte op 15 november dat een onbevoegde toegang had gekregen tot bepaalde bedrijfs- en productiesystemen van PTx.\n\nIn een [melding aan de Amerikaanse beurstoezichthouder SEC](https://www.sec.gov/Archives/edgar/data/880266/000110465926135257/agco-20261206x8k.htm) schrijft AGCO dat sommige PTx-vestigingen tijdelijk niet werken en dat bepaalde bestellingen niet kunnen worden geleverd. Het bedrijf verwacht dat dit merkbare gevolgen heeft voor de resultaten van het vierde kwartaal, al denkt het een groot deel van de gemiste omzet later in te halen.\n\n## Is het ransomware?\n\nDat is niet bekend. Er heeft zich nog geen ransomwarebende gemeld en AGCO zegt niets over de aanvaller of de manier waarop die binnenkwam. Volgens het bedrijf is de aanval beperkt tot PTx en zijn er geen aanwijzingen dat de rest van het bedrijf is getroffen. Er zijn tot nu toe geen gegevens van medewerkers, dealers of klanten geraakt. De veiligheid en kwaliteit van PTx-producten die al in gebruik zijn, zijn volgens AGCO niet in gevaar.\n\nHet is niet de eerste keer: in 2022 werd AGCO al getroffen door ransomware, die later werd opgeëist door de bende Black Basta. Lees in onze gids [wat ransomware is en hoe bedrijven zich beschermen](/artikel/wat-is-ransomware/).",
+  "actions": [
+    "Ben je klant of dealer van PTx-producten? Houd rekening met vertraging in levering en vraag je dealer naar de status van je bestelling.",
+    "Wees alert op mails of telefoontjes die zich voordoen als AGCO of een dealer en vragen om betaalgegevens of een gewijzigd rekeningnummer.",
+    "Industriële bedrijven: scheid productiesystemen van het kantoornetwerk en oefen herstel na een aanval.",
+    "Zorg voor offline back-ups van systemen die nodig zijn voor productie en levering."
+  ],
+  "faq": [
+    {
+      "q": "Welke merken horen bij AGCO?",
+      "a": "Onder meer Fendt, Massey Ferguson, Valtra en PTx, de tak voor precisielandbouw die door de aanval is geraakt."
+    },
+    {
+      "q": "Zijn er gegevens gestolen bij AGCO?",
+      "a": "Volgens AGCO zijn er tot nu toe geen persoonsgegevens van medewerkers, dealers of klanten geraakt. Het onderzoek loopt nog."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Grote organisaties",
+      "MKB"
+    ],
+    "sector": [
+      "Industrie & OT"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "AGCO",
+    "Fendt",
+    "Massey Ferguson",
+    "PTx",
+    "cyberaanval",
+    "landbouw"
+  ],
+  "image_query": "tractor field",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+      "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/"
+    },
+    {
+      "name": "SEC",
+      "title": "AGCO 8-K filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/880266/000110465926135257/agco-20261206x8k.htm"
+    }
+  ],
+  "published": "2026-12-08T22:24:54+00:00",
+  "model": "redactie"
+}

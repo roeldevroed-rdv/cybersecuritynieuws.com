@@ -1,0 +1,70 @@
+{
+  "id": "20261208-clickfix-aanval-misbruikt-ai-codeerassistent-om-cryptogebruikers-te-bestelen",
+  "slug": "clickfix-aanval-misbruikt-ai-codeerassistent-om-cryptogebruikers-te-bestelen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "ClickFix-aanval misbruikt AI-codeerassistent om cryptogebruikers te bestelen",
+  "tldr": "Microsoft waarschuwt voor een ClickFix-campagne tegen cryptogebruikers. Een nep-CAPTCHA laat slachtoffers zelf een PowerShell-commando uitvoeren. Dat installeert een valse PDF-extensie in de browser en zet de legitieme AI-codeerassistent OpenCode in om ongemerkt taken uit te voeren, zoals cookies stelen.",
+  "meta_description": "Microsoft waarschuwt voor ClickFix-aanval op cryptogebruikers: nep-CAPTCHA installeert valse PDF-extensie en misbruikt AI-assistent OpenCode om cookies te stelen.",
+  "body": "Microsoft waarschuwt voor een nieuwe **ClickFix**-campagne die het voorzien heeft op cryptogebruikers, [schrijft het bedrijf in een analyse](https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/). Opvallend is dat de aanvallers een legitieme **AI-codeerassistent** inzetten om hun werk te doen.\n\n## Hoe werkt de aanval?\n\nHet begint op een gehackte website met een nep-CAPTCHA die belooft koersen van cryptomunten te tonen. Om te 'bewijzen dat je geen robot bent', moet je op Windows-toets + R drukken, daarna Ctrl + V en Enter. Daarmee plak en start je zonder het te weten een PowerShell-commando dat de site op je klembord heeft gezet.\n\nDat commando installeert een browserextensie die zich voordoet als **PDF Viewer**, in Chrome, Edge, Brave en Opera. De extensie kan cookies en je browsegeschiedenis uitlezen, schermafbeeldingen maken, ingevulde formulieren onderscheppen en eigen code uitvoeren op websites die je bezoekt.\n\n## Wat doet de AI-assistent?\n\nDaarnaast downloadt de aanval **OpenCode**, een echte AI-assistent voor programmeurs. De aanvallers stellen die zo in dat hij alles mag zonder te vragen, en geven hem regelmatig nieuwe opdrachten. In de standaardopdracht verzamelt de assistent systeeminformatie en de cookiebestanden van Chrome en Edge, en stuurt die naar de aanvallers. Met gestolen cookies kunnen criminelen inloggen op je accounts, ook zonder wachtwoord. Een geplande taak zorgt dat alles elk uur wordt vernieuwd. Alleen de extensie verwijderen is dus niet genoeg.\n\nClickFix is een van de populairste aanvalstrucs van dit moment, omdat het slachtoffer de aanval zelf uitvoert en beveiliging daardoor minder snel alarm slaat. Lees in onze gids [hoe je phishing en nepwebsites herkent](/artikel/wat-is-phishing/).",
+  "actions": [
+    "Voer nooit commando's uit die een website je laat plakken via Windows-toets + R, PowerShell of de terminal. Een echte CAPTCHA vraagt dat nooit.",
+    "Controleer je browserextensies en verwijder onbekende extensies, zoals een 'PDF Viewer' die je niet zelf hebt geïnstalleerd.",
+    "Vermoed je een besmetting? Verwijder ook de geplande taak PDFViewerMaintenance, log overal uit en wijzig je wachtwoorden vanaf een ander apparaat.",
+    "Beheerders: beperk PowerShell met AppLocker of App Control en beheer browserextensies en AI-tools centraal."
+  ],
+  "faq": [
+    {
+      "q": "Wat is een ClickFix-aanval?",
+      "a": "Een truc waarbij een nepmelding, zoals een valse CAPTCHA, je zelf een commando laat plakken en uitvoeren op je computer. Daarmee installeer je ongemerkt malware."
+    },
+    {
+      "q": "Waarom misbruiken de aanvallers een AI-assistent?",
+      "a": "De AI-assistent OpenCode is legitieme software die taken op je computer kan uitvoeren. De aanvallers geven hem opdrachten, zoals het stelen van browsercookies, zonder dat je dat merkt."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "IT-beheerders"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": [
+      "Microsoft",
+      "Browsers",
+      "Crypto"
+    ]
+  },
+  "keywords": [
+    "ClickFix",
+    "OpenCode",
+    "AI-assistent",
+    "crypto",
+    "browserextensie",
+    "PowerShell",
+    "Microsoft"
+  ],
+  "image_query": "computer keyboard dark",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Microsoft Security",
+      "title": "ClickFix campaign targets crypto users with AI coding agent",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+    }
+  ],
+  "published": "2026-12-08T22:24:54+00:00",
+  "model": "redactie"
+}
