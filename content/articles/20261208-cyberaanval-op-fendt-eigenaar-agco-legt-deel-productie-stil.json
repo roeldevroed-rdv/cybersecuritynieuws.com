@@ -46,7 +46,15 @@
     "landbouw"
   ],
   "image_query": "tractor field",
-  "image": null,
+  "image": {
+    "id": 10434593,
+    "file": "cyberaanval-op-fendt-eigenaar-agco-legt-deel-productie-stil.jpg",
+    "alt": "Cyberaanval op Fendt-eigenaar AGCO legt deel van productie stil",
+    "credit": "meisterbuehler",
+    "credit_url": "https://pixabay.com/users/meisterbuehler-23960760/",
+    "page_url": "https://pixabay.com/photos/grain-agriculture-field-nature-10434593/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

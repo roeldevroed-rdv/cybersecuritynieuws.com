@@ -51,7 +51,15 @@
     "Microsoft"
   ],
   "image_query": "computer keyboard dark",
-  "image": null,
+  "image": {
+    "id": 5017973,
+    "file": "clickfix-aanval-misbruikt-ai-codeerassistent-om-cryptogebruikers-te-bestelen.jpg",
+    "alt": "ClickFix-aanval misbruikt AI-codeerassistent om cryptogebruikers te bestelen",
+    "credit": "JoshuaWoroniecki",
+    "credit_url": "https://pixabay.com/users/JoshuaWoroniecki-12734309/",
+    "page_url": "https://pixabay.com/photos/keyboard-computer-technology-light-5017973/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
