@@ -50,7 +50,15 @@
     "end of life"
   ],
   "image_query": "smartphone on desk",
-  "image": null,
+  "image": {
+    "id": 5537230,
+    "file": "google-pixel-6-en-6-pro-krijgen-geen-beveiligingsupdates-meer.jpg",
+    "alt": "Google Pixel 6 en 6 Pro krijgen geen beveiligingsupdates meer",
+    "credit": "tranmautritam",
+    "credit_url": "https://pixabay.com/users/tranmautritam-498081/",
+    "page_url": "https://pixabay.com/photos/iphone-hand-phone-mobile-phone-5537230/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

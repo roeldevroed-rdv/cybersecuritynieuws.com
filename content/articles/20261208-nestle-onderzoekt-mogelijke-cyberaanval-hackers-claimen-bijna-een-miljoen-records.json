@@ -47,7 +47,15 @@
     "Entra ID"
   ],
   "image_query": "office building corporate",
-  "image": null,
+  "image": {
+    "id": 8016589,
+    "file": "nestle-onderzoekt-mogelijke-cyberaanval-hackers-claimen-bijna-een-miljoen-records.jpg",
+    "alt": "Nestlé onderzoekt mogelijke cyberaanval, hackers claimen bijna een miljoen records",
+    "credit": "ChiemSeherin",
+    "credit_url": "https://pixabay.com/users/ChiemSeherin-1425977/",
+    "page_url": "https://pixabay.com/photos/glass-facade-building-architecture-8016589/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
