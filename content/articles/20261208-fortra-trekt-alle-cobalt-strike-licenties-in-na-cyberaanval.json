@@ -1,0 +1,72 @@
+{
+  "id": "20261208-fortra-trekt-alle-cobalt-strike-licenties-in-na-cyberaanval",
+  "slug": "fortra-trekt-alle-cobalt-strike-licenties-in-na-cyberaanval",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Fortra trekt alle Cobalt Strike-licenties in na cyberaanval",
+  "tldr": "Fortra, de maker van de bekende hacktool Cobalt Strike, heeft na een cyberaanval alle licentiesleutels ingetrokken en de downloadserver offline gehaald. Het bedrijf spreekt van een 'door AI gedreven' incident. Volgens Fortra zijn klantgegevens en de downloadpakketten niet geraakt. Klanten krijgen deze week nieuwe licenties voor versie 4.13.1.",
+  "meta_description": "Fortra trekt na een door AI gedreven cyberaanval alle Cobalt Strike-licenties in en haalt de downloadserver offline. Klanten moeten naar versie 4.13.1.",
+  "body": "Fortra heeft alle licentiesleutels van **Cobalt Strike** ingetrokken na wat het bedrijf een 'door AI gedreven cybersecurity-incident' noemt, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/). Cobalt Strike is software waarmee securityteams aanvallen nabootsen om te testen hoe goed een organisatie is beschermd. Gekraakte versies worden al jaren ook door criminelen en ransomwarebendes gebruikt.\n\n## Wat is er gebeurd?\n\nVolgens de [statusmelding van Fortra](https://status.fortra.com/incidents/563daeea-043f-4ecb-9a16-f1dd19c77974) is de downloadserver van Cobalt Strike op 30 november offline gehaald. Daarnaast zette Fortra de online diensten van Cobalt Strike, Brand Protection, Suspicious Email Analysis en Cloud Email Protection tijdelijk uit. Een extern incidentresponsbedrijf onderzoekt de aanval.\n\nHoe de aanvallers binnenkwamen en welke rol AI precies speelde, zegt Fortra niet. Het bedrijf meldt dat de downloadpakketten van Cobalt Strike en de klantgegevens niet zijn geraakt en dat er 'geen aanwijzingen' zijn dat klantinformatie is buitgemaakt. Het intrekken van de licenties noemt Fortra een voorzorgsmaatregel.\n\n## Wat betekent dit voor klanten?\n\nFortra werkt aan **Cobalt Strike 4.13.1**, die licenties voor versie 4.13 niet meer accepteert. Alle klanten krijgen volgens het bedrijf voor het einde van de week een nieuwe licentie. Wie nu een opdracht uitvoert met 4.13, kan doorwerken tot die licentie verloopt.\n\n## Waarom is dit opvallend?\n\nAls juist de maker van een aanvalstool wordt getroffen, roept dat de vraag op of de software of licenties in verkeerde handen zijn gekomen. Daar is nu geen bewijs voor. Het incident past wel in een reeks aanvallen waarbij AI een rol speelt: deze week bleek een aanvaller met AI-hulp [in te breken via Apereo CAS](/artikel/hacker-met-ai-hulp-breekt-in-bij-apereo-cas-servers-en-steelt-9000-mfa-geheimen/), en de FBI riep onlangs op om [de verdediging te automatiseren](/artikel/fbi-hackers-automatiseren-aanvallen-met-ai-automatiseer-ook-je-verdediging/).",
+  "actions": [
+    "Gebruik je Cobalt Strike? Stap zo snel mogelijk over op versie 4.13.1 en installeer de nieuwe licentie zodra je die krijgt.",
+    "Download Cobalt Strike alleen via het officiële kanaal van Fortra, niet via andere sites.",
+    "Gebruik je Fortra Brand Protection, Suspicious Email Analysis of Cloud Email Protection? Houd de statuspagina van Fortra in de gaten.",
+    "Zorg dat je beveiliging Cobalt Strike-activiteit herkent: criminelen gebruiken gekraakte versies al jaren."
+  ],
+  "faq": [
+    {
+      "q": "Wat is Cobalt Strike?",
+      "a": "Software waarmee securityteams aanvallen nabootsen om de beveiliging te testen. Gekraakte versies worden ook door criminelen gebruikt."
+    },
+    {
+      "q": "Zijn er klantgegevens gestolen bij Fortra?",
+      "a": "Volgens Fortra zijn er geen aanwijzingen dat klantinformatie is buitgemaakt. Ook de downloadpakketten van Cobalt Strike zouden niet zijn geraakt."
+    },
+    {
+      "q": "Werkt mijn Cobalt Strike-licentie nog?",
+      "a": "Een installatie van versie 4.13 blijft werken tot de licentie verloopt. Fortra vraagt klanten over te stappen op 4.13.1 met een nieuwe licentie."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "Fortra",
+    "Cobalt Strike",
+    "licentie",
+    "cyberaanval",
+    "AI-aanval",
+    "red team"
+  ],
+  "image_query": "hacker code dark screen",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
+    },
+    {
+      "name": "Fortra",
+      "title": "Statusmelding Cobalt Strike",
+      "url": "https://status.fortra.com/incidents/563daeea-043f-4ecb-9a16-f1dd19c77974"
+    }
+  ],
+  "published": "2026-12-08T08:24:55+00:00",
+  "model": "redactie"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "20261208-proofpoint-wie-zijn-ze-en-wat-doen-ze",
+  "slug": "proofpoint-wie-zijn-ze-en-wat-doen-ze",
+  "type": "gids",
+  "topic_id": null,
+  "title": "Proofpoint: wie zijn ze en wat doen ze?",
+  "tldr": "Proofpoint is een Amerikaans securitybedrijf dat vooral bekendstaat om de beveiliging van e-mail. Het richt zich op de mens als doelwit: phishing, oplichting via e-mail en het weglekken van gegevens. Sinds 2021 is het in handen van investeerder Thoma Bravo, dat het bedrijf voor 12,3 miljard dollar kocht. In 2026 kondigde Proofpoint de overname van Varonis aan voor 6,3 miljard dollar.",
+  "meta_description": "Proofpoint uitgelegd: het Amerikaanse bedrijf achter e-mailbeveiliging tegen phishing. Wie leidt het, wie is de eigenaar en welke bedrijven kocht Proofpoint?",
+  "body": "Proofpoint is een Amerikaans cybersecuritybedrijf dat in 2002 werd opgericht door Eric Hahn. Het bedrijf groeide uit tot een van de grootste aanbieders van **e-mailbeveiliging** ter wereld. Bijna twintig jaar stond Gary Steele aan het roer. Sinds eind 2023 is **Sumit Dhawan**, eerder president van VMware, de topman.\n\nIn 2021 werd Proofpoint van de beurs gehaald door investeringsmaatschappij **Thoma Bravo**, voor 12,3 miljard dollar. Dhawan sprak al in 2024 met [CNBC](https://www.cnbc.com/2024/10/01/cybersecurity-firm-proofpoint-explores-external-funding-as-it-eyes-ipo.html) over een mogelijke terugkeer naar de beurs. Een beursgang is nog niet aangekondigd. Volgens CNBC heeft Proofpoint meer dan 4500 medewerkers.\n\n## Wat doet Proofpoint precies?\n\nProofpoint gaat ervan uit dat de meeste aanvallen bij mensen beginnen, niet bij systemen. Het aanbod draait daarom om:\n\n- **E-mailbeveiliging**: het tegenhouden van [phishing](/artikel/wat-is-phishing/), malware, spam en oplichting zoals nepfacturen en CEO-fraude, ook binnen Microsoft 365.\n- **Gegevensbescherming**: voorkomen dat gevoelige informatie via e-mail, cloud of medewerkers weglekt.\n- **Bewustwording**: trainingen en nep-phishingmails om medewerkers alerter te maken.\n- **Identiteiten en AI**: het beschermen van accounts en, nieuwer, het veilig inzetten van AI-assistenten en AI-agents.\n\n## Welke bedrijven kocht Proofpoint?\n\nOnder Thoma Bravo deed Proofpoint een reeks overnames, waaronder Tessian (e-mailbeveiliging met AI), Normalyze (databeveiliging) en Illusive (identiteiten). In mei 2025 kondigde het de overname aan van het Duitse **Hornetsecurity**, bekend van e-mailbeveiliging en back-up voor Microsoft 365 en veel gebruikt door IT-dienstverleners in Europa, [meldde The Record](https://therecord.media/proofpoint-hornetsecurity-acquisition). Het ging om ruim 1 miljard dollar.\n\nIn oktober 2026 volgde de grootste deal in de geschiedenis van het bedrijf: Proofpoint kondigde aan **Varonis** over te nemen voor ongeveer 6,3 miljard dollar, [blijkt uit de beursmelding van Varonis](https://www.sec.gov/Archives/edgar/data/0001361113/000121390026109901/ea030861001ex99-1.htm). Varonis is gespecialiseerd in het beveiligen van gevoelige bestanden en data. De overname moet in de eerste helft van 2027 rond zijn, als aandeelhouders en toezichthouders akkoord gaan.\n\nVergelijk ook ons profiel van [Microsoft Security](/artikel/microsoft-security-wie-zijn-ze-en-wat-doen-ze/), dat met Defender voor Office 365 een directe concurrent is op het gebied van e-mailbeveiliging.",
+  "actions": [
+    "Laat binnenkomende e-mail extra filteren op phishing en nepfacturen, bovenop de standaardbeveiliging van je mailprovider.",
+    "Train medewerkers regelmatig in het herkennen van phishing, bijvoorbeeld met nep-phishingmails.",
+    "Vergelijk aanbieders van e-mailbeveiliging op prijs, integratie met Microsoft 365 en ondersteuning in het Nederlands."
+  ],
+  "faq": [
+    {
+      "q": "Van wie is Proofpoint?",
+      "a": "Proofpoint is sinds 2021 in handen van investeringsmaatschappij Thoma Bravo, die het bedrijf voor 12,3 miljard dollar van de beurs haalde."
+    },
+    {
+      "q": "Wie leidt Proofpoint?",
+      "a": "Sumit Dhawan is sinds eind 2023 de topman. Daarvoor was hij president van VMware."
+    },
+    {
+      "q": "Neemt Proofpoint Varonis over?",
+      "a": "Ja. Proofpoint kondigde in oktober 2026 aan Varonis voor ongeveer 6,3 miljard dollar te kopen. De deal moet in de eerste helft van 2027 rond zijn."
+    }
+  ],
+  "category": "markt",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft"
+    ]
+  },
+  "keywords": [
+    "Proofpoint",
+    "e-mailbeveiliging",
+    "Thoma Bravo",
+    "Hornetsecurity",
+    "Varonis",
+    "phishing"
+  ],
+  "image_query": "email inbox security",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Varonis",
+      "title": "Varonis to be acquired by Proofpoint (SEC 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001361113/000121390026109901/ea030861001ex99-1.htm"
+    },
+    {
+      "name": "The Record",
+      "title": "Proofpoint to acquire European cloud security firm Hornetsecurity",
+      "url": "https://therecord.media/proofpoint-hornetsecurity-acquisition"
+    },
+    {
+      "name": "CNBC",
+      "title": "Cybersecurity firm Proofpoint considers pre-IPO funding",
+      "url": "https://www.cnbc.com/2024/10/01/cybersecurity-firm-proofpoint-explores-external-funding-as-it-eyes-ipo.html"
+    }
+  ],
+  "published": "2026-12-08T08:25:20+00:00",
+  "model": "redactie"
+}
