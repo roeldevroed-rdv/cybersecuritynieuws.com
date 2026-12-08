@@ -1,0 +1,70 @@
+{
+  "id": "20261208-belgie-waarschuwt-voor-oplichters-die-met-ai-de-stem-van-je-baas-nabootsen",
+  "slug": "belgie-waarschuwt-voor-oplichters-die-met-ai-de-stem-van-je-baas-nabootsen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "België waarschuwt voor oplichters die met AI de stem van je baas nabootsen",
+  "tldr": "Safeonweb, onderdeel van het Centrum voor Cybersecurity België, waarschuwt voor oplichters die met AI de stem van een directeur of leidinggevende nabootsen. Ze bellen medewerkers, vaak via WhatsApp, soms vanaf een vertrouwd nummer, en vragen om snel geld over te maken. Advies: laat je niet onder druk zetten en volg altijd de normale betaalafspraken.",
+  "meta_description": "Safeonweb waarschuwt voor oplichters die met AI de stem van je baas nabootsen en via WhatsApp om betalingen vragen. Zo herken je de truc en bescherm je je bedrijf.",
+  "body": "De Belgische overheid waarschuwt voor oplichters die met **kunstmatige intelligentie stemmen nabootsen**, bijvoorbeeld die van een directeur of leidinggevende. Dat [meldt Security.NL](https://www.security.nl/posting/964887/Belgische+overheid+waarschuwt+voor+oplichters+die+via+AI+stemmen+nabootsen) op basis van een waarschuwing van [Safeonweb](https://safeonweb.be/), het voorlichtingsinitiatief van het Centrum voor Cybersecurity België (CCB).\n\n## Hoe werkt de oplichting?\n\nVolgens Safeonweb bellen oplichters een medewerker van een bedrijf, bijvoorbeeld via WhatsApp. Ze doen zich voor als de baas en klinken precies zoals die persoon. Met AI is een stem na te maken op basis van een korte geluidsopname, zoals een video op sociale media of een opgenomen presentatie. Daarnaast kunnen oplichters ervoor zorgen dat er een **vertrouwd telefoonnummer** op het scherm verschijnt. Het doel: het slachtoffer snel geld laten overmaken.\n\n'Een vertrouwde stem, een bekend telefoonnummer of een officieel uitziend document is geen bewijs meer dat je met de juiste persoon spreekt', stelt Safeonweb. Voorbeelden van concrete incidenten noemt de instantie niet.\n\n## Wat is het verschil met gewone CEO-fraude?\n\nBij klassieke CEO-fraude krijgt een medewerker een mail of bericht dat van de directeur lijkt te komen. Met een nagebootste stem wordt de truc veel overtuigender, omdat mensen een bekende stem sneller vertrouwen dan een tekstbericht. Vaak spelen oplichters in op tijdsdruk en geheimhouding: de betaling moet 'vandaag nog' en 'zeg het nog tegen niemand'.\n\n## Hoe bescherm je je?\n\nDe belangrijkste boodschap van Safeonweb: laat je niet onder druk zetten. **Stop, denk na en controleer.** Medewerkers moeten altijd de normale afspraken voor betalingen volgen, ook als de opdracht van de baas zelf lijkt te komen. Safeonweb vraagt mensen pogingen tot fraude met AI-stemmen te melden.\n\nOok in Nederland nemen valse berichten toe: de Fraudehelpdesk kreeg dit jaar [vier keer zoveel meldingen](/artikel/fraudehelpdesk-krijgt-vier-keer-zoveel-meldingen-van-valse-mails-en-sms-jes/). Lees ook onze gids [over phishing](/artikel/wat-is-phishing/).",
+  "actions": [
+    "Spreek in je bedrijf af dat betalingen altijd via de vaste procedure gaan, met een tweede persoon die controleert.",
+    "Krijg je een dringend telefoontje van je baas om geld over te maken? Hang op en bel zelf terug op het bekende nummer.",
+    "Spreek een codewoord af met collega's of familie voor noodgevallen.",
+    "Wees zuinig met lange spraak- en video-opnames van leidinggevenden online.",
+    "Meld pogingen in België via verdacht@safeonweb.be en in Nederland bij de Fraudehelpdesk."
+  ],
+  "faq": [
+    {
+      "q": "Kunnen oplichters echt iemands stem nabootsen met AI?",
+      "a": "Ja. Met AI kan een stem worden nagemaakt op basis van een korte opname. Safeonweb waarschuwt dat oplichters dit gebruiken om zich voor te doen als een baas of directeur."
+    },
+    {
+      "q": "Hoe herken ik een nagebootste stem?",
+      "a": "Vaak is dat nauwelijks te horen. Let vooral op tijdsdruk, geheimhouding en afwijkende betaalverzoeken, en bel altijd zelf terug op een bekend nummer."
+    },
+    {
+      "q": "Waar meld ik oplichting met een AI-stem?",
+      "a": "In België via Safeonweb (verdacht@safeonweb.be), in Nederland bij de Fraudehelpdesk en de politie."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "België"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties",
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "Safeonweb",
+    "CCB",
+    "AI-stem",
+    "voice cloning",
+    "CEO-fraude",
+    "WhatsApp",
+    "oplichting"
+  ],
+  "image_query": "phone call office",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Belgische overheid waarschuwt voor oplichters die via AI stemmen nabootsen",
+      "url": "https://www.security.nl/posting/964887/Belgische+overheid+waarschuwt+voor+oplichters+die+via+AI+stemmen+nabootsen"
+    }
+  ],
+  "published": "2026-12-08T14:24:40+00:00",
+  "model": "redactie"
+}

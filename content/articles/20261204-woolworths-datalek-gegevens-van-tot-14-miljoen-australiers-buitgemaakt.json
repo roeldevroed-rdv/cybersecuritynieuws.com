@@ -74,8 +74,15 @@
       "name": "Security.NL",
       "title": "Woolworths waarschuwt voor datalek met gegevens van 14 miljoen klanten",
       "url": "https://www.security.nl/posting/964394/Woolworths+waarschuwt+voor+datalek+met+gegevens+van+14+miljoen+klanten"
+    },
+    {
+      "name": "Security.NL",
+      "title": "Australische supermarktketen Woolworths sluit webshop wegens cyberaanval",
+      "url": "https://www.security.nl/posting/964895/Australische+supermarktketen+Woolworths+sluit+webshop+wegens+cyberaanval"
     }
   ],
   "published": "2026-12-04T16:25:36+00:00",
-  "model": "redactie"
+  "model": "redactie",
+  "updated": "2026-12-08T14:40:00+00:00",
+  "update_note": "Woolworths heeft op 8 december zijn webshop, andere websites en het spaarprogramma Everyday Rewards offline gehaald na 'mogelijk ongeautoriseerde activiteit' op andere systemen. De fysieke winkels zijn open. Ondertussen worden de eerder gestolen klantgegevens op internet aangeboden."
 }
