@@ -1,0 +1,98 @@
+{
+ "id": "20261208-patch-tuesday-december-microsoft-dicht-recordaantal-van-ruim-1500-lekken",
+ "slug": "patch-tuesday-december-microsoft-dicht-recordaantal-van-ruim-1500-lekken",
+ "type": "nieuws",
+ "topic_id": null,
+ "title": "Patch Tuesday december: Microsoft dicht recordaantal van ruim 1.500 lekken",
+ "tldr": "Microsoft heeft op Patch Tuesday van december een recordaantal van ruim 1.500 kwetsbaarheden verholpen, waarvan 105 kritiek. Er zijn vier zero-days: lekken in Azure API Management en Exchange worden actief misbruikt, lekken in Windows Verteller en Entra Connect waren al publiek bekend. Installeer de updates zo snel mogelijk.",
+ "meta_description": "Microsoft verhelpt op Patch Tuesday december ruim 1.500 lekken, 105 kritiek en vier zero-days, waaronder misbruikte lekken in Exchange en Azure. Update nu.",
+ "body": "Microsoft heeft op zijn Patch Tuesday van december **1.541 kwetsbaarheden** verholpen, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/). Dat is het grootste aantal ooit op één patchdag. **105 lekken zijn kritiek**, waarvan 78 het uitvoeren van code op afstand mogelijk maken. [SecurityWeek](https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/) telt ruim 1.300 lekken in Microsoft-producten; het verschil komt doordat tellingen anders omgaan met lekken in onderdelen van andere makers. Ook het [NCSC waarschuwt](https://advisories.ncsc.nl/advisory?id=NCSC-2026-0539) voor de updates.\n\n## Welke zero-days zijn er?\n\nVier lekken waren al bekend of werden al misbruikt voordat er een update was:\n\n- **CVE-2026-139934** in **Azure API Management**: aanvallers gebruikten dit lek om API-sleutels en geheimen te stelen. Microsoft dichtte het al op 19 november. Eerder gestolen sleutels blijven geldig, dus [vervang je geheimen](/artikel/lek-in-azure-api-management-actief-misbruikt-vervang-geheimen/).\n- **CVE-2026-145693** in **Exchange Server**: een speciaal opgestelde e-mail laat een aanvaller scripts uitvoeren in Outlook on the web en zo mails lezen of versturen namens het slachtoffer. Over de update zijn de bronnen het niet eens: volgens BleepingComputer is het lek nu gedicht, volgens SecurityWeek niet. Houd daarom in elk geval de [tijdelijke maatregel van Microsoft](/artikel/zero-day-in-microsoft-exchange-actief-misbruikt-nog-geen-patch-controleer-mitigatie/) aan.\n- **CVE-2026-135312** in **Windows Verteller** (Narrator): iemand met fysieke toegang kan via het vergrendelscherm het inloggen omzeilen. Een werkende aanval stond al op GitHub.\n- **CVE-2026-20961** in **Entra Connect**: een aanvaller met schrijfrechten op een gesynchroniseerd lokaal account kan beheerder worden in de cloudomgeving.\n\n## Welke andere lekken springen eruit?\n\nKritieke lekken zitten onder meer in het **.NET Framework**, de **LPD-printerservice** van Windows en **Azure Center for SAP Solutions**. Daarnaast zijn er honderden lekken verholpen in Windows, Office, SQL Server en ontwikkeltools. Volgens BleepingComputer zet Microsoft steeds meer AI in om lekken te vinden, wat het hoge aantal deels verklaart.\n\nVoor thuisgebruikers is het advies simpel: laat Windows Update zijn werk doen en start je computer opnieuw op. Gebruik je nog Windows 10, dan krijg je deze updates alleen met het betaalde verlengde ondersteuningsprogramma (ESU).",
+ "actions": [
+  "Installeer de Windows- en Office-updates van december en start je computer opnieuw op.",
+  "Beheerders van Exchange: installeer de beschikbare updates en houd de tijdelijke mitigatie van Microsoft actief tot zeker is dat CVE-2026-145693 gedicht is.",
+  "Gebruik je Azure API Management Classic? Vervang API-sleutels en geheimen en controleer op verdachte activiteit.",
+  "Controleer na de Entra Connect-update op synchronisatiefouten van het type InvalidHardMatch.",
+  "Schakel waar mogelijk de LPD-printerservice uit als je die niet gebruikt."
+ ],
+ "faq": [
+  {
+   "q": "Hoeveel lekken verhelpt Microsoft op Patch Tuesday december 2026?",
+   "a": "Volgens BleepingComputer 1.541, een record. SecurityWeek telt ruim 1.300 lekken in Microsoft-producten. 105 lekken zijn kritiek."
+  },
+  {
+   "q": "Welke lekken worden actief misbruikt?",
+   "a": "Een lek in Azure API Management (CVE-2026-139934) en een lek in Exchange Server (CVE-2026-145693). Ze staan allebei op de CISA-lijst van actief misbruikte kwetsbaarheden."
+  },
+  {
+   "q": "Is het Exchange-lek nu gedicht?",
+   "a": "Dat is onduidelijk: BleepingComputer meldt dat het lek is gedicht, SecurityWeek dat het nog niet is opgelost. Houd daarom de tijdelijke mitigatie van Microsoft actief."
+  }
+ ],
+ "category": "kwetsbaarheden",
+ "labels": {
+  "regio": [
+   "Wereld"
+  ],
+  "doelgroep": [
+   "Thuisgebruiker",
+   "MKB",
+   "IT-beheerders"
+  ],
+  "sector": [],
+  "technologie": [
+   "Microsoft",
+   "Cloud"
+  ]
+ },
+ "keywords": [
+  "Patch Tuesday",
+  "Microsoft",
+  "december 2026",
+  "zero-day",
+  "Exchange",
+  "Azure API Management",
+  "Windows"
+ ],
+ "image_query": "laptop update",
+ "image": null,
+ "severity": "kritiek",
+ "zero_day": true,
+ "patch_available": true,
+ "exploited": true,
+ "cves": [
+  "CVE-2026-135312",
+  "CVE-2026-139934",
+  "CVE-2026-142748",
+  "CVE-2026-145693",
+  "CVE-2026-20961"
+ ],
+ "kev": [
+  {
+   "cve": "CVE-2026-139934",
+   "product": "Microsoft Azure API Management (APIM)"
+  },
+  {
+   "cve": "CVE-2026-145693",
+   "product": "Microsoft Exchange Server"
+  }
+ ],
+ "sources": [
+  {
+   "name": "BleepingComputer",
+   "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
+  },
+  {
+   "name": "SecurityWeek",
+   "title": "Microsoft's December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+   "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
+  },
+  {
+   "name": "NCSC",
+   "title": "NCSC-2026-0539 Kwetsbaarheden verholpen in Microsoft Windows",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0539"
+  }
+ ],
+ "published": "2026-12-08T20:25:45+00:00",
+ "model": "redactie"
+}
