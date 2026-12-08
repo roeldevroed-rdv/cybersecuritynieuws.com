@@ -47,7 +47,15 @@
     "end-to-end versleuteling"
   ],
   "image_query": "smartphone chat app",
-  "image": null,
+  "image": {
+    "id": 3113279,
+    "file": "whatsapp-scam-alert-waarschuwt-voor-oplichting-met-ai-op-je-eigen-telefoon.jpg",
+    "alt": "WhatsApp Scam Alert waarschuwt voor oplichting met AI op je eigen telefoon",
+    "credit": "LoboStudioHamburg",
+    "credit_url": "https://pixabay.com/users/LoboStudioHamburg-13838/",
+    "page_url": "https://pixabay.com/photos/internet-whatsapp-smartphone-3113279/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,

@@ -50,7 +50,15 @@
     "Stoov"
   ],
   "image_query": "parcel delivery boxes",
-  "image": null,
+  "image": {
+    "id": 2484036,
+    "file": "action-waarschuwt-klanten-voor-datalek-bij-verzendpartner-monta.jpg",
+    "alt": "Action waarschuwt klanten voor datalek bij verzendpartner Monta",
+    "credit": "harshahars",
+    "credit_url": "https://pixabay.com/users/harshahars-1942463/",
+    "page_url": "https://pixabay.com/photos/parcels-packages-delivery-box-2484036/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
