@@ -52,7 +52,15 @@
     "hack"
   ],
   "image_query": "gift card shopping",
-  "image": null,
+  "image": {
+    "id": 1520400,
+    "file": "cadeaukaarten-van-bol-hema-en-rituals-blijven-tot-het-weekend-onbruikbaar-na-hack-intersolve.jpg",
+    "alt": "Cadeaukaarten van bol, HEMA en Rituals blijven tot het weekend onbruikbaar na hack Intersolve",
+    "credit": "stevepb",
+    "credit_url": "https://pixabay.com/users/stevepb-282134/",
+    "page_url": "https://pixabay.com/photos/credit-card-master-card-visa-card-1520400/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

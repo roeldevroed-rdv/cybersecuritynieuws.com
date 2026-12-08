@@ -46,7 +46,15 @@
     "Bizet"
   ],
   "image_query": "hospital corridor",
-  "image": null,
+  "image": {
+    "id": 7946716,
+    "file": "franse-kliniek-annuleert-150-operaties-na-ransomware-aanval.jpg",
+    "alt": "Franse kliniek annuleert 150 operaties na ransomware-aanval",
+    "credit": "anaterate",
+    "credit_url": "https://pixabay.com/users/anaterate-2348028/",
+    "page_url": "https://pixabay.com/photos/lost-places-sickroom-hospital-7946716/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
