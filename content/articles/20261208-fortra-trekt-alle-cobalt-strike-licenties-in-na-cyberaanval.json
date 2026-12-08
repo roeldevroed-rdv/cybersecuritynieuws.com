@@ -48,7 +48,15 @@
     "red team"
   ],
   "image_query": "hacker code dark screen",
-  "image": null,
+  "image": {
+    "id": 2953863,
+    "file": "fortra-trekt-alle-cobalt-strike-licenties-in-na-cyberaanval.jpg",
+    "alt": "Fortra trekt alle Cobalt Strike-licenties in na cyberaanval",
+    "credit": "geralt",
+    "credit_url": "https://pixabay.com/users/geralt-9301/",
+    "page_url": "https://pixabay.com/photos/matrix-communication-software-pc-2953863/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

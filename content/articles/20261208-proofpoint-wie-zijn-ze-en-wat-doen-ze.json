@@ -50,7 +50,15 @@
     "phishing"
   ],
   "image_query": "email inbox security",
-  "image": null,
+  "image": {
+    "id": 3597087,
+    "file": "proofpoint-wie-zijn-ze-en-wat-doen-ze.jpg",
+    "alt": "Proofpoint: wie zijn ze en wat doen ze?",
+    "credit": "geralt",
+    "credit_url": "https://pixabay.com/users/geralt-9301/",
+    "page_url": "https://pixabay.com/photos/e-mail-mail-contact-letter-3597087/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
