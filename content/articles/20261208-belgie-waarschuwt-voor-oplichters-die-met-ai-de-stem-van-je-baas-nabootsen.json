@@ -51,7 +51,15 @@
     "oplichting"
   ],
   "image_query": "phone call office",
-  "image": null,
+  "image": {
+    "id": 1223310,
+    "file": "belgie-waarschuwt-voor-oplichters-die-met-ai-de-stem-van-je-baas-nabootsen.jpg",
+    "alt": "België waarschuwt voor oplichters die met AI de stem van je baas nabootsen",
+    "credit": "ElasticComputeFarm",
+    "credit_url": "https://pixabay.com/users/ElasticComputeFarm-1865639/",
+    "page_url": "https://pixabay.com/photos/telephone-technical-support-cisco-1223310/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
