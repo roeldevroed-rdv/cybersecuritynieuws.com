@@ -1,0 +1,70 @@
+{
+  "id": "20261208-datalek-australia-post-raakt-5-miljoen-klanten-en-335000-medewerkers",
+  "slug": "datalek-australia-post-raakt-5-miljoen-klanten-en-335000-medewerkers",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalek Australia Post raakt 5 miljoen klanten en 335.000 medewerkers",
+  "tldr": "Hackers hebben bij Australia Post gegevens buitgemaakt van vijf miljoen klanten en 335.000 huidige en oud-medewerkers. Van klanten gaat het om naam, adres en e-mailadres; van medewerkers ook geboortedatum, telefoonnummer en salaris. Het is het tweede grote Australische datalek in een week, na Woolworths.",
+  "meta_description": "Australia Post meldt een datalek bij 5 miljoen klanten en 335.000 medewerkers. Van personeel zijn ook salarissen en geboortedata buitgemaakt. Wat betekent dit?",
+  "body": "De Australische posterijen, **Australia Post**, zijn getroffen door een datalek waarbij gegevens van **vijf miljoen klanten** en **335.000 huidige en voormalige medewerkers** zijn buitgemaakt, [meldt Security.NL](https://www.security.nl/posting/964939/Datalek+Australische+Post+raakt+gegevens+van+vijf+miljoen+mensen). Het staatsbedrijf ontdekte de inbraak op vrijdag 4 december.\n\n## Welke gegevens zijn gestolen?\n\nVan klanten gaat het om **namen, adressen en e-mailadressen**. Bij medewerkers is veel meer buitgemaakt: naast naam, adres, e-mailadres en telefoonnummer ook de **geboortedatum, informatie over het dienstverband, het salaris** en de naam van het pensioenfonds, [schrijft The Record](https://therecord.media/australia-post-hacked-employee-customer-data-breached). Volgens Australia Post zitten er geen bank- of creditcardgegevens of kopieën van identiteitsbewijzen bij.\n\nHoe de aanvallers binnenkwamen, welke systemen zijn geraakt en of er losgeld is geëist, heeft Australia Post niet bekendgemaakt. De post- en pakketbezorging gaat gewoon door.\n\n## Waarom zijn de gegevens van medewerkers zo gevoelig?\n\nMet geboortedatum, telefoonnummer en salaris kan een oplichter zich heel geloofwaardig voordoen als collega, als de afdeling HR of als de salarisadministratie. Een deskundige waarschuwt in The Record dat aanvallers zo een identiteitscontrole bij de helpdesk kunnen doorstaan of iemand kunnen overhalen om een wachtwoord te resetten.\n\n## Wat betekent dit voor Nederland?\n\nVoor Nederlanders is het directe risico klein, tenzij je in Australië woont of daar pakketten verstuurt. Het patroon is wel herkenbaar: ook hier worden gegevens van bezorg- en verzendbedrijven gebruikt voor nepberichten over pakketten die 'niet bezorgd konden worden'. Deze week waarschuwde Action nog voor een [datalek bij verzendpartner Monta](/artikel/action-waarschuwt-klanten-voor-datalek-bij-verzendpartner-monta/), met precies dezelfde soort gegevens: naam, adres en e-mailadres.\n\nHet is het tweede grote datalek in Australië binnen een week. Supermarktketen [Woolworths meldde onlangs dat gegevens van tot 14 miljoen klanten](/artikel/woolworths-datalek-gegevens-van-tot-14-miljoen-australiers-buitgemaakt/) waren gestolen. Lees in onze gids [wat je doet na een datalek](/artikel/datalek-wat-nu/).",
+  "actions": [
+    "Ben je klant of medewerker van Australia Post? Wees extra alert op mails, sms'jes en telefoontjes die naar het datalek of je pakket verwijzen.",
+    "Geef nooit inloggegevens of verificatiecodes door aan iemand die belt namens HR, IT of de helpdesk.",
+    "Organisaties: laat de helpdesk bij een wachtwoordreset de identiteit controleren via een tweede, onafhankelijk kanaal.",
+    "Zet tweestapsverificatie aan op je belangrijkste accounts."
+  ],
+  "faq": [
+    {
+      "q": "Hoeveel mensen zijn getroffen door het datalek bij Australia Post?",
+      "a": "Vijf miljoen klanten en 335.000 huidige en voormalige medewerkers."
+    },
+    {
+      "q": "Zijn er betaalgegevens gestolen bij Australia Post?",
+      "a": "Nee. Volgens Australia Post zaten er geen bank- of creditcardgegevens en geen identiteitsbewijzen bij de gestolen gegevens."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Australia Post",
+    "datalek",
+    "Australië",
+    "medewerkers",
+    "salaris",
+    "phishing"
+  ],
+  "image_query": "parcel delivery",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Datalek Australische Post raakt gegevens van vijf miljoen mensen",
+      "url": "https://www.security.nl/posting/964939/Datalek+Australische+Post+raakt+gegevens+van+vijf+miljoen+mensen?channel=rss"
+    },
+    {
+      "name": "The Record",
+      "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
+      "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached"
+    }
+  ],
+  "published": "2026-12-08T18:25:11+00:00",
+  "model": "redactie"
+}

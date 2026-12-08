@@ -1,0 +1,76 @@
+{
+  "id": "20261208-sap-dicht-acht-kritieke-lekken-twee-met-maximale-score-10",
+  "slug": "sap-dicht-acht-kritieke-lekken-twee-met-maximale-score-10",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "SAP dicht acht kritieke lekken, twee met de maximale score 10",
+  "tldr": "SAP heeft op zijn maandelijkse patchdag 61 kwetsbaarheden verholpen, waarvan acht kritiek. Twee lekken in SAP Commerce Cloud en SAP BTP Kyma Runtime zijn zonder inloggen te misbruiken. Misbruik is nog niet bekend, maar SAP-systemen zijn een geliefd doelwit: installeer de updates snel.",
+  "meta_description": "SAP verhelpt 61 lekken op zijn patchdag van december, acht kritiek. Lekken in Commerce Cloud en BTP Kyma Runtime zijn zonder inloggen te misbruiken. Update snel.",
+  "body": "SAP heeft op zijn patchdag van december **38 nieuwe en bijgewerkte beveiligingsnotities** uitgebracht voor in totaal **61 kwetsbaarheden**, [meldt SecurityWeek](https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/). Acht lekken zijn kritiek, negentien hebben de beoordeling hoog. Ook het Nederlandse [NCSC waarschuwt](https://advisories.ncsc.nl/advisory?id=NCSC-2026-0538) voor de lekken.\n\n## Welke lekken zijn het gevaarlijkst?\n\nDe twee ernstigste lekken krijgen de maximale score van 10:\n\n- **CVE-2026-120171** in **SAP Commerce Cloud** (yForms): door een ontbrekende autorisatiecontrole kan een aanvaller zonder inloggen toegang krijgen, als bepaalde modules aanstaan en het onderdeel via internet bereikbaar is.\n- **CVE-2026-120164** in **SAP BTP Kyma Runtime** (API Gateway): door elkaar overlappende regels kan een aanvaller zonder inloggen bij een afgeschermde route komen en gegevens in de achterliggende systemen lezen en wijzigen.\n\nDaarnaast verhelpt SAP onder meer een lek in de SEEBURGER Business Integration Suite, die samenwerkt met SAP Global Trade Services (CVE-2026-40477, score 9,8). Daarmee kan een aanvaller zonder inloggen eigen code uitvoeren. Een lek in de SAP Cloud SDK voor JavaScript (CVE-2026-120166, score 9,6) kan via een gemanipuleerde API-specificatie leiden tot het uitvoeren van commando's en het stelen van inloggegevens. Verder zijn er kritieke lekken in **SAP HANA**, de **Web Dispatcher** en de certificaatcontrole van Commerce Cloud.\n\n## Worden de lekken al misbruikt?\n\nVolgens SecurityWeek meldt SAP niets over misbruik. Toch is snel patchen verstandig. SAP-systemen bevatten vaak de belangrijkste bedrijfsgegevens, zoals financiën, voorraad en personeelsdata, en aanvallers richten zich steeds vaker op bekende lekken direct nadat een patch uitkomt. Vorige maand zagen we hoe snel dat kan gaan bij [lekken in Java-software](/artikel/java4shell-lek-in-java-update-nu-crowdstrike-ziet-activiteit-na-inbraak/).",
+  "actions": [
+    "Breng in kaart welke SAP-producten je gebruikt, in het bijzonder Commerce Cloud, BTP Kyma Runtime, HANA, Web Dispatcher en Global Trade Services.",
+    "Installeer de beveiligingsnotities van december met voorrang voor de lekken met score 9 of hoger.",
+    "Zorg dat SAP-onderdelen niet onnodig via internet bereikbaar zijn.",
+    "Controleer logboeken op ongebruikelijke toegang tot API's en beheerfuncties."
+  ],
+  "faq": [
+    {
+      "q": "Welke SAP-lekken zijn het ernstigst?",
+      "a": "CVE-2026-120171 in SAP Commerce Cloud en CVE-2026-120164 in SAP BTP Kyma Runtime. Beide krijgen de maximale score 10 en zijn zonder inloggen te misbruiken."
+    },
+    {
+      "q": "Worden de SAP-lekken van december al misbruikt?",
+      "a": "Volgens SecurityWeek meldt SAP geen misbruik. Omdat SAP-systemen een populair doelwit zijn, is snel updaten toch verstandig."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "SAP",
+    "patchdag",
+    "Commerce Cloud",
+    "BTP Kyma",
+    "HANA",
+    "kwetsbaarheden"
+  ],
+  "image_query": "server room",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-120164",
+    "CVE-2026-120166",
+    "CVE-2026-120171",
+    "CVE-2026-120172",
+    "CVE-2026-40477"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "SecurityWeek",
+      "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+      "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/"
+    },
+    {
+      "name": "NCSC",
+      "title": "NCSC-2026-0538 Kwetsbaarheden verholpen in SAP-producten",
+      "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0538"
+    }
+  ],
+  "published": "2026-12-08T18:25:11+00:00",
+  "model": "redactie"
+}
