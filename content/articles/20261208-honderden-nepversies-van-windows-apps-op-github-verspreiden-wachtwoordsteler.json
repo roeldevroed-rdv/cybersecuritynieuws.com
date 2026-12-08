@@ -52,7 +52,15 @@
     "malware"
   ],
   "image_query": "laptop computer download",
-  "image": null,
+  "image": {
+    "id": 2531028,
+    "file": "honderden-nepversies-van-windows-apps-op-github-verspreiden-wachtwoordsteler.jpg",
+    "alt": "Honderden nepversies van Windows-apps op GitHub verspreiden wachtwoordsteler",
+    "credit": "geralt",
+    "credit_url": "https://pixabay.com/users/geralt-9301/",
+    "page_url": "https://pixabay.com/photos/cloud-infrastructure-disk-space-2531028/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

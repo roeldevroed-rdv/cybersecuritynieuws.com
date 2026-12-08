@@ -53,7 +53,15 @@
     "LLM"
   ],
   "image_query": "login security keyboard",
-  "image": null,
+  "image": {
+    "id": 3938434,
+    "file": "hacker-met-ai-hulp-breekt-in-bij-apereo-cas-servers-en-steelt-9000-mfa-geheimen.jpg",
+    "alt": "Hacker met AI-hulp breekt in bij Apereo CAS-servers en steelt 9000 MFA-geheimen",
+    "credit": "geralt",
+    "credit_url": "https://pixabay.com/users/geralt-9301/",
+    "page_url": "https://pixabay.com/photos/registration-log-in-keyboard-hand-3938434/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,
