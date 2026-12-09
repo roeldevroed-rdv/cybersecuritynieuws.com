@@ -49,7 +49,15 @@
     "hack"
   ],
   "image_query": "data center servers",
-  "image": null,
+  "image": {
+    "id": 2653041,
+    "file": "hack-bij-cloudaanbieder-latitude-sh-leidt-tot-inbraak-op-klantservers.jpg",
+    "alt": "Hack bij cloudaanbieder Latitude.sh leidt tot inbraak op klantservers",
+    "credit": "tstokes",
+    "credit_url": "https://pixabay.com/users/tstokes-6199331/",
+    "page_url": "https://pixabay.com/photos/computers-information-technology-2653041/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
