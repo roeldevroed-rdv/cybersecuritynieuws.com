@@ -1,0 +1,88 @@
+{
+  "id": "20261209-bitdefender-wie-zijn-ze-en-wat-doen-ze",
+  "slug": "bitdefender-wie-zijn-ze-en-wat-doen-ze",
+  "type": "gids",
+  "topic_id": null,
+  "title": "Bitdefender: wie zijn ze en wat doen ze?",
+  "tldr": "Bitdefender is een Roemeens beveiligingsbedrijf uit Boekarest, in 2001 opgericht door Florin Talpeș. Het maakt antivirussoftware voor thuisgebruikers en levert bedrijven beveiliging via het platform GravityZone, ook als beheerde dienst (MDR). De oprichters hebben nog altijd de meerderheid van de aandelen.",
+  "meta_description": "Bitdefender uitgelegd: het Roemeense securitybedrijf van Florin Talpeș, de producten voor thuis en zakelijk, GravityZone en recente overnames. Een neutraal profiel.",
+  "body": "Bitdefender is een beveiligingsbedrijf met het hoofdkantoor in **Boekarest**, de hoofdstad van Roemenië, en een Amerikaans hoofdkantoor in Santa Clara, Californië, [aldus het bedrijf zelf](https://www.bitdefender.com/sv-se/company/about-us). Het werd in 2001 opgericht door **Florin Talpeș**, die nog altijd topman is, [meldt Wikipedia](https://en.wikipedia.org/wiki/Bitdefender). De wortels liggen eerder: de software ontstond bij SOFTWIN, een van de eerste private softwarebedrijven in Roemenië, dat Talpeș in 1990 met zijn vrouw Măriuca oprichtte. Volgens Wikipedia werken er inmiddels meer dan 2.000 mensen.\n\n## Wie is de eigenaar?\n\nBitdefender is niet beursgenoteerd. In 2017 kocht de Londense investeerder **Vitruvian Partners** ongeveer 30 procent van de aandelen, [meldde SecurityWeek](https://www.securityweek.com/bitdefender-valued-600-million-after-vitruvian-partners-investment/). Het bedrijf werd daarbij gewaardeerd op meer dan 600 miljoen dollar. De oprichters Florin en Măriuca Talpeș hielden de meerderheid. Daarmee is Bitdefender een van de grote onafhankelijke Europese spelers, naast bijvoorbeeld [ESET](/artikel/eset-wie-zijn-ze-en-wat-doen-ze/).\n\n## Wat doet Bitdefender precies?\n\nHet aanbod valt grofweg in twee delen:\n\n- **thuisgebruikers**: antivirus en internetbeveiliging voor Windows, Mac, Android en iOS, plus extra's zoals een vpn en bescherming tegen identiteitsfraude;\n- **zakelijk**: het platform **GravityZone**, voor beveiliging van werkplekken, servers en cloudomgevingen, met detectie en respons (XDR). Bitdefender levert dat ook als beheerde dienst (MDR), waarbij eigen analisten meekijken.\n\nDe technologie van Bitdefender zit daarnaast in producten van andere beveiligingsbedrijven, die de scanmotor in licentie nemen.\n\n## Welke overnames deed Bitdefender?\n\nIn 2023 kocht Bitdefender het Singaporese cloudbeveiligingsbedrijf Horangi. In juni 2025 volgde [Mesh Security](https://www.bitdefender.com/en-us/news/bitdefender-to-acquire-mesh-security-expanding-its-email-security-capabilities), een specialist in e-mailbeveiliging. Die techniek is opgenomen in GravityZone en de MDR-dienst. Eerder dat jaar nam Bitdefender ook een distributeur in Maleisië over om in Azië te groeien.\n\n## Voor wie is Bitdefender interessant?\n\nBitdefender richt zich op thuisgebruikers en op bedrijven van klein tot groot. Voor het mkb is vooral de combinatie van werkplekbeveiliging met een beheerde dienst interessant, omdat weinig kleine bedrijven zelf een beveiligingsteam hebben. Lees ook onze gids [wat ransomware is](/artikel/wat-is-ransomware/) om te zien waartegen zulke software moet beschermen.",
+  "actions": [
+    "Gebruik je Bitdefender? Zorg dat automatische updates aanstaan, zowel voor het programma als voor de detectiegegevens.",
+    "Zakelijk: houd GravityZone en de agents op alle apparaten up-to-date en controleer regelmatig of geen apparaten zijn uitgevallen.",
+    "Vergelijk bij een keuze niet alleen de prijs, maar ook ondersteuning, beheer en onafhankelijke testresultaten.",
+    "Controleer waar je gegevens worden verwerkt en of dat past bij AVG en NIS2."
+  ],
+  "faq": [
+    {
+      "q": "Uit welk land komt Bitdefender?",
+      "a": "Uit Roemenië. Het hoofdkantoor staat in Boekarest; het Amerikaanse hoofdkantoor in Santa Clara, Californië."
+    },
+    {
+      "q": "Wie is de eigenaar van Bitdefender?",
+      "a": "De oprichters Florin en Măriuca Talpeș hebben de meerderheid van de aandelen. Investeerder Vitruvian Partners kocht in 2017 ongeveer 30 procent."
+    },
+    {
+      "q": "Wat is GravityZone?",
+      "a": "Het zakelijke beveiligingsplatform van Bitdefender, voor werkplekken, servers en cloudomgevingen, met detectie en respons. Het is ook als beheerde dienst (MDR) te krijgen."
+    }
+  ],
+  "category": "markt",
+  "labels": {
+    "regio": [
+      "Europa"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft",
+      "Apple",
+      "Android"
+    ]
+  },
+  "keywords": [
+    "Bitdefender",
+    "GravityZone",
+    "antivirus",
+    "Roemenië",
+    "Florin Talpeș",
+    "MDR",
+    "Mesh Security"
+  ],
+  "image_query": "computer antivirus security",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Wikipedia",
+      "title": "Bitdefender",
+      "url": "https://en.wikipedia.org/wiki/Bitdefender"
+    },
+    {
+      "name": "Bitdefender",
+      "title": "About us",
+      "url": "https://www.bitdefender.com/sv-se/company/about-us"
+    },
+    {
+      "name": "SecurityWeek",
+      "title": "Bitdefender Valued at $600 Million After Vitruvian Partners Investment",
+      "url": "https://www.securityweek.com/bitdefender-valued-600-million-after-vitruvian-partners-investment/"
+    },
+    {
+      "name": "Bitdefender",
+      "title": "Bitdefender to acquire Mesh Security",
+      "url": "https://www.bitdefender.com/en-us/news/bitdefender-to-acquire-mesh-security-expanding-its-email-security-capabilities"
+    }
+  ],
+  "published": "2026-12-09T06:27:33+00:00",
+  "model": "redactie"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "20261209-anthropic-verbiedt-gebruik-claude-voor-kraken-van-versleuteling",
+  "slug": "anthropic-verbiedt-gebruik-claude-voor-kraken-van-versleuteling",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Anthropic verbiedt gebruik Claude voor kraken van versleuteling",
+  "tldr": "AI-bedrijf Anthropic verbiedt het gebruik van zijn Claude-modellen voor het ontwikkelen van nieuwe aanvallen op veelgebruikte versleuteling. Aanleiding zijn zwakke plekken in versleuteling die Anthropic en OpenAI met hun AI-modellen vonden. Volgens de Amerikaanse overheid is er geen directe, brede dreiging.",
+  "meta_description": "Anthropic verbiedt het gebruik van Claude voor nieuwe aanvallen op versleuteling, na zwakke plekken die AI-modellen vonden. Wat betekent dit voor jouw organisatie?",
+  "body": "AI-bedrijf **Anthropic** verbiedt vanaf nu het gebruik van zijn Claude-modellen voor het ontwikkelen van nieuwe of betere methoden om veelgebruikte **versleuteling te kraken**, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/). Ook de [NOS](https://nos.nl/l/2642961) bericht erover. Het verbod geldt ook voor het oplossen van de wiskundige problemen waarop die versleuteling rust.\n\n## Wat verandert er?\n\nAnthropic heeft zijn gebruiksvoorwaarden aangepast en extra beveiliging in de modellen ingebouwd. Het verbod geldt voor aanvallen op bestaande versleuteling, op de nieuwe post-kwantumalgoritmes en op beveiligde communicatieprotocollen. Ook onderzoekers in het verificatieprogramma van Anthropic vallen eronder.\n\nWat wel mag: lekken zoeken in software die versleuteling gebruikt, onveilige instellingen verbeteren en versleuteling toevoegen aan apps. Anthropic erkent dat de beveiliging soms ten onrechte legitiem wiskundig onderzoek kan blokkeren, maar verwacht dat minder dan 0,006 procent van de gesprekken wordt geraakt.\n\n## Waarom nu?\n\nVorige week maakten Anthropic en OpenAI bekend dat hun AI-modellen [zwakke plekken in internetversleuteling](/artikel/openai-en-anthropic-ai-modellen-vonden-zwakke-plekken-in-internetversleuteling/) hadden gevonden, in de wiskunde zelf en niet in software. Volgens The New York Times gaat het om een aanval op **elliptische-curvecryptografie (ECC)**. Welke variant precies, is niet bekendgemaakt. Google kondigde al aan dat Chrome vanaf maart [geen certificaten van P-256-sleutels](/artikel/chrome-vertrouwt-vanaf-maart-geen-certificaten-van-p-256-ca-sleutels-meer/) van certificaatautoriteiten meer vertrouwt, maar niemand heeft bevestigd dat P-256 zelf zwak is.\n\nDe Amerikaanse overheid stelt dat er **geen directe, brede dreiging** is voor de versleuteling die nu wordt gebruikt. Wel drong de NSA eerder aan op een snellere overstap naar post-kwantumcryptografie. Ook het Nederlandse NCSC adviseert organisaties zich [nu al voor te bereiden](/artikel/ncsc-bereid-je-voor-op-kwantumcomputers-die-huidige-versleuteling-kraken/).",
+  "actions": [
+    "Breng in kaart waar je organisatie versleuteling gebruikt, zoals certificaten, vpn's en opgeslagen gegevens.",
+    "Volg de adviezen van het NCSC over de overstap naar post-kwantumcryptografie.",
+    "Gebruik je certificaten met P-256-sleutels? Bespreek met je leverancier of certificaatautoriteit wanneer je overstapt.",
+    "Kies bij nieuwe systemen voor leveranciers die snel van algoritme kunnen wisselen (crypto-agility)."
+  ],
+  "faq": [
+    {
+      "q": "Wat verbiedt Anthropic precies?",
+      "a": "Het gebruik van Claude om nieuwe of betere methoden te ontwikkelen om veelgebruikte versleuteling te kraken, of de wiskundige problemen op te lossen waarop die rust."
+    },
+    {
+      "q": "Is mijn versleuteling nu onveilig?",
+      "a": "Volgens de Amerikaanse overheid is er geen directe, brede dreiging. Welke vorm van versleuteling zwak zou zijn, is niet bekendgemaakt. Voorbereiden op de overstap naar post-kwantumcryptografie blijft verstandig."
+    }
+  ],
+  "category": "ai",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "Anthropic",
+    "Claude",
+    "versleuteling",
+    "cryptografie",
+    "ECC",
+    "P-256",
+    "post-kwantum"
+  ],
+  "image_query": "encryption code",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"
+    },
+    {
+      "name": "NOS",
+      "title": "Anthropic verbiedt gebruik AI-modellen voor kraken van versleutelde data",
+      "url": "https://nos.nl/l/2642961"
+    }
+  ],
+  "published": "2026-12-09T06:27:33+00:00",
+  "model": "redactie"
+}
