@@ -73,8 +73,15 @@
       "name": "Fortra",
       "title": "Statusmelding Cobalt Strike",
       "url": "https://status.fortra.com/incidents/563daeea-043f-4ecb-9a16-f1dd19c77974"
+    },
+    {
+      "name": "Dark Reading",
+      "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack"
     }
   ],
   "published": "2026-12-08T08:24:55+00:00",
-  "model": "redactie"
+  "model": "redactie",
+  "updated": "2026-12-09T23:40:00+01:00",
+  "update_note": "Fortra bevestigt nu dat het om een cyberaanval ging, met een door AI ondersteund onderdeel. Details over de aanval geeft het bedrijf nog steeds niet."
 }

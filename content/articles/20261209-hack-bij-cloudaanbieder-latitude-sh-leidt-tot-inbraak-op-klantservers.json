@@ -1,0 +1,68 @@
+{
+  "id": "20261209-hack-bij-cloudaanbieder-latitude-sh-leidt-tot-inbraak-op-klantservers",
+  "slug": "hack-bij-cloudaanbieder-latitude-sh-leidt-tot-inbraak-op-klantservers",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Hack bij cloudaanbieder Latitude.sh leidt tot inbraak op klantservers",
+  "tldr": "Cloudaanbieder Latitude.sh, onderdeel van Megaport, is gehackt. De aanvaller kwam bij een database met klantgegevens en kreeg toegang tot twintig fysieke servers van klanten, waarvan vijf echt zijn gecompromitteerd. Nog 3.000 servers worden onderzocht. Klanten moeten hun rootwachtwoorden wijzigen, SSH-sleutels controleren en geheimen vervangen.",
+  "meta_description": "Hack bij cloudaanbieder Latitude.sh: aanvaller kwam bij klantdatabase en 20 klantservers. Klanten moeten wachtwoorden, SSH-sleutels en geheimen vervangen.",
+  "body": "Cloudaanbieder **Latitude.sh** is getroffen door een cyberaanval die ook servers van klanten heeft geraakt. Dat meldt [BleepingComputer](https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/). Latitude.sh verhuurt krachtige fysieke servers (bare metal) met CPU's en GPU's, virtuele machines en Kubernetes-omgevingen. Het bedrijf is sinds november 2025 onderdeel van het Australische Megaport.\n\n## Wat heeft de aanvaller gedaan?\n\nUit forensisch onderzoek blijkt dat de aanvaller toegang had tot een interne database met **klantgegevens**. Van de ongeveer 13.000 onderzochte klantservers werd op **twintig fysieke servers** ongeautoriseerde toegang gevonden. Vijf daarvan zijn daadwerkelijk gecompromitteerd. Nog eens 3.000 servers moeten worden onderzocht, dus het aantal getroffen klanten kan nog oplopen.\n\nMegaport meldde de aanval aan de Australische beurs en aan het Australian Cyber Security Centre. Getroffen klanten zijn rechtstreeks ingelicht. Het netwerk van Megaport zelf staat los van Latitude.sh en is volgens het bedrijf niet geraakt.\n\n## Welke maatregelen zijn genomen?\n\nUit voorzorg zijn alle inlogsleutels en wachtwoorden van gebruikers gereset. Delen van het platform zijn geïsoleerd: klanten konden tijdelijk niet bij de API en het beheerportaal, en virtuele machines werden stilgezet. Op 9 december waren API en portaal weer beperkt beschikbaar; het herstel van de virtuele machines was toen nog niet begonnen.\n\nDe aanval past in een reeks aanvallen op hosting- en cloudaanbieders. Eerder deze week schreven we over de inbraak bij [NHN Cloud](/artikel/zuid-koreaanse-cloudaanbieder-nhn-cloud-gehackt-via-lekken-in-nvidia-gpu-drivers/). Zulke aanbieders zijn aantrekkelijk: één inbraak kan toegang geven tot servers van veel klanten tegelijk. Gebruik daarom ook bij een cloudaanbieder altijd [tweestapsverificatie](/artikel/tweestapsverificatie/) en ga er niet van uit dat de aanbieder alles voor je beveiligt.",
+  "actions": [
+    "Klant van Latitude.sh? Wijzig direct de rootwachtwoorden van al je servers.",
+    "Controleer de bestanden met toegestane SSH-sleutels op onbekende sleutels en verwijder die.",
+    "Vervang API-sleutels, tokens en andere geheimen die op je servers staan.",
+    "Houd logboeken en netwerkverkeer van je servers extra in de gaten op verdachte activiteit."
+  ],
+  "faq": [
+    {
+      "q": "Zijn gegevens van klanten gestolen?",
+      "a": "De aanvaller had toegang tot een interne database met klantgegevens. Welke gegevens precies zijn ingezien of meegenomen, heeft het bedrijf niet gezegd."
+    },
+    {
+      "q": "Is Megaport zelf ook getroffen?",
+      "a": "Volgens Megaport niet. Het eigen netwerk en de diensten staan los van Latitude.sh en zijn niet geraakt."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Cloud",
+      "Linux"
+    ]
+  },
+  "keywords": [
+    "Latitude.sh",
+    "Megaport",
+    "cloudaanbieder",
+    "bare metal",
+    "SSH-sleutels",
+    "hosting",
+    "hack"
+  ],
+  "image_query": "data center servers",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"
+    }
+  ],
+  "published": "2026-12-09T22:24:13+00:00",
+  "model": "redactie"
+}
