@@ -43,7 +43,15 @@
     "sociale media"
   ],
   "image_query": "smartphone social media",
-  "image": null,
+  "image": {
+    "id": 292994,
+    "file": "oplichters-doen-zich-op-instagram-voor-als-fraudehelpdesk.jpg",
+    "alt": "Oplichters doen zich op Instagram voor als Fraudehelpdesk",
+    "credit": "LoboStudioHamburg",
+    "credit_url": "https://pixabay.com/users/LoboStudioHamburg-13838/",
+    "page_url": "https://pixabay.com/photos/phone-display-apps-applications-292994/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

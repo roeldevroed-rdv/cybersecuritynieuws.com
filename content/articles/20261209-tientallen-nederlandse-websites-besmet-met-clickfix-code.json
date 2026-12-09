@@ -48,7 +48,15 @@
     "malware"
   ],
   "image_query": "laptop website screen",
-  "image": null,
+  "image": {
+    "id": 593673,
+    "file": "tientallen-nederlandse-websites-besmet-met-clickfix-code.jpg",
+    "alt": "Tientallen Nederlandse websites besmet met ClickFix-code die bezoekers malware laat installeren",
+    "credit": "27707",
+    "credit_url": "https://pixabay.com/users/27707-27707/",
+    "page_url": "https://pixabay.com/photos/laptop-wordpress-wordpress-design-593673/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

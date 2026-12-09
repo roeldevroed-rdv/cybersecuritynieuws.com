@@ -47,7 +47,15 @@
     "cryptografie"
   ],
   "image_query": "dutch parliament building",
-  "image": null,
+  "image": {
+    "id": 5960363,
+    "file": "kamervragen-over-kraken-van-versleuteling-door-ai-bedrijven.jpg",
+    "alt": "Kamervragen over het kraken van versleuteling door AI-bedrijven",
+    "credit": "bubbiomarco",
+    "credit_url": "https://pixabay.com/users/bubbiomarco-20070915/",
+    "page_url": "https://pixabay.com/photos/parliament-building-illuminated-5960363/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
