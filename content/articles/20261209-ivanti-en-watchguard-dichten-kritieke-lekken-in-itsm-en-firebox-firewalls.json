@@ -1,0 +1,76 @@
+{
+  "id": "20261209-ivanti-en-watchguard-dichten-kritieke-lekken-in-itsm-en-firebox-firewalls",
+  "slug": "ivanti-en-watchguard-dichten-kritieke-lekken-in-itsm-en-firebox-firewalls",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Ivanti en WatchGuard dichten kritieke lekken in ITSM en Firebox-firewalls",
+  "tldr": "Ivanti heeft een lek met de maximale score 10 gedicht in zijn IT Service Management-software, waarmee aanvallers zonder inloggen code kunnen uitvoeren. WatchGuard verhelpt 46 kwetsbaarheden in Fireware OS en System Manager. Misbruik is bij beide nog niet gezien, maar Ivanti en firewalls zijn geliefde doelwitten.",
+  "meta_description": "Ivanti dicht lek met score 10 in ITSM, WatchGuard verhelpt 46 lekken in Fireware OS en System Manager. Nog geen misbruik bekend, maar update je systemen snel.",
+  "body": "Ivanti en WatchGuard hebben updates uitgebracht voor ernstige lekken in hun zakelijke software en firewalls, [meldt The Hacker News](https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html). Tegelijk kwam SAP met updates voor twee lekken met de maximale score; daarover schreven we [gisteren al](/artikel/sap-dicht-acht-kritieke-lekken-twee-met-maximale-score-10/).\n\n## Wat is er mis bij Ivanti?\n\nHet ernstigste lek, **CVE-2026-126124**, zit in **Ivanti IT Service Management (ITSM)** en krijgt de maximale score van **10**. Door een fout in de verwerking van gegevens (deserialisatie) kan een aanvaller op afstand en zonder in te loggen code uitvoeren op de server. Volgens Ivanti zijn cloudomgevingen al op 8 november bijgewerkt. Beheerders van een eigen installatie (versies 2025.3, 2025.4, 2026.1 en 2026.2) moeten zelf de zogeheten 'Nov 2026 Security Patch' installeren, die ondanks de naam pas deze week verscheen.\n\nDaarnaast dicht Ivanti een lek in **Virtual Traffic Manager** (CVE-2026-141275, score 9,8) en drie SQL-injectielekken in ITSM met een score van 8,8. Ivanti zegt niet te weten van misbruik bij klanten.\n\n## Wat moet je weten over WatchGuard?\n\n**WatchGuard** verhelpt in totaal **46 kwetsbaarheden** in **Fireware OS**, het besturingssysteem van de Firebox-firewalls, en in de beheersoftware **WatchGuard System Manager**. Let op: alleen de firewalls bijwerken is niet genoeg, ook de beheerconsole heeft een update nodig. Er zijn geen tijdelijke oplossingen. WatchGuard heeft geen aanvallen gezien.\n\nFirewalls en beheersoftware van Ivanti zijn in het verleden vaak doelwit geweest van aanvallers, soms al binnen enkele dagen na een update. Wacht dus niet te lang. Lees in ons artikel over [actief misbruikte lekken](/actief-misbruikt/) welke kwetsbaarheden nu al worden aangevallen.",
+  "actions": [
+    "Gebruik je Ivanti ITSM op eigen servers? Installeer direct de Nov 2026 Security Patch voor jouw versie.",
+    "Werk Ivanti Virtual Traffic Manager bij naar de nieuwste versie.",
+    "Werk WatchGuard Firebox-firewalls bij naar de nieuwste Fireware OS-versie én update WatchGuard System Manager.",
+    "Zorg dat beheerinterfaces van firewalls en ITSM niet open op internet staan.",
+    "Controleer logboeken op ongebruikelijke inlogpogingen of nieuwe beheerdersaccounts."
+  ],
+  "faq": [
+    {
+      "q": "Welk Ivanti-lek is het ernstigst?",
+      "a": "CVE-2026-126124 in Ivanti IT Service Management, met de maximale score 10. Een aanvaller kan er zonder inloggen code mee uitvoeren."
+    },
+    {
+      "q": "Is het genoeg om alleen mijn WatchGuard-firewall bij te werken?",
+      "a": "Nee. Ook WatchGuard System Manager, de beheersoftware, heeft een update nodig. Er zijn geen tijdelijke oplossingen."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Firewalls & VPN"
+    ]
+  },
+  "keywords": [
+    "Ivanti",
+    "ITSM",
+    "WatchGuard",
+    "Firebox",
+    "Fireware",
+    "CVE-2026-126124",
+    "Virtual Traffic Manager"
+  ],
+  "image_query": "network firewall",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-126124",
+    "CVE-2026-141275"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Hacker News",
+      "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+      "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html"
+    },
+    {
+      "name": "Ivanti",
+      "title": "December 2026 Patch Tuesday",
+      "url": "https://www.ivanti.com/blog/december-2026-patch-tuesday"
+    }
+  ],
+  "published": "2026-12-09T08:25:24+00:00",
+  "model": "redactie"
+}
