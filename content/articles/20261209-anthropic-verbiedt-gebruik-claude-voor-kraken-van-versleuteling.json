@@ -45,7 +45,15 @@
     "post-kwantum"
   ],
   "image_query": "encryption code",
-  "image": null,
+  "image": {
+    "id": 4493783,
+    "file": "anthropic-verbiedt-gebruik-claude-voor-kraken-van-versleuteling.jpg",
+    "alt": "Anthropic verbiedt gebruik Claude voor kraken van versleuteling",
+    "credit": "PixxlTeufel",
+    "credit_url": "https://pixabay.com/users/PixxlTeufel-117549/",
+    "page_url": "https://pixabay.com/photos/matrix-data-network-software-code-4493783/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,

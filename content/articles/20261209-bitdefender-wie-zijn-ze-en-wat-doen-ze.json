@@ -54,7 +54,15 @@
     "Mesh Security"
   ],
   "image_query": "computer antivirus security",
-  "image": null,
+  "image": {
+    "id": 2296269,
+    "file": "bitdefender-wie-zijn-ze-en-wat-doen-ze.jpg",
+    "alt": "Bitdefender: wie zijn ze en wat doen ze?",
+    "credit": "VISHNU_KV",
+    "credit_url": "https://pixabay.com/users/VISHNU_KV-3192151/",
+    "page_url": "https://pixabay.com/photos/cyber-security-global-network-2296269/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
