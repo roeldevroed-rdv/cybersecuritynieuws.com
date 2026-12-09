@@ -1,0 +1,69 @@
+{
+  "id": "20261209-aanval-op-amerikaanse-waterbedrijven-raakte-2000-plcs-die-open-op-internet-stonden",
+  "slug": "aanval-op-amerikaanse-waterbedrijven-raakte-2000-plcs-die-open-op-internet-stonden",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Aanval op Amerikaanse waterbedrijven raakte 2.000 besturingskasten die open op internet stonden",
+  "tldr": "Bij een aanval op Amerikaanse waterbedrijven in juli kregen aanvallers toegang tot ruim 2.000 PLC's die zonder of met een standaardwachtwoord op internet stonden. Bij 300 daarvan plaatsten ze malware die procesinstellingen aanpaste. Meer dan honderd waterbedrijven moesten handmatig verder. Dat meldt Dragos. De les: zet industriële besturing nooit open op internet.",
+  "meta_description": "Aanvallers kaapten ruim 2.000 PLC's van Amerikaanse waterbedrijven die open op internet stonden, meldt Dragos. Zo bescherm je industriële besturing.",
+  "body": "Bij een aanval op Amerikaanse waterbedrijven afgelopen juli zijn ruim **2.000 PLC's** geraakt die voor iedereen op internet bereikbaar waren. Dat meldt het industriële securitybedrijf Dragos, schrijft [Security.NL](https://www.security.nl/posting/965111/%27Aanval+op+Amerikaanse+waterbedrijven+raakte+tweeduizend+online+PLC%27s%27). Naast waterbedrijven ging het ook om controllers van waterzuiverings-, olie-, gas- en productiebedrijven.\n\n## Wat is een PLC en waarom is dit gevaarlijk?\n\nEen PLC (programmable logic controller) is een kleine computer die fysieke processen aanstuurt. Waterbedrijven gebruiken ze bijvoorbeeld om pompen aan en uit te zetten, tanks te vullen en chemicaliën toe te voegen. Ook waarschuwen ze bij gevaarlijke situaties. Wie zo'n kast overneemt, kan dus echte installaties beïnvloeden.\n\n## Hoe ging de aanval?\n\nDe aanval verliep in twee golven. De PLC's hadden **geen wachtwoord of een standaardwachtwoord**. In de eerste golf stelden de aanvallers bij 2.000 controllers een nieuw wachtwoord in en veranderden ze de IP-adressen. Daardoor raakten beheerders het zicht op en de toegang tot hun eigen systemen kwijt.\n\nIn de tweede golf besmetten de aanvallers zo'n **300 PLC's met malware**. Die paste de waarden aan waarmee de controllers fysieke processen uitvoeren. Meer dan honderd waterbedrijven werden slachtoffer. Ze moesten overstappen op handmatige bediening en sommige gaven inwoners het advies om water te koken. Bij een deel van de bedrijven gingen systemen tijdelijk uit.\n\nVolgens Dragos is de gebruikte malware, Turntag, gemaakt door mensen met weinig vaardigheden en kennis van de processen. De malware heeft geen exploit of wachtwoord nodig: het enige wat nodig is, is dat de controller vanaf internet bereikbaar is. De Amerikaanse overheid riep waterbedrijven na de aanvallen op om hun PLC's direct offline te halen.\n\nDat maakt de aanval ook voor Nederlandse en Belgische bedrijven met industriële installaties relevant. Ook hier staan regelmatig besturingssystemen onbeveiligd online, bijvoorbeeld bij gemalen, fabrieken en installaties in gebouwen.",
+  "actions": [
+    "Controleer of PLC's, HMI's of andere besturingssystemen vanaf internet bereikbaar zijn, bijvoorbeeld via een externe scan of je leverancier.",
+    "Haal ze direct van internet; gebruik voor beheer op afstand een goed beveiligde VPN met tweestapsverificatie.",
+    "Stel overal een sterk, uniek wachtwoord in en verwijder standaardwachtwoorden.",
+    "Zorg dat je installaties ook handmatig te bedienen zijn en oefen dat.",
+    "Houd een overzicht bij van alle IP-adressen en instellingen, zodat je wijzigingen snel opmerkt."
+  ],
+  "faq": [
+    {
+      "q": "Zijn er ook Nederlandse waterbedrijven getroffen?",
+      "a": "Daarover zegt het onderzoek niets: het gaat om aanvallen op Amerikaanse organisaties. Maar elke PLC die zonder wachtwoord op internet staat, loopt hetzelfde risico."
+    },
+    {
+      "q": "Hadden de aanvallers een geavanceerd lek nodig?",
+      "a": "Nee. Volgens Dragos was de malware eenvoudig en had die geen exploit of inloggegevens nodig. Het enige vereiste was dat de controller via internet bereikbaar was."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [
+      "Industrie & OT",
+      "Energie"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "PLC",
+    "waterbedrijven",
+    "Dragos",
+    "Turntag",
+    "OT",
+    "industriële besturing",
+    "vitale infrastructuur"
+  ],
+  "image_query": "water treatment plant",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "'Aanval op Amerikaanse waterbedrijven raakte tweeduizend online PLC's'",
+      "url": "https://www.security.nl/posting/965111/%27Aanval+op+Amerikaanse+waterbedrijven+raakte+tweeduizend+online+PLC%27s%27"
+    }
+  ],
+  "published": "2026-12-09T16:24:36+00:00",
+  "model": "redactie"
+}
