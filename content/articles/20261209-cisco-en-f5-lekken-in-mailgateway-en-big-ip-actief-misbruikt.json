@@ -1,0 +1,94 @@
+{
+  "id": "20261209-cisco-en-f5-lekken-in-mailgateway-en-big-ip-actief-misbruikt",
+  "slug": "cisco-en-f5-lekken-in-mailgateway-en-big-ip-actief-misbruikt",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Lekken in Cisco-mailgateway en F5 BIG-IP actief misbruikt: update direct",
+  "tldr": "Aanvallers misbruiken twee kritieke lekken in netwerkapparatuur. Bij Cisco Secure Email Gateway (CVE-2026-131530) is één kwaadaardige e-mail genoeg om rootrechten te krijgen. Bij F5 BIG-IP APM met VDI-profiel (CVE-2026-145717) kan een aanvaller zonder inloggen code uitvoeren. Beide staan op de KEV-lijst van CISA. Updates zijn beschikbaar.",
+  "meta_description": "Lekken in Cisco Secure Email Gateway (CVE-2026-131530) en F5 BIG-IP APM (CVE-2026-145717) worden actief misbruikt. Installeer de updates en zoek naar sporen.",
+  "body": "Twee kritieke lekken in veelgebruikte netwerkapparatuur worden actief misbruikt. Het gaat om de **Cisco Secure Email Gateway** en **F5 BIG-IP Access Policy Manager (APM)**. Beide fabrikanten hebben updates uitgebracht. De Amerikaanse cyberdienst CISA heeft de lekken woensdag toegevoegd aan zijn lijst van actief misbruikte kwetsbaarheden.\n\n## Wat is er aan de hand bij Cisco?\n\nBij Cisco gaat het om **CVE-2026-131530**, meldt [Security.NL](https://www.security.nl/posting/965126/Cisco+waarschuwt+voor+kritiek+lek%3A+Secure+Email+Gateways+gehackt+via+e-mail). Aanvallers sturen een e-mail met verborgen code in de SMTP-headers. De antispam-functie van de gateway verwerkt die headers niet goed, waardoor de aanvaller als root commando's kan uitvoeren. Er hoeft niemand op iets te klikken: de mail hoeft alleen binnen te komen.\n\nCisco ontdekte het misbruik deze maand, maar zegt niet hoeveel organisaties zijn getroffen. In zijn [advies](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW) publiceert Cisco kenmerken (IoC's) om te controleren of je bent gehackt. Let op: met rootrechten kan een aanvaller sporen wissen. Cisco raadt daarom aan ook netwerk- en firewall-logs te bekijken. De gateway was dit jaar al vaker doelwit.\n\n## Wat is er aan de hand bij F5?\n\nBij F5 gaat het om **CVE-2026-145717** in BIG-IP APM, het onderdeel voor veilige toegang op afstand. Het lek treft alleen systemen waarop APM actief is en een profiel voor Virtual Desktop Infrastructure (VDI) is ingesteld. Een aanvaller kan dan zonder inloggen code laten uitvoeren via speciaal opgestelde netwerkverzoeken. Volgens het [NCSC](https://advisories.ncsc.nl/advisory?id=NCSC-2026-0552) meldt F5 dat het lek actief wordt misbruikt. De oplossing staat in F5-artikel [K000163963](https://my.f5.com/manage/s/article/K000163963).\n\nApparaten aan de rand van het netwerk, zoals mailgateways en VPN-systemen, zijn geliefde doelwitten. Ze staan per definitie open op internet en geven toegang tot het interne netwerk. Eerder deze week waarschuwden we al voor misbruik van het [NemesIIS-lek in Microsoft IIS](/artikel/nemesiis-lek-in-microsoft-iis-al-misbruikt-een-dag-na-de-patch/).",
+  "actions": [
+    "Gebruik je Cisco Secure Email Gateway? Installeer direct de update uit Cisco-advies cisco-sa-esa-code-inj-8zUTerfW.",
+    "Controleer de gateway op de IoC's van Cisco en bekijk ook netwerk- en firewall-logs.",
+    "Gebruik je F5 BIG-IP APM met een VDI-profiel? Installeer de oplossing uit F5-artikel K000163963.",
+    "Zie je sporen van misbruik? Ga ervan uit dat het apparaat is overgenomen en schakel een incidentresponsteam in."
+  ],
+  "faq": [
+    {
+      "q": "Moet een medewerker op de kwaadaardige e-mail klikken?",
+      "a": "Nee. Bij het Cisco-lek is het genoeg dat de e-mail door de gateway wordt verwerkt. De code zit verborgen in de headers van de mail."
+    },
+    {
+      "q": "Is elk F5 BIG-IP-systeem kwetsbaar?",
+      "a": "Nee. Alleen systemen waarop Access Policy Manager (APM) actief is en een VDI-profiel is ingesteld. Controleer je configuratie en installeer bij twijfel de update."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Firewalls & VPN"
+    ]
+  },
+  "keywords": [
+    "Cisco",
+    "Secure Email Gateway",
+    "CVE-2026-131530",
+    "F5",
+    "BIG-IP",
+    "APM",
+    "CVE-2026-145717",
+    "actief misbruikt"
+  ],
+  "image_query": "network switch cables",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": true,
+  "patch_available": true,
+  "exploited": true,
+  "cves": [
+    "CVE-2026-131530",
+    "CVE-2026-145717"
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-131530",
+      "product": "Cisco Secure Email Gateway"
+    },
+    {
+      "cve": "CVE-2026-145717",
+      "product": "F5 BIG-IP APM"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Cisco waarschuwt voor kritiek lek: Secure Email Gateways gehackt via e-mail",
+      "url": "https://www.security.nl/posting/965126/Cisco+waarschuwt+voor+kritiek+lek%3A+Secure+Email+Gateways+gehackt+via+e-mail"
+    },
+    {
+      "name": "Cisco",
+      "title": "Cisco Secure Email Gateway code injection advisory",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+    },
+    {
+      "name": "NCSC",
+      "title": "NCSC-2026-0552 Kwetsbaarheid verholpen in F5 Networks BIG-IP Access Policy Manager",
+      "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0552"
+    },
+    {
+      "name": "F5",
+      "title": "K000163963: BIG-IP APM vulnerability CVE-2026-145717",
+      "url": "https://my.f5.com/manage/s/article/K000163963"
+    }
+  ],
+  "published": "2026-12-09T18:24:57+00:00",
+  "model": "redactie"
+}

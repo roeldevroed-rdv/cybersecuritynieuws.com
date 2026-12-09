@@ -1,0 +1,76 @@
+{
+  "id": "20261209-hack-bij-tommy-booking-gegevens-van-81000-kampeerders-buitgemaakt",
+  "slug": "hack-bij-tommy-booking-gegevens-van-81000-kampeerders-buitgemaakt",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Hack bij reserveringssysteem Tommy: gegevens van 81.000 kampeerders buitgemaakt",
+  "tldr": "Hackers hebben ingebroken in Tommy 2.0, een reserveringssysteem dat veel Nederlandse campings en vakantieparken gebruiken. Ze maakten gegevens buit van zo'n 90.000 reserveringen van 81.000 gasten bij 864 parken. Criminelen sturen nu valse betaalverzoeken via e-mail en WhatsApp. Betaal nooit via een link die dreigt met annulering.",
+  "meta_description": "Hack bij reserveringssysteem Tommy: gegevens van 81.000 gasten van 864 campings en parken buitgemaakt. Pas op voor valse betaalverzoeken via WhatsApp en mail.",
+  "body": "Het reserveringssysteem Tommy 2.0, dat veel Nederlandse campings, vakantieparken en camperplaatsen gebruiken, is gehackt. Daarbij zijn gegevens buitgemaakt van ongeveer **90.000 reserveringen van 81.000 gasten** bij **864 recreatiebedrijven**. Dat maakte leverancier Tommy Booking Support woensdag bekend, meldt [NU.nl](https://www.nu.nl/economie/6419337/gegevens-van-kampeerders-buitgemaakt-bij-hack-van-boekingssysteem.html).\n\n## Hoe kwam de hack aan het licht?\n\nGasten meldden maandagavond 7 december vreemde WhatsApp-berichten die van hun vakantiepark leken te komen. Daarna ontdekte Tommy dat criminelen toegang hadden tot het systeem. Volgens het bedrijf is het lek dezelfde avond gedicht. Alleen reserveringen met een aankomstdatum tussen 7 december 2026 en 7 december 2027 zijn getroffen. Welke parken het zijn, maakt Tommy niet bekend.\n\nOver de gestolen gegevens zijn de berichten niet eensluidend. Volgens het [Reformatorisch Dagblad](https://www.rd.nl/artikel/reserveringssysteem-campings-en-vakantieparken-gehackt) gaat het om de naam van de gast en de verblijfsdata; andere media noemen ook contactgegevens en factuurinformatie. Tommy zegt dat adressen, geboortedata, wachtwoorden, bank- en betaalgegevens en gegevens van medereizigers níet zijn buitgemaakt.\n\n## Waar moet je op letten?\n\nCriminelen misbruiken de gegevens al. Ze sturen e-mails en WhatsApp-berichten die van het vakantiepark lijken te komen, waarschuwt [Campingtrend](https://www.campingtrend.nl/nieuws/let-op-valse-betaalverzoeken-van-campings-na-datalek/). Daarin staat dat je reservering binnen 24 uur wordt geannuleerd als je niet via een link betaalt. Omdat de oplichters je naam en verblijfsdata kennen, lijkt zo'n bericht heel echt.\n\nDit is een bekende vorm van [phishing](/artikel/wat-is-phishing/): druk zetten met een korte deadline. Heb je een vakantie geboekt bij een Nederlandse camping of een Nederlands park? Wees dan extra alert. Twijfel je, neem dan zelf contact op met het park via het telefoonnummer of de website die je al kent. Meer tips lees je in onze gids [mijn gegevens zitten in een datalek: wat nu?](/artikel/datalek-wat-nu/)",
+  "actions": [
+    "Betaal nooit via een link in een WhatsApp-bericht of e-mail die dreigt je reservering te annuleren.",
+    "Twijfel je? Bel het park zelf via het nummer op je bevestiging of de officiële website.",
+    "Al betaald via zo'n link? Neem direct contact op met je bank en doe aangifte.",
+    "Meld nepberichten bij de Fraudehelpdesk en blokkeer de afzender in WhatsApp."
+  ],
+  "faq": [
+    {
+      "q": "Zijn mijn bankgegevens gestolen?",
+      "a": "Volgens Tommy Booking Support niet. Ook adressen, geboortedata, wachtwoorden en gegevens van medereizigers zijn volgens het bedrijf niet buitgemaakt. Wel gaat het om je naam en verblijfsgegevens, en mogelijk contactgegevens."
+    },
+    {
+      "q": "Hoe weet ik of mijn camping Tommy gebruikt?",
+      "a": "Tommy maakt de getroffen parken niet bekend. Het gaat om reserveringen met aankomst tussen 7 december 2026 en 7 december 2027. Vraag het bij twijfel na bij je park, via een nummer dat je zelf opzoekt."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [
+      "Retail"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Tommy Booking Support",
+    "Tommy 2.0",
+    "campings",
+    "vakantieparken",
+    "datalek",
+    "WhatsApp-fraude",
+    "valse betaalverzoeken"
+  ],
+  "image_query": "camping tent nature",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NU.nl",
+      "title": "Gegevens van kampeerders buitgemaakt bij hack van boekingssysteem",
+      "url": "https://www.nu.nl/economie/6419337/gegevens-van-kampeerders-buitgemaakt-bij-hack-van-boekingssysteem.html"
+    },
+    {
+      "name": "Reformatorisch Dagblad",
+      "title": "Reserveringssysteem campings en vakantieparken gehackt",
+      "url": "https://www.rd.nl/artikel/reserveringssysteem-campings-en-vakantieparken-gehackt"
+    },
+    {
+      "name": "Campingtrend",
+      "title": "Let op valse betaalverzoeken van campings na datalek",
+      "url": "https://www.campingtrend.nl/nieuws/let-op-valse-betaalverzoeken-van-campings-na-datalek/"
+    }
+  ],
+  "published": "2026-12-09T18:24:57+00:00",
+  "model": "redactie"
+}
