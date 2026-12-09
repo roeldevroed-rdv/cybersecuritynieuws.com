@@ -46,7 +46,15 @@
     "leverancier"
   ],
   "image_query": "hospital corridor",
-  "image": null,
+  "image": {
+    "id": 1686956,
+    "file": "hackers-stelen-patientgegevens-van-epilepsie-en-slaapcentrum-sein.jpg",
+    "alt": "Hackers stelen patiëntgegevens van epilepsie- en slaapcentrum SEIN via leverancier",
+    "credit": "kalhh",
+    "credit_url": "https://pixabay.com/users/kalhh-86169/",
+    "page_url": "https://pixabay.com/photos/space-wall-lost-place-abandoned-1686956/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
