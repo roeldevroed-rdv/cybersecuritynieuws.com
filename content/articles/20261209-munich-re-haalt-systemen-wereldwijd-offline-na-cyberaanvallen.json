@@ -45,7 +45,15 @@
     "herverzekeraar"
   ],
   "image_query": "office building glass",
-  "image": null,
+  "image": {
+    "id": 8416953,
+    "file": "munich-re-haalt-systemen-wereldwijd-offline-na-cyberaanvallen.jpg",
+    "alt": "Munich Re haalt systemen wereldwijd offline na cyberaanvallen op groepsbedrijven",
+    "credit": "Wolfgang-1958",
+    "credit_url": "https://pixabay.com/users/Wolfgang-1958-32693390/",
+    "page_url": "https://pixabay.com/photos/skyscraper-building-facade-window-8416953/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

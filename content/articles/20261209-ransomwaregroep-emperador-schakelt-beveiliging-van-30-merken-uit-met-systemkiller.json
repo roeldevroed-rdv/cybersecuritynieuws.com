@@ -51,7 +51,15 @@
     "Nestlé"
   ],
   "image_query": "computer code dark",
-  "image": null,
+  "image": {
+    "id": 1873831,
+    "file": "ransomwaregroep-emperador-schakelt-beveiliging-van-30-merken-uit-met-systemkiller.jpg",
+    "alt": "Ransomwaregroep Emperador schakelt beveiliging van 30 merken uit met SystemKiller",
+    "credit": "Boskampi",
+    "credit_url": "https://pixabay.com/users/Boskampi-3788146/",
+    "page_url": "https://pixabay.com/photos/computer-computer-code-programming-1873831/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

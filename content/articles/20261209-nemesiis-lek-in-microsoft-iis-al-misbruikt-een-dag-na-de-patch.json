@@ -48,7 +48,15 @@
     "Microsoft"
   ],
   "image_query": "server room",
-  "image": null,
+  "image": {
+    "id": 7528011,
+    "file": "nemesiis-lek-in-microsoft-iis-al-misbruikt-een-dag-na-de-patch.jpg",
+    "alt": "NemesIIS-lek in Microsoft IIS al misbruikt, een dag na de patch",
+    "credit": "u_bc2fqtvsus",
+    "credit_url": "https://pixabay.com/users/u_bc2fqtvsus-30633182/",
+    "page_url": "https://pixabay.com/photos/tea-somilier-tea-room-tea-7528011/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,

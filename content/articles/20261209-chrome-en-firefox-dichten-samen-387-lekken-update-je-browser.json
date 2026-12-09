@@ -49,7 +49,15 @@
     "Edge"
   ],
   "image_query": "web browser laptop",
-  "image": null,
+  "image": {
+    "id": 616005,
+    "file": "chrome-en-firefox-dichten-samen-387-lekken-update-je-browser.jpg",
+    "alt": "Chrome en Firefox dichten samen 387 lekken: update je browser",
+    "credit": "Firmbee",
+    "credit_url": "https://pixabay.com/users/Firmbee-663163/",
+    "page_url": "https://pixabay.com/photos/office-freelancer-computer-business-616005/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,
