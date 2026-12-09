@@ -49,7 +49,15 @@
     "Virtual Traffic Manager"
   ],
   "image_query": "network firewall",
-  "image": null,
+  "image": {
+    "id": 8420370,
+    "file": "ivanti-en-watchguard-dichten-kritieke-lekken-in-itsm-en-firebox-firewalls.jpg",
+    "alt": "Ivanti en WatchGuard dichten kritieke lekken in ITSM en Firebox-firewalls",
+    "credit": "Techmanic",
+    "credit_url": "https://pixabay.com/users/Techmanic-40696901/",
+    "page_url": "https://pixabay.com/photos/ai-digital-art-ai-art-cyber-8420370/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,

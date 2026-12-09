@@ -53,7 +53,15 @@
     "CVE-2026-145705"
   ],
   "image_query": "server room",
-  "image": null,
+  "image": {
+    "id": 2476783,
+    "file": "twee-lekken-maken-iis-webservers-kwetsbaar-voor-overname-zonder-inloggen.jpg",
+    "alt": "Twee lekken maken IIS-webservers kwetsbaar voor overname zonder inloggen",
+    "credit": "Akela999",
+    "credit_url": "https://pixabay.com/users/Akela999-5825566/",
+    "page_url": "https://pixabay.com/photos/electrical-data-center-2476783/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,
