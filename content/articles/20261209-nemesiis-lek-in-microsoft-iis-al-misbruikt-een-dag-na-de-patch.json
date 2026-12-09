@@ -1,0 +1,74 @@
+{
+  "id": "20261209-nemesiis-lek-in-microsoft-iis-al-misbruikt-een-dag-na-de-patch",
+  "slug": "nemesiis-lek-in-microsoft-iis-al-misbruikt-een-dag-na-de-patch",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "NemesIIS-lek in Microsoft IIS al misbruikt, een dag na de patch",
+  "tldr": "Aanvallers misbruiken het NemesIIS-lek (CVE-2026-142748) in Microsoft .NET Framework al, één dag nadat Microsoft de update uitbracht. Dat melden de securitybedrijven Previdian, Defused en watchTowr. Met het lek kan een aanvaller zonder inloggen code uitvoeren op Windows-webservers met IIS en klassiek ASP.NET. Installeer de .NET Framework-update van december direct.",
+  "meta_description": "Het NemesIIS-lek (CVE-2026-142748) in .NET Framework wordt al misbruikt, een dag na de patch. Beheer je IIS-servers? Installeer de december-update direct.",
+  "body": "Het NemesIIS-lek in Microsoft .NET Framework wordt al bij aanvallen misbruikt. Dat melden de securitybedrijven Previdian, Defused en watchTowr volgens [Security.NL](https://www.security.nl/posting/965031/Nieuw+Microsoft+NemesIIS-lek+nu+al+misbruikt+bij+aanvallen). Microsoft bracht de update pas dinsdagavond uit, op Patch Tuesday. Details over de aanvallen, zoals wie erachter zitten of hoeveel servers zijn getroffen, zijn nog niet bekendgemaakt.\n\n## Wat kan een aanvaller met NemesIIS?\n\nNemesIIS, officieel **CVE-2026-142748**, heeft een ernstscore van **9,8 uit 10**. Een aanvaller stuurt één speciaal opgesteld verzoek naar een ASP.NET-applicatie op het .NET Framework. Daarmee kan hij code op de server uitvoeren, zonder in te loggen en zonder dat een gebruiker iets hoeft te doen. Volgens [watchTowr](https://watchtowr.com/intelligence/nemesiis-microsoft-iis-cve-2026-142748-faq/) werkt de aanval ook op een standaardinstallatie van IIS met ASP.NET, zonder eigen webapplicaties.\n\nMicrosoft had in zijn advies al gewaarschuwd dat misbruik op korte termijn werd verwacht. Dat is nu dus gebeurd. Omdat onderzoekers de werking van het lek al uitgebreid hebben beschreven, is de kans groot dat meer aanvallers volgen.\n\n## Welke servers lopen risico?\n\nHet gaat om Windows-servers met **IIS** waarop klassiek **ASP.NET** op het .NET Framework draait. Dat zijn veel webservers van bedrijven en overheden, vaak met oudere webapplicaties. ASP.NET Core en .NET 5 en nieuwer zijn niet kwetsbaar.\n\nDe oplossing zit in de beveiligingsupdate van december voor het **.NET Framework**. Na installatie moet de server opnieuw opstarten. Eerder beschreven we NemesIIS en het tweede IIS-lek, IIS2Bleed, in [dit artikel](/artikel/twee-lekken-maken-iis-webservers-kwetsbaar-voor-overname-zonder-inloggen/). Ook de [overige updates van Patch Tuesday](/artikel/patch-tuesday-december-microsoft-dicht-recordaantal-van-ruim-1500-lekken/) zijn belangrijk.",
+  "actions": [
+    "Installeer direct de .NET Framework-update van december op alle Windows-servers met IIS en start ze opnieuw op.",
+    "Begin met servers die vanaf internet bereikbaar zijn.",
+    "Controleer IIS-logboeken en de webmappen op onbekende bestanden of verdachte verzoeken sinds 8 december.",
+    "Zie je sporen van misbruik? Haal de server van het netwerk en schakel een incidentresponsteam in."
+  ],
+  "faq": [
+    {
+      "q": "Is mijn server kwetsbaar als ik ASP.NET Core gebruik?",
+      "a": "Nee. NemesIIS zit alleen in klassiek ASP.NET op het .NET Framework. ASP.NET Core en .NET 5 en nieuwer zijn niet kwetsbaar."
+    },
+    {
+      "q": "Is de Windows-update genoeg?",
+      "a": "Nee, de oplossing zit in de aparte beveiligingsupdate voor het .NET Framework. Controleer of die is geïnstalleerd en start de server daarna opnieuw op."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft"
+    ]
+  },
+  "keywords": [
+    "NemesIIS",
+    "CVE-2026-142748",
+    "IIS",
+    "ASP.NET",
+    ".NET Framework",
+    "actief misbruikt",
+    "Microsoft"
+  ],
+  "image_query": "server room",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": true,
+  "cves": [
+    "CVE-2026-142748"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Nieuw Microsoft NemesIIS-lek nu al misbruikt bij aanvallen",
+      "url": "https://www.security.nl/posting/965031/Nieuw+Microsoft+NemesIIS-lek+nu+al+misbruikt+bij+aanvallen"
+    },
+    {
+      "name": "watchTowr",
+      "title": "NemesIIS (CVE-2026-142748) FAQ",
+      "url": "https://watchtowr.com/intelligence/nemesiis-microsoft-iis-cve-2026-142748-faq/"
+    }
+  ],
+  "published": "2026-12-09T12:25:22+00:00",
+  "model": "redactie"
+}

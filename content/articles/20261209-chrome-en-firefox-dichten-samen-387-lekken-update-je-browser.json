@@ -1,0 +1,73 @@
+{
+  "id": "20261209-chrome-en-firefox-dichten-samen-387-lekken-update-je-browser",
+  "slug": "chrome-en-firefox-dichten-samen-387-lekken-update-je-browser",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Chrome en Firefox dichten samen 387 lekken: update je browser",
+  "tldr": "Google en Mozilla hebben updates uitgebracht die samen 387 kwetsbaarheden dichten, waarvan bijna 170 kritiek of hoog. Chrome alleen krijgt 273 oplossingen, waaronder zes kritieke lekken. Misbruik is nog niet gezien. Chrome werkt zichzelf bij, maar dat kan dagen duren: controleer het zelf.",
+  "meta_description": "Chrome en Firefox dichten samen 387 lekken, waarvan bijna 170 kritiek of hoog. Nog geen misbruik bekend. Zo controleer je of je browser is bijgewerkt.",
+  "body": "Google en Mozilla hebben nieuwe versies van Chrome en Firefox uitgebracht die samen **387 kwetsbaarheden** dichten. Bijna 170 daarvan zijn als kritiek of hoog beoordeeld. Volgens [SecurityWeek](https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/) is geen van de lekken al bij aanvallen misbruikt.\n\n## Wat is er in Chrome gedicht?\n\nChrome krijgt het grootste deel: **273 oplossingen**, meldt [Security.NL](https://www.security.nl/posting/965012/Google+patcht+ruim+tweehonderd+kwetsbaarheden+in+Chrome). Dat is geen record; in juni dichtte Google er zelfs 429. Zes van de lekken zijn kritiek. Bij zulke lekken kan het bezoeken van een gehackte of kwaadaardige website, of het zien van een besmette advertentie, al genoeg zijn om malware op je computer te krijgen.\n\nTwee kritieke lekken zitten in ANGLE, het onderdeel dat WebGL- en andere grafische inhoud verwerkt. Verdere details houdt Google voorlopig geheim, zodat gebruikers eerst kunnen updaten. De meeste lekken (175) vond Google zelf. Ook een onderzoeker van Anthropic vond er weer een groot aantal.\n\nDe veilige versie is **Chrome 159.0.8154.58/.59** voor Windows en macOS en 159.0.8154.58 voor Linux. Voor Microsoft Edge, dat op dezelfde basis draait, was bij publicatie nog geen update beschikbaar.\n\n## Hoe update je je browser?\n\nChrome en Firefox werken zichzelf automatisch bij, maar bij Chrome kan dat een paar dagen duren. Wil je de update direct? Ga in Chrome naar Instellingen > Over Chrome, of in Firefox naar Menu > Help > Over Firefox. De browser zoekt dan de nieuwste versie en vraagt je opnieuw op te starten.\n\nDeze week verschenen ook updates van onder meer [Microsoft](/artikel/patch-tuesday-december-microsoft-dicht-recordaantal-van-ruim-1500-lekken/) en [Adobe](/artikel/adobe-dicht-116-lekken-kritiek-lek-met-maximale-score-in-coldfusion/). Het is dus een goed moment om alles bij te werken.",
+  "actions": [
+    "Open in Chrome Instellingen > Over Chrome en herstart de browser na de update.",
+    "Open in Firefox Menu > Help > Over Firefox om de nieuwste versie te installeren.",
+    "Gebruik je Edge? Controleer de komende dagen via Instellingen > Over Microsoft Edge of er een update is.",
+    "Beheerders: rol de nieuwe browserversies snel uit via je beheertool."
+  ],
+  "faq": [
+    {
+      "q": "Worden deze lekken al misbruikt?",
+      "a": "Nee, volgens SecurityWeek is geen van de 387 lekken al bij aanvallen gebruikt. Toch is snel updaten verstandig, omdat aanvallers updates analyseren om lekken te vinden."
+    },
+    {
+      "q": "Welke Chrome-versie is veilig?",
+      "a": "Chrome 159.0.8154.58 of .59 voor Windows en macOS, en 159.0.8154.58 voor Linux."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Browsers",
+      "Google"
+    ]
+  },
+  "keywords": [
+    "Chrome",
+    "Firefox",
+    "browserupdate",
+    "Google",
+    "Mozilla",
+    "ANGLE",
+    "Edge"
+  ],
+  "image_query": "web browser laptop",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "SecurityWeek",
+      "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+      "url": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/"
+    },
+    {
+      "name": "Security.NL",
+      "title": "Google patcht ruim tweehonderd kwetsbaarheden in Chrome",
+      "url": "https://www.security.nl/posting/965012/Google+patcht+ruim+tweehonderd+kwetsbaarheden+in+Chrome"
+    }
+  ],
+  "published": "2026-12-09T12:25:22+00:00",
+  "model": "redactie"
+}

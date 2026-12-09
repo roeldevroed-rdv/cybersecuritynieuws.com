@@ -4,9 +4,9 @@
   "type": "nieuws",
   "topic_id": null,
   "title": "Twee lekken maken IIS-webservers kwetsbaar voor overname zonder inloggen",
-  "tldr": "Microsoft heeft deze week twee lekken gedicht waarmee aanvallers Windows-webservers met IIS kunnen overnemen. NemesIIS (CVE-2026-142748, score 9,8) zit in klassiek ASP.NET en werkt met één webverzoek, ook op een standaardinstallatie. IIS2Bleed (CVE-2026-145705) lekt geheugen en daarmee sleutels. Misbruik is nog niet gezien: installeer de updates nu.",
+  "tldr": "Microsoft heeft deze week twee lekken gedicht waarmee aanvallers Windows-webservers met IIS kunnen overnemen. NemesIIS (CVE-2026-142748, score 9,8) zit in klassiek ASP.NET en werkt met één webverzoek, ook op een standaardinstallatie. IIS2Bleed (CVE-2026-145705) lekt geheugen en daarmee sleutels. Update 9 december: NemesIIS wordt inmiddels actief misbruikt. Installeer de updates nu.",
   "meta_description": "NemesIIS en IIS2Bleed: twee lekken laten aanvallers IIS-webservers zonder inloggen overnemen. Microsoft heeft ze gedicht; installeer de updates van december nu.",
-  "body": "Beheerders van Windows-webservers met **IIS** moeten snel updaten. Microsoft heeft op Patch Tuesday van december twee lekken gedicht waarmee een aanvaller zo'n server kan overnemen zonder in te loggen, [meldt The Hacker News](https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html).\n\n## Wat is NemesIIS?\n\nHet ernstigste lek, **CVE-2026-142748**, heeft de naam **NemesIIS** gekregen en een score van **9,8 uit 10**. Het zit in klassiek **ASP.NET** op het .NET Framework. Eén speciaal opgesteld webverzoek is genoeg om code uit te voeren met de rechten van de IIS-werkprocessen. Volgens [watchTowr](https://watchtowr.com/intelligence/nemesiis-microsoft-iis-cve-2026-142748-faq/) werkt de aanval ook op een schone Windows-installatie waarop alleen IIS en ASP.NET aanstaan, zonder eigen webapplicaties. ASP.NET Core en .NET 5 en nieuwer zijn niet kwetsbaar.\n\nHet lek werd gevonden door Adam Kues van Searchlight Cyber, met hulp van AI-modellen van OpenAI. De oplossing zit in de beveiligingsupdate van december voor het **.NET Framework**, niet in de Windows-update voor HTTP.sys. Na installatie moet de server opnieuw opstarten.\n\n## Wat is IIS2Bleed?\n\nHet tweede lek, **CVE-2026-145705** of **IIS2Bleed**, zit in HTTP.sys, het Windows-onderdeel dat webverzoeken voor IIS afhandelt. Via een bepaald verzoek over HTTP/2 of HTTP/3 kan een aanvaller stukjes geheugen van de server uitlezen. Microsoft geeft het lek een score van 7,5, maar onderzoekers van HWG Sababa en [Equixly](https://equixly.com/blog/2026/12/08/iis2bleed-cve-2026-145705-how-an-http-sys-crash-became-rce-on-iis/) lieten in een testomgeving zien dat zo de geheime sleutels van een ASP.NET-applicatie kunnen uitlekken. Daarmee konden ze alsnog zonder inloggen commando's uitvoeren. Dat vraagt wel specifieke instellingen.\n\nVan geen van beide lekken is misbruik bekend. Maar gedetailleerde beschrijvingen zijn openbaar, dus dat kan snel veranderen. Lees ook ons overzicht van [Patch Tuesday december](/artikel/patch-tuesday-december-microsoft-dicht-recordaantal-van-ruim-1500-lekken/).",
+  "body": "Beheerders van Windows-webservers met **IIS** moeten snel updaten. Microsoft heeft op Patch Tuesday van december twee lekken gedicht waarmee een aanvaller zo'n server kan overnemen zonder in te loggen, [meldt The Hacker News](https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html).\n\n## Wat is NemesIIS?\n\nHet ernstigste lek, **CVE-2026-142748**, heeft de naam **NemesIIS** gekregen en een score van **9,8 uit 10**. Het zit in klassiek **ASP.NET** op het .NET Framework. Eén speciaal opgesteld webverzoek is genoeg om code uit te voeren met de rechten van de IIS-werkprocessen. Volgens [watchTowr](https://watchtowr.com/intelligence/nemesiis-microsoft-iis-cve-2026-142748-faq/) werkt de aanval ook op een schone Windows-installatie waarop alleen IIS en ASP.NET aanstaan, zonder eigen webapplicaties. ASP.NET Core en .NET 5 en nieuwer zijn niet kwetsbaar.\n\nHet lek werd gevonden door Adam Kues van Searchlight Cyber, met hulp van AI-modellen van OpenAI. De oplossing zit in de beveiligingsupdate van december voor het **.NET Framework**, niet in de Windows-update voor HTTP.sys. Na installatie moet de server opnieuw opstarten.\n\n## Wat is IIS2Bleed?\n\nHet tweede lek, **CVE-2026-145705** of **IIS2Bleed**, zit in HTTP.sys, het Windows-onderdeel dat webverzoeken voor IIS afhandelt. Via een bepaald verzoek over HTTP/2 of HTTP/3 kan een aanvaller stukjes geheugen van de server uitlezen. Microsoft geeft het lek een score van 7,5, maar onderzoekers van HWG Sababa en [Equixly](https://equixly.com/blog/2026/12/08/iis2bleed-cve-2026-145705-how-an-http-sys-crash-became-rce-on-iis/) lieten in een testomgeving zien dat zo de geheime sleutels van een ASP.NET-applicatie kunnen uitlekken. Daarmee konden ze alsnog zonder inloggen commando's uitvoeren. Dat vraagt wel specifieke instellingen.\n\nVan geen van beide lekken is misbruik bekend. Maar gedetailleerde beschrijvingen zijn openbaar, dus dat kan snel veranderen. Lees ook ons overzicht van [Patch Tuesday december](/artikel/patch-tuesday-december-microsoft-dicht-recordaantal-van-ruim-1500-lekken/).\n\n**Update:** NemesIIS wordt inmiddels actief misbruikt. Lees meer in [ons nieuwe bericht](/artikel/nemesiis-lek-in-microsoft-iis-al-misbruikt-een-dag-na-de-patch/).",
   "actions": [
     "Installeer de .NET Framework-update van december op alle servers met IIS en ASP.NET en start ze opnieuw op.",
     "Installeer ook de Windows-update van december voor HTTP.sys (CVE-2026-145705).",
@@ -65,7 +65,7 @@
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,
-  "exploited": false,
+  "exploited": true,
   "cves": [
     "CVE-2026-142748",
     "CVE-2026-145705"
@@ -91,10 +91,17 @@
       "name": "The Hacker News",
       "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
       "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
+    },
+    {
+      "name": "Security.NL",
+      "title": "Nieuw Microsoft NemesIIS-lek nu al misbruikt bij aanvallen",
+      "url": "https://www.security.nl/posting/965031/Nieuw+Microsoft+NemesIIS-lek+nu+al+misbruikt+bij+aanvallen"
     }
   ],
   "published": "2026-12-09T08:25:24+00:00",
   "model": "redactie",
   "linkedin": true,
-  "linkedin_tekst": "Beheert u Windows-webservers met IIS? Microsoft heeft twee lekken gedicht waarmee aanvallers zo'n server zonder inloggen kunnen overnemen. NemesIIS (CVE-2026-142748, score 9,8) in klassiek ASP.NET werkt met één webverzoek, ook op een standaardinstallatie. Misbruik is nog niet gezien, maar details zijn openbaar: installeer de .NET Framework- en Windows-updates van december. Alle details:"
+  "linkedin_tekst": "Beheert u Windows-webservers met IIS? Microsoft heeft twee lekken gedicht waarmee aanvallers zo'n server zonder inloggen kunnen overnemen. NemesIIS (CVE-2026-142748, score 9,8) in klassiek ASP.NET werkt met één webverzoek, ook op een standaardinstallatie. Misbruik is nog niet gezien, maar details zijn openbaar: installeer de .NET Framework- en Windows-updates van december. Alle details:",
+  "updated": "2026-12-09T13:40:00+01:00",
+  "update_note": "Het NemesIIS-lek (CVE-2026-142748) wordt inmiddels actief misbruikt, melden Previdian, Defused en watchTowr. Installeer de .NET Framework-update van december direct."
 }

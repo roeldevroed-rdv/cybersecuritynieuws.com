@@ -1,0 +1,70 @@
+{
+  "id": "20261209-ransomwaregroep-emperador-schakelt-beveiliging-van-30-merken-uit-met-systemkiller",
+  "slug": "ransomwaregroep-emperador-schakelt-beveiliging-van-30-merken-uit-met-systemkiller",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Ransomwaregroep Emperador schakelt beveiliging van 30 merken uit met SystemKiller",
+  "tldr": "De ransomwaregroep Emperador, die onlangs claimde Nestlé te hebben aangevallen, gebruikt een nieuw hulpmiddel dat beveiligingssoftware van minstens 30 leveranciers uitschakelt. SystemKiller misbruikt een echt, door Microsoft ondertekend stuurprogramma. Dat meldt Symantec. De groep heeft sinds augustus 63 slachtoffers op haar lekwebsite gezet.",
+  "meta_description": "Ransomwaregroep Emperador schakelt met SystemKiller beveiliging van 30 merken uit via een ondertekend Microsoft-stuurprogramma. Zo bescherm je je organisatie.",
+  "body": "De ransomwaregroep **Emperador** gebruikt een nieuw hulpmiddel om beveiligingssoftware uit te schakelen voordat bestanden worden versleuteld. Het programma heet **SystemKiller** en richt zich op producten van minstens 30 leveranciers, waaronder Microsoft, CrowdStrike, SentinelOne, Sophos, ESET en Bitdefender. Dat meldt [BleepingComputer](https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/) op basis van onderzoek van Symantec.\n\n## Hoe werkt SystemKiller?\n\nSystemKiller is een zogenoemde BYOVD-tool: *bring your own vulnerable driver*. De aanvallers installeren een echt stuurprogramma dat door Microsoft is ondertekend, KSLDriver.sys. Daarmee krijgen ze toegang tot de kern van Windows. Vanaf daar sluiten ze processen van beveiligingssoftware af, elke vijf seconden opnieuw, zodat die niet meer kunnen opstarten.\n\nHet hulpmiddel is een aangepaste versie van de opensourcetool DefenderKiller. Het bevat een lijst van 1.210 procesnamen. Symantec zag SystemKiller in minstens drie aanvallen van Emperador. Bij één aanval brak de groep in bij een financieel bedrijf en ging daarna door naar een technologiefabrikant uit dezelfde groep.\n\n## Wie is Emperador?\n\nDe groep is actief sinds ten minste augustus en heeft 63 slachtoffers op haar lekwebsite gezet. Onlangs claimde Emperador een aanval op [Nestlé](/artikel/nestle-onderzoekt-mogelijke-cyberaanval-hackers-claimen-bijna-een-miljoen-records/). De versleutelsoftware werkt op Windows en Linux en slaat twaalf landen uit de voormalige Sovjet-Unie over. Dat wijst mogelijk op een Russische herkomst.\n\nDe ransomware wist back-ups en schaduwkopieën, schakelt de Veilige modus uit en versleutelt ook netwerkschijven. Daarna volgt een losgeldeis in bitcoin of monero, met de dreiging om gestolen bestanden te publiceren. Volgens Symantec wijzen sommige scripts op ontwikkeling met hulp van AI. Meer over hoe zulke aanvallen werken lees je in onze gids [wat is ransomware](/artikel/wat-is-ransomware/).",
+  "actions": [
+    "Zet de lijst met geblokkeerde kwetsbare stuurprogramma's van Microsoft aan (Microsoft Vulnerable Driver Blocklist) en Geheugenintegriteit.",
+    "Laat je beveiligingssoftware alarm slaan als die onverwacht stopt, en controleer zulke meldingen direct.",
+    "Bewaar back-ups offline of onveranderbaar, zodat ransomware ze niet kan wissen.",
+    "Beperk beheerdersrechten: voor het laden van een stuurprogramma heeft een aanvaller die nodig."
+  ],
+  "faq": [
+    {
+      "q": "Werkt mijn virusscanner nog tegen Emperador?",
+      "a": "SystemKiller probeert beveiligingssoftware van minstens 30 merken uit te schakelen. Daarvoor heeft de aanvaller eerst beheerdersrechten nodig. Bescherming tegen kwetsbare stuurprogramma's en een melding als je beveiliging stopt maken het lastiger."
+    },
+    {
+      "q": "Wat is BYOVD?",
+      "a": "Bring your own vulnerable driver: aanvallers installeren een legitiem maar kwetsbaar stuurprogramma om diep in Windows toegang te krijgen en beveiliging uit te zetten."
+    }
+  ],
+  "category": "ransomware",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [
+      "Financieel",
+      "Industrie & OT"
+    ],
+    "technologie": [
+      "Microsoft"
+    ]
+  },
+  "keywords": [
+    "Emperador",
+    "SystemKiller",
+    "ransomware",
+    "BYOVD",
+    "Symantec",
+    "KSLDriver.sys",
+    "Nestlé"
+  ],
+  "image_query": "computer code dark",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/"
+    }
+  ],
+  "published": "2026-12-09T12:25:22+00:00",
+  "model": "redactie"
+}

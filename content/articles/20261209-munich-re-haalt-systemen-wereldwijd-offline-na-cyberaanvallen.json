@@ -1,0 +1,74 @@
+{
+  "id": "20261209-munich-re-haalt-systemen-wereldwijd-offline-na-cyberaanvallen",
+  "slug": "munich-re-haalt-systemen-wereldwijd-offline-na-cyberaanvallen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Munich Re haalt systemen wereldwijd offline na cyberaanvallen op groepsbedrijven",
+  "tldr": "Herverzekeraar Munich Re heeft al zijn systemen die met internet verbonden zijn wereldwijd offline gehaald na cyberaanvallen op meerdere groepsbedrijven. Ook verzekeraar ERGO en vermogensbeheerder MEAG zijn geraakt. Munich Re zet de systemen stap voor stap weer aan en onderzoekt of klantgegevens zijn buitgemaakt.",
+  "meta_description": "Munich Re haalt systemen wereldwijd offline na cyberaanvallen op groepsbedrijven, ook ERGO en MEAG. Het bedrijf onderzoekt of klantgegevens zijn gestolen.",
+  "body": "De Duitse herverzekeraar Munich Re heeft al zijn internetgekoppelde systemen wereldwijd offline gehaald na cyberaanvallen op meerdere bedrijven binnen de groep. Dat meldt [SecurityWeek](https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/). Het bedrijf onderzoekt of er klantgegevens zijn buitgemaakt.\n\n## Wat is er precies gebeurd?\n\nMunich Re ontdekte vorige week aanvallen op verschillende groepsbedrijven. Uit voorzorg zijn daarna alle systemen die met internet verbonden zijn uitgezet. Dat raakte Munich Re zelf, verzekeraar **ERGO** en vermogensbeheerder **MEAG**, meldt [Insurance Times](https://www.insurancetimes.co.uk/news/munich-re-took-systems-offline-after-cyber-attacks/1460558.article). Bij ERGO is online verkoop beperkt, maar andere verkoopkanalen werken nog.\n\nVolgens [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-07/munich-re-took-systems-offline-last-week-after-cyberattacks) is Munich Re begonnen met een gecontroleerde herstart. Systemen gaan stap voor stap weer aan, in volgorde van belang voor het bedrijf. Telefoon en e-mail werken volgens een woordvoerder nog en het werk gaat grotendeels door.\n\n## Wat weten we nog niet?\n\nMunich Re heeft niet gezegd wat voor aanvallen het zijn, welke bedrijven precies zijn getroffen of wanneer alles weer werkt. Ook is niet bevestigd of er gegevens zijn gestolen. Geen enkele hackersgroep heeft de aanval tot nu toe opgeëist.\n\nMunich Re is een van de grootste herverzekeraars ter wereld en is zelf een grote aanbieder van cyberverzekeringen. Dat maakt de aanval opvallend. Het snel afsluiten van internetverbindingen is een gebruikelijke maatregel om te voorkomen dat aanvallers zich verder door het netwerk verspreiden, bijvoorbeeld bij [ransomware](/artikel/wat-is-ransomware/).\n\nBen je klant van ERGO of een ander bedrijf van de groep? Er is nog niets bekend over gestolen gegevens. Wees wel alert op phishingmails of telefoontjes die naar de aanval verwijzen.",
+  "actions": [
+    "Ben je klant van ERGO of Munich Re? Wees alert op mails, sms'jes en telefoontjes die naar de cyberaanval verwijzen.",
+    "Klik niet op links in berichten over 'je polis' of 'je gegevens'; ga zelf naar de website of bel het bekende nummer.",
+    "Bedrijven: zorg voor een draaiboek om systemen snel en gecontroleerd van internet te halen bij een aanval.",
+    "Lees onze gids over wat je doet als je gegevens in een datalek zitten."
+  ],
+  "faq": [
+    {
+      "q": "Zijn er gegevens van klanten gestolen?",
+      "a": "Dat is nog niet bekend. Munich Re onderzoekt of klantgegevens zijn buitgemaakt en heeft daar nog niets over gezegd."
+    },
+    {
+      "q": "Welke bedrijven zijn getroffen?",
+      "a": "De offline gehaalde systemen raken Munich Re zelf, verzekeraar ERGO en vermogensbeheerder MEAG. Welke bedrijven precies zijn aangevallen, heeft Munich Re niet gezegd."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Europa"
+    ],
+    "doelgroep": [
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Munich Re",
+    "ERGO",
+    "MEAG",
+    "cyberaanval",
+    "verzekeraar",
+    "herverzekeraar"
+  ],
+  "image_query": "office building glass",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "SecurityWeek",
+      "title": "Cyberattacks Hit Several Munich Re Group Companies",
+      "url": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/"
+    },
+    {
+      "name": "Insurance Times",
+      "title": "Munich Re took systems offline after cyber attacks",
+      "url": "https://www.insurancetimes.co.uk/news/munich-re-took-systems-offline-after-cyber-attacks/1460558.article"
+    },
+    {
+      "name": "Bloomberg",
+      "title": "Munich Re Begins Gradual Restoration After Cyberattack-Induced Shutdown",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/munich-re-took-systems-offline-last-week-after-cyberattacks"
+    }
+  ],
+  "published": "2026-12-09T12:25:22+00:00",
+  "model": "redactie"
+}
