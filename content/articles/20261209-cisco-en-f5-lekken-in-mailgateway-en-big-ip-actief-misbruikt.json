@@ -48,7 +48,15 @@
     "actief misbruikt"
   ],
   "image_query": "network switch cables",
-  "image": null,
+  "image": {
+    "id": 3100049,
+    "file": "cisco-en-f5-lekken-in-mailgateway-en-big-ip-actief-misbruikt.jpg",
+    "alt": "Lekken in Cisco-mailgateway en F5 BIG-IP actief misbruikt: update direct",
+    "credit": "dlohner",
+    "credit_url": "https://pixabay.com/users/dlohner-4631193/",
+    "page_url": "https://pixabay.com/photos/sever-digitization-mainframe-3100049/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": true,
   "patch_available": true,

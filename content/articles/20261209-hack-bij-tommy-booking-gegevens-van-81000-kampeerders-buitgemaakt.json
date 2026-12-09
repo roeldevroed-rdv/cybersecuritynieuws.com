@@ -47,7 +47,15 @@
     "valse betaalverzoeken"
   ],
   "image_query": "camping tent nature",
-  "image": null,
+  "image": {
+    "id": 548022,
+    "file": "hack-bij-tommy-booking-gegevens-van-81000-kampeerders-buitgemaakt.jpg",
+    "alt": "Hack bij reserveringssysteem Tommy: gegevens van 81.000 kampeerders buitgemaakt",
+    "credit": "bhossfeld",
+    "credit_url": "https://pixabay.com/users/bhossfeld-612651/",
+    "page_url": "https://pixabay.com/photos/tent-camp-night-camping-stars-548022/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
