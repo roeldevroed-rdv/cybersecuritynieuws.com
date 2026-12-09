@@ -1,0 +1,66 @@
+{
+  "id": "20261209-kamervragen-over-kraken-van-versleuteling-door-ai-bedrijven",
+  "slug": "kamervragen-over-kraken-van-versleuteling-door-ai-bedrijven",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Kamervragen over het kraken van versleuteling door AI-bedrijven",
+  "tldr": "D66-Kamerleden willen van het kabinet weten wat het betekent als AI-bedrijven versleuteling kunnen kraken. Aanleiding is berichtgeving van het FD over Anthropic. Ze vragen onder meer hoe ver de overheid is met de overstap naar kwantumveilige versleuteling en of AI-bedrijven kwetsbaarheden vooraf met de overheid delen.",
+  "meta_description": "D66 stelt Kamervragen over het kraken van versleuteling door AI-bedrijven na FD-berichten over Anthropic. Hoe ver is de overheid met kwantumveilige encryptie?",
+  "body": "In de Tweede Kamer zijn vragen gesteld over het kraken van versleuteling door AI-bedrijven. De D66-Kamerleden El Boujdaini en Belhirch richten zich tot minister Van Weel van Justitie en Veiligheid en de staatssecretarissen Aerdts (Digitale Economie) en Van der Burg (Binnenlandse Zaken). Dat meldt [Security.NL](https://www.security.nl/posting/965068/Kamervragen+over+het+kraken+van+encryptie+door+AI-bedrijven).\n\n## Wat is de aanleiding?\n\nDe aanleiding is berichtgeving van het Financieele Dagblad dat Anthropic beveiliging zou hebben gekraakt die bedoeld is om bestand te zijn tegen kwantumcomputers. Eerder deze week schreven we al dat Anthropic het [gebruik van Claude voor het kraken van versleuteling heeft verboden](/artikel/anthropic-verbiedt-gebruik-claude-voor-kraken-van-versleuteling/). Wat er precies is ontdekt, is nog niet openbaar.\n\n## Wat willen de Kamerleden weten?\n\nDe Kamerleden willen weten wat de ontdekking betekent voor mensen en organisaties die op versleuteling vertrouwen, bijvoorbeeld bij internetbankieren. Ook vragen ze welke afspraken er zijn over het vooraf delen van zwakke plekken in cryptografie met de overheid, door AI-bedrijven en anderen.\n\nDaarnaast moet het kabinet uitleggen welke versleutelingsmethoden de Rijksoverheid kiest bij de overstap naar kwantumveilige versleuteling. De Kamerleden willen weten hoeveel rijksorganisaties al met die overstap zijn begonnen. En of de overheid nu al eist dat een versleutelingsmethode snel te vervangen is, zogenoemde *crypto-agility*.\n\nTot slot vragen ze of het kabinet wil onderzoeken hoe AI kan helpen om versleuteling van de overheid vroeg op zwakke plekken te testen. De bewindslieden hebben drie weken om de vragen te beantwoorden.\n\nVoor gewone gebruikers verandert er voorlopig niets. Internetbankieren en versleutelde apps werken zoals altijd. Organisaties doen er wel goed aan om in kaart te brengen waar ze versleuteling gebruiken, zodat ze die later snel kunnen vervangen.",
+  "actions": [
+    "Organisaties: maak een overzicht van waar je versleuteling gebruikt (certificaten, VPN, opslag, apps).",
+    "Vraag leveranciers naar hun plannen voor kwantumveilige versleuteling.",
+    "Kies waar mogelijk voor systemen waarin je de versleutelingsmethode makkelijk kunt vervangen.",
+    "Thuisgebruikers: houd apps en apparaten up-to-date; updates brengen nieuwe versleuteling vanzelf mee."
+  ],
+  "faq": [
+    {
+      "q": "Is internetbankieren nu nog veilig?",
+      "a": "Ja. Er is geen aanwijzing dat de versleuteling van internetbankieren nu is gekraakt. De Kamervragen gaan over wat zo'n ontdekking in de toekomst kan betekenen."
+    },
+    {
+      "q": "Wat is kwantumveilige versleuteling?",
+      "a": "Versleuteling die ook bestand moet zijn tegen toekomstige kwantumcomputers. Overheden en bedrijven stappen daar de komende jaren geleidelijk op over."
+    }
+  ],
+  "category": "overheid",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Kamervragen",
+    "versleuteling",
+    "encryptie",
+    "Anthropic",
+    "kwantumveilig",
+    "D66",
+    "cryptografie"
+  ],
+  "image_query": "dutch parliament building",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Kamervragen over het kraken van encryptie door AI-bedrijven",
+      "url": "https://www.security.nl/posting/965068/Kamervragen+over+het+kraken+van+encryptie+door+AI-bedrijven"
+    }
+  ],
+  "published": "2026-12-09T14:25:06+00:00",
+  "model": "redactie"
+}

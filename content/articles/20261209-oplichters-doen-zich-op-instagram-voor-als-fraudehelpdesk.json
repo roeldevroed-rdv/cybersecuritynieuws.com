@@ -1,0 +1,62 @@
+{
+  "id": "20261209-oplichters-doen-zich-op-instagram-voor-als-fraudehelpdesk",
+  "slug": "oplichters-doen-zich-op-instagram-voor-als-fraudehelpdesk",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Oplichters doen zich op Instagram voor als Fraudehelpdesk",
+  "tldr": "Oplichters benaderen mensen via privéberichten op Instagram en doen zich voor als medewerker van de Fraudehelpdesk. Ze vragen naar fraudezaken, persoonlijke gegevens of geldzaken, of sturen je naar een andere website. De echte Fraudehelpdesk benadert nooit zelf mensen via Instagram. Negeer zulke berichten en meld ze.",
+  "meta_description": "Oplichters doen zich via Instagram-berichten voor als de Fraudehelpdesk en vragen om gegevens. De echte Fraudehelpdesk doet dat nooit. Negeer en meld het.",
+  "body": "Oplichters doen zich op Instagram voor als de Fraudehelpdesk. Via privéberichten benaderen ze mensen en proberen ze hun vertrouwen te winnen. Daarvoor waarschuwt de Fraudehelpdesk zelf, meldt [Security.NL](https://www.security.nl/posting/965080/Oplichters+doen+zich+op+Instagram+voor+als+Fraudehelpdesk).\n\n## Wat doen de oplichters?\n\nDe nepmedewerkers stellen vragen over fraudezaken, persoonlijke gegevens of financiële zaken. Ook proberen ze mensen naar een andere website te sturen of over te halen gegevens te delen. Het is een bekende truc: wie al eens is opgelicht, of bang is dat te worden, vertrouwt een 'fraude-instantie' snel. Juist dan slaan oplichters nog een keer toe.\n\nDe echte Fraudehelpdesk is wel actief op Instagram, maar benadert mensen daar nooit één voor één over meldingen, bankzaken of lopende fraudezaken. Bij het schrijven van het bericht was het nepaccount nog steeds actief.\n\n## Waarom zie je dit soort oplichting vaker?\n\nOplichters doen zich steeds vaker voor als organisaties die juist helpen tegen fraude, zoals banken, de politie of de Fraudehelpdesk. Volgens de Fraudehelpdesk zelf kreeg die onlangs al [vier keer zoveel meldingen van valse mails en sms'jes](/artikel/fraudehelpdesk-krijgt-vier-keer-zoveel-meldingen-van-valse-mails-en-sms-jes/). Ook Meta ligt onder vuur: de Europese Commissie vindt dat het bedrijf [te weinig doet tegen oplichting](/artikel/europese-commissie-meta-schoot-tekort-tegen-oplichtingsadvertenties-op-facebook-en-instagram/) op Facebook en Instagram.\n\nDe Fraudehelpdesk roept mensen die zo'n bericht krijgen op om het te negeren, het te melden bij de Fraudehelpdesk en het nepaccount bij Instagram te rapporteren. Meer over het herkennen van oplichting lees je in onze gids [wat is phishing](/artikel/wat-is-phishing/).",
+  "actions": [
+    "Krijg je een privébericht van 'de Fraudehelpdesk' op Instagram? Reageer niet en klik niet op links.",
+    "Rapporteer het account bij Instagram via de drie puntjes > Rapporteren.",
+    "Meld het bericht bij de Fraudehelpdesk via de officiële website.",
+    "Deel nooit persoonlijke of bankgegevens via sociale media, ook niet met een instantie die je wil 'helpen'."
+  ],
+  "faq": [
+    {
+      "q": "Neemt de Fraudehelpdesk ooit zelf contact op via Instagram?",
+      "a": "Nee. De Fraudehelpdesk is wel actief op Instagram, maar benadert mensen daar nooit individueel over meldingen, bankzaken of fraudezaken."
+    },
+    {
+      "q": "Ik heb al gegevens gedeeld. Wat nu?",
+      "a": "Heb je bankgegevens gedeeld, bel dan direct je bank. Wijzig wachtwoorden die je hebt doorgegeven en meld het bij de Fraudehelpdesk en eventueel bij de politie."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "Fraudehelpdesk",
+    "Instagram",
+    "oplichting",
+    "nepaccount",
+    "phishing",
+    "sociale media"
+  ],
+  "image_query": "smartphone social media",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Oplichters doen zich op Instagram voor als Fraudehelpdesk",
+      "url": "https://www.security.nl/posting/965080/Oplichters+doen+zich+op+Instagram+voor+als+Fraudehelpdesk"
+    }
+  ],
+  "published": "2026-12-09T14:25:06+00:00",
+  "model": "redactie"
+}

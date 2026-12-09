@@ -1,0 +1,69 @@
+{
+  "id": "20261209-tientallen-nederlandse-websites-besmet-met-clickfix-code",
+  "slug": "tientallen-nederlandse-websites-besmet-met-clickfix-code",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Tientallen Nederlandse websites besmet met ClickFix-code die bezoekers malware laat installeren",
+  "tldr": "Tientallen Nederlandse websites, vooral van kleine ondernemers, zijn gehackt en tonen bezoekers een nepmelding die hen malware laat installeren. Dat blijkt uit onderzoek van Follow the Money. Het NCSC krijgt dagelijks zo'n dertig meldingen van besmette sites, dit jaar al ruim 9.200. Voer nooit een commando uit dat een website je vraagt te plakken.",
+  "meta_description": "Tientallen Nederlandse websites van ondernemers tonen nep-captcha's die malware installeren (ClickFix). NCSC krijgt 30 meldingen per dag. Zo bescherm je je.",
+  "body": "Tientallen Nederlandse websites, vooral van kleine ondernemers, zijn besmet met zogenoemde ClickFix-code. Die probeert bezoekers zover te krijgen dat ze zelf malware op hun computer installeren. Dat meldt [Security.NL](https://www.security.nl/posting/965073/%27Tientallen+Nederlandse+websites+ge%C3%AFnfecteerd+met+ClickFix-code%27) op basis van onderzoek van Follow the Money, dat de sites via de scandienst urlscan.io vond.\n\n## Hoe werkt een ClickFix-aanval?\n\nAanvallers hacken een website en voegen er een stukje code aan toe. Bezoekers krijgen dan bijvoorbeeld een nep-captcha te zien: 'bevestig dat je geen robot bent'. Daarvoor moeten ze een commando kopiëren en in Windows plakken en uitvoeren. Soms staat dat commando al automatisch op het klembord, soms moet je eerst op een knop klikken.\n\nWie het commando uitvoert, installeert ongemerkt malware. Vaak gaat het om een *infostealer*: software die opgeslagen wachtwoorden, cookies en andere inloggegevens steelt. Omdat de melding op een gewone, vertrouwde website verschijnt, trappen veel mensen erin. Eerder deze week schreven we nog over een [ClickFix-aanval via een AI-codeerassistent](/artikel/clickfix-aanval-misbruikt-ai-codeerassistent-om-cryptogebruikers-te-bestelen/).\n\n## Hoe raken die websites besmet?\n\nVolgens het onderzoek worden de websites gehackt met wachtwoorden die eerder door infostealers zijn gestolen, of via bekende lekken in een contentmanagementsysteem of plug-ins die niet zijn bijgewerkt. Zo ontstaat een vicieuze cirkel: gestolen wachtwoorden leiden tot nieuwe besmette sites, die weer nieuwe wachtwoorden opleveren.\n\nHet Nationaal Cyber Security Centrum (NCSC) laat aan Follow the Money weten dat het zo'n **dertig meldingen per dag** krijgt van websites die echt besmet zijn. Dit jaar zijn het er al ruim **9.200**. Ook mensen die het commando hebben uitgevoerd, melden zich. Een bekend voorbeeld is de hack van de gemeente Epe, die via ClickFix begon. Follow the Money heeft de gevonden websites bij het NCSC gemeld.\n\nHet NCSC adviseert ondernemers om [tweestapsverificatie](/artikel/tweestapsverificatie/) te gebruiken en overal een uniek wachtwoord, bijvoorbeeld met een [wachtwoordmanager](/artikel/wachtwoordmanager/).",
+  "actions": [
+    "Voer nooit een commando uit dat een website je vraagt te kopiëren en te plakken, ook niet als het om een 'captcha' gaat.",
+    "Heb je dat toch gedaan? Koppel je computer los van internet, scan hem en wijzig vanaf een ander apparaat al je wachtwoorden.",
+    "Heb je een eigen website? Werk het CMS en alle plug-ins bij en verwijder plug-ins die je niet gebruikt.",
+    "Zet tweestapsverificatie aan op het beheeraccount van je website en gebruik een uniek wachtwoord.",
+    "Zie je een vreemde melding op je eigen site? Meld het bij je webbouwer of hostingpartij."
+  ],
+  "faq": [
+    {
+      "q": "Hoe herken ik een ClickFix-aanval?",
+      "a": "Een website vraagt je om iets te kopiëren en in Windows te plakken, bijvoorbeeld via Windows-toets + R, om te 'bewijzen' dat je geen robot bent. Een echte captcha vraagt dat nooit."
+    },
+    {
+      "q": "Hoe weet ik of mijn eigen website besmet is?",
+      "a": "Bezoekers zien soms een vreemde captcha of melding die jij niet hebt geplaatst. Laat je webbouwer de site controleren en werk alle software bij. Het NCSC waarschuwt ook eigenaren van besmette sites."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": [
+      "Browsers"
+    ]
+  },
+  "keywords": [
+    "ClickFix",
+    "infostealer",
+    "NCSC",
+    "Follow the Money",
+    "gehackte websites",
+    "nep-captcha",
+    "malware"
+  ],
+  "image_query": "laptop website screen",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "'Tientallen Nederlandse websites geïnfecteerd met ClickFix-code'",
+      "url": "https://www.security.nl/posting/965073/%27Tientallen+Nederlandse+websites+ge%C3%AFnfecteerd+met+ClickFix-code%27"
+    }
+  ],
+  "published": "2026-12-09T14:25:06+00:00",
+  "model": "redactie",
+  "linkedin": true,
+  "linkedin_tekst": "Tientallen Nederlandse websites, vooral van kleine ondernemers, tonen bezoekers een nep-captcha die hen zelf malware laat installeren (ClickFix). Het NCSC krijgt zo'n dertig meldingen per dag van besmette sites, dit jaar al ruim 9.200. De sites worden gehackt via gestolen wachtwoorden en niet-bijgewerkte plug-ins: zet tweestapsverificatie aan en houd je CMS up-to-date. Alle details:"
+}
