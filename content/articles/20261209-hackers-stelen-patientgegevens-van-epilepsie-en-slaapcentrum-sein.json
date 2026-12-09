@@ -1,0 +1,65 @@
+{
+  "id": "20261209-hackers-stelen-patientgegevens-van-epilepsie-en-slaapcentrum-sein",
+  "slug": "hackers-stelen-patientgegevens-van-epilepsie-en-slaapcentrum-sein",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Hackers stelen patiëntgegevens van epilepsie- en slaapcentrum SEIN via leverancier",
+  "tldr": "Bij een leverancier van SEIN, het Nederlandse expertisecentrum voor epilepsie en slaapgeneeskunde, zijn persoonsgegevens van patiënten en bewoners gestolen. Het gaat onder meer om namen, adressen en burgerservicenummers. Medische gegevens zijn voor zover bekend niet buitgemaakt. Wees alert op oplichting die deze gegevens gebruikt.",
+  "meta_description": "Hackers stalen via een leverancier namen, adressen en BSN's van patiënten en bewoners van SEIN. Medische gegevens zijn voor zover bekend veilig. Wat nu?",
+  "body": "SEIN, het expertisecentrum voor epilepsie en slaapgeneeskunde, meldt een datalek bij een van zijn leveranciers. Daarbij hebben hackers persoonsgegevens van patiënten en bewoners gekopieerd. Dat meldt [Tweakers](https://tweakers.net/nieuws/255444/hackers-stelen-patientengegevens-van-epilepsie-en-slaapcentrum-sein.html).\n\n## Welke gegevens zijn gestolen?\n\nHet gaat onder meer om **namen, adressen en burgerservicenummers (BSN)**. Voor zover bekend hebben de hackers **geen medische gegevens** buitgemaakt. Om welke leverancier het gaat en hoeveel mensen zijn getroffen, is nog niet bekendgemaakt. Ook over de manier waarop de hackers binnenkwamen, is nog niets naar buiten gebracht.\n\nSEIN behandelt mensen met epilepsie en slaapstoornissen en heeft ook woonvoorzieningen voor mensen met ernstige epilepsie. Daarom gaat het naast patiënten ook om bewoners.\n\n## Waarom is een gestolen BSN gevaarlijk?\n\nEen burgerservicenummer is samen met een naam en adres waardevol voor criminelen. Ze kunnen het gebruiken om zich als jou voor te doen, bijvoorbeeld bij het openen van rekeningen of het aanvragen van leningen. Ook maken ze het makkelijker om geloofwaardige [phishingberichten](/artikel/wat-is-phishing/) te sturen, bijvoorbeeld uit naam van SEIN, je zorgverzekeraar of de overheid.\n\nDatalekken via leveranciers komen in de zorg vaker voor. Zorginstellingen werken met veel externe partijen, zoals softwareleveranciers en laboratoria, die toegang hebben tot patiëntgegevens. Een inbraak bij zo'n leverancier kan zo meerdere instellingen tegelijk raken.\n\nBen je patiënt of bewoner van SEIN, of familie van een bewoner? Houd dan je post en mail goed in de gaten. In onze gids [mijn gegevens zitten in een datalek: wat nu?](/artikel/datalek-wat-nu/) lees je welke stappen je kunt zetten.",
+  "actions": [
+    "Ben je patiënt of bewoner van SEIN? Wacht op de brief of mail van SEIN en volg de aanwijzingen daarin.",
+    "Wees alert op berichten die naar SEIN, je zorgverzekeraar of je BSN verwijzen, en klik niet op links.",
+    "Geef je BSN nooit door via telefoon, mail of WhatsApp als je niet zelf contact hebt gezocht.",
+    "Vermoed je misbruik van je BSN? Neem contact op met het Centraal Meldpunt Identiteitsfraude van de Rijksoverheid."
+  ],
+  "faq": [
+    {
+      "q": "Zijn mijn medische gegevens gestolen?",
+      "a": "Voor zover nu bekend niet. Volgens SEIN gaat het om persoonsgegevens zoals namen, adressen en burgerservicenummers."
+    },
+    {
+      "q": "Wat kunnen criminelen met mijn BSN?",
+      "a": "Samen met je naam en adres kunnen ze zich als jou voordoen, bijvoorbeeld bij fraude met leningen of abonnementen, of je benaderen met geloofwaardige phishing. Wees daarom extra alert."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Zorg"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "SEIN",
+    "datalek",
+    "epilepsie",
+    "zorg",
+    "burgerservicenummer",
+    "BSN",
+    "leverancier"
+  ],
+  "image_query": "hospital corridor",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Tweakers",
+      "title": "Hackers stelen patiëntengegevens van epilepsie- en slaapcentrum SEIN",
+      "url": "https://tweakers.net/nieuws/255444/hackers-stelen-patientengegevens-van-epilepsie-en-slaapcentrum-sein.html"
+    }
+  ],
+  "published": "2026-12-09T20:24:47+00:00",
+  "model": "redactie"
+}
