@@ -1,0 +1,64 @@
+{
+  "id": "20261209-geen-akkoord-in-europa-over-chatcontrole-2-0",
+  "slug": "geen-akkoord-in-europa-over-chatcontrole-2-0",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Geen akkoord in Europa over chatcontrole 2.0: lidstaten en parlement blijven tegenover elkaar staan",
+  "tldr": "Het Europees Parlement en de EU-lidstaten zijn het niet eens geworden over chatcontrole 2.0, het plan om chatberichten te scannen op kindermisbruik. De lidstaten willen grootschalige scans, het parlement niet. Volgens oud-Europarlementariër Patrick Breyer verwierpen de lidstaten ook een compromis. De onderhandelingen kunnen volgend jaar verder.",
+  "meta_description": "EU-lidstaten en Europees Parlement bereiken geen akkoord over chatcontrole 2.0. Lidstaten willen chats op grote schaal scannen, het parlement wil dat niet.",
+  "body": "De onderhandelingen over chatcontrole 2.0 zijn zonder akkoord geëindigd. Het Europees Parlement en de EU-lidstaten blijven het oneens over het plan van de Europese Commissie om chatberichten te controleren op seksueel kindermisbruik. Dat meldt [Security.NL](https://www.security.nl/posting/965004/Europa+bereikt+vooralsnog+geen+akkoord+over+invoering+chatcontrole+2_0).\n\n## Waar gaat het precies om?\n\nOp dit moment mogen techbedrijven chats en andere persoonlijke communicatie van gebruikers vrijwillig scannen. Dit heet chatcontrole 1.0 en geldt alleen voor berichten die niet end-to-end versleuteld zijn. Die tijdelijke regeling is eerder dit jaar verlengd.\n\nMet chatcontrole 2.0 wil de Europese Commissie een vaste wet. Over zo'n wet onderhandelen de Commissie, het Parlement en de Raad van ministers samen in een zogeheten trialoog. Volgens oud-Europarlementariër Patrick Breyer houden de lidstaten vast aan het op grote schaal scannen van berichten van onschuldige burgers. Daar wil het Parlement niet mee akkoord gaan.\n\n## Waarom liep het overleg vast?\n\nVolgens Breyer weigerden de lidstaten ook een compromis van het Parlement. Dat stelde voor om de tijdelijke verlenging van chatcontrole 1.0 tot 2028 aan te houden en alleen de niet-omstreden delen van het voorstel aan te nemen, zoals preventiemaatregelen. Breyer verwijt de regeringen dat ze zo ook effectieve bescherming van kinderen blokkeren. De onderhandelingen kunnen volgend jaar verder, maar een akkoord over de kern ligt volgens hem niet in het verschiet.\n\nCritici wijzen al langer op de risico's. Eerder deze maand waarschuwden honderden hoogleraren en andere wetenschappers dat de scantechniek veel valse meldingen geeft. Daardoor kunnen berichten van onschuldige mensen onterecht bij derden of de politie belanden. Ook vrezen ze dat zo'n systeem later voor andere doelen wordt gebruikt, bijvoorbeeld om kritiek op de overheid op te sporen.\n\nVoor gebruikers verandert er voorlopig niets. Wil je je privacy beschermen? Kies dan een app met end-to-end-versleuteling en zet [tweestapsverificatie](/artikel/tweestapsverificatie/) aan op je chataccounts.",
+  "actions": [
+    "Gebruik voor persoonlijke gesprekken een chatapp met end-to-end-versleuteling, zoals Signal of WhatsApp.",
+    "Zet tweestapsverificatie aan op je chat-apps, zodat niemand je account kan overnemen.",
+    "Wil je je mening laten horen? Volg het debat via je Europarlementariërs of de Tweede Kamer."
+  ],
+  "faq": [
+    {
+      "q": "Worden mijn WhatsApp-berichten nu gescand?",
+      "a": "Nee. Chatcontrole 1.0 geldt alleen voor berichten die niet end-to-end versleuteld zijn, en het scannen is vrijwillig voor techbedrijven. Chatcontrole 2.0 is niet ingevoerd."
+    },
+    {
+      "q": "Wat is het verschil tussen chatcontrole 1.0 en 2.0?",
+      "a": "Chatcontrole 1.0 is een tijdelijke regeling waarbij bedrijven vrijwillig mogen scannen. Chatcontrole 2.0 is een voorgestelde vaste wet die scannen op grotere schaal mogelijk zou maken."
+    }
+  ],
+  "category": "overheid",
+  "labels": {
+    "regio": [
+      "Europa"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "chatcontrole",
+    "chatcontrole 2.0",
+    "Europees Parlement",
+    "EU",
+    "privacy",
+    "end-to-end-versleuteling",
+    "Patrick Breyer"
+  ],
+  "image_query": "european union flag",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Europa bereikt vooralsnog geen akkoord over invoering chatcontrole 2.0",
+      "url": "https://www.security.nl/posting/965004/Europa+bereikt+vooralsnog+geen+akkoord+over+invoering+chatcontrole+2_0"
+    }
+  ],
+  "published": "2026-12-09T10:26:24+00:00",
+  "model": "redactie"
+}

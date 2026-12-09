@@ -1,0 +1,67 @@
+{
+  "id": "20261209-microsoft-lost-opstartproblemen-windows-11-op-door-oud-stuurprogramma",
+  "slug": "microsoft-lost-opstartproblemen-windows-11-op-door-oud-stuurprogramma",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Microsoft lost opstartproblemen in Windows 11 op die een oud stuurprogramma veroorzaakte",
+  "tldr": "Sinds de Windows 11-updates van oktober kwamen sommige pc's niet meer goed op: ze bleven hangen bij het logo of kwamen steeds in de herstelmodus. De oorzaak is een oud stuurprogramma van brandsoftware. De update van december, KB5135566, lost het op. Start je pc niet meer op? Dan helpt de herstelupdate KB5143112.",
+  "meta_description": "Windows 11-pc's met een oud stuurprogramma van brandsoftware startten niet meer op na updates sinds oktober. Microsoft heeft het opgelost: zo herstel je je pc.",
+  "body": "Microsoft heeft een probleem opgelost waardoor sommige Windows 11-computers na een update niet meer goed opstartten. Het ging om pc's met een oud stuurprogramma, PxHlpa64.sys, dat meekomt met verouderde brandsoftware. De oplossing zit in de cumulatieve update van december, KB5135566. Dat meldt [BleepingComputer](https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/).\n\n## Welke computers hadden last van het probleem?\n\nHet probleem speelde op pc's met Windows 11 versie 24H2 of nieuwer die de updates van oktober of later hadden geïnstalleerd. Het gaat alleen om computers met versie 3.1.16 of ouder van het stuurprogramma PxHlpa64.sys. Dat wordt geïnstalleerd door Adobe Photoshop Elements 9 en oudere brandprogramma's van Roxio, Corel en Sonic.\n\nDaarnaast moest virtualisatiegebaseerde beveiliging (VBS) aanstaan. Die techniek zit achter onder meer Geheugenintegriteit en Credential Guard en staat op veel nieuwe pc's standaard aan. Windows kan het oude stuurprogramma dan niet laden. Gevolg: de pc blijft hangen bij het Windows-logo, start steeds opnieuw op of komt in Automatisch herstel terecht. Microsoft erkende het probleem begin december.\n\n## Wat als je pc nu niet meer opstart?\n\nVoor pc's die al vastzitten heeft Microsoft een herstelupdate uitgebracht: KB5143112. Na een paar mislukte startpogingen opent Windows vanzelf de herstelomgeving. Staat Snel herstellen (Quick machine recovery) aan en is er internet, dan wordt de update automatisch gedownload en geïnstalleerd.\n\nStaat die functie niet aan, dan kies je in de herstelomgeving zelf voor Problemen oplossen > Geavanceerde opties > Quick machine recovery. Windows zoekt dan de update en herstelt de pc.\n\nZet beveiliging zoals Geheugenintegriteit dus niet uit om het probleem te omzeilen. Die bescherming houdt juist kwaadaardige stuurprogramma's tegen. De december-updates dichten bovendien een recordaantal lekken, zie ons [artikel over Patch Tuesday](/artikel/patch-tuesday-december-microsoft-dicht-recordaantal-van-ruim-1500-lekken/). Uitstellen is dus geen goed idee.",
+  "actions": [
+    "Installeer de Windows-update van december (KB5135566) via Instellingen > Windows Update.",
+    "Start je pc niet meer op? Kies in de herstelomgeving Problemen oplossen > Geavanceerde opties > Quick machine recovery.",
+    "Verwijder oude brandsoftware van Roxio, Corel of Sonic en Photoshop Elements 9 of ouder als je die niet meer gebruikt.",
+    "Laat Geheugenintegriteit en andere VBS-beveiliging gewoon aanstaan."
+  ],
+  "faq": [
+    {
+      "q": "Hoe weet ik of mijn pc het oude stuurprogramma heeft?",
+      "a": "Het bestand PxHlpa64.sys komt mee met Adobe Photoshop Elements 9 en oudere brandsoftware van Roxio, Corel of Sonic. Heb je die programma's ooit geïnstalleerd, dan kan het er nog staan. Versie 3.1.17 en nieuwer geven geen problemen."
+    },
+    {
+      "q": "Moet ik Geheugenintegriteit uitzetten?",
+      "a": "Nee. Met de update van december is het probleem opgelost. Geheugenintegriteit beschermt je pc tegen kwaadaardige stuurprogramma's."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft"
+    ]
+  },
+  "keywords": [
+    "Windows 11",
+    "opstartproblemen",
+    "PxHlpa64.sys",
+    "KB5135566",
+    "KB5143112",
+    "Quick machine recovery",
+    "VBS"
+  ],
+  "image_query": "laptop computer screen",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Microsoft fixes boot issues caused by recent Windows updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/"
+    }
+  ],
+  "published": "2026-12-09T10:26:24+00:00",
+  "model": "redactie"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "20261209-adobe-dicht-116-lekken-kritiek-lek-met-maximale-score-in-coldfusion",
+  "slug": "adobe-dicht-116-lekken-kritiek-lek-met-maximale-score-in-coldfusion",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Adobe dicht 116 lekken, waaronder kritiek lek met maximale score in ColdFusion",
+  "tldr": "Adobe heeft 116 kwetsbaarheden verholpen in tien producten, waaronder ColdFusion, Experience Manager, Illustrator en InDesign. Het ernstigste lek zit in ColdFusion: een XXE-fout met de maximale ernstscore waarmee aanvallers code kunnen uitvoeren. Misbruik is nog niet bekend. Ook Arista, Fortra en Nvidia brachten updates uit.",
+  "meta_description": "Adobe verhelpt 116 lekken in tien producten. ColdFusion krijgt een fix voor een XXE-lek met de maximale score. Nog geen misbruik bekend, update je servers snel.",
+  "body": "Adobe heeft op de patchdag van december 116 kwetsbaarheden gedicht in tien producten. Het gaat om Acrobat, Adobe Experience Manager (AEM), AEM Forms, Bridge, ColdFusion, Commerce, Dreamweaver, Illustrator, InCopy en InDesign. Dat meldt [SecurityWeek](https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/). Volgens SecurityWeek wordt geen van de lekken al misbruikt.\n\n## Waarom is het ColdFusion-lek zo ernstig?\n\nDe update voor ColdFusion verhelpt vier kritieke kwetsbaarheden. De zwaarste is een zogenoemd XXE-lek (XML External Entity) met de maximale ernstscore. Een aanvaller kan er code mee uitvoeren op de server. Daarnaast gaat het om onder meer cross-site scripting, code-injectie en onvoldoende controle van invoer.\n\nHet [Nationaal Cyber Security Centrum](https://advisories.ncsc.nl/advisory?id=NCSC-2026-0548) noemt in zijn advies ook fouten in autorisatiecontroles, path traversal, SSRF en sessiecookies. Volgens het NCSC kunnen sommige lekken worden misbruikt zonder dat een gebruiker iets hoeft te doen. Aanvallers kunnen zo gevoelige bestanden inzien, rechten verhogen of code uitvoeren.\n\nColdFusion is een platform voor webapplicaties dat veel bij overheden en grotere bedrijven draait. Eerdere ColdFusion-lekken werden vaak snel na bekendmaking aangevallen. Adobe geeft de update prioriteit 2: installeren binnen ongeveer dertig dagen. Bij servers die vanaf internet bereikbaar zijn is sneller verstandig.\n\n## Welke andere updates verschenen er?\n\nOok voor Experience Manager, AEM Forms en Dreamweaver dicht Adobe kritieke lekken. Voor de Creative Cloud-apps verwijdert Adobe bovendien bepaalde rootcertificaten, na problemen rond de certificaatuitgever eMudhra.\n\nAndere leveranciers kwamen ook met updates. Arista dicht vijftien lekken, waaronder kritieke in CloudVision. Fortra verhelpt veertien lekken in DCS for Windows en Nvidia een kritiek lek in CUDA-Quantum. Eerder meldden we al de updates van [Ivanti en WatchGuard](/artikel/ivanti-en-watchguard-dichten-kritieke-lekken-in-itsm-en-firebox-firewalls/) en [Microsoft](/artikel/patch-tuesday-december-microsoft-dicht-recordaantal-van-ruim-1500-lekken/).",
+  "actions": [
+    "Beheer je ColdFusion-servers? Installeer de december-update van Adobe zo snel mogelijk, zeker als de server vanaf internet bereikbaar is.",
+    "Werk ook Adobe Experience Manager, AEM Forms en Dreamweaver bij.",
+    "Laat Acrobat, Illustrator, InDesign en andere Creative Cloud-apps bijwerken via de Creative Cloud-app.",
+    "Controleer of updates voor Arista CloudVision, Fortra DCS en Nvidia CUDA-Quantum voor jou van toepassing zijn."
+  ],
+  "faq": [
+    {
+      "q": "Wordt het ColdFusion-lek al misbruikt?",
+      "a": "Nee, op het moment van publicatie is geen misbruik bekend. Eerdere ColdFusion-lekken werden wel vaak snel aangevallen, dus wacht niet te lang met updaten."
+    },
+    {
+      "q": "Moet ik als thuisgebruiker iets doen?",
+      "a": "Gebruik je Acrobat, Illustrator of InDesign? Laat die dan bijwerken via de Creative Cloud-app of de updatefunctie in het programma. ColdFusion en AEM zijn serverproducten voor organisaties."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "Adobe",
+    "ColdFusion",
+    "XXE",
+    "Adobe Experience Manager",
+    "Patch Tuesday",
+    "Arista",
+    "Fortra",
+    "Nvidia"
+  ],
+  "image_query": "server data center",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "SecurityWeek",
+      "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+      "url": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/"
+    },
+    {
+      "name": "NCSC",
+      "title": "NCSC-2026-0548 Kwetsbaarheden verholpen in Adobe ColdFusion",
+      "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0548"
+    }
+  ],
+  "published": "2026-12-09T10:26:24+00:00",
+  "model": "redactie"
+}
