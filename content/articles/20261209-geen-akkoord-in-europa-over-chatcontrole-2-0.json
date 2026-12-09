@@ -45,7 +45,15 @@
     "Patrick Breyer"
   ],
   "image_query": "european union flag",
-  "image": null,
+  "image": {
+    "id": 1395913,
+    "file": "geen-akkoord-in-europa-over-chatcontrole-2-0.jpg",
+    "alt": "Geen akkoord in Europa over chatcontrole 2.0: lidstaten en parlement blijven tegenover elkaar staan",
+    "credit": "GregMontani",
+    "credit_url": "https://pixabay.com/users/GregMontani-1014946/",
+    "page_url": "https://pixabay.com/photos/europe-flag-stars-banner-european-1395913/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,

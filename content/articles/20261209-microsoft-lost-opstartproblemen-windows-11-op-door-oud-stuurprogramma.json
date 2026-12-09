@@ -48,7 +48,15 @@
     "VBS"
   ],
   "image_query": "laptop computer screen",
-  "image": null,
+  "image": {
+    "id": 593327,
+    "file": "microsoft-lost-opstartproblemen-windows-11-op-door-oud-stuurprogramma.jpg",
+    "alt": "Microsoft lost opstartproblemen in Windows 11 op die een oud stuurprogramma veroorzaakte",
+    "credit": "StartupStockPhotos",
+    "credit_url": "https://pixabay.com/users/StartupStockPhotos-690514/",
+    "page_url": "https://pixabay.com/photos/desk-laptop-notebook-pen-workspace-593327/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": true,

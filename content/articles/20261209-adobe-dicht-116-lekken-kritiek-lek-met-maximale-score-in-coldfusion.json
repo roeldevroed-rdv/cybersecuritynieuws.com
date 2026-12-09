@@ -47,7 +47,15 @@
     "Nvidia"
   ],
   "image_query": "server data center",
-  "image": null,
+  "image": {
+    "id": 2927337,
+    "file": "adobe-dicht-116-lekken-kritiek-lek-met-maximale-score-in-coldfusion.jpg",
+    "alt": "Adobe dicht 116 lekken, waaronder kritiek lek met maximale score in ColdFusion",
+    "credit": "ann_zima",
+    "credit_url": "https://pixabay.com/users/ann_zima-4562632/",
+    "page_url": "https://pixabay.com/photos/data-center-industry-2927337/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,
