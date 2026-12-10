@@ -48,7 +48,15 @@
     "leverancier"
   ],
   "image_query": "government building security",
-  "image": null,
+  "image": {
+    "id": 4771746,
+    "file": "hack-bij-fbi-door-shinyhunters-raakt-minstens-100000-mensen-door-niet-gepatcht-lek.jpg",
+    "alt": "Hack bij FBI door ShinyHunters raakt minstens 100.000 mensen, oorzaak: niet-gepatcht lek",
+    "credit": "Minaliza",
+    "credit_url": "https://pixabay.com/users/Minaliza-4896074/",
+    "page_url": "https://pixabay.com/photos/house-king-architecture-building-4771746/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,
