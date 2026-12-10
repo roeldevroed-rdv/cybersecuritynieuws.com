@@ -47,7 +47,15 @@
     "thuiswerken"
   ],
   "image_query": "data center servers",
-  "image": null,
+  "image": {
+    "id": 2653024,
+    "file": "citrix-dicht-vier-kritieke-lekken-in-netscaler-adc-en-gateway.jpg",
+    "alt": "Citrix dicht vier kritieke lekken in NetScaler ADC en Gateway: update snel",
+    "credit": "tstokes",
+    "credit_url": "https://pixabay.com/users/tstokes-6199331/",
+    "page_url": "https://pixabay.com/photos/computers-information-technology-2653024/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,

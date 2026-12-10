@@ -48,7 +48,15 @@
     "Panorama"
   ],
   "image_query": "firewall network security",
-  "image": null,
+  "image": {
+    "id": 5420277,
+    "file": "palo-alto-dicht-lekken-in-pan-os-aanvallers-proberen-saml-lek-al-te-misbruiken.jpg",
+    "alt": "Palo Alto dicht lekken in PAN-OS-firewalls: aanvallers proberen SAML-lek al te misbruiken",
+    "credit": "juergen_s",
+    "credit_url": "https://pixabay.com/users/juergen_s-6938697/",
+    "page_url": "https://pixabay.com/photos/firewall-cup-administrator-5420277/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,

@@ -46,7 +46,15 @@
     "België"
   ],
   "image_query": "smartphone sim card",
-  "image": null,
+  "image": {
+    "id": 1284501,
+    "file": "hey-telecom-meldt-datalek-rijksregister-id-en-rekeningnummers-gestolen.jpg",
+    "alt": "Hey telecom meldt datalek: rijksregister-, ID- en rekeningnummers van klanten gestolen",
+    "credit": "Pexels",
+    "credit_url": "https://pixabay.com/users/Pexels-2286921/",
+    "page_url": "https://pixabay.com/photos/smartphone-technology-communication-1284501/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
