@@ -46,6 +46,7 @@
 "https://en.wikipedia.org/wiki/Check_Point",
 "https://en.wikipedia.org/wiki/ESET",
 "https://en.wikipedia.org/wiki/Fortinet",
+"https://en.wikipedia.org/wiki/Kaspersky_Lab",
 "https://en.wikipedia.org/wiki/Palo_Alto_Networks",
 "https://en.wikipedia.org/wiki/SentinelOne",
 "https://en.wikipedia.org/wiki/Sophos",
@@ -89,6 +90,8 @@
 "https://smartscope.blog/en/blog/azure-api-management-cve-2026-139934-rotate-credentials-2026/",
 "https://status.fortra.com/incidents/563daeea-043f-4ecb-9a16-f1dd19c77974",
 "https://techcrunch.com/2020/03/02/thoma-bravo-completes-3-9b-sophos-acquisition",
+"https://techcrunch.com/2022/03/15/germany-kaspersky-risk-invasion/",
+"https://techcrunch.com/2024/07/16/kaspersky-to-shut-down-us-operations-lay-off-employees-after-us-government-ban/",
 "https://techcrunch.com/2024/07/20/microsoft-says-8-5m-windows-devices-were-affected-by-crowdstrike-outage/",
 "https://thecyberexpress.com/ai-enabled-cyberattacks-hit-canada/",
 "https://thehackernews.com/2026/10/critical-16-year-old-uefi-flaw-can-run.html",
@@ -194,6 +197,7 @@
 "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
 "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
 "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+"https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
 "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
 "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
 "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
@@ -414,5 +418,7 @@
 "https://www.vrt.be/vrtnws/nl/2026/11/30/ccb-over-datalek-containerparken/",
 "https://www.vrt.be/vrtnws/nl/2026/11/30/website-qvax-nu-gokplatform/",
 "https://www.wordfence.com/blog/2026/12/extendthemes-supply-chain-compromise/",
-"https://xint.io/blog/nginx2root-remote-code-execution"
+"https://xint.io/blog/nginx2root-remote-code-execution",
+"https://zoek.officielebekendmakingen.nl/kst-30821-159.pdf",
+"https://zoek.officielebekendmakingen.nl/kst-30821-46.pdf"
 ]

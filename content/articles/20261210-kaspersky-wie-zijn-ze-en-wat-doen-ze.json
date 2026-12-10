@@ -1,0 +1,95 @@
+{
+  "id": "20261210-kaspersky-wie-zijn-ze-en-wat-doen-ze",
+  "slug": "kaspersky-wie-zijn-ze-en-wat-doen-ze",
+  "type": "gids",
+  "topic_id": null,
+  "title": "Kaspersky: wie zijn ze en wat doen ze?",
+  "tldr": "Kaspersky is een Russisch beveiligingsbedrijf uit Moskou, in 1997 opgericht door onder anderen Eugene Kaspersky. Het maakt antivirussoftware voor thuis en bedrijven en staat bekend om onderzoek naar geavanceerde aanvallen. Vanwege de banden met Rusland adviseren Nederland en Duitsland tegen gebruik op gevoelige plekken, en in de VS is de verkoop verboden.",
+  "meta_description": "Kaspersky uitgelegd: het Russische securitybedrijf van Eugene Kaspersky, de producten, het onderzoek en waarom Nederland, Duitsland en de VS het afraden.",
+  "body": "Kaspersky is een beveiligingsbedrijf met het hoofdkantoor in **Moskou**. Het werd in 1997 opgericht door **Eugene Kaspersky**, Natalya Kaspersky en Alexey De-Monderik, [meldt Wikipedia](https://en.wikipedia.org/wiki/Kaspersky_Lab). Eugene Kaspersky is nog altijd topman. Het bedrijf heeft volgens Wikipedia enkele duizenden medewerkers en is actief in veel landen, ook in Nederland en België.\n\n## Wat doet Kaspersky?\n\nHet aanbod lijkt op dat van andere grote antivirusmakers, zoals [ESET](/artikel/eset-wie-zijn-ze-en-wat-doen-ze/) en [Bitdefender](/artikel/bitdefender-wie-zijn-ze-en-wat-doen-ze/):\n\n- **thuisgebruikers**: antivirus en internetbeveiliging voor Windows, Mac, Android en iOS, met extra's zoals een vpn en een wachtwoordmanager;\n- **zakelijk**: beveiliging van werkplekken en servers, met detectie en respons, en diensten zoals dreigingsinformatie en incidentrespons;\n- **onderzoek**: het onderzoeksteam van Kaspersky publiceert al jaren over geavanceerde aanvallen en spionagecampagnes.\n\n## Waarom is Kaspersky omstreden?\n\nOm de Russische herkomst. Overheden vrezen dat de Russische staat het bedrijf kan dwingen mee te werken aan spionage of aanvallen. Antivirussoftware heeft namelijk diepe toegang tot een computer. Kaspersky ontkent dat en noemt de maatregelen politiek. Het bedrijf verplaatste wel de verwerking van gegevens van veel klanten naar Zwitserland.\n\nIn **Nederland** besloot het kabinet in 2018 om Kaspersky-antivirus bij de Rijksoverheid uit te faseren als voorzorgsmaatregel, [blijkt uit een Kamerbrief](https://zoek.officielebekendmakingen.nl/kst-30821-46.pdf). Het advies gold ook voor vitale bedrijven. In 2022 bleef het kabinet [bij dat besluit](https://zoek.officielebekendmakingen.nl/kst-30821-159.pdf). In **Duitsland** waarschuwde de cyberdienst BSI in maart 2022 tegen Kaspersky-software, [meldde TechCrunch](https://techcrunch.com/2022/03/15/germany-kaspersky-risk-invasion/). Een rechter liet die waarschuwing later in stand.\n\nDe **Verenigde Staten** gingen het verst. Overheidsdiensten mochten de software sinds 2017 niet meer gebruiken, en in 2024 verbood het ministerie van Handel de verkoop aan consumenten en bedrijven. Kaspersky sloot daarna zijn Amerikaanse vestiging, [meldde TechCrunch](https://techcrunch.com/2024/07/16/kaspersky-to-shut-down-us-operations-lay-off-employees-after-us-government-ban/).\n\n## Wat betekent dit voor jou?\n\nVoor thuisgebruikers in Nederland is Kaspersky niet verboden. Of je het wilt gebruiken, is een eigen afweging. Werk je bij de overheid of in een vitale sector, volg dan het advies om over te stappen. Wat je ook kiest: houd je beveiligingssoftware actueel en lees onze gids over [ransomware](/artikel/wat-is-ransomware/) om te zien waartegen zulke software moet beschermen.",
+  "actions": [
+    "Gebruik je Kaspersky thuis? Zorg dat automatische updates aanstaan en maak een bewuste keuze of je het wilt blijven gebruiken.",
+    "Werk je bij de overheid of in een vitale sector? Volg het overheidsadvies en stap over op een ander product.",
+    "Overstappen? Verwijder de oude software volledig voordat je een nieuwe installeert.",
+    "Vergelijk bij een keuze ook ondersteuning, beheer, onafhankelijke testresultaten en waar je gegevens worden verwerkt."
+  ],
+  "faq": [
+    {
+      "q": "Is Kaspersky verboden in Nederland?",
+      "a": "Nee. De Rijksoverheid gebruikt het sinds 2018 niet meer en adviseert vitale bedrijven hetzelfde, maar voor thuisgebruikers en andere bedrijven is het niet verboden."
+    },
+    {
+      "q": "Waarom is Kaspersky in de VS verboden?",
+      "a": "Het Amerikaanse ministerie van Handel verbood in 2024 de verkoop vanwege de risico's van een Russisch bedrijf met diepe toegang tot computers. Kaspersky sloot daarna zijn Amerikaanse vestiging."
+    },
+    {
+      "q": "Wie is de eigenaar van Kaspersky?",
+      "a": "Het bedrijf is opgericht door onder anderen Eugene Kaspersky, die nog altijd aan het hoofd staat. Kaspersky is niet beursgenoteerd."
+    }
+  ],
+  "category": "markt",
+  "labels": {
+    "regio": [
+      "Europa"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB",
+      "IT-beheerders"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": [
+      "Microsoft",
+      "Apple",
+      "Android"
+    ]
+  },
+  "keywords": [
+    "Kaspersky",
+    "Eugene Kaspersky",
+    "antivirus",
+    "Rusland",
+    "BSI",
+    "Rijksoverheid",
+    "verkoopverbod"
+  ],
+  "image_query": "computer antivirus security",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Wikipedia",
+      "title": "Kaspersky Lab",
+      "url": "https://en.wikipedia.org/wiki/Kaspersky_Lab"
+    },
+    {
+      "name": "Tweede Kamer",
+      "title": "Kamerbrief Kaspersky 2018 (kst-30821-46)",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-30821-46.pdf"
+    },
+    {
+      "name": "Tweede Kamer",
+      "title": "Kamerbrief Kaspersky 2022 (kst-30821-159)",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-30821-159.pdf"
+    },
+    {
+      "name": "TechCrunch",
+      "title": "Germany warns against Kaspersky software",
+      "url": "https://techcrunch.com/2022/03/15/germany-kaspersky-risk-invasion/"
+    },
+    {
+      "name": "TechCrunch",
+      "title": "Kaspersky to shut down US operations after US government ban",
+      "url": "https://techcrunch.com/2024/07/16/kaspersky-to-shut-down-us-operations-lay-off-employees-after-us-government-ban/"
+    }
+  ],
+  "published": "2026-12-10T06:25:15+00:00",
+  "model": "redactie"
+}

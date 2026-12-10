@@ -1,0 +1,67 @@
+{
+  "id": "20261210-hashicorp-bevestigt-inbraak-in-hcp-terraform-en-zet-clouddienst-stil",
+  "slug": "hashicorp-bevestigt-inbraak-in-hcp-terraform-en-zet-clouddienst-stil",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "HashiCorp bevestigt inbraak in HCP Terraform en zet clouddienst stil",
+  "tldr": "HashiCorp heeft zijn clouddienst HCP Terraform stilgezet nadat aanvallers toegang kregen tot die omgeving. Of klantgegevens zijn ingezien, is nog niet bekend. Eerder deze week werden al geheimen gestolen via GitHub. De ondertekeningssleutel voor releases is volgens HashiCorp niet buitgemaakt. Eigen installaties van Terraform zijn niet geraakt.",
+  "meta_description": "HashiCorp zet HCP Terraform stil na inbraak in de cloudomgeving. Of klantdata is ingezien is onbekend; eigen installaties zijn niet geraakt. Dit moet je doen.",
+  "body": "HashiCorp, dochterbedrijf van IBM, heeft zijn clouddienst **HCP Terraform** stilgezet. Aanvallers hebben toegang gekregen tot die cloudomgeving, meldt [BleepingComputer](https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/) op basis van een update in het beveiligingsbulletin van HashiCorp. Terraform is software waarmee organisaties hun cloudinfrastructuur met code inrichten en beheren. HCP Terraform is de versie die HashiCorp zelf in de cloud draait.\n\n## Wat weten we over de inbraak?\n\nHashiCorp heeft niet gezegd wanneer de aanvallers binnenkwamen, of ze klantgegevens hebben ingezien en hoeveel klanten mogelijk zijn getroffen. Het bedrijf zegt klanten in te lichten als blijkt dat zij of hun gegevens zijn geraakt. Organisaties die Terraform en andere HashiCorp-producten **zelf beheren** of op eigen servers draaien, zijn volgens HashiCorp niet getroffen.\n\nDe inbraak komt twee dagen nadat bekend werd dat aanvallers twee botaccounts van HashiCorp op GitHub hadden overgenomen. Daarmee stalen ze geheimen uit onder meer de repository's van Vault, Packer en Terraform-providers, zoals we [eerder meldden](/artikel/hashicorp-gehackt-via-github-sleutels-voor-ondertekenen-van-terraform-en-vault-gestolen/). Of de twee inbraken met elkaar te maken hebben, heeft HashiCorp niet bevestigd.\n\n## Is de software van HashiCorp nog te vertrouwen?\n\nEr is goed nieuws. Volgens HashiCorp is de belangrijkste ondertekeningssleutel, Signore1, niet gestolen. Tussen 4 en 8 december is er ook niets ongeoorloofd ondertekend. Het bedrijf heeft de echtheid gecontroleerd van releases van Vault, Terraform, Packer, Boundary, Consul en Nomad via de officiële downloadsite en IBM Passport Advantage, en van de officiële Terraform-providers en Vault-plug-ins.\n\nToch raadt HashiCorp aan voorzichtig te blijven zolang het onderzoek loopt. Dit soort aanvallen op de software die anderen gebruiken (supply-chainaanvallen) zie je steeds vaker: één inbraak kan zo veel organisaties tegelijk raken.",
+  "actions": [
+    "Gebruik je HCP Terraform? Controleer je logboeken op verdachte activiteit en vervang tokens en cloudsleutels die in Terraform zijn opgeslagen.",
+    "Leg Terraform-afhankelijkheden vast met lock-bestanden, zodat er geen ongemerkte nieuwe versies binnenkomen.",
+    "Haal providers en releases alleen via de officiële kanalen van HashiCorp.",
+    "Zet automatische software-upgrades van HashiCorp-producten tijdelijk uit tot het onderzoek is afgerond."
+  ],
+  "faq": [
+    {
+      "q": "Is mijn eigen Terraform-installatie getroffen?",
+      "a": "Volgens HashiCorp niet. Zelf beheerde en on-premises installaties zijn niet geraakt; het gaat om de clouddienst HCP Terraform."
+    },
+    {
+      "q": "Zijn er besmette releases verspreid?",
+      "a": "Daar is geen bewijs voor. HashiCorp zegt dat de ondertekeningssleutel niet is gestolen en heeft de echtheid van de releases gecontroleerd."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Cloud",
+      "Open source"
+    ]
+  },
+  "keywords": [
+    "HashiCorp",
+    "HCP Terraform",
+    "Terraform",
+    "IBM",
+    "supply chain",
+    "Vault",
+    "cloud"
+  ],
+  "image_query": "cloud computing network",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+    }
+  ],
+  "published": "2026-12-10T06:25:15+00:00",
+  "model": "redactie"
+}
