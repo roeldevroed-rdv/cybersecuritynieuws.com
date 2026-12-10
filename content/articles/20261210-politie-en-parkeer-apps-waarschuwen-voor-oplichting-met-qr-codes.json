@@ -45,7 +45,15 @@
     "politie"
   ],
   "image_query": "parking meter street",
-  "image": null,
+  "image": {
+    "id": 3407447,
+    "file": "politie-en-parkeer-apps-waarschuwen-voor-oplichting-met-qr-codes.jpg",
+    "alt": "Politie en parkeer-apps waarschuwen voor oplichting met QR-codes: collecte en parkeerpaal",
+    "credit": "analogicus",
+    "credit_url": "https://pixabay.com/users/analogicus-8164369/",
+    "page_url": "https://pixabay.com/photos/parking-meter-clock-transport-3407447/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
