@@ -49,7 +49,15 @@
     "NemesIIS"
   ],
   "image_query": "server room data center",
-  "image": null,
+  "image": {
+    "id": 8118382,
+    "file": "microsoft-brengt-noodpatch-uit-voor-nieuwe-iis-zero-day-die-al-wordt-misbruikt.jpg",
+    "alt": "Microsoft brengt noodpatch uit voor nieuwe IIS-zero-day die al wordt misbruikt",
+    "credit": "cookieone",
+    "credit_url": "https://pixabay.com/users/cookieone-14478386/",
+    "page_url": "https://pixabay.com/photos/technology-network-storage-industry-8118382/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": true,
   "patch_available": true,
