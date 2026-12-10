@@ -1,0 +1,72 @@
+{
+  "id": "20261210-datalek-bij-ag-insurance-ook-rekening-en-rijksregisternummers-gelekt",
+  "slug": "datalek-bij-ag-insurance-ook-rekening-en-rijksregisternummers-gelekt",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalek bij AG Insurance: bij een deel van de klanten ook rekening- en rijksregisternummers gelekt",
+  "tldr": "De Belgische verzekeraar AG Insurance meldt een datalek na een cyberincident in systemen voor IT-ondersteuning in de cloud. Vooral namen, adressen en e-mailadressen zijn mogelijk gekopieerd, bij een beperkt aantal klanten ook bankrekening- of rijksregisternummers. Contracten en medische gegevens zijn volgens AG niet getroffen. Wees alert op phishing uit naam van de verzekeraar.",
+  "meta_description": "AG Insurance meldt datalek na cyberincident: namen, adressen en e-mail gelekt, bij een deel van de klanten ook rekening- of rijksregisternummers. Wat moet je doen?",
+  "body": "De Belgische verzekeraar **AG Insurance** heeft een datalek gemeld na een cyberincident. Daarbij zijn mogelijk kopieën van klantgegevens buitgemaakt: vooral **namen, postadressen en e-mailadressen**. Bij een **beperkt aantal klanten** gaat het ook om **bankrekeningnummers of rijksregisternummers**, meldt [Tweakers](https://tweakers.net/nieuws/255466/datalek-bij-belgische-verzekeraar-raakt-ook-rekening-en-rijksregisternummers.html). AG maakte het incident op 8 december bekend.\n\n## Wat is er precies gebeurd?\n\nVolgens [TechPulse](https://techpulse.be/nieuws/508781/ag-insurance-meldt-datalek-met-rijksregisternummers-na-cyberaanval/) troffen de aanvallers systemen voor IT-ondersteuning die in de cloud draaien. Hoe ze binnenkwamen en wie erachter zit, heeft AG niet bekendgemaakt. Ook het aantal getroffen klanten is nog niet bekend.\n\nVolgens de verzekeraar zijn **contracten, medische gegevens en verslagen niet gelekt**. De dienstverlening loopt gewoon door. AG Insurance is een van de grootste verzekeraars van België en heeft miljoenen klanten.\n\n## Waarom is een gelekt rijksregisternummer extra vervelend?\n\nEen rijksregisternummer is een vast identificatienummer dat je niet zomaar kunt laten veranderen. Samen met je naam, adres en rekeningnummer kunnen criminelen er overtuigende phishingberichten mee maken of proberen zich als jou voor te doen. Het is in korte tijd al het tweede grote Belgische lek waarbij rijksregisternummers op straat liggen: eerder trof een hack [meer dan 150 Vlaamse gemeenten via het systeem voor recyclageparken](/artikel/datalek-recyclageparken-belgie-meer-dan-150-gemeenten-getroffen/).\n\nDe grootste kans op schade zit dus niet in het lek zelf, maar in wat volgt: e-mails, sms'jes of telefoontjes die van AG Insurance lijken te komen en die je vragen iets te betalen, te 'bevestigen' of in te loggen. Lees in onze gids [wat je doet na een datalek](/artikel/datalek-wat-nu/) en [hoe je phishing herkent](/artikel/wat-is-phishing/).",
+  "actions": [
+    "Klant bij AG Insurance? Wees extra alert op e-mails, sms'jes en telefoontjes uit naam van de verzekeraar.",
+    "Klik niet op links in onverwachte berichten en geef nooit codes, wachtwoorden of bankgegevens door.",
+    "Twijfel je? Neem zelf contact op met AG of je verzekeringsmakelaar via het nummer op hun officiële website.",
+    "Controleer je bankafschriften op onbekende afschrijvingen of domiciliëringen.",
+    "Meld verdachte berichten bij verdacht@safeonweb.be."
+  ],
+  "faq": [
+    {
+      "q": "Zijn mijn medische gegevens gelekt?",
+      "a": "Volgens AG Insurance niet. Contracten, medische gegevens en verslagen maken volgens de verzekeraar geen deel uit van het lek. Het gaat vooral om namen, adressen en e-mailadressen."
+    },
+    {
+      "q": "Hoe weet ik of mijn rijksregisternummer is gelekt?",
+      "a": "AG zegt dat het om een beperkt aantal klanten gaat, maar heeft nog geen aantal genoemd. Ga ervan uit dat de verzekeraar getroffen klanten zelf informeert, en vertrouw geen berichten die je vragen dit via een link te controleren."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "AG Insurance",
+    "datalek",
+    "rijksregisternummer",
+    "verzekeraar",
+    "België",
+    "phishing"
+  ],
+  "image_query": "insurance documents desk",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Tweakers",
+      "title": "Datalek bij Belgische verzekeraar raakt ook rekening- en rijksregisternummers",
+      "url": "https://tweakers.net/nieuws/255466/datalek-bij-belgische-verzekeraar-raakt-ook-rekening-en-rijksregisternummers.html"
+    },
+    {
+      "name": "TechPulse",
+      "title": "AG Insurance meldt datalek met rijksregisternummers na cyberaanval",
+      "url": "https://techpulse.be/nieuws/508781/ag-insurance-meldt-datalek-met-rijksregisternummers-na-cyberaanval/"
+    }
+  ],
+  "published": "2026-12-10T10:36:50+00:00",
+  "model": "redactie"
+}

@@ -238,7 +238,7 @@ def card_frames(a: dict, kind: str, secs: float):
             layer.alpha_composite(logo, ((W - logo.width) // 2, 640))
             p2 = _ease((t - 1.2) / 0.4)
             f1, f2 = _font("Caladea-Bold.ttf", 66), _font("Carlito-Regular.ttf", 46)
-            for txt, f, y in (("Lees het hele artikel op", f1, 960), ("cybersecuritynieuws.com", f1, 1040)):
+            for txt, f, y in ((SLOT, f1, 960), ("cybersecuritynieuws.com", f1, 1040)):
                 tw = d.textlength(txt, font=f)
                 d.text(((W - tw) / 2, y), txt, font=f, fill=WIT + (int(255 * p2),))
             p3 = _ease((t - 1.6) / 0.4)
@@ -619,6 +619,9 @@ def logos_frames(spec: dict, secs: float, ats: list[float]):
         yield img.tobytes()
 
 
+SLOT = "Lees het hele artikel op"  # afsluiter-tekst; aan te passen met --slot
+
+
 def build(video: Path, slug: str, script: str, out: Path, social: bool = False, haak: str = "", broll: list | None = None) -> None:
     from tools.instagram import _article
     a = _article(slug)
@@ -790,6 +793,10 @@ def main() -> None:
     if "--pauze" in sys.argv:
         PAUZE, NOISE = float(sys.argv[sys.argv.index("--pauze") + 1]), -32
         args = [a for a in args if a != sys.argv[sys.argv.index("--pauze") + 1]]
+    global SLOT
+    if "--slot" in sys.argv:
+        SLOT = sys.argv[sys.argv.index("--slot") + 1]
+        args = [a for a in args if a != SLOT]
     video, slug, script = Path(args[0]), args[1], Path(args[2]).read_text(encoding="utf-8")
     out = Path(sys.argv[sys.argv.index("--uit") + 1]) if "--uit" in sys.argv else ROOT / "content" / "instagram" / slug / "reel.mp4"
     out.parent.mkdir(parents=True, exist_ok=True)

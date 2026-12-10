@@ -1,0 +1,64 @@
+{
+  "id": "20261210-politie-en-parkeer-apps-waarschuwen-voor-oplichting-met-qr-codes",
+  "slug": "politie-en-parkeer-apps-waarschuwen-voor-oplichting-met-qr-codes",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Politie en parkeer-apps waarschuwen voor oplichting met QR-codes: collecte en parkeerpaal",
+  "tldr": "De politie waarschuwt voor nepcollectanten bij supermarkten die je een QR-code laten scannen of laten pinnen, waarna veel meer wordt afgeschreven dan je denkt: geen 5 euro, maar bijvoorbeeld 1.205 euro. Ook parkeer-apps EasyPark en ParkBee zien nep-QR-codes, vaak stickers over de echte code heen. Scan bij twijfel niet en controleer altijd het bedrag.",
+  "meta_description": "Nepcollectanten laten je een QR-code scannen en schrijven 1.205 euro af in plaats van 5. Ook parkeer-apps waarschuwen voor nep-QR-stickers. Zo bescherm je je.",
+  "body": "De politie en de parkeer-apps **EasyPark** en **ParkBee** waarschuwen voor oplichters die misbruik maken van **QR-codes**. Bij supermarkten doen criminelen zich voor als collectanten voor goede doelen, en bij parkeerplaatsen plakken ze nepcodes over de echte heen, meldt [Security.NL](https://www.security.nl/posting/965182/Politie+en+parkeer-apps+waarschuwen+voor+oplichting+via+qr-codes).\n\n## Hoe werkt de truc met de nepcollecte?\n\nVolgens de politie IJsselstreek vragen de oplichters bij supermarkten om een gift. Je moet een QR-code scannen of met je pinpas betalen. Maar in plaats van de 5 euro die je denkt te geven, wordt er **veel meer afgeschreven, bijvoorbeeld 1.205 euro**. De oplichters richten zich vooral op ouderen. De politie heeft in een paar dagen al veel aangiftes binnengekregen en vraagt mensen om ouderen in hun omgeving te waarschuwen.\n\n## Wat is er aan de hand bij parkeerplaatsen?\n\nDe parkeerbranche krijgt te maken met phishing via e-mail, sms en QR-codes, meldt EasyPark. Fraudeurs plakken een **sticker met een eigen QR-code** over de officiële code op een parkeerpaal of bord. Wie die scant, komt op een nagemaakte betaalpagina die je bankgegevens of geld steelt. Deze vorm van phishing heet ook wel *quishing*.\n\nEasyPark adviseert om voor het scannen te kijken of de code echt bij de officiële bewegwijzering hoort. Lijkt het een losse sticker of zit de code op een vreemde plek, scan dan niet. Open liever direct de app en vul het zonenummer zelf in. Verdachte codes kun je melden bij de politie en de gemeente.\n\nQR-codes zijn handig, maar je ziet niet waar ze naartoe leiden. Dat maakt ze geliefd bij oplichters, zoals we eerder zagen bij [QR-codes op printers die naar een verkeerde site verwezen](/artikel/qr-codes-op-xerox-printers-verwezen-naar-pornosite-na-verlopen-domeinnaam/). Meer over het herkennen van nepberichten lees je in onze gids [wat is phishing?](/artikel/wat-is-phishing/)",
+  "actions": [
+    "Controleer altijd het bedrag op je scherm of pinautomaat voordat je een betaling bevestigt.",
+    "Geef aan collectanten liever contant, of doneer later zelf via de officiële website van het goede doel.",
+    "Scan geen QR-code op een parkeerpaal als die eruitziet als een losse sticker; open de parkeer-app en vul het zonenummer zelf in.",
+    "Meer betaald dan bedoeld? Bel direct je bank en doe aangifte bij de politie.",
+    "Waarschuw ouderen in je omgeving voor deze trucs."
+  ],
+  "faq": [
+    {
+      "q": "Hoe herken ik een nep-QR-code op een parkeerpaal?",
+      "a": "Let op stickers die over een andere code heen zijn geplakt, codes op een vreemde plek en webadressen die niet bij de parkeerdienst horen. Gebruik bij twijfel altijd de app zelf in plaats van de QR-code."
+    },
+    {
+      "q": "Ik heb te veel betaald aan een collectant, wat nu?",
+      "a": "Neem meteen contact op met je bank: soms kan een betaling nog worden tegengehouden. Doe daarnaast aangifte bij de politie, zodat die een beeld krijgt van de daders."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "QR-code",
+    "quishing",
+    "oplichting",
+    "collecte",
+    "EasyPark",
+    "ParkBee",
+    "politie"
+  ],
+  "image_query": "parking meter street",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Politie en parkeer-apps waarschuwen voor oplichting via qr-codes",
+      "url": "https://www.security.nl/posting/965182/Politie+en+parkeer-apps+waarschuwen+voor+oplichting+via+qr-codes"
+    }
+  ],
+  "published": "2026-12-10T10:36:50+00:00",
+  "model": "redactie"
+}
