@@ -49,7 +49,15 @@
     "2.4.72"
   ],
   "image_query": "server rack",
-  "image": null,
+  "image": {
+    "id": 838385,
+    "file": "apache-dicht-kritiek-http2-lek-update-naar-2-4-72.jpg",
+    "alt": "Apache dicht kritiek HTTP/2-lek in webserver: update naar 2.4.72",
+    "credit": "blickpixel",
+    "credit_url": "https://pixabay.com/users/blickpixel-52945/",
+    "page_url": "https://pixabay.com/photos/switch-it-server-server-cabinet-838385/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,
