@@ -1,0 +1,71 @@
+{
+  "id": "20261210-citrix-dicht-vier-kritieke-lekken-in-netscaler-adc-en-gateway",
+  "slug": "citrix-dicht-vier-kritieke-lekken-in-netscaler-adc-en-gateway",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Citrix dicht vier kritieke lekken in NetScaler ADC en Gateway: update snel",
+  "tldr": "Citrix heeft updates uitgebracht voor vier kritieke kwetsbaarheden in NetScaler ADC en NetScaler Gateway, die veel organisaties gebruiken voor thuiswerken. In het ergste geval kunnen aanvallers zonder inloggen code uitvoeren. Misbruik is nog niet gemeld, maar Citrix-lekken zijn vaak snel doelwit. Installeer de updates.",
+  "meta_description": "Citrix dicht vier kritieke lekken in NetScaler ADC en Gateway (CVE-2026-141110 t/m 141113). Aanvallers kunnen mogelijk code uitvoeren. Update zo snel mogelijk.",
+  "body": "Citrix heeft beveiligingsupdates uitgebracht voor **vier kritieke kwetsbaarheden** in **NetScaler ADC** en **NetScaler Gateway**, meldt [Security.NL](https://www.security.nl/posting/965296/Citrix+meldt+kritieke+kwetsbaarheden+in+NetScaler+ADC+en+Gateway). Via de lekken kunnen aanvallers in het ergste geval **zonder in te loggen** op afstand code uitvoeren op kwetsbare systemen.\n\n## Om welke lekken gaat het?\n\nHet gaat om **CVE-2026-141110, CVE-2026-141111, CVE-2026-141112 en CVE-2026-141113**: een omzeiling van de authenticatie, twee buffer overflows en een out-of-bounds write. Om CVE-2026-141110 te misbruiken moet een aanvaller toegang hebben tot de **beheerinterface**. De andere drie zijn volgens het NCSC alleen te misbruiken bij **specifieke configuraties**.\n\n## Wie gebruikt NetScaler?\n\nNetScaler (voorheen Citrix ADC) wordt veel gebruikt door grotere organisaties, overheden, ziekenhuizen en onderwijsinstellingen, ook in Nederland en België. Het systeem staat vaak direct aan internet, omdat medewerkers er van buitenaf mee inloggen. Juist daardoor zijn lekken erin zo aantrekkelijk voor aanvallers: één kwetsbaar apparaat kan de toegang tot het hele bedrijfsnetwerk opleveren. Bij eerdere grote Citrix-lekken werden ook in Nederland systemen gehackt voordat de beheerders de updates hadden geïnstalleerd, en soms bleven aanvallers ook na het patchen binnen via achtergelaten toegang.\n\n## Waarom is snel updaten belangrijk?\n\nNetScaler ADC verdeelt verkeer tussen internet en de servers van een organisatie; met NetScaler Gateway werken medewerkers op afstand. Valt zo'n systeem uit of wordt het gehackt, dan is de impact groot. Citrix meldt nog **geen misbruik**, maar vergelijkbare lekken werden in het verleden wel snel aangevallen: het Amerikaanse CISA kent **27 Citrix-kwetsbaarheden** die bij aanvallen zijn gebruikt. Controleer na het updaten daarom ook of er geen sporen van eerdere inbraken zijn, zoals onbekende beheeraccounts of bestanden.\n\nDeze week dichtten ook [Fortinet](/artikel/kritiek-lek-in-fortimanager-actief-misbruikt-update-naar-7-6-9-of-8-0-3/) en [Palo Alto](/artikel/palo-alto-dicht-lekken-in-pan-os-aanvallers-proberen-saml-lek-al-te-misbruiken/) lekken in hun netwerkapparatuur, waarvan sommige al worden aangevallen.",
+  "actions": [
+    "Installeer de nieuwe versies van NetScaler ADC en NetScaler Gateway uit het beveiligingsbulletin van Citrix.",
+    "Zorg dat de beheerinterface van NetScaler niet bereikbaar is vanaf internet.",
+    "Controleer na het updaten logbestanden en beheeraccounts op ongebruikelijke activiteit.",
+    "Gebruik je een oudere, niet meer ondersteunde versie? Plan direct een upgrade."
+  ],
+  "faq": [
+    {
+      "q": "Worden de lekken al misbruikt?",
+      "a": "Citrix meldt nog geen misbruik. Eerdere Citrix-lekken werden vaak kort na publicatie aangevallen, dus wacht niet met updaten."
+    },
+    {
+      "q": "Ben ik kwetsbaar als mijn beheerinterface niet aan internet hangt?",
+      "a": "Voor CVE-2026-141110 is toegang tot de beheerinterface nodig, dus dat verkleint het risico. De andere drie lekken hangen af van je configuratie. Update daarom in alle gevallen."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": [
+      "Firewalls & VPN"
+    ]
+  },
+  "keywords": [
+    "Citrix",
+    "NetScaler ADC",
+    "NetScaler Gateway",
+    "CVE-2026-141110",
+    "kritiek lek",
+    "thuiswerken"
+  ],
+  "image_query": "data center servers",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-141110",
+    "CVE-2026-141111",
+    "CVE-2026-141112",
+    "CVE-2026-141113"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Citrix meldt kritieke kwetsbaarheden in NetScaler ADC en Gateway",
+      "url": "https://www.security.nl/posting/965296/Citrix+meldt+kritieke+kwetsbaarheden+in+NetScaler+ADC+en+Gateway"
+    }
+  ],
+  "published": "2026-12-10T16:25:19+00:00",
+  "model": "redactie"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "20261210-hey-telecom-meldt-datalek-rijksregister-id-en-rekeningnummers-gestolen",
+  "slug": "hey-telecom-meldt-datalek-rijksregister-id-en-rekeningnummers-gestolen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Hey telecom meldt datalek: rijksregister-, ID- en rekeningnummers van klanten gestolen",
+  "tldr": "De Belgische provider hey telecom, een merk van Orange Belgium, waarschuwt klanten voor een datalek. Aanvallers kregen toegang tot de systemen en kopieerden onder meer rijksregisternummers, gegevens van identiteitskaarten en bankrekeningnummers. Volgens HLN gaat het om bijna 30.000 klanten. Wees alert op phishing en identiteitsfraude.",
+  "meta_description": "Hey telecom (Orange Belgium) meldt datalek: rijksregister-, ID- en rekeningnummers van klanten gestolen. Volgens HLN bijna 30.000 klanten. Wat moet je doen?",
+  "body": "De Belgische provider **hey telecom**, een digitaal merk van **Orange Belgium**, waarschuwt klanten voor een datalek. Daarbij zijn onder meer **bankrekeningnummers, identiteitskaartnummers en rijksregisternummers** gestolen, meldt [Tweakers](https://tweakers.net/nieuws/255482/hey-telecom-meldt-diefstal-rekening-rijksregister-en-id-nummers-van-klanten.html).\n\n## Welke gegevens zijn buitgemaakt?\n\nVolgens [TechPulse](https://techpulse.be/nieuws/508883/hey-telecom-meldt-datalek-van-tienduizenden-rijksregisternummers-na-cyberaanval/) kregen aanvallers onrechtmatig toegang tot platforms van hey telecom. Naast rijksregister-, ID- en rekeningnummers gaat het ook om **namen, geboortedata, simkaartnummers** en bij zakelijke klanten **btw-nummers**. Hey telecom spreekt van een beperkt aantal klanten; volgens HLN zijn het er bijna **30.000**. De meest recente klanten zijn niet getroffen.\n\nHoe de aanvallers binnenkwamen en wanneer de aanval precies plaatsvond, heeft hey telecom niet bekendgemaakt. Het bedrijf wijst klanten erop dat ze volgens de Belgische wet recht hebben op schadevergoeding als hun gegevens worden misbruikt.\n\n## Waarom is deze combinatie van gegevens gevaarlijk?\n\nMet een naam, geboortedatum, rijksregisternummer en rekeningnummer kunnen criminelen overtuigende phishingberichten maken of proberen zich als jou voor te doen, bijvoorbeeld bij het aanvragen van een abonnement of lening. Met een simkaartnummer kunnen ze ook proberen je nummer over te zetten (**sim-swapping**), waarmee ze sms-codes onderscheppen.\n\nHet is het zoveelste Belgische lek met rijksregisternummers in korte tijd. Eerder deze week meldde verzekeraar [AG Insurance](/artikel/datalek-bij-ag-insurance-ook-rekening-en-rijksregisternummers-gelekt/) een datalek, en eerder trof een hack [meer dan 150 gemeenten via het systeem voor recyclageparken](/artikel/datalek-recyclageparken-belgie-meer-dan-150-gemeenten-getroffen/). \n\n## Wat kun je zelf doen?\n\nDe grootste kans op schade zit niet in het lek zelf, maar in wat erna komt. Verwacht e-mails, sms'jes of telefoontjes die van hey telecom, Orange of je bank lijken te komen, met een verhaal over een openstaande factuur, een probleem met je simkaart of een 'verdachte transactie'. Klik niet op links in zulke berichten en geef nooit codes of wachtwoorden door. Zet voor belangrijke accounts tweestapsverificatie aan met een app in plaats van sms, zodat een overgezet telefoonnummer criminelen weinig oplevert. Vraag je provider of je een extra controle of pincode kunt instellen voor het vervangen van je simkaart. Lees in onze gids [wat je doet na een datalek](/artikel/datalek-wat-nu/) en over [tweestapsverificatie](/artikel/tweestapsverificatie/).",
+  "actions": [
+    "Klant bij hey telecom? Wees extra alert op berichten en telefoontjes uit naam van hey, Orange of je bank.",
+    "Gebruik voor belangrijke accounts een authenticator-app in plaats van sms-codes, om sim-swapping te voorkomen.",
+    "Vraag je provider om een pincode of extra controle voor het overzetten of vervangen van je simkaart.",
+    "Controleer je bankrekening op onbekende afschrijvingen en domiciliëringen.",
+    "Meld verdachte berichten bij verdacht@safeonweb.be."
+  ],
+  "faq": [
+    {
+      "q": "Hoe weet ik of ik getroffen ben?",
+      "a": "Hey telecom heeft getroffen klanten per e-mail geïnformeerd. Twijfel je, neem dan zelf contact op via de officiële website of app, en niet via een link in een bericht."
+    },
+    {
+      "q": "Heb ik recht op schadevergoeding?",
+      "a": "Volgens hey telecom hebben klanten volgens de Belgische wet recht op schadevergoeding als hun gegevens worden misbruikt."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Telecom"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "hey telecom",
+    "Orange Belgium",
+    "datalek",
+    "rijksregisternummer",
+    "sim-swapping",
+    "België"
+  ],
+  "image_query": "smartphone sim card",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Tweakers",
+      "title": "Hey telecom meldt diefstal rekening-, rijksregister- en ID-nummers van klanten",
+      "url": "https://tweakers.net/nieuws/255482/hey-telecom-meldt-diefstal-rekening-rijksregister-en-id-nummers-van-klanten.html"
+    },
+    {
+      "name": "TechPulse",
+      "title": "Hey Telecom meldt datalek van tienduizenden rijksregisternummers na cyberaanval",
+      "url": "https://techpulse.be/nieuws/508883/hey-telecom-meldt-datalek-van-tienduizenden-rijksregisternummers-na-cyberaanval/"
+    }
+  ],
+  "published": "2026-12-10T16:25:19+00:00",
+  "model": "redactie"
+}
