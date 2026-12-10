@@ -1,0 +1,69 @@
+{
+  "id": "20261210-cloudflare-stopt-met-dns-dienst-1-1-1-1-in-belgie-na-gerechtelijk-bevel",
+  "slug": "cloudflare-stopt-met-dns-dienst-1-1-1-1-in-belgie-na-gerechtelijk-bevel",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Cloudflare stopt met dns-dienst 1.1.1.1 in België na gerechtelijk bevel: pas je instellingen aan",
+  "tldr": "Vanaf 2 januari biedt Cloudflare zijn populaire dns-dienst 1.1.1.1 niet meer aan Belgische gebruikers. Een Belgische rechtbank verplichtte Cloudflare, Google en Cisco om piraterijsites te blokkeren, op straffe van 100.000 euro per dag. Wie 1.1.1.1 gebruikt, kan straks geen websites meer openen en moet zijn dns-instellingen aanpassen.",
+  "meta_description": "Cloudflare stopt vanaf 2 januari met dns-dienst 1.1.1.1 in België na een blokkadebevel van de rechter. Gebruik je 1.1.1.1? Pas je dns-instellingen aan.",
+  "body": "Cloudflare stopt vanaf **2 januari** met het aanbieden van zijn gratis dns-dienst **1.1.1.1** aan gebruikers met een **Belgisch IP-adres**. Aanleiding is een gerechtelijk bevel, meldt [Security.NL](https://www.security.nl/posting/965238/Cloudflare+stopt+met+aanbieden+van+dns-dienst+1_1_1_1+in+Belgi%C3%AB). Belgen die de dienst dan nog gebruiken, kunnen **geen websites meer bezoeken** totdat ze hun dns-instellingen aanpassen.\n\n## Waarom stopt Cloudflare in België?\n\nEen Belgische rechtbank heeft **Cloudflare, Google en Cisco** opgedragen om via hun dns-diensten websites te blokkeren die auteursrecht zouden schenden. Doen ze dat niet, dan riskeren ze boetes van **100.000 euro per dag**. De zaak werd aangespannen door de rechthebbenden **DAZN en The 12th Player**.\n\nCloudflare zegt eerdere blokkadeverzoeken in onder meer Duitsland, Portugal en Frankrijk te hebben tegengehouden. Volgens het bedrijf doet een dns-blokkade niets tegen piraterij, maar drijft ze wel alternatieve dns-aanbieders uit de markt. Eerder trok de dienst Quad9 zich om een vergelijkbare reden terug uit Frankrijk. Of Google en Cisco hun dns-diensten in België aanpassen, is niet bekend.\n\n## Wat merk je hiervan?\n\nDe meeste mensen gebruiken gewoon de dns-servers van hun eigen internetprovider en merken niets. Heb je zelf 1.1.1.1 (of 1.0.0.1) ingesteld in je router, computer, telefoon of de app 1.1.1.1/WARP, dan werkt het internet vanaf 2 januari niet meer goed. Een dns-server vertaalt websitenamen naar IP-adressen; zonder werkende dns-server laden websites niet.\n\nKies je een andere aanbieder, let dan op betrouwbaarheid: een dns-server ziet welke websites je bezoekt. Ook voor Nederlandse gebruikers verandert er niets. Meer over veilig internetten lees je in onze gids [wat is phishing?](/artikel/wat-is-phishing/)",
+  "actions": [
+    "Controleer in je router, computer en telefoon of je 1.1.1.1 of 1.0.0.1 als dns-server gebruikt.",
+    "Woon je in België en gebruik je 1.1.1.1? Zet de dns-instelling vóór 2 januari terug op automatisch (provider) of kies een andere betrouwbare aanbieder.",
+    "Beheer je netwerken voor een bedrijf in België? Controleer servers, firewalls en apparaten met een vast ingestelde dns-server.",
+    "Werken websites na 2 januari plots niet meer? Kijk dan eerst naar je dns-instellingen."
+  ],
+  "faq": [
+    {
+      "q": "Geldt dit ook voor Nederland?",
+      "a": "Nee. Het gerechtelijk bevel geldt alleen in België en Cloudflare stopt alleen voor gebruikers met een Belgisch IP-adres."
+    },
+    {
+      "q": "Moet ik iets doen als ik de dns van mijn provider gebruik?",
+      "a": "Nee. Heb je niets aangepast, dan gebruik je waarschijnlijk de dns-servers van je provider en merk je niets van deze wijziging."
+    }
+  ],
+  "category": "overheid",
+  "labels": {
+    "regio": [
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "IT-beheerders",
+      "MKB"
+    ],
+    "sector": [
+      "Telecom"
+    ],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Cloudflare",
+    "1.1.1.1",
+    "dns",
+    "België",
+    "dns-blokkade",
+    "DAZN",
+    "piraterij"
+  ],
+  "image_query": "network cables router",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Cloudflare stopt met aanbieden van dns-dienst 1.1.1.1 in België",
+      "url": "https://www.security.nl/posting/965238/Cloudflare+stopt+met+aanbieden+van+dns-dienst+1_1_1_1+in+Belgi%C3%AB"
+    }
+  ],
+  "published": "2026-12-10T14:24:52+00:00",
+  "model": "redactie"
+}

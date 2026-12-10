@@ -1,0 +1,66 @@
+{
+  "id": "20261210-vier-arrestaties-en-infrastructuur-offline-bij-chaos-ransomwarebende-opvolger-van-blacksuit",
+  "slug": "vier-arrestaties-en-infrastructuur-offline-bij-chaos-ransomwarebende-opvolger-van-blacksuit",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Vier arrestaties en infrastructuur offline bij Chaos-ransomwarebende, opvolger van BlackSuit en Royal",
+  "tldr": "De Oekraïense politie heeft vier vermoedelijke leden van de Chaos-ransomwarebende opgepakt, terwijl de Duitse politie de infrastructuur van de groep uit de lucht haalde. Chaos is de opvolger van BlackSuit en Royal, samen goed voor meer dan 670 slachtoffers wereldwijd en ruim 500 miljoen dollar aan losgeldeisen.",
+  "meta_description": "Politie pakt vier leden van Chaos-ransomware op en haalt infrastructuur offline. De bende, opvolger van BlackSuit en Royal, maakte meer dan 670 slachtoffers.",
+  "body": "Bij een internationale politieactie zijn **vier vermoedelijke leden** van de ransomwarebende **Chaos** gearresteerd in Oekraïne. De Duitse politie haalde tegelijk de online infrastructuur van de groep offline, meldt [The Record](https://therecord.media/germany-ransomware-blacksuit-chaos). Volgens onderzoekers is Chaos de nieuwe naam van de beruchte bendes **BlackSuit** en **Royal**.\n\n## Wat is er precies gebeurd?\n\nDe Oekraïense cyberpolitie deed in november **70 huiszoekingen** en arresteerde vier verdachten tussen 24 en 34 jaar. Minstens drie andere vermoedelijke leden zijn nog voortvluchtig. De politie en het openbaar ministerie van de Duitse deelstaat Nedersaksen maakten de actie deze week bekend. Bezoekers van de lekwebsites van de bende zien nu een melding dat de politie de sites in beslag heeft genomen.\n\nWie de verdachten zijn, welke rol ze hadden en waarvoor ze worden vervolgd, hebben de Duitse autoriteiten niet bekendgemaakt.\n\n## Hoe groot was deze bende?\n\nOnder de verschillende namen wordt de groep in verband gebracht met **meer dan 670 slachtoffers** wereldwijd, onder wie 40 in Duitsland. De losgeldeisen liepen op tot in totaal **ruim 500 miljoen dollar**. Royal en BlackSuit troffen onder meer de stad Dallas, waar hulpdiensten en rechtbanken hinder ondervonden, en het Japanse mediabedrijf Kadokawa. De bende richtte zich vooral op grote organisaties in de VS (*big game hunting*).\n\nIn juli 2025 haalden opsporingsdiensten al servers en domeinen van BlackSuit offline. Toen volgden ze de groep al onder de naam Chaos, die begin 2025 opdook. 'Wie denkt na een takedown gewoon verder te kunnen onder een nieuwe naam, onderschat onze rechercheurs', zegt de Duitse recherchechef Thorsten Massinger.\n\nHet laat zien hoe ransomwarebendes steeds opnieuw opduiken onder een andere naam. Lees in onze gids [wat ransomware is](/artikel/wat-is-ransomware/) hoe je je organisatie beschermt.",
+  "actions": [
+    "Zorg voor offline of onveranderbare back-ups en test regelmatig of je ze kunt terugzetten.",
+    "Patch systemen die vanaf internet bereikbaar zijn (vpn, firewall, remote desktop) zo snel mogelijk.",
+    "Gebruik tweestapsverificatie op alle externe toegang en beheeraccounts.",
+    "Slachtoffer van ransomware? Doe aangifte: politiediensten werken internationaal samen en kunnen soms helpen."
+  ],
+  "faq": [
+    {
+      "q": "Is de Chaos-ransomware nu verdwenen?",
+      "a": "De infrastructuur is offline gehaald en vier verdachten zijn opgepakt, maar minstens drie leden zijn nog voortvluchtig. Ransomwarebendes duiken vaak weer op onder een nieuwe naam, zoals deze groep eerder deed."
+    },
+    {
+      "q": "Zijn er Nederlandse slachtoffers?",
+      "a": "Daarover is niets bekendgemaakt. De groep richtte zich vooral op organisaties in de Verenigde Staten; in Duitsland ging het om 40 slachtoffers."
+    }
+  ],
+  "category": "ransomware",
+  "labels": {
+    "regio": [
+      "Europa",
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "Chaos",
+    "BlackSuit",
+    "Royal",
+    "ransomware",
+    "arrestaties",
+    "Oekraïne",
+    "Duitsland",
+    "politie"
+  ],
+  "image_query": "police handcuffs keyboard",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Record",
+      "title": "Ukrainian police arrest four suspected members of Chaos ransomware gang",
+      "url": "https://therecord.media/germany-ransomware-blacksuit-chaos"
+    }
+  ],
+  "published": "2026-12-10T14:24:52+00:00",
+  "model": "redactie"
+}
