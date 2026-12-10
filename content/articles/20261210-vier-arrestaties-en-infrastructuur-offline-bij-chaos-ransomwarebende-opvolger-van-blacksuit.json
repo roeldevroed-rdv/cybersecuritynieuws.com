@@ -47,7 +47,15 @@
     "politie"
   ],
   "image_query": "police handcuffs keyboard",
-  "image": null,
+  "image": {
+    "id": 1016218,
+    "file": "vier-arrestaties-en-infrastructuur-offline-bij-chaos-ransomwarebende-opvolger-van-blacksuit.jpg",
+    "alt": "Vier arrestaties en infrastructuur offline bij Chaos-ransomwarebende, opvolger van BlackSuit en Royal",
+    "credit": "Alexas_Fotos",
+    "credit_url": "https://pixabay.com/users/Alexas_Fotos-686414/",
+    "page_url": "https://pixabay.com/photos/cop-policewoman-colleagues-fun-1016218/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,

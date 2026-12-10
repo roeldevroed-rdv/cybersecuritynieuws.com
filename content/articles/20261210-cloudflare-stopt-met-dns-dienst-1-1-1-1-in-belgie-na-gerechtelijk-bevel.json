@@ -50,7 +50,15 @@
     "piraterij"
   ],
   "image_query": "network cables router",
-  "image": null,
+  "image": {
+    "id": 4393368,
+    "file": "cloudflare-stopt-met-dns-dienst-1-1-1-1-in-belgie-na-gerechtelijk-bevel.jpg",
+    "alt": "Cloudflare stopt met dns-dienst 1.1.1.1 in België na gerechtelijk bevel: pas je instellingen aan",
+    "credit": "Bru-nO",
+    "credit_url": "https://pixabay.com/users/Bru-nO-1161770/",
+    "page_url": "https://pixabay.com/photos/network-edp-plug-patch-cord-4393368/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
