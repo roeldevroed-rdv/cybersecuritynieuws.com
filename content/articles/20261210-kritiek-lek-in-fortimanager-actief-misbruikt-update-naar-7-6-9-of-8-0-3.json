@@ -48,7 +48,15 @@
     "FortiGate"
   ],
   "image_query": "network firewall server rack",
-  "image": null,
+  "image": {
+    "id": 197300,
+    "file": "kritiek-lek-in-fortimanager-actief-misbruikt-update-naar-7-6-9-of-8-0-3.jpg",
+    "alt": "Kritiek lek in Fortinet FortiManager actief misbruikt: update naar 7.6.9 of 8.0.3",
+    "credit": "LoboStudioHamburg",
+    "credit_url": "https://pixabay.com/users/LoboStudioHamburg-13838/",
+    "page_url": "https://pixabay.com/photos/network-connection-pc-web-address-197300/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": true,
   "patch_available": true,

@@ -48,7 +48,15 @@
     "oplichting"
   ],
   "image_query": "cryptocurrency coins",
-  "image": null,
+  "image": {
+    "id": 2007769,
+    "file": "om-eist-tot-negen-jaar-cel-voor-diefstal-van-5-miljoen-aan-crypto-van-bitvavo-klanten.jpg",
+    "alt": "OM eist tot negen jaar cel voor diefstal van 5 miljoen euro aan crypto van Bitvavo-klanten",
+    "credit": "MichaelWuensch",
+    "credit_url": "https://pixabay.com/users/MichaelWuensch-4163668/",
+    "page_url": "https://pixabay.com/photos/bitcoin-cryptocurrency-digital-2007769/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
