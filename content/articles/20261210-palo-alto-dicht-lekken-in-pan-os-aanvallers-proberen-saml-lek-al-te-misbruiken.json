@@ -4,9 +4,9 @@
   "type": "nieuws",
   "topic_id": null,
   "title": "Palo Alto dicht lekken in PAN-OS-firewalls: aanvallers proberen SAML-lek al te misbruiken",
-  "tldr": "Palo Alto Networks heeft twee lekken in PAN-OS gedicht, het besturingssysteem van zijn firewalls en Panorama. Aanvallers proberen CVE-2026-0342 al te misbruiken; CISA heeft het lek op de KEV-lijst gezet. Via dat lek kan een aanvaller zonder inloggen de firewall laten vastlopen of verzoeken naar interne systemen sturen, als SAML-authenticatie in gebruik is.",
+  "tldr": "Palo Alto Networks heeft twee lekken in PAN-OS gedicht, het besturingssysteem van zijn firewalls en Panorama. Aanvallers misbruiken CVE-2026-0342 inmiddels actief; CISA heeft het lek op de KEV-lijst gezet. Via dat lek kan een aanvaller zonder inloggen de firewall laten vastlopen of verzoeken naar interne systemen sturen, als SAML-authenticatie in gebruik is.",
   "meta_description": "Palo Alto dicht twee lekken in PAN-OS. Aanvallers proberen SAML-lek CVE-2026-0342 al te misbruiken, het staat op de CISA KEV-lijst. Update je firewalls.",
-  "body": "Palo Alto Networks heeft twee kwetsbaarheden verholpen in **PAN-OS**, de software van de PA-Series- en VM-Series-firewalls en het beheerplatform **Panorama**, meldt het [NCSC](https://advisories.ncsc.nl/advisory?id=NCSC-2026-0559). Palo Alto heeft **pogingen tot misbruik** gezien van een van de lekken, **CVE-2026-0342**. Het Amerikaanse CISA heeft dat lek op 10 december toegevoegd aan zijn lijst van actief misbruikte kwetsbaarheden (KEV).\n\n## Wat kunnen aanvallers met deze lekken?\n\n**CVE-2026-0342** (CVSS 8.3) laat een aanvaller op afstand en **zonder in te loggen** de firewall overbelasten (denial-of-service) of de firewall verzoeken laten sturen naar **interne diensten** (server-side request forgery). Dat werkt alleen als er een **SAML-authenticatieprofiel** is ingesteld en actief wordt gebruikt. Herhaald misbruik kan ervoor zorgen dat de firewall in **onderhoudsmodus** belandt, waardoor je netwerk mogelijk onbereikbaar wordt. Succesvol misbruik is volgens Palo Alto nog niet bevestigd.\n\n**CVE-2026-0343** (CVSS 8.6) is ernstiger van aard: een aanvaller kan er **code met rootrechten** mee uitvoeren. Daarvoor zijn wel beheerdersrechten nodig.\n\n## Welke versies zijn kwetsbaar?\n\nDe lekken zitten in verschillende versies van **PAN-OS 10.2, 11.1, 11.2, 12.1 en 12.2**. Welke subversies precies de oplossing bevatten, staat in de beveiligingsadviezen van Palo Alto Networks. Firewalls zijn een geliefd doelwit: eerder dichtte Palo Alto al een [Linux-lek dat werd gebruikt om firewalls te rooten](/artikel/palo-alto-dicht-linux-lek-fragnesia-gebruikt-om-firewalls-te-rooten/). Meer over het bedrijf lees je in ons profiel [Palo Alto Networks: wie zijn ze en wat doen ze?](/artikel/palo-alto-networks-wie-zijn-ze-en-wat-doen-ze/)",
+  "body": "Palo Alto Networks heeft twee kwetsbaarheden verholpen in **PAN-OS**, de software van de PA-Series- en VM-Series-firewalls en het beheerplatform **Panorama**, meldt het [NCSC](https://advisories.ncsc.nl/advisory?id=NCSC-2026-0559). Palo Alto heeft **pogingen tot misbruik** gezien van een van de lekken, **CVE-2026-0342**. Het Amerikaanse CISA heeft dat lek op 10 december toegevoegd aan zijn lijst van actief misbruikte kwetsbaarheden (KEV).\n\n## Wat kunnen aanvallers met deze lekken?\n\n**CVE-2026-0342** (CVSS 8.3) laat een aanvaller op afstand en **zonder in te loggen** de firewall overbelasten (denial-of-service) of de firewall verzoeken laten sturen naar **interne diensten** (server-side request forgery). Dat werkt alleen als er een **SAML-authenticatieprofiel** is ingesteld en actief wordt gebruikt. Herhaald misbruik kan ervoor zorgen dat de firewall in **onderhoudsmodus** belandt, waardoor je netwerk mogelijk onbereikbaar wordt. Succesvol misbruik is volgens Palo Alto nog niet bevestigd.\n\n**CVE-2026-0343** (CVSS 8.6) is ernstiger van aard: een aanvaller kan er **code met rootrechten** mee uitvoeren. Daarvoor zijn wel beheerdersrechten nodig.\n\n## Welke versies zijn kwetsbaar?\n\nDe lekken zitten in verschillende versies van **PAN-OS 10.2, 11.1, 11.2, 12.1 en 12.2**. Welke subversies precies de oplossing bevatten, staat in de beveiligingsadviezen van Palo Alto Networks. Firewalls zijn een geliefd doelwit: eerder dichtte Palo Alto al een [Linux-lek dat werd gebruikt om firewalls te rooten](/artikel/palo-alto-dicht-linux-lek-fragnesia-gebruikt-om-firewalls-te-rooten/). Meer over het bedrijf lees je in ons profiel [Palo Alto Networks: wie zijn ze en wat doen ze?](/artikel/palo-alto-networks-wie-zijn-ze-en-wat-doen-ze/)\n\n## Update 10 december: misbruik bevestigd\n\nPalo Alto Networks meldt nu dat aanvallers **actief misbruik** maken van CVE-2026-0342, schrijft [Security.NL](https://www.security.nl/posting/965307/Palo+Alto+Networks+waarschuwt+voor+misbruik+van+firewall-lek). Voor een deel van de PAN-OS-versies zijn patches beschikbaar; andere versies krijgen pas op **16 december** een update. Tot die tijd adviseert Palo Alto de mitigaties uit het advies toe te passen en de beheerinterface van de firewall af te schermen. Details over de aanvallen geeft het bedrijf niet.",
   "actions": [
     "Controleer of je firewalls of Panorama een kwetsbare PAN-OS-versie draaien en installeer de update uit het advies van Palo Alto.",
     "Gebruik je SAML-authenticatie (bijvoorbeeld voor GlobalProtect of het beheer)? Geef deze firewalls voorrang.",
@@ -19,8 +19,8 @@
       "a": "Voor CVE-2026-0342 niet: dat lek is alleen te misbruiken als een SAML-authenticatieprofiel actief in gebruik is. CVE-2026-0343 vereist beheerdersrechten. Update toch, want beide lekken zijn gedicht in dezelfde updates."
     },
     {
-      "q": "Is het lek al succesvol misbruikt?",
-      "a": "Palo Alto heeft pogingen tot misbruik van CVE-2026-0342 gezien, maar nog geen bevestigd succesvol misbruik. CISA heeft het lek wel op de KEV-lijst gezet."
+      "q": "Wordt het lek al misbruikt?",
+      "a": "Ja. Palo Alto bevestigt inmiddels actief misbruik van CVE-2026-0342 en CISA heeft het lek op de KEV-lijst gezet. Voor sommige versies komt de update pas op 16 december; pas tot dan de mitigaties toe."
     }
   ],
   "category": "kwetsbaarheden",
@@ -76,8 +76,15 @@
       "name": "NCSC",
       "title": "NCSC-2026-0559: Kwetsbaarheden verholpen in Palo Alto Networks PAN-OS",
       "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0559"
+    },
+    {
+      "name": "Security.NL",
+      "title": "Palo Alto Networks waarschuwt voor misbruik van firewall-lek",
+      "url": "https://www.security.nl/posting/965307/Palo+Alto+Networks+waarschuwt+voor+misbruik+van+firewall-lek"
     }
   ],
   "published": "2026-12-10T16:25:19+00:00",
-  "model": "redactie"
+  "model": "redactie",
+  "updated": "2026-12-10T18:45:00+00:00",
+  "update_note": "Palo Alto bevestigt nu actief misbruik van CVE-2026-0342. Sommige PAN-OS-versies krijgen pas op 16 december een update; scherm tot die tijd de beheerinterface af."
 }

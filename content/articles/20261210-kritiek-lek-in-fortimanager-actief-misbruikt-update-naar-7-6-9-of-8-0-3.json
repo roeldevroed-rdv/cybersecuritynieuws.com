@@ -67,7 +67,12 @@
     "CVE-2026-149137",
     "CVE-2026-149138"
   ],
-  "kev": [],
+  "kev": [
+    {
+      "cve": "CVE-2026-147577",
+      "product": "Fortinet FortiAnalyzer and FortiManager"
+    }
+  ],
   "sources": [
     {
       "name": "SecurityWeek",
@@ -81,5 +86,7 @@
     }
   ],
   "published": "2026-12-10T12:25:22+00:00",
-  "model": "redactie"
+  "model": "redactie",
+  "updated": "2026-12-10T18:45:00+00:00",
+  "update_note": "CISA heeft CVE-2026-147577 op 10 december toegevoegd aan de lijst van actief misbruikte kwetsbaarheden (KEV)."
 }
