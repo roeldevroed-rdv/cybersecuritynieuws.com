@@ -1,0 +1,67 @@
+{
+  "id": "20261210-hack-bij-fbi-door-shinyhunters-raakt-minstens-100000-mensen-door-niet-gepatcht-lek",
+  "slug": "hack-bij-fbi-door-shinyhunters-raakt-minstens-100000-mensen-door-niet-gepatcht-lek",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Hack bij FBI door ShinyHunters raakt minstens 100.000 mensen, oorzaak: niet-gepatcht lek",
+  "tldr": "Bij de hack van de FBI in september door de afpersersgroep ShinyHunters zijn persoonsgegevens van minstens 100.000 mensen buitgemaakt, waaronder personeelsdossiers en screeningsdossiers van medewerkers van het Witte Huis en rechters. De oorzaak: een systeem van een leverancier draaide nog op een kwetsbare versie van Oracle PeopleSoft, terwijl de patch al sinds juni beschikbaar was.",
+  "meta_description": "FBI-hack door ShinyHunters raakt minstens 100.000 mensen. Oorzaak: een leverancier installeerde een Oracle-patch uit juni niet. Wat leren organisaties hiervan?",
+  "body": "Bij de hack van de **FBI** in september door de afpersersgroep **ShinyHunters** zijn persoonsgegevens van **minstens 100.000 mensen** buitgemaakt. Dat meldde de FBI aan het Amerikaanse Congres, en het werkelijke aantal ligt volgens de dienst waarschijnlijk 'aanzienlijk hoger', schrijft [BleepingComputer](https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/). De nieuwe details staan in een brief van congreslid Jamie Raskin aan FBI-directeur Kash Patel, die hij vóór het einde van het jaar wil horen.\n\n## Welke gegevens zijn gestolen?\n\nShinyHunters zei in september binnen te zijn gekomen via het wervingsportaal **FBIJobs.gov** en daarna door te zijn gedrongen tot cloudomgevingen van de FBI. De groep claimde 2 tot 3 terabyte aan data te hebben gestolen. Volgens Raskins brief gaat het onder meer om **personeelsdossiers van FBI-agenten** en andere opsporingsambtenaren, en om **screeningsdossiers** van medewerkers van het Witte Huis, federale rechters en congresmedewerkers. Eerder gedeelde voorbeelden bevatten huisadressen, gevoelige opdrachten en gegevens van familieleden. Tienduizenden getroffenen waren weken na de aanval nog niet ingelicht.\n\n## Hoe kon dit gebeuren?\n\nShinyHunters beweerde eerst een onbekend lek in **Oracle PeopleSoft** te hebben gebruikt, maar volgens de FBI zat de oorzaak bij een platform dat een **leverancier** beheerde en waarop een beveiligingsupdate niet was geïnstalleerd. Oracle bracht die update al in **juni** uit en CISA gaf overheidsdiensten drie dagen om te patchen. De FBI en de leverancier haalden de systemen offline, maar zetten ze een maand later weer aan met een andere versie die **nog steeds kwetsbaar** was. Pas na de ontdekking van de inbraak werd het lek gedicht.\n\nSinds de aanval zijn meerdere vermoedelijke leden van ShinyHunters opgepakt. Raskins brief noemt ook een tweede, aparte aanval op de FBI-database NCIC in november.\n\nDe les voor elke organisatie: ook systemen die een leverancier voor je beheert, moet je laten patchen en controleren. Hoe ransomware- en afpersingsgroepen werken, lees je in onze gids [wat is ransomware?](/artikel/wat-is-ransomware/) en wat je doet als jouw gegevens gelekt zijn in [mijn gegevens zitten in een datalek: wat nu?](/artikel/datalek-wat-nu/)",
+  "actions": [
+    "Leg in contracten met leveranciers vast hoe snel zij beveiligingsupdates installeren, en controleer dat.",
+    "Houd een overzicht bij van alle systemen, ook die een leverancier beheert, en welke softwareversie erop draait.",
+    "Controleer na het terugzetten of herinstalleren van een systeem of alle patches er nog op staan.",
+    "Gebruik je Oracle PeopleSoft? Controleer of alle kritieke patches van dit jaar zijn geïnstalleerd."
+  ],
+  "faq": [
+    {
+      "q": "Zijn er Nederlandse gegevens bij betrokken?",
+      "a": "Daarover is niets bekend. Het gaat volgens de FBI om personeels- en screeningsdossiers van Amerikaanse overheidsmedewerkers en sollicitanten."
+    },
+    {
+      "q": "Wie is ShinyHunters?",
+      "a": "Een criminele groep die gegevens steelt en bedrijven afperst met dreiging van publicatie. De groep claimde eerder veel grote datalekken; sinds de FBI-hack zijn meerdere vermoedelijke leden opgepakt."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "FBI",
+    "ShinyHunters",
+    "datalek",
+    "Oracle PeopleSoft",
+    "patch",
+    "leverancier"
+  ],
+  "image_query": "government building security",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/"
+    }
+  ],
+  "published": "2026-12-10T22:24:29+00:00",
+  "model": "redactie"
+}
