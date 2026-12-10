@@ -1,0 +1,75 @@
+{
+  "id": "20261210-apache-dicht-kritiek-http2-lek-update-naar-2-4-72",
+  "slug": "apache-dicht-kritiek-http2-lek-update-naar-2-4-72",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Apache dicht kritiek HTTP/2-lek in webserver: update naar 2.4.72",
+  "tldr": "De Apache Software Foundation heeft een kritiek lek gedicht in de HTTP/2-module van de Apache-webserver (CVE-2026-137827). Een aanvaller kan daarmee het geheugen beschadigen en mogelijk code uitvoeren. Alleen servers met HTTP/2 aan en reverse-DNS-lookups zijn kwetsbaar. Versie 2.4.72 dicht in totaal veertien lekken.",
+  "meta_description": "Kritiek lek in Apache HTTP Server (CVE-2026-137827) in mod_http2 kan leiden tot code-uitvoering. Update naar 2.4.72, die in totaal 14 lekken dicht.",
+  "body": "De Apache Software Foundation heeft een kritiek lek gedicht in **Apache HTTP Server**, een van de meest gebruikte webservers ter wereld. Het lek, **CVE-2026-137827**, zit in de HTTP/2-module (mod_http2). Een aanvaller op afstand kan het geheugen van de server beschadigen, een serverproces laten crashen en mogelijk eigen code uitvoeren. Dat meldt [The Hacker News](https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html).\n\n## Welke servers zijn kwetsbaar?\n\nNiet elke Apache-server loopt risico. Er moet aan **twee voorwaarden** worden voldaan: HTTP/2 moet zijn ingeschakeld, en de server moet een *reverse DNS lookup* doen van het IP-adres van bezoekers. Dat laatste staat standaard uit, maar wordt soms aangezet voor logboeken of toegangsregels op basis van hostnamen. Volgens [SecurityOnline](https://securityonline.info/apache-2-4-72-security-update-cve-2026-137827/) gaat het om versies 2.4.17 tot en met 2.4.71.\n\nDe oplossing zit in **versie 2.4.72**, die op 9 december verscheen. Die update dicht in totaal veertien kwetsbaarheden, waarvan een groot deel in de HTTP/2-module. Alleen HTTP/2 uitzetten verhelpt dus niet alle problemen. Bij publicatie was geen misbruik of openbare aanvalscode bekend.\n\n## Waarom snel updaten?\n\nApache draait op miljoenen websites, vaak ook bij kleine bedrijven via hostingpartijen. Het is al het tweede kritieke HTTP/2-lek in ongeveer een maand. Aanvallers analyseren updates vaak snel om te zien waar het lek precies zit.\n\nGebruik je Apache via een Linux-distributie? Dan komt de update via de pakketbeheerder, maar die kan iets later zijn. Controleer dus of jouw distributie al een bijgewerkt pakket heeft. Eerder deze week waarschuwden we ook voor [misbruik van het NemesIIS-lek](/artikel/nemesiis-lek-in-microsoft-iis-al-misbruikt-een-dag-na-de-patch/) in Microsofts webserver IIS.",
+  "actions": [
+    "Update Apache HTTP Server naar versie 2.4.72, of installeer het bijgewerkte pakket van je Linux-distributie zodra dat er is.",
+    "Controleer of HTTP/2 aanstaat (Protocols-instelling) en of HostnameLookups of hostnaam-toegangsregels reverse-DNS-lookups doen.",
+    "Kun je nog niet updaten? Zet reverse-DNS-lookups uit; dat beperkt het kritieke lek, maar niet alle veertien problemen.",
+    "Heb je een website bij een hostingpartij? Vraag na of de webserver al is bijgewerkt."
+  ],
+  "faq": [
+    {
+      "q": "Is mijn Apache-server kwetsbaar?",
+      "a": "Alleen als HTTP/2 aanstaat én de server reverse-DNS-lookups doet van bezoekers. Het gaat om versies 2.4.17 tot en met 2.4.71. Versie 2.4.72 is veilig."
+    },
+    {
+      "q": "Wordt het lek al misbruikt?",
+      "a": "Bij publicatie was geen misbruik of openbare aanvalscode bekend. Snel updaten is toch verstandig."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Linux",
+      "Open source"
+    ]
+  },
+  "keywords": [
+    "Apache",
+    "Apache HTTP Server",
+    "httpd",
+    "HTTP/2",
+    "mod_http2",
+    "CVE-2026-137827",
+    "2.4.72"
+  ],
+  "image_query": "server rack",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-137827"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Hacker News",
+      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+      "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
+    },
+    {
+      "name": "SecurityOnline",
+      "title": "Apache Dec 2026 Update Fixes 14 Flaws, RCE CVE-2026-137827",
+      "url": "https://securityonline.info/apache-2-4-72-security-update-cve-2026-137827/"
+    }
+  ],
+  "published": "2026-12-10T08:24:56+00:00",
+  "model": "redactie"
+}
