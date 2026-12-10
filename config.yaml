@@ -151,7 +151,7 @@ redactie:
   rol: "Oprichter en hoofdredacteur"
   foto: "/static/img/roel-de-vroed.jpg"                      # bijv. /static/img/roel-de-vroed.jpg (vierkant, min. 400x400)
   bio: "Roel de Vroed is oprichter en hoofdredacteur van CyberSecurityNieuws.com. Hij werkt zo'n vier jaar in de IT en cybersecurity en volgt de ontwikkelingen in het vakgebied op de voet, van nieuwe kwetsbaarheden en ransomwarecampagnes tot digitale fraude. Vanuit die ervaring bewaakt hij de kwaliteit en betrouwbaarheid van de berichtgeving. Roel is afkomstig uit Rotterdam."
-  linkedin: ""                  # URL van je LinkedIn-profiel (optioneel)
+  linkedin: "https://www.linkedin.com/in/roeldevroed/"  # LinkedIn-profiel hoofdredacteur
   # AI-redacteur: fictieve persona voor de met AI geschreven artikelen, altijd als AI vermeld (nooit als echt persoon)
   ai_redacteur:
     naam: "Milou Kristensen"
