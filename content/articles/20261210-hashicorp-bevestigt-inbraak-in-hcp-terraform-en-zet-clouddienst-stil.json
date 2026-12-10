@@ -48,7 +48,15 @@
     "cloud"
   ],
   "image_query": "cloud computing network",
-  "image": null,
+  "image": {
+    "id": 2570257,
+    "file": "hashicorp-bevestigt-inbraak-in-hcp-terraform-en-zet-clouddienst-stil.jpg",
+    "alt": "HashiCorp bevestigt inbraak in HCP Terraform en zet clouddienst stil",
+    "credit": "geralt",
+    "credit_url": "https://pixabay.com/users/geralt-9301/",
+    "page_url": "https://pixabay.com/photos/cloud-finger-touch-cloud-computing-2570257/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

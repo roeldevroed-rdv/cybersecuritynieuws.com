@@ -56,7 +56,15 @@
     "verkoopverbod"
   ],
   "image_query": "computer antivirus security",
-  "image": null,
+  "image": {
+    "id": 4512605,
+    "file": "kaspersky-wie-zijn-ze-en-wat-doen-ze.jpg",
+    "alt": "Kaspersky: wie zijn ze en wat doen ze?",
+    "credit": "geralt",
+    "credit_url": "https://pixabay.com/users/geralt-9301/",
+    "page_url": "https://pixabay.com/photos/crime-handcuffs-laptop-cyber-crime-4512605/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
