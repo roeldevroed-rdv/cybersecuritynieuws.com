@@ -1,0 +1,77 @@
+{
+  "id": "20261210-kritiek-lek-in-fortimanager-actief-misbruikt-update-naar-7-6-9-of-8-0-3",
+  "slug": "kritiek-lek-in-fortimanager-actief-misbruikt-update-naar-7-6-9-of-8-0-3",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Kritiek lek in Fortinet FortiManager actief misbruikt: update naar 7.6.9 of 8.0.3",
+  "tldr": "Aanvallers misbruiken een kritiek lek (CVE-2026-147577, CVSS 9.6) in Fortinet FortiManager, het platform waarmee organisaties hun FortiGate-firewalls beheren. Zonder in te loggen kunnen ze code uitvoeren via speciaal gemaakte webverzoeken. Updates naar 7.6.9 en 8.0.3 dichten het lek. Fortinet heeft ook indicatoren gepubliceerd om te controleren of je al gehackt bent.",
+  "meta_description": "Fortinet waarschuwt: kritiek FortiManager-lek CVE-2026-147577 actief misbruikt, aanvallers voeren code uit zonder in te loggen. Update naar 7.6.9 of 8.0.3.",
+  "body": "Fortinet waarschuwt dat aanvallers actief misbruik maken van een **kritiek lek in FortiManager**. De kwetsbaarheid, **CVE-2026-147577**, heeft een CVSS-score van **9.6** en laat een aanvaller **zonder in te loggen** code of commando's uitvoeren door speciaal gemaakte HTTP- of HTTPS-verzoeken te sturen, meldt [SecurityWeek](https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/).\n\n## Waarom is dit lek zo gevaarlijk?\n\nFortiManager is het centrale beheerplatform voor Fortinet-apparatuur, zoals FortiGate-firewalls. Wie FortiManager overneemt, heeft daarmee mogelijk grip op het hele netwerk van een organisatie. Kwetsbaarheden in het platform zijn al vaker bij aanvallen gebruikt, merkt [Security.NL](https://www.security.nl/posting/965222/Fortinet+waarschuwt+voor+actief+misbruikt+beveiligingslek+in+FortiManager) op. Sinds wanneer het misbruik plaatsvindt, zegt Fortinet niet.\n\nHet lek zit ook in **FortiAnalyzer**, **FortiManager Cloud** en **FortiAnalyzer Cloud**, maar daar is volgens Fortinet nog geen misbruik gezien.\n\n## Welke versies moet je installeren?\n\nDe fout is verholpen in **versie 7.6.9 en 8.0.3**; sommige updates zijn al sinds 30 november beschikbaar. Kun je niet meteen updaten? Fortinet adviseert om de beheerinterface alleen bereikbaar te maken vanaf de IP-adressen van beheerders, of de HTTP/HTTPS-interface uit te zetten. Daarnaast heeft Fortinet **indicators of compromise (IoC's)** gepubliceerd waarmee je kunt nagaan of je systeem al is aangevallen.\n\nTegelijk dichtte Fortinet nog meer kritieke lekken, onder meer een path traversal-fout in FortiManager en FortiAnalyzer (CVE-2026-149137, CVSS 9.8), een lek in de beheeromgeving van FortiWeb (CVE-2026-142383) en een lek in FortiAuthenticator (CVE-2026-149138). Hoe snel aanvallers na een patch toeslaan, zagen we deze week ook bij het [NemesIIS-lek in Microsoft IIS](/artikel/nemesiis-lek-in-microsoft-iis-al-misbruikt-een-dag-na-de-patch/).",
+  "actions": [
+    "Werk FortiManager en FortiAnalyzer direct bij naar versie 7.6.9 of 8.0.3 (of nieuwer).",
+    "Maak de beheerinterface niet bereikbaar vanaf internet; sta alleen IP-adressen van beheerders toe.",
+    "Controleer met de IoC's van Fortinet of je FortiManager al is aangevallen.",
+    "Installeer ook de updates voor FortiWeb en FortiAuthenticator als je die gebruikt.",
+    "Is er misbruik gevonden? Wijzig wachtwoorden en controleer de configuratie van alle beheerde firewalls."
+  ],
+  "faq": [
+    {
+      "q": "Is FortiAnalyzer ook kwetsbaar?",
+      "a": "Ja, het lek zit ook in FortiAnalyzer en de cloudversies, maar Fortinet heeft alleen misbruik bij FortiManager gezien. Werk beide bij."
+    },
+    {
+      "q": "Wat als ik niet direct kan updaten?",
+      "a": "Beperk toegang tot de beheerinterface tot de IP-adressen van beheerders, of schakel de HTTP/HTTPS-interface uit tot je kunt updaten."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": [
+      "Firewalls & VPN"
+    ]
+  },
+  "keywords": [
+    "Fortinet",
+    "FortiManager",
+    "FortiAnalyzer",
+    "CVE-2026-147577",
+    "actief misbruikt",
+    "FortiGate"
+  ],
+  "image_query": "network firewall server rack",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": true,
+  "patch_available": true,
+  "exploited": true,
+  "cves": [
+    "CVE-2026-142383",
+    "CVE-2026-147577",
+    "CVE-2026-149137",
+    "CVE-2026-149138"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "SecurityWeek",
+      "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
+      "url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/"
+    },
+    {
+      "name": "Security.NL",
+      "title": "Fortinet waarschuwt voor actief misbruikt beveiligingslek in FortiManager",
+      "url": "https://www.security.nl/posting/965222/Fortinet+waarschuwt+voor+actief+misbruikt+beveiligingslek+in+FortiManager"
+    }
+  ],
+  "published": "2026-12-10T12:25:22+00:00",
+  "model": "redactie"
+}

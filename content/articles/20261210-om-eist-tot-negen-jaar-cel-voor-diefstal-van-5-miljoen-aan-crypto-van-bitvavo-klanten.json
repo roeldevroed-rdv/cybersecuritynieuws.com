@@ -1,0 +1,67 @@
+{
+  "id": "20261210-om-eist-tot-negen-jaar-cel-voor-diefstal-van-5-miljoen-aan-crypto-van-bitvavo-klanten",
+  "slug": "om-eist-tot-negen-jaar-cel-voor-diefstal-van-5-miljoen-aan-crypto-van-bitvavo-klanten",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "OM eist tot negen jaar cel voor diefstal van 5 miljoen euro aan crypto van Bitvavo-klanten",
+  "tldr": "Het Openbaar Ministerie eist celstraffen tot negen jaar tegen vijf jonge mannen uit Groningen en Appingedam. Ze zouden zich aan de telefoon hebben voorgedaan als medewerkers van Bitvavo en tientallen klanten hebben overgehaald hun crypto 'veilig te stellen' in een wallet van de oplichters. De schade: ruim 5 miljoen euro.",
+  "meta_description": "OM eist tot negen jaar cel tegen vijf mannen die zich als Bitvavo-medewerkers voordeden en ruim 5 miljoen euro aan crypto stalen. Zo herken je deze truc.",
+  "body": "Het **Openbaar Ministerie** heeft gevangenisstraffen geëist tegen vijf mannen die miljoenen euro's aan cryptovaluta van klanten van **Bitvavo** zouden hebben gestolen. Het gaat om een man uit Appingedam en vier mannen uit Groningen van 21 tot en met 27 jaar oud, meldt [Security.NL](https://www.security.nl/posting/965227/OM+eist+celstraffen+voor+grootschalige+cryptodiefstal+bij+Bitvavo-klanten). De totale schade bedraagt volgens het OM **ruim 5 miljoen euro**.\n\n## Hoe gingen de oplichters te werk?\n\nDe groep maakte begin 2021 tientallen Nederlandse slachtoffers. In telefoongesprekken deden de verdachten zich voor als medewerkers van Bitvavo. Ze vertelden dat iemand probeerde de crypto van het slachtoffer weg te halen, en dat dit te voorkomen was door de tegoeden 'veilig te stellen' in een **Trust Wallet**. Die wallet was echter van de oplichters.\n\nOok vroegen ze slachtoffers om hun **tweestapsverificatie aan te passen** en de toegangscodes van hun crypto-ledgers in te vullen op zogenaamd veilige websites, die eveneens door de verdachten werden beheerd. Eén slachtoffer verloor zo meer dan een miljoen euro.\n\n## Welke straffen eist het OM?\n\nTegen de twee vermoedelijke leiders eist het OM **negen jaar cel**. Voor de andere drie gaat het om 24 maanden, 30 maanden en 4,5 jaar, afhankelijk van hun rol. Het OM wil ook dat de schadeclaims van slachtoffers worden toegewezen en zal later proberen de criminele winst af te pakken. De zaak gaat begin volgend jaar verder; wanneer de uitspraak komt, is nog niet bekend.\n\nDe truc is een klassieke vorm van **spoofing en social engineering**: oplichters creëren paniek en bieden direct de 'oplossing'. Een echte cryptobeurs of bank vraagt je nooit om je geld naar een andere wallet of rekening over te zetten. Lees meer over [tweestapsverificatie](/artikel/tweestapsverificatie/) en [hoe je phishing herkent](/artikel/wat-is-phishing/).",
+  "actions": [
+    "Hang op als iemand namens een cryptobeurs of bank belt en zegt dat je geld in gevaar is.",
+    "Zet nooit crypto of geld over naar een 'veilige' wallet of rekening op aanwijzing van een beller.",
+    "Wijzig je tweestapsverificatie nooit op verzoek van iemand anders, en vul je herstelzin of ledger-codes nooit op een website in.",
+    "Twijfel je? Neem zelf contact op via de app of officiële website van het platform.",
+    "Slachtoffer? Doe aangifte bij de politie en meld het direct bij het platform."
+  ],
+  "faq": [
+    {
+      "q": "Belt Bitvavo zelf klanten op?",
+      "a": "Wees altijd wantrouwig bij een onverwacht telefoontje. Een betrouwbaar platform vraagt je nooit om je tegoeden naar een andere wallet over te zetten of je beveiligingscodes te delen. Neem bij twijfel zelf contact op via de officiële app."
+    },
+    {
+      "q": "Wat is een herstelzin en waarom is die zo belangrijk?",
+      "a": "De herstelzin (seed phrase) of toegangscode van een wallet geeft volledige toegang tot je crypto. Wie die heeft, kan alles wegsluizen. Deel hem nooit en vul hem nooit in op een website."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": [
+      "Crypto"
+    ]
+  },
+  "keywords": [
+    "Bitvavo",
+    "cryptofraude",
+    "Openbaar Ministerie",
+    "spoofing",
+    "Trust Wallet",
+    "oplichting"
+  ],
+  "image_query": "cryptocurrency coins",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "OM eist celstraffen voor grootschalige cryptodiefstal bij Bitvavo-klanten",
+      "url": "https://www.security.nl/posting/965227/OM+eist+celstraffen+voor+grootschalige+cryptodiefstal+bij+Bitvavo-klanten"
+    }
+  ],
+  "published": "2026-12-10T12:25:22+00:00",
+  "model": "redactie"
+}
