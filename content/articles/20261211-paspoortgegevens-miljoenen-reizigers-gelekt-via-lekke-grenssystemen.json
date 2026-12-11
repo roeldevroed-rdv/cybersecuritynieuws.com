@@ -52,7 +52,15 @@
     "grenscontrole"
   ],
   "image_query": "passport travel documents",
-  "image": null,
+  "image": {
+    "id": 5219496,
+    "file": "paspoortgegevens-miljoenen-reizigers-gelekt-via-lekke-grenssystemen.jpg",
+    "alt": "Paspoortgegevens van miljoenen reizigers lagen open via lekke grenssystemen van zes landen",
+    "credit": "JoshuaWoroniecki",
+    "credit_url": "https://pixabay.com/users/JoshuaWoroniecki-12734309/",
+    "page_url": "https://pixabay.com/photos/merry-christmas-boarding-pass-travel-5219496/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,
