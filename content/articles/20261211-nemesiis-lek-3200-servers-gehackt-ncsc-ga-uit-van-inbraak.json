@@ -52,7 +52,15 @@
     "ransomware"
   ],
   "image_query": "server room data center",
-  "image": null,
+  "image": {
+    "id": 693251,
+    "file": "nemesiis-lek-3200-servers-gehackt-ncsc-ga-uit-van-inbraak.jpg",
+    "alt": "NemesIIS-lek: 3.200 servers gehackt en ingezet bij ransomware, NCSC: ga uit van een inbraak",
+    "credit": "SpaceX-Imagery",
+    "credit_url": "https://pixabay.com/users/SpaceX-Imagery-885857/",
+    "page_url": "https://pixabay.com/photos/space-center-spacex-control-center-693251/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,

@@ -49,7 +49,15 @@
     "Pwn2Own"
   ],
   "image_query": "cyber security shield",
-  "image": null,
+  "image": {
+    "id": 4394633,
+    "file": "trend-micro-wie-zijn-ze-en-wat-doen-ze.jpg",
+    "alt": "Trend Micro: wie zijn ze en wat doen ze?",
+    "credit": "djbagaha",
+    "credit_url": "https://pixabay.com/users/djbagaha-13156109/",
+    "page_url": "https://pixabay.com/photos/data-protection-security-4394633/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
