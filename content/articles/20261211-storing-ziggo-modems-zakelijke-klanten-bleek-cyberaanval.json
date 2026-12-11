@@ -52,7 +52,15 @@
     "zakelijke klanten"
   ],
   "image_query": "network router cables",
-  "image": null,
+  "image": {
+    "id": 4393369,
+    "file": "storing-ziggo-modems-zakelijke-klanten-bleek-cyberaanval.jpg",
+    "alt": "Storing bij 11.000 zakelijke Ziggo-modems bleek een cyberaanval",
+    "credit": "Bru-nO",
+    "credit_url": "https://pixabay.com/users/Bru-nO-1161770/",
+    "page_url": "https://pixabay.com/photos/fiber-optic-light-waveguide-4393369/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
