@@ -51,7 +51,15 @@
     "Booking.com phishing"
   ],
   "image_query": "hotel reception desk",
-  "image": null,
+  "image": {
+    "id": 595587,
+    "file": "datalek-hotelsoftware-lighthouse-gasten-krijgen-nep-betaalverzoeken.jpg",
+    "alt": "Datalek bij hotelsoftware Lighthouse: gasten in Nederland en België krijgen nep-betaalverzoeken",
+    "credit": "geralt",
+    "credit_url": "https://pixabay.com/users/geralt-9301/",
+    "page_url": "https://pixabay.com/photos/hotel-reception-entrance-hall-595587/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

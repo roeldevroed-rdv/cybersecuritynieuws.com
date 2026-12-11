@@ -46,7 +46,15 @@
     "supply chain aanval"
   ],
   "image_query": "programming code screen",
-  "image": null,
+  "image": {
+    "id": 583923,
+    "file": "github-hackers-kopieerden-4300-interne-repositories-bij-inbraak-in-mei.jpg",
+    "alt": "GitHub: hackers kopieerden 4.300 interne repositories bij inbraak in mei",
+    "credit": "doki7",
+    "credit_url": "https://pixabay.com/users/doki7-646987/",
+    "page_url": "https://pixabay.com/photos/programming-code-development-web-583923/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
