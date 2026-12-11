@@ -75,7 +75,6 @@
         <span aria-hidden="true">·</span> {{ a.reading_min }} min lezen
         {% if a.type == 'gids' %}<span aria-hidden="true">·</span> Gids{% endif %}
         {% if a.type == 'interview' %}<span aria-hidden="true">·</span> Interview{% endif %}
-        {% if a.severity in severity_names and a.severity != 'info' %}<span aria-hidden="true">·</span> Ernst: <span class="sev sev--{{ a.severity }}">{{ severity_names[a.severity] }}</span>{% endif %}
       </div>
       {{ badges(a) }}
     </header>
