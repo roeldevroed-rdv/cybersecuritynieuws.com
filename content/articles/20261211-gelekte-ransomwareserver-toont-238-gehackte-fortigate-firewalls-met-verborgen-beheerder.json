@@ -51,7 +51,15 @@
     "Fortinet"
   ],
   "image_query": "firewall network server",
-  "image": null,
+  "image": {
+    "id": 4280758,
+    "file": "gelekte-ransomwareserver-toont-238-gehackte-fortigate-firewalls-met-verborgen-beheerder.jpg",
+    "alt": "Gelekte ransomwareserver toont 238 gehackte FortiGate-firewalls met verborgen beheerder",
+    "credit": "Elchinator",
+    "credit_url": "https://pixabay.com/users/Elchinator-10722855/",
+    "page_url": "https://pixabay.com/photos/source-code-software-computer-4280758/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,

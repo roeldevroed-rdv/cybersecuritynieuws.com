@@ -58,7 +58,15 @@
     "phishingmail herkennen"
   ],
   "image_query": "email inbox laptop",
-  "image": null,
+  "image": {
+    "id": 4487083,
+    "file": "nepmail-bank-herkennen.jpg",
+    "alt": "Nepmail van je bank herkennen: zo zie je het verschil",
+    "credit": "geralt",
+    "credit_url": "https://pixabay.com/users/geralt-9301/",
+    "page_url": "https://pixabay.com/photos/e-mail-mail-contact-letter-write-4487083/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
