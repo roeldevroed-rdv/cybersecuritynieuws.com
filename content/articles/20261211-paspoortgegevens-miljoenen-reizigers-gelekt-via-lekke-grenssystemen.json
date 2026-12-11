@@ -1,0 +1,76 @@
+{
+  "id": "20261211-paspoortgegevens-miljoenen-reizigers-gelekt-via-lekke-grenssystemen",
+  "slug": "paspoortgegevens-miljoenen-reizigers-gelekt-via-lekke-grenssystemen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Paspoortgegevens van miljoenen reizigers lagen open via lekke grenssystemen van zes landen",
+  "tldr": "Een Amerikaanse beveiligingsonderzoeker kon via lekken in visum- en immigratiesystemen van zes landen bij de paspoortgegevens van miljoenen mensen. Daaronder zijn Macron, Bill Gates en prins Harry. Nigeria bevestigt het lek; volgens de onderzoeker zijn alle gaten inmiddels gedicht.",
+  "meta_description": "Onderzoeker kwam via lekke visumsystemen van Nigeria en vijf andere landen bij paspoortgegevens van miljoenen reizigers, onder wie Macron en Bill Gates.",
+  "body": "De Amerikaanse beveiligingsonderzoeker Eaton Zveare kreeg via lekken in de visum- en immigratiesystemen van zes landen toegang tot de paspoortgegevens van miljoenen mensen. Het gaat om Nigeria, Zambia, Fiji, Ethiopië, Sri Lanka en Ghana. Onder de getroffenen zijn wereldleiders, leden van koninklijke families en bekende ondernemers, meldt de [NOS](https://nos.nl/l/2643343). De Nigeriaanse overheid heeft bevestigd dat er een grootschalig lek in de database was.\n\n## Hoe kon dit gebeuren?\n\nZveare presenteerde zijn onderzoek, 'God Mode at the Border', deze week op de beveiligingsconferentie Black Hat Europe in Londen. Volgens hem gaven veel van de systemen de volledige lijst met gebruikers terug, omdat ze niet controleerden of iemand wel was ingelogd, schrijft [Dark Reading](https://darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc). Daardoor kon hij de gegevens zien van iedereen die ooit een visum had aangevraagd, en had hij lopende aanvragen in theorie kunnen goedkeuren of afwijzen.\n\nDe lekken in Nigeria vond hij via gewone zoekopdrachten in Bing. \"Ik was geschokt hoe gemakkelijk het was om binnen te komen\", zegt hij tegen de NOS. Zveare zegt dat hij geen AI heeft gebruikt.\n\n## Wie zijn getroffen?\n\nOp zijn blog toont Zveare afbeeldingen van onder meer de paspoorten van de Franse president Emmanuel Macron, de Indiase premier Narendra Modi, EU-buitenlandchef Kaja Kallas, Bill Gates en OpenAI-topman Sam Altman. OpenAI bevestigde dat Altman getroffen is en een nieuw paspoort heeft. Ook gegevens van prins Harry en Meghan, de Deense koningin Mary en de Zweedse kroonprinses Victoria staan erbij.\n\nDe Duitse omroep ARD vond in de gegevens ook paspoorten van onder anderen bondspresident Steinmeier en oud-bondskanselier Scholz. De Duitse binnenlandse inlichtingendienst houdt er rekening mee dat buitenlandse diensten de gegevens verzamelen voor spionage en cyberaanvallen. Of er ook Nederlanders of Belgen tussen zitten, is niet bekend. Gewone reizigers die een van deze landen bezochten, kunnen net zo goed in de systemen staan.\n\n## Is het lek nu gedicht?\n\nZveare begon vorig jaar met het waarschuwen van de landen. Volgens hem zijn alle lekken die hij vond inmiddels gedicht. De cybersecuritydienst van Fiji bevestigt dat, en Sri Lanka onderzoekt of er gegevens zijn uitgelekt. Of anderen de lekken eerder ook hebben misbruikt, is niet bekend.\n\nGestolen paspoortgegevens worden vaak gebruikt voor identiteitsfraude en gerichte phishing. Lees in onze gids [wat je doet na een datalek](/artikel/datalek-wat-nu/) en hoe je [phishing herkent](/artikel/wat-is-phishing/).",
+  "actions": [
+    "Heb je de afgelopen jaren een visum aangevraagd voor Nigeria, Zambia, Fiji, Ethiopië, Sri Lanka of Ghana? Houd er rekening mee dat je paspoortgegevens zijn ingezien.",
+    "Wees extra alert op mails, sms'jes of telefoontjes waarin iemand je paspoortnummer of andere persoonsgegevens noemt om vertrouwen te wekken.",
+    "Merk je dat iemand met jouw gegevens een account of lening probeert af te sluiten? Meld identiteitsfraude bij de politie en het Centraal Meldpunt Identiteitsfraude.",
+    "Twijfel je? Je kunt bij de gemeente een nieuw paspoort aanvragen; daarmee krijg je een nieuw documentnummer."
+  ],
+  "faq": [
+    {
+      "q": "Welke landen hadden lekke grenssystemen?",
+      "a": "Volgens onderzoeker Eaton Zveare ging het om de visum- en immigratiesystemen van Nigeria, Zambia, Fiji, Ethiopië, Sri Lanka en Ghana."
+    },
+    {
+      "q": "Staan er ook Nederlanders in de gegevens?",
+      "a": "Dat is niet bekend. Iedereen die via deze systemen een visum aanvroeg, kan erin staan, dus ook gewone reizigers uit Nederland of België."
+    },
+    {
+      "q": "Zijn de lekken gedicht?",
+      "a": "Volgens Zveare wel. Fiji bevestigt dat de gemelde problemen zijn verholpen. Of anderen de lekken eerder hebben misbruikt, is niet bekend."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "paspoort",
+    "datalek",
+    "visum",
+    "Nigeria",
+    "Black Hat Europe",
+    "Eaton Zveare",
+    "grenscontrole"
+  ],
+  "image_query": "passport travel documents",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NOS",
+      "title": "Van Bill Gates tot Harry en Meghan: miljoenen paspoortgegevens gelekt door hack",
+      "url": "https://nos.nl/l/2643343"
+    },
+    {
+      "name": "Dark Reading",
+      "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
+      "url": "https://darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc"
+    }
+  ],
+  "published": "2026-12-11T16:24:52+00:00",
+  "model": "redactie"
+}
