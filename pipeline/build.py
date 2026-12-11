@@ -145,18 +145,18 @@ def threat_level(arts: list[dict]) -> dict:
     critical = sum(1 for a in week if a["severity"] == "kritiek")
     score = exploited * 2 + critical
     # 'Kritiek' alleen bij uitschieters: hoge score én een kritiek, actief misbruikt lek in de afgelopen 48 uur
-    recent_hot = any(a["severity"] == "kritiek" and a["exploited"]
-                     and a["dt"] > datetime.now(timezone.utc) - timedelta(hours=48) for a in week)
+    recent_hot = sum(1 for a in week if a["severity"] == "kritiek" and a["exploited"]
+                     and a["dt"] > datetime.now(timezone.utc) - timedelta(hours=48)) >= 3
     # (drempel, sleutel, naam, uitleg, advies thuis, advies bedrijf)
     levels = [(0, "laag", "Laag", "Geen bijzondere dreigingen op dit moment.",
                "Laat automatische updates aanstaan.", "Houd je normale updateritme aan."),
-              (8, "verhoogd", "Verhoogd", "Er worden lekken in software actief misbruikt door hackers.",
+              (15, "verhoogd", "Verhoogd", "Er worden lekken in software actief misbruikt door hackers.",
                "Installeer deze week alle updates op je telefoon, computer en router.",
                "Controleer of je de updates uit de lijst hieronder hebt geïnstalleerd."),
-              (20, "hoog", "Hoog", "Meerdere ernstige lekken worden op dit moment actief misbruikt.",
+              (35, "hoog", "Hoog", "Meerdere ernstige lekken worden op dit moment actief misbruikt.",
                "Installeer vandaag nog alle updates op je telefoon, computer en router.",
                "Geef updates deze week voorrang. Begin met de lijst hieronder."),
-              (45, "kritiek", "Kritiek", "Hackers misbruiken op grote schaal ernstige lekken in veelgebruikte software.",
+              (70, "kritiek", "Kritiek", "Hackers misbruiken op grote schaal ernstige lekken in veelgebruikte software.",
                "Installeer nu alle openstaande updates op je telefoon, computer en router.",
                "Installeer direct de updates uit de lijst hieronder en controleer je systemen op inbraak.")]
     level = [l for l in levels if score >= l[0]][-1]
@@ -293,10 +293,15 @@ def build(config: dict) -> None:
     if uitgelicht:
         hero = max(uitgelicht, key=lambda a: a["dt"])
     rest = [a for a in arts if a is not hero]
-    nl = [a for a in arts if {"Nederland", "België"} & set(a["labels"].get("regio", []))]
-    site.page("/", "home.html", hero=hero, items=rest[:12], nl_items=nl[:5], exploited=exploited[:5],
-              by_cat={k: v[:3] for k, v in by_cat.items()}, more=len(rest) > 12)
-    if len(rest) > 12:
+    # Laatste nieuws = alleen nieuwsberichten; gidsen en interviews krijgen een eigen blok.
+    # Het NL/BE-blok en 'Actief misbruikt' tonen geen berichten die al bij Laatste nieuws staan.
+    items = [a for a in rest if a.get("type", "nieuws") in ("nieuws", "partner")][:10]
+    shown = {id(a) for a in items} | {id(hero)}
+    nl = [a for a in arts if {"Nederland", "België"} & set(a["labels"].get("regio", [])) and id(a) not in shown]
+    exploited_home = [a for a in exploited if id(a) not in shown] or exploited
+    site.page("/", "home.html", hero=hero, items=items, nl_items=nl[:5], exploited=exploited_home[:5],
+              more=len(rest) > 10)
+    if len(rest) > 10:
         site.listing("/nieuws/", "Al het nieuws", arts)
 
     for a in arts:

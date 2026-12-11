@@ -110,28 +110,6 @@
         {% endif %}
       </section>
 
-      {% if interviews %}
-      {% set iv = interviews[0] %}
-      <section class="panel panel--interview" aria-labelledby="iv-h">
-        <h2 class="panel__title" id="iv-h">Interview</h2>
-        <a class="iv-teaser" href="{{ iv.url }}">
-          {% set ivf = iv.geinterviewde and iv.geinterviewde.foto %}{% if ivf %}<img src="{{ ivf }}?v={{ asset_v }}" alt="{{ iv.geinterviewde.naam }}" width="64" height="64" loading="lazy">{% endif %}
-          <span><strong>{{ iv.title }}</strong>{% if iv.geinterviewde %}<span class="small muted">{{ iv.geinterviewde.naam }}{% if iv.geinterviewde.functie %}, {{ iv.geinterviewde.functie }}{% endif %}</span>{% endif %}</span>
-        </a>
-        <a class="more" href="/interviews/">Alle interviews →</a>
-      </section>
-      {% endif %}
-
-      {% if guides %}
-      <section class="panel" aria-labelledby="guides-h">
-        <h2 class="panel__title" id="guides-h">Gidsen</h2>
-        <ul class="plain-list">
-          {% for g in guides %}<li><a href="{{ g.url }}">{{ g.title }}</a></li>{% endfor %}
-        </ul>
-        <a class="more" href="/gidsen/">Alle gidsen →</a>
-      </section>
-      {% endif %}
-
       {% if true %}
       <section class="panel panel--newsletter" aria-labelledby="nb-h">
         <h2 class="panel__title" id="nb-h">Elke maand in je inbox</h2>
@@ -142,27 +120,30 @@
       </section>
       {% endif %}
 
-      <section class="panel" aria-labelledby="themes-h">
-        <h2 class="panel__title" id="themes-h">Thema's</h2>
-        <ul class="theme-list">
-          {% for slug, name in categories.items() %}
-          <li class="cat-{{ slug }}"><a href="/thema/{{ slug }}/"><span class="dot"></span>{{ name }}<span class="count">{{ cat_counts.get(slug, 0) }}</span></a></li>
-          {% endfor %}
-        </ul>
-      </section>
     </aside>
   </div>
 
-  {% if by_cat %}
-  <section class="by-cat" aria-labelledby="bycat-h">
-    <h2 id="bycat-h" class="section-title">Per thema</h2>
-    <div class="by-cat__grid">
-      {% for slug, name in categories.items() if by_cat.get(slug) %}
-      <div class="by-cat__col cat-{{ slug }}">
-        <h3><a href="/thema/{{ slug }}/">{{ name }}</a></h3>
-        {% for a in by_cat[slug] %}{{ card(a, 'card--compact') }}{% endfor %}
-      </div>
-      {% endfor %}
+  {% if guides %}
+  <section class="home-extra" aria-labelledby="guides-h">
+    <div class="section-head">
+      <h2 id="guides-h">Gidsen: zo bescherm je jezelf</h2>
+      <a class="more" href="/gidsen/">Alle gidsen →</a>
+    </div>
+    <div class="cards cards--wide">
+      {% for g in guides[:6] %}{{ card(g) }}{% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  {% set ivs = interviews|reject('sameas', hero)|list %}
+  {% if ivs %}
+  <section class="home-extra" aria-labelledby="iv-h">
+    <div class="section-head">
+      <h2 id="iv-h">Interviews</h2>
+      <a class="more" href="/interviews/">Alle interviews →</a>
+    </div>
+    <div class="cards cards--wide">
+      {% for iv in ivs[:3] %}{{ card(iv) }}{% endfor %}
     </div>
   </section>
   {% endif %}
