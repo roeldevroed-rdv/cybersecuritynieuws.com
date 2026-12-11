@@ -1,0 +1,74 @@
+{
+  "id": "20261211-windows-11-decemberupdate-breekt-bluetooth-bellen-en-windows-hello",
+  "slug": "windows-11-decemberupdate-breekt-bluetooth-bellen-en-windows-hello",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Windows 11-update van december breekt Bluetooth-bellen en soms Windows Hello",
+  "tldr": "De decemberupdate KB5135566 voor Windows 11 laat bij sommige gebruikers handsfree bellen via Bluetooth en Telefoonkoppeling uitvallen. Op een deel van de met Intune beheerde laptops lukt inloggen met Windows Hello niet. Microsoft werkt aan een oplossing; de update blijft belangrijk.",
+  "meta_description": "Windows 11-update KB5135566 van december zorgt voor problemen met Bluetooth-bellen, Telefoonkoppeling en Windows Hello. Dit weten we en dit kun je doen.",
+  "body": "De beveiligingsupdate van december voor Windows 11 (KB5135566) zorgt bij een deel van de gebruikers voor problemen: bellen via een Bluetooth-headset of Telefoonkoppeling werkt niet meer, en op sommige zakelijke laptops lukt inloggen met Windows Hello niet. Microsoft heeft beide problemen bevestigd en werkt aan een oplossing, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/). De update zelf blijft belangrijk: hij dicht onder meer vier zero-days.\n\n## Wat gaat er mis met Bluetooth-bellen?\n\nNa de update kan de Bluetooth Hands-Free Profile (HFP) uitvallen. Apparaten koppelen en verbinden gewoon, maar handsfree bellen werkt niet. In sommige gevallen verdwijnen de microfoon en speaker van de headset helemaal uit Windows. Wie met Microsoft Telefoonkoppeling (Phone Link) belt via een iPhone of Android-telefoon, ziet soms geen toetsenblok of de melding dat de verbinding met het mobiele apparaat niet lukt. Meldingen en berichten in Telefoonkoppeling blijven wel werken.\n\nMicrosoft werkt aan een oplossing en past ook Telefoonkoppeling aan om bellen weer mogelijk te maken. Beheerders die nu al een tijdelijke oplossing nodig hebben, kunnen volgens Microsoft contact opnemen met de zakelijke ondersteuning.\n\n## Wie heeft last van het Windows Hello-probleem?\n\nHet inlogprobleem treft vooral zakelijke apparaten. Het gaat om Windows 11-apparaten die met Intune worden beheerd en waarop het beleid \"EnableESSwithSupportedPeripherals\" aan staat, [schrijft BleepingComputer](https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/). Gebruikers kunnen dan niet inloggen met gezichtsherkenning, vingerafdruk of pincode via Windows Hello. Volgens Microsoft komt het door een aanpassing in de eisen van Enhanced Sign-in Security (ESS), waardoor sommige biometrische apparaten die eerder werkten nu worden geweigerd. Microsoft test een tijdelijke workaround bij een deel van de getroffen gebruikers.\n\n## Moet je de update dan uitstellen?\n\nNee, voor de meeste mensen niet. De decemberupdate dicht een recordaantal lekken, waaronder vier zero-days; lees daarover [ons overzicht van Patch Tuesday](/artikel/patch-tuesday-december-microsoft-dicht-recordaantal-van-ruim-1500-lekken/). Heb je last van het Bluetooth-probleem, bel dan tijdelijk via je telefoon zelf of gebruik een bekabelde headset. Beheerders van Intune-omgevingen doen er goed aan de status in het Microsoft 365-beheercentrum te volgen. Wil je weten hoe je je wachtwoorden en inloggen veiliger maakt, lees dan onze uitleg over [tweestapsverificatie](/artikel/tweestapsverificatie/).",
+  "actions": [
+    "Installeer de decemberupdate toch: hij dicht vier zero-days.",
+    "Werkt Bluetooth-bellen niet? Bel tijdelijk via je telefoon of gebruik een bekabelde headset.",
+    "Beheerders: controleer of het Intune-beleid 'EnableESSwithSupportedPeripherals' actief is en volg de status in het Microsoft 365-beheercentrum.",
+    "Zorg dat gebruikers een andere inlogmethode hebben zolang Windows Hello niet werkt."
+  ],
+  "faq": [
+    {
+      "q": "Welke update veroorzaakt de problemen?",
+      "a": "De beveiligingsupdate van december 2026 voor Windows 11, KB5135566."
+    },
+    {
+      "q": "Werkt Telefoonkoppeling helemaal niet meer?",
+      "a": "Bellen kan uitvallen, maar meldingen en berichten in Telefoonkoppeling blijven volgens Microsoft gewoon werken."
+    },
+    {
+      "q": "Heb ik thuis last van het Windows Hello-probleem?",
+      "a": "Waarschijnlijk niet. Het treft vooral zakelijke Windows 11-apparaten die met Intune worden beheerd en waarop een specifiek beleid voor Enhanced Sign-in Security aan staat."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft"
+    ]
+  },
+  "keywords": [
+    "KB5135566",
+    "Windows 11 update problemen",
+    "Bluetooth bellen werkt niet",
+    "Windows Hello werkt niet",
+    "Telefoonkoppeling"
+  ],
+  "image_query": "laptop bluetooth headset",
+  "image": null,
+  "severity": "laag",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Microsoft confirms Bluetooth calling issues after December updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/"
+    },
+    {
+      "name": "BleepingComputer",
+      "title": "Microsoft confirms Windows Hello issues after December updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/"
+    }
+  ],
+  "published": "2026-12-11T08:25:26+00:00",
+  "model": "redactie"
+}
