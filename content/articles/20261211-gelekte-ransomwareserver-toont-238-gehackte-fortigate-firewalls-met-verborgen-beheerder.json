@@ -1,0 +1,70 @@
+{
+  "id": "20261211-gelekte-ransomwareserver-toont-238-gehackte-fortigate-firewalls-met-verborgen-beheerder",
+  "slug": "gelekte-ransomwareserver-toont-238-gehackte-fortigate-firewalls-met-verborgen-beheerder",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Gelekte ransomwareserver toont 238 gehackte FortiGate-firewalls met verborgen beheerder",
+  "tldr": "Een per ongeluk openbare server van een ransomwarecrimineel toont dat 238 FortiGate-firewalls in 27 landen zijn overgenomen. De aanvallers plaatsten nepbeheerders zoals 'forticloud-sync' en een automatische regel die dat account elke dag terugzet. Controleer je FortiGate op onbekende beheerders en automatiseringsregels.",
+  "meta_description": "Gelekte server van ransomwarecrimineel toont 238 gehackte FortiGate-firewalls met nepbeheerder 'forticloud-sync' die zichzelf dagelijks terugzet.",
+  "body": "Een criminele groep heeft de beheertoegang van 238 FortiGate-firewalls in 27 landen in handen gekregen en gebruikte die om bedrijfsnetwerken binnen te dringen voor ransomwareaanvallen. Dat blijkt uit een server van de aanvallers die per ongeluk openbaar op internet stond, ontdekt door securitybedrijf SOCRadar, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/). Het gevaarlijkste detail: de aanvallers hadden een automatische regel ingebouwd die hun verborgen beheerdersaccount elke dag terugzette, ook als een beheerder het had verwijderd.\n\n## Wat stond er op de server?\n\nDe aanvaller had zijn werkmap per ongeluk zonder wachtwoord online gezet. SOCRadar vond er gestolen beheerderssessies van 238 FortiGate-apparaten, 60 geëxporteerde firewallconfiguraties, inloggegevens van bedrijven, gestolen data en een tot nu toe onbekende ransomware met de naam Contracon. De bestanden zijn verzameld tussen 3 en 7 oktober 2026; de configuraties werden tussen begin september en 6 oktober geëxporteerd.\n\nUit die configuraties haalde de aanvaller met een script de wachtwoorden voor vpn, lokale gebruikers en de directory. Daarmee logde hij via de vpn in op bedrijfsnetwerken en richtte hij zich op Windows-domeinen, VMware-virtualisatie en back-upsystemen van Veeam. Er stond onder meer een voorbereide aanval op 14 VMware ESXi-servers van een textielfabrikant klaar.\n\n## Hoe bleven de aanvallers binnen?\n\nBij meer dan de helft van de geëxporteerde configuraties (34 van 59) gebruikte de aanvaller een zelf aangemaakt beheerdersaccount met een onschuldig klinkende naam als \"forticloud-sync\". In 18 configuraties zat een kwaadaardige Automation Stitch, een FortiOS-functie om taken automatisch uit te voeren. Die regel zette het nepaccount en het bijbehorende wachtwoord elke dag terug. Op één apparaat werden zelfs twee nepaccounts hersteld en werd externe toegang tot het beheer weer aangezet, een uur nadat een beheerder de configuratie had aangepast.\n\nHoe de aanvaller oorspronkelijk binnenkwam, is niet duidelijk: er stonden geen exploits op de server. De namen van de nepaccounts komen wel overeen met eerdere aanvallen via de FortiOS-lekken CVE-2024-55591 en CVE-2025-24472, die Fortinet begin 2025 dichtte.\n\n## Gaat het om een bekende ransomwarebende?\n\nSOCRadar denkt dat Contracon een eigen merk is van een affiliate, iemand die werkt met aangepaste versies van de ransomware van The Gentlemen en met datadiefstaltools van de groep Krybit. Versleutelde bestanden krijgen de extensie \".t3zkep\" en een losgeldbrief \"README-CONTRACON.txt\". Een eigen lekwebsite is niet gevonden. SOCRadar heeft Fortinet ingelicht.\n\nBeheer je FortiGate-firewalls, kijk dan ook naar het [actief misbruikte FortiManager-lek](/artikel/kritiek-lek-in-fortimanager-actief-misbruikt-update-naar-7-6-9-of-8-0-3/) van deze week. Meer over hoe ransomware werkt lees je in [onze uitleg](/artikel/wat-is-ransomware/).",
+  "actions": [
+    "Controleer je FortiGate op onbekende beheerdersaccounts, zoals 'forticloud-sync'.",
+    "Bekijk de Automation Stitches op regels die accounts aanmaken of wachtwoorden terugzetten, bijvoorbeeld 'Automatically Syncing'.",
+    "Zorg dat de beheerinterface niet vanaf internet bereikbaar is en installeer de nieuwste FortiOS-updates.",
+    "Bij sporen van inbraak: bouw het apparaat opnieuw op, vervang beheer-, vpn- en LDAP-wachtwoorden en geef vpn-certificaten opnieuw uit.",
+    "Controleer ook vCenter-, ESXi- en Veeam-omgevingen op onbekende toegang."
+  ],
+  "faq": [
+    {
+      "q": "Is er een nieuw lek in FortiGate?",
+      "a": "Dat is niet bekend. Hoe de aanvaller binnenkwam, staat niet op de server. De namen van de nepaccounts passen bij aanvallen via twee FortiOS-lekken die Fortinet begin 2025 al heeft gedicht."
+    },
+    {
+      "q": "Helpt het om het nepaccount te verwijderen?",
+      "a": "Niet als de kwaadaardige automatiseringsregel nog bestaat: die zet het account elke dag terug. Verwijder ook die regel, of bouw het apparaat bij twijfel helemaal opnieuw op."
+    },
+    {
+      "q": "Zijn er Nederlandse of Belgische slachtoffers?",
+      "a": "De onderzoekers noemen 27 landen maar geven geen lijst. Of er Nederlandse of Belgische organisaties tussen zitten, is niet bekendgemaakt."
+    }
+  ],
+  "category": "ransomware",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Firewalls & VPN"
+    ]
+  },
+  "keywords": [
+    "FortiGate gehackt",
+    "forticloud-sync",
+    "Contracon ransomware",
+    "SOCRadar",
+    "Fortinet"
+  ],
+  "image_query": "firewall network server",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
+    }
+  ],
+  "published": "2026-12-11T06:25:58+00:00",
+  "model": "redactie"
+}

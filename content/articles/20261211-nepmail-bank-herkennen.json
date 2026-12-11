@@ -1,0 +1,92 @@
+{
+  "id": "20261211-nepmail-bank-herkennen",
+  "slug": "nepmail-bank-herkennen",
+  "type": "gids",
+  "topic_id": null,
+  "title": "Nepmail van je bank herkennen: zo zie je het verschil",
+  "tldr": "Een nepmail van je bank herken je aan tijdsdruk, een afzender of link die net niet klopt, een verzoek om via een link in te loggen of je pas op te sturen, en een algemene aanhef. Een echte bank vraagt je nooit via een mail-link om in te loggen. Twijfel? Klik niet en open zelf de app van je bank.",
+  "meta_description": "Nepmail van je bank herkennen? Zo zie je het verschil met een echte bankmail, controleer je een link veilig en doe je dit als je al hebt geklikt.",
+  "body": "Een nepmail van je bank herken je aan vier dingen: tijdsdruk (\"je rekening wordt geblokkeerd\"), een afzender of link die niet precies klopt, een verzoek om in te loggen, je pas op te sturen of geld over te maken, en het ontbreken van je naam. Een echte bank vraagt je nooit via een link in een e-mail om in te loggen of je gegevens te 'controleren'. Twijfel je, klik dan nergens op en open zelf de app of website van je bank.\n\nDat klinkt eenvoudig, maar criminelen worden steeds beter. Volgens [De Nederlandsche Bank](https://www.dnb.nl/algemeen-nieuws/statistiek/2026/meer-fraude-bij-betalingen-in-2025/) steeg het aantal frauduleuze betalingen in 2025 met 30 procent tot zo'n 658.000, en phishing was de belangrijkste oorzaak van die stijging. In deze gids lees je waar je op let, wat je doet als je twijfelt en wat je moet doen als je al hebt geklikt.\n\n## Waaraan herken je een nepmail van je bank?\n\nGeen enkel kenmerk is op zichzelf een bewijs, maar hoe meer van deze signalen je ziet, hoe groter de kans op phishing. DNB en de banken noemen steeds dezelfde punten:\n\n1. **Tijdsdruk of dreiging.** \"Binnen 24 uur actie vereist\", \"je pas verloopt\", \"er is verdachte activiteit\": paniek moet je laten handelen zonder na te denken.\n2. **Een link om in te loggen of iets te 'verifiëren'.** Banken sturen je geen links naar een inlogpagina. Ook QR-codes in een mail of brief zijn verdacht.\n3. **Een afwijkend afzenderadres.** Kijk naar het deel na de @. Staat daar een vreemde domeinnaam, een extra woord of een tikfout, dan is het nep. Let op: een afzendernaam als \"ING Klantenservice\" zegt niets, die kan iedereen invullen.\n4. **Geen persoonlijke aanhef.** \"Geachte klant\" in plaats van je naam is een waarschuwingssignaal, al gebruiken oplichters soms ook je echte naam uit een datalek.\n5. **Een verzoek dat een bank nooit doet.** Je pincode of inlogcodes geven, je bankpas opsturen of laten ophalen, een app installeren of geld overmaken naar een 'veilige rekening'.\n6. **Taalfouten of een rare opmaak.** Dit is minder betrouwbaar dan vroeger: met AI schrijven criminelen steeds vaker foutloos Nederlands.\n\n## Hoe controleer je een link zonder erop te klikken?\n\nOp een computer zie je de echte bestemming als je met de muis boven de link of knop hangt: het adres verschijnt linksonder in je scherm. Op een telefoon houd je de link lang ingedrukt. Controleer dan:\n\n- of de domeinnaam precies die van je bank is, zonder extra woorden ervoor of erachter (bijvoorbeeld \"bank-verificatie-nl.com\" is nep);\n- of het adres begint met https:// (dat zegt alleen dat de verbinding versleuteld is, niet dat de site echt is: ook nepsites hebben vaak https).\n\nHet veiligste advies blijft simpel: gebruik de link helemaal niet. Open zelf de app van je bank of typ het adres in. Staat daar geen melding over het probleem uit de mail, dan was de mail nep.\n\n## Welke trucs gebruiken oplichters nu?\n\nDe boodschap verandert, het doel niet. Veelvoorkomende varianten zijn:\n\n- **\"Je bankpas verloopt\"** of moet vervangen worden, met een link om een nieuwe aan te vragen of je oude pas op te sturen.\n- **\"Verdachte transactie\"** of een geblokkeerde rekening die je moet 'deblokkeren'.\n- **Een nieuwe beveiliging of app** die je zogenaamd moet activeren.\n- **Een combinatie met een telefoontje.** Na de mail belt een 'medewerker' van de fraudeafdeling. Dit heet bankhelpdeskfraude; volgens DNB liep de schade daarvan op van 22,7 miljoen euro in 2024 naar 25,8 miljoen euro in 2025.\n\nOok nepbrieven met een QR-code en sms'jes met een link komen voor. Op de website van de [Fraudehelpdesk](https://www.fraudehelpdesk.nl/) staan voorbeelden van valse berichten die op dit moment rondgaan. Wat in [onze gids over phishing](/artikel/wat-is-phishing/) staat over het herkennen van nepberichten, geldt hier net zo.\n\n## Wat doe je als je twijfelt of een mail echt is?\n\n1. **Klik nergens op** en open geen bijlage.\n2. **Kijk in de app of internetbankieren** of daar hetzelfde bericht staat. Belangrijke berichten zet je bank ook in je beveiligde berichtenbox.\n3. **Bel je bank** via het nummer op de website of op de achterkant van je bankpas, niet via een nummer uit de mail.\n4. **Stuur de mail door** naar je bank (het meldadres staat op de website van je bank) of meld hem bij de Fraudehelpdesk. In België stuur je hem door naar [suspicious@safeonweb.be](https://safeonweb.be/nl); het Centrum voor Cybersecurity België laat de links in gemelde berichten blokkeren.\n5. **Verwijder de mail** daarna.\n\n## Wat moet je doen als je al hebt geklikt of iets hebt ingevuld?\n\nAlleen op een link geklikt en niets ingevuld? Dan is het risico meestal klein: sluit de pagina en houd je rekening de komende dagen in de gaten. Heb je wel iets ingevuld, iets geïnstalleerd of betaald, handel dan direct:\n\n1. **Bel meteen het fraudenummer van je bank** (24/7 bereikbaar, het staat op de website en vaak op je pas). Je bank kan je pas en toegang blokkeren en soms betalingen nog tegenhouden.\n2. **Verander je wachtwoorden**, te beginnen met je e-mail en alles waar je hetzelfde wachtwoord gebruikte. Een [wachtwoordmanager](/artikel/wachtwoordmanager/) helpt, want die vult je gegevens niet in op een nagemaakte site.\n3. **Zet [tweestapsverificatie](/artikel/tweestapsverificatie/) aan** waar dat nog niet zo is.\n4. **Doe aangifte bij de politie** als je geld kwijt bent, en meld het bij de Fraudehelpdesk (088 786 73 72) zodat anderen gewaarschuwd worden.\n5. **Wees extra alert op vervolgcontact.** Na een geslaagde phishingpoging bellen criminelen vaak alsnog als 'bankmedewerker'. Lees ook [wat je doet als je gegevens zijn gelekt](/artikel/datalek-wat-nu/).\n\n## Hoe voorkom je dat je erin trapt?\n\n- Spreek met jezelf af: **ik log nooit in via een link in een mail of sms**, alleen via de app of een zelf getypt adres.\n- Gebruik de app van je bank; die laat meldingen zien die echt van de bank komen.\n- Bespreek dit met ouders en grootouders. Oplichters richten zich vaak op mensen die minder digitaal vaardig zijn.\n- Kijk eens op [Veilig Internetten](https://veiliginternetten.nl/) voor meer uitleg van de overheid.\n\nEen bank die echt contact met je zoekt, vindt het nooit erg als je ophangt of een mail laat liggen en zelf terugbelt. Juist die gewoonte maakt je het lastigst te bestelen.",
+  "actions": [
+    "Log nooit in via een link in een mail of sms; open zelf de app of website van je bank.",
+    "Controleer het afzenderadres (na de @) en de echte bestemming van links zonder te klikken.",
+    "Twijfel je? Bel je bank via het nummer op de website of je bankpas.",
+    "Stuur nepmails door naar je bank of de Fraudehelpdesk; in België naar suspicious@safeonweb.be.",
+    "Iets ingevuld of betaald? Bel direct het fraudenummer van je bank en doe aangifte."
+  ],
+  "faq": [
+    {
+      "q": "Stuurt mijn bank ooit een mail met een link om in te loggen?",
+      "a": "Nee. Banken vragen je nooit via een link in een e-mail of sms om in te loggen, je gegevens te controleren of je pas op te sturen. Krijg je zo'n bericht, dan is het phishing."
+    },
+    {
+      "q": "Is een mail met https-link en bankenlogo veilig?",
+      "a": "Niet per se. Logo's zijn makkelijk te kopiëren en ook nepsites gebruiken https. Kijk naar de domeinnaam na de @ en in de link, en gebruik bij twijfel de link helemaal niet."
+    },
+    {
+      "q": "Waar meld ik een nepmail van mijn bank?",
+      "a": "Stuur hem door naar het meldadres op de website van je bank of meld hem bij de Fraudehelpdesk. In België stuur je hem door naar suspicious@safeonweb.be. Verwijder de mail daarna."
+    },
+    {
+      "q": "Ik heb op de link geklikt maar niets ingevuld. Wat nu?",
+      "a": "Het risico is dan meestal klein. Sluit de pagina, installeer niets en houd je rekening de komende dagen in de gaten. Heb je wel gegevens ingevuld, bel dan direct je bank."
+    },
+    {
+      "q": "Krijg ik mijn geld terug als ik in een nepmail ben getrapt?",
+      "a": "Dat hangt af van de situatie en je bank. Banken vergoeden niet altijd als je zelf codes hebt gegeven of geld hebt overgemaakt. Hoe sneller je je bank belt, hoe groter de kans dat betalingen nog worden tegengehouden."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "nepmail bank herkennen",
+    "phishing bank",
+    "valse e-mail bank",
+    "nepmail bank melden",
+    "phishingmail herkennen"
+  ],
+  "image_query": "email inbox laptop",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "De Nederlandsche Bank",
+      "title": "Meer fraude bij betalingen in 2025",
+      "url": "https://www.dnb.nl/algemeen-nieuws/statistiek/2026/meer-fraude-bij-betalingen-in-2025/"
+    },
+    {
+      "name": "De Nederlandsche Bank",
+      "title": "Tips om nepsites en phishingmails te herkennen",
+      "url": "https://www.dnb.nl/betrouwbare-financiele-sector/tips-om-nepsites-en-phishing-mails-te-herkennen/"
+    },
+    {
+      "name": "Fraudehelpdesk",
+      "title": "Fraudehelpdesk",
+      "url": "https://www.fraudehelpdesk.nl/"
+    },
+    {
+      "name": "Safeonweb",
+      "title": "Safeonweb",
+      "url": "https://safeonweb.be/nl"
+    }
+  ],
+  "published": "2026-12-11T06:25:58+00:00",
+  "model": "redactie"
+}

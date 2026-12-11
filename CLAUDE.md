@@ -80,7 +80,7 @@ Elke dag **2 nieuwe gidsen** (type "gids"), in de eerste twee nieuwsrondes van d
 8. Veilig betalen via Marktplaats en Tweedehands
 9. Je computer of telefoon gehackt? Signalen en wat je doet
 10. Back-ups maken: zo raak je je foto's en bestanden nooit kwijt
-Gedaan: (nog geen)
+Gedaan: 1 (11 dec, /artikel/nepmail-bank-herkennen/)
 SEO/GEO-eisen (eigenaar: "SEO en GEO moet goed zijn"): titel = zoekvraag zoals mensen hem typen; eerste alinea geeft direct het antwoord in 2-3 zinnen (citeerbaar voor AI-zoekmachines); 900-1400 woorden; 4-6 ##-kopjes als vragen; genummerde stappen en korte opsommingen; concrete NL/BE-feiten met bron (Fraudehelpdesk, Politie, Veiligbankieren.nl, Safeonweb, NCSC, ACM, banken) en meldpunten met juiste nummers/sites (altijd via WebSearch verifiëren, niets uit het hoofd); FAQ 4-6 vragen; meta 140-160 tekens met zoekwoord; 3-5 interne links naar andere gidsen en recente nieuwsberichten; in nieuwe nieuwsberichten voortaan naar de passende gids linken. Geen AI-vermelding in de tekst. Slug = zoekterm (kort, zonder stopwoorden).
 
 ### Markt & bedrijven (sinds 25 nov 2026)
