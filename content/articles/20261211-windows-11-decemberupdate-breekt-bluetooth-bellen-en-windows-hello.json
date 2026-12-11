@@ -50,7 +50,15 @@
     "Telefoonkoppeling"
   ],
   "image_query": "laptop bluetooth headset",
-  "image": null,
+  "image": {
+    "id": 7276511,
+    "file": "windows-11-decemberupdate-breekt-bluetooth-bellen-en-windows-hello.jpg",
+    "alt": "Windows 11-update van december breekt Bluetooth-bellen en soms Windows Hello",
+    "credit": "terydanphiri",
+    "credit_url": "https://pixabay.com/users/terydanphiri-364063/",
+    "page_url": "https://pixabay.com/photos/audio-music-sound-headphones-7276511/",
+    "provider": "Pixabay"
+  },
   "severity": "laag",
   "zero_day": false,
   "patch_available": false,

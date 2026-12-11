@@ -56,7 +56,15 @@
     "hulpvraagfraude"
   ],
   "image_query": "smartphone chat message",
-  "image": null,
+  "image": {
+    "id": 6370595,
+    "file": "whatsapp-fraude-hoi-mam.jpg",
+    "alt": "WhatsApp-fraude: 'Hoi mam, nieuw nummer', wat nu?",
+    "credit": "geralt",
+    "credit_url": "https://pixabay.com/users/geralt-9301/",
+    "page_url": "https://pixabay.com/photos/email-mail-hand-smartphone-write-6370595/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
