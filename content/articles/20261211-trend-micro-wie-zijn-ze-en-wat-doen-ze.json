@@ -1,0 +1,83 @@
+{
+  "id": "20261211-trend-micro-wie-zijn-ze-en-wat-doen-ze",
+  "slug": "trend-micro-wie-zijn-ze-en-wat-doen-ze",
+  "type": "gids",
+  "topic_id": null,
+  "title": "Trend Micro: wie zijn ze en wat doen ze?",
+  "tldr": "Trend Micro is een beveiligingsbedrijf uit Tokio, in 1988 opgericht door Steve Chang, Jenny Chang en Eva Chen. Het maakt antivirus voor thuisgebruikers en, onder de nieuwe naam TrendAI, beveiliging voor bedrijven. Bekend is ook het Zero Day Initiative met hackwedstrijd Pwn2Own.",
+  "meta_description": "Trend Micro: wie zijn ze en wat doen ze? Het Japanse beveiligingsbedrijf achter TrendAI Vision One, het Zero Day Initiative en Pwn2Own uitgelegd.",
+  "body": "Trend Micro is een Japans-Amerikaans beveiligingsbedrijf met het hoofdkantoor in **Tokio**. Het werd in 1988 in Los Angeles opgericht door **Steve Chang**, zijn vrouw Jenny Chang en haar zus **Eva Chen**, [volgens Wikipedia](https://en.wikipedia.org/wiki/Trend_Micro). Eva Chen is sinds 2005 topman (CEO); Steve Chang is voorzitter. Het bedrijf noemt zichzelf het grootste cybersecuritybedrijf met een hoofdkantoor buiten de Verenigde Staten en heeft ongeveer 7.000 medewerkers in 70 landen.\n\n## Wat doet Trend Micro?\n\nTrend Micro begon met antivirussoftware en maakt nog steeds beveiliging voor thuisgebruikers, zoals Trend Micro Maximum Security en de app ScamCheck, die oplichting via berichten en websites moet herkennen. Het grootste deel van de omzet komt inmiddels uit de zakelijke markt: beveiliging van werkplekken, servers, cloudomgevingen, e-mail en netwerken.\n\nSinds maart 2026 heet de zakelijke tak **TrendAI**, [maakte het bedrijf bekend](https://newsroom.trendmicro.com/2026-03-23-Trend-Micros-Enterprise-Business-is-now-TrendAI-TM). Het centrale platform heet nu TrendAI Vision One. Daarin zitten onder meer endpointbeveiliging, detectie en respons (XDR), cloudbeveiliging en beveiliging van AI-toepassingen. Het moederbedrijf blijft Trend Micro Incorporated en is genoteerd aan de beurs van Tokio.\n\nBekend in de securitywereld is ook het **Zero Day Initiative** (ZDI), het grootste programma dat onderzoekers betaalt voor het melden van lekken. Trend Micro organiseert daarmee ook de hackwedstrijd **Pwn2Own**, waar onderzoekers lekken in browsers, besturingssystemen en zelfs auto's demonstreren voor prijzengeld. De gevonden lekken worden eerst aan de fabrikanten gemeld.\n\n## Hoe groot is Trend Micro?\n\nOver 2025 boekte Trend Micro de hoogste omzet en winst uit zijn geschiedenis: 276 miljard yen omzet en 58 miljard yen bedrijfsresultaat, [volgens de jaarcijfers](https://newsroom.trendmicro.com/2026-02-18-Trend-Micro-Reports-Earnings-Results-for-Q4-2025-and-FY-2025). De terugkerende jaaromzet (ARR) kwam uit op 1,7 miljard dollar. De omzet groeide wel nauwelijks, en de consumententak kromp met 9 procent; de groei komt van het zakelijke platform.\n\nIn 2024 en begin 2025 meldde persbureau Reuters dat Trend Micro een verkoop onderzocht en dat investeringsmaatschappijen als Bain Capital, Advent en EQT interesse hadden. Een overname is tot nu toe niet aangekondigd.\n\n## Wat betekent dit voor jou?\n\nVoor thuisgebruikers is Trend Micro een van de bekende alternatieven naast bijvoorbeeld [Bitdefender](/artikel/bitdefender-wie-zijn-ze-en-wat-doen-ze/) en [ESET](/artikel/eset-wie-zijn-ze-en-wat-doen-ze/). Voor bedrijven concurreert het met platforms van onder meer [CrowdStrike](/artikel/crowdstrike-wie-zijn-ze-en-wat-doen-ze/), SentinelOne en Microsoft. Gebruik je Trend Micro-producten, houd ze dan net als andere software up-to-date: ook beveiligingssoftware bevat soms lekken.",
+  "actions": [
+    "Gebruik je Trend Micro? Houd de software en het platform up-to-date.",
+    "Let op de nieuwe namen: de zakelijke producten heten nu TrendAI en TrendAI Vision One.",
+    "Vergelijk bij een keuze voor beveiligingssoftware altijd meerdere aanbieders en onafhankelijke testen."
+  ],
+  "faq": [
+    {
+      "q": "Is Trend Micro een Japans bedrijf?",
+      "a": "Het bedrijf is in 1988 in Los Angeles opgericht, maar het hoofdkantoor zit in Tokio en het aandeel is genoteerd aan de beurs van Tokio."
+    },
+    {
+      "q": "Wat is TrendAI?",
+      "a": "TrendAI is sinds maart 2026 de naam van de zakelijke tak van Trend Micro. Het platform Vision One heet nu TrendAI Vision One."
+    },
+    {
+      "q": "Wat is het Zero Day Initiative?",
+      "a": "Een programma van Trend Micro dat onderzoekers betaalt voor het melden van onbekende lekken. Die lekken worden eerst aan de fabrikant gemeld. Het organiseert ook de hackwedstrijd Pwn2Own."
+    }
+  ],
+  "category": "markt",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Trend Micro",
+    "TrendAI",
+    "Vision One",
+    "Zero Day Initiative",
+    "Pwn2Own"
+  ],
+  "image_query": "cyber security shield",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Wikipedia",
+      "title": "Trend Micro",
+      "url": "https://en.wikipedia.org/wiki/Trend_Micro"
+    },
+    {
+      "name": "Trend Micro",
+      "title": "Trend Micro's Enterprise Business is now TrendAI",
+      "url": "https://newsroom.trendmicro.com/2026-03-23-Trend-Micros-Enterprise-Business-is-now-TrendAI-TM"
+    },
+    {
+      "name": "Trend Micro",
+      "title": "Trend Micro Reports Earnings Results for Q4 2025 and FY 2025",
+      "url": "https://newsroom.trendmicro.com/2026-02-18-Trend-Micro-Reports-Earnings-Results-for-Q4-2025-and-FY-2025"
+    },
+    {
+      "name": "SiliconANGLE",
+      "title": "Private equity firms reportedly competing to buy Trend Micro",
+      "url": "https://siliconangle.com/2025/02/13/private-equity-firms-reportedly-competing-buy-cybersecurity-provider-trend-micro/"
+    }
+  ],
+  "published": "2026-12-11T10:25:24+00:00",
+  "model": "redactie"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "20261211-nemesiis-lek-3200-servers-gehackt-ncsc-ga-uit-van-inbraak",
+  "slug": "nemesiis-lek-3200-servers-gehackt-ncsc-ga-uit-van-inbraak",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "NemesIIS-lek: 3.200 servers gehackt en ingezet bij ransomware, NCSC: ga uit van een inbraak",
+  "tldr": "Via het NemesIIS-lek in Microsoft IIS zijn volgens Huntress al meer dan 3.200 servers van bijna 3.000 organisaties gehackt, en CISA meldt dat het lek ook bij ransomware-aanvallen wordt gebruikt. Het NCSC adviseert uit te gaan van een inbraak: updaten alleen is niet genoeg.",
+  "meta_description": "NemesIIS-lek in IIS: Huntress ziet 3.200 gehackte servers, CISA meldt ransomware. NCSC: ga uit van een inbraak, vervang machine keys en cloudsleutels.",
+  "body": "De aanvallen via het NemesIIS-lek in Microsoft IIS zijn uitgegroeid tot een van de grootste golven van deze maand: beveiligingsbedrijf Huntress ziet meer dan **3.200 gehackte servers** van bijna drieduizend organisaties, en het lek wordt inmiddels ook bij **ransomware-aanvallen** gebruikt, [meldt Security.NL](https://www.security.nl/posting/965373/Windows+NemesIIS-lek+misbruikt+bij+ransomware-aanvallen%2C+meldt+VS). Het Nederlandse NCSC adviseert organisaties daarom ervan uit te gaan dat hun server al is gehackt: alleen de update installeren is niet genoeg.\n\n## Wat is er veranderd sinds de patch?\n\nMicrosoft dichtte het lek (CVE-2026-142748) op dinsdag 8 december. Binnen enkele uren zagen beveiligers het eerste misbruik, daarna volgde massaal scannen en inbreken. Het lek zit in ASP.NET op het .NET Framework: met één speciaal gemaakt verzoek kan een aanvaller zonder in te loggen code uitvoeren op een IIS-webserver. De Amerikaanse cyberdienst CISA zette het lek op woensdag op de lijst van actief misbruikte kwetsbaarheden en heeft die vermelding nu aangepast: het lek is ook gebruikt bij ransomware-aanvallen. Details over die aanvallen zijn niet gegeven.\n\nWat er eerder gebeurde, lees je in [ons eerste bericht over NemesIIS](/artikel/nemesiis-lek-in-microsoft-iis-al-misbruikt-een-dag-na-de-patch/). Microsoft bracht daarnaast deze week een [noodpatch voor een tweede IIS-lek](/artikel/microsoft-brengt-noodpatch-uit-voor-nieuwe-iis-zero-day-die-al-wordt-misbruikt/) uit.\n\n## Waarom is updaten alleen niet genoeg?\n\nAanvallers die al binnen zijn, blijven na de update gewoon binnen. Ze plaatsen webshells om later terug te komen en proberen de ASP.NET machine keys te stelen. Met die sleutels kunnen ze geldige sessies en tokens vervalsen, ook nadat het lek is gedicht. Daarnaast zoeken ze op de server naar wachtwoorden en sleutels voor cloudomgevingen. Het NCSC raadt daarom aan om:\n\n- servers te onderzoeken op sporen van misbruik;\n- de ASP.NET machine keys te vervangen en bestaande sessies ongeldig te maken;\n- inloggegevens voor AWS- en Azure-omgevingen die op de server stonden in te trekken en te vervangen.\n\n## Moet je als gewone gebruiker iets doen?\n\nNee. Het lek zit in webservers van bedrijven en organisaties, niet in je eigen pc. Je kunt wel indirect geraakt worden als aanvallers via een gehackte server klantgegevens stelen. Wees daarom extra alert op phishing, zie [onze gids over phishing](/artikel/wat-is-phishing/).",
+  "actions": [
+    "Installeer de .NET Framework-updates van 8 december en herstart de servers.",
+    "Ga uit van een inbraak: onderzoek IIS-servers op webshells en verdachte processen.",
+    "Vervang de ASP.NET machine keys en maak bestaande sessies ongeldig.",
+    "Trek AWS-, Azure- en andere sleutels in die op de server stonden en maak nieuwe aan.",
+    "Vind je sporen van misbruik, schakel dan een incidentresponsteam in."
+  ],
+  "faq": [
+    {
+      "q": "Hoeveel servers zijn er gehackt via NemesIIS?",
+      "a": "Beveiligingsbedrijf Huntress ziet meer dan 3.200 gecompromitteerde servers van bijna drieduizend organisaties. Het werkelijke aantal kan hoger liggen."
+    },
+    {
+      "q": "Is mijn server veilig na de update?",
+      "a": "Niet per se. Was de server voor de update bereikbaar, dan kunnen aanvallers al een webshell hebben geplaatst of machine keys hebben gestolen. Daarom adviseert het NCSC ook onderzoek en het vervangen van sleutels."
+    },
+    {
+      "q": "Welk CVE-nummer heeft NemesIIS?",
+      "a": "CVE-2026-142748. Het lek zit in ASP.NET op het .NET Framework, gehost op Microsoft IIS."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "Wereld"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft"
+    ]
+  },
+  "keywords": [
+    "NemesIIS",
+    "CVE-2026-142748",
+    "IIS lek",
+    "NCSC assume breach",
+    "ransomware"
+  ],
+  "image_query": "server room data center",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": true,
+  "cves": [
+    "CVE-2026-142748"
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-142748",
+      "product": "Microsoft .NET Framework"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Windows NemesIIS-lek misbruikt bij ransomware-aanvallen, meldt VS",
+      "url": "https://www.security.nl/posting/965373/Windows+NemesIIS-lek+misbruikt+bij+ransomware-aanvallen%2C+meldt+VS"
+    }
+  ],
+  "published": "2026-12-11T10:25:24+00:00",
+  "model": "redactie",
+  "linkedin_tekst": "Via het NemesIIS-lek in Microsoft IIS zijn volgens Huntress al meer dan 3.200 servers van bijna 3.000 organisaties gehackt. CISA meldt dat het lek ook bij ransomware-aanvallen wordt gebruikt.\n\nHet NCSC adviseert ervan uit te gaan dat je server al is gehackt: updaten alleen is niet genoeg. Vervang ook de ASP.NET machine keys en cloudsleutels.\n\nAlle details:",
+  "linkedin": true
+}
