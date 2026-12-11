@@ -1,0 +1,75 @@
+{
+  "id": "20261211-datalek-hotelsoftware-lighthouse-gasten-krijgen-nep-betaalverzoeken",
+  "slug": "datalek-hotelsoftware-lighthouse-gasten-krijgen-nep-betaalverzoeken",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalek bij hotelsoftware Lighthouse: gasten in Nederland en België krijgen nep-betaalverzoeken",
+  "tldr": "Bij het Gentse softwarebedrijf Lighthouse zijn namen, telefoonnummers, e-mailadressen en verblijfsdata gestolen van hotelgasten met een verblijf op of na 7 december, ook in Nederland en België. Oplichters sturen al nep-betaalverzoeken via WhatsApp. Betaal nooit via een link in zo'n bericht.",
+  "meta_description": "Datalek bij hotelsoftware Lighthouse: gegevens van hotelgasten in Nederland en België gestolen. Oplichters sturen nep-betaalverzoeken via WhatsApp.",
+  "body": "Bij het Gentse softwarebedrijf **Lighthouse** zijn reserveringsgegevens van hotelgasten gestolen, ook van hotels in Nederland en België. Het gaat om namen, telefoonnummers, e-mailadressen en verblijfsdata van alle reserveringen met een verblijf **op of na 7 december**, [meldt de NOS](https://nos.nl/l/2643307). Creditcardgegevens, wachtwoorden en rekeningnummers zijn voor zover bekend niet gelekt. Criminelen benaderen gasten al via WhatsApp met het verzoek hun boeking 'te bevestigen' en snel te betalen.\n\n## Wat is er gebeurd bij Lighthouse?\n\nLighthouse levert software aan zo'n 80.000 klanten in de reis- en hotelsector. Getroffen is de zogeheten channel manager: software die een hotel koppelt aan boekingsplatforms zoals Booking.com. Volgens medeoprichter Matthias Geeroms gebruiken ongeveer 1.200 hotels dat onderdeel. Het aantal getroffen gasten schat hij op \"duizenden tot tienduizenden\".\n\nDe aanvallers kwamen binnen via malware op een computer van een hotel, waarmee ze inlogden in de systemen van Lighthouse. Volgens het bedrijf is hun toegang inmiddels afgesloten en zijn de servers versterkt. Uit voorzorg zijn twee functies offline gehaald, waaronder de creditcardservice. Hotels krijgen het advies hun gasten met een toekomstig verblijf te waarschuwen.\n\nLighthouse zegt dat dit lek los staat van een eerder datalek bij hotelboekingen in juni. Het is wel het zoveelste incident in korte tijd waarbij reserveringsgegevens worden misbruikt voor nepbetaalverzoeken, na onder meer [campingboekingssysteem Tommy](/artikel/hack-bij-tommy-booking-gegevens-van-81000-kampeerders-buitgemaakt/) en [reserveringssystemen van restaurants](/artikel/reserveringssystemen-restaurants-gehackt-gasten-krijgen-nep-betaalverzoeken-via-whatsapp/).\n\n## Hoe herken je een nepbericht over je hotelboeking?\n\nOmdat de oplichters je echte naam, hotel en verblijfsdata kennen, zien de berichten er overtuigend uit. Let op deze signalen:\n\n- een bericht via **WhatsApp of sms** van een onbekend nummer over je boeking;\n- een verzoek om je reservering te 'bevestigen' of opnieuw te betalen, vaak met de dreiging dat de boeking anders vervalt;\n- een **betaallink** of een verzoek om je kaartgegevens in te vullen.\n\nKoninklijke Horeca Nederland roept gasten op alert te zijn op onverwachte betaalverzoeken. Twijfel je, betaal dan niet en neem zelf contact op met het hotel via het telefoonnummer op de officiële website of via de app van het boekingsplatform. Meer over deze trucs lees je in onze gidsen over [WhatsApp-fraude](/artikel/whatsapp-fraude-hoi-mam/) en [phishing](/artikel/wat-is-phishing/).",
+  "actions": [
+    "Heb je een hotel geboekt met verblijf vanaf 7 december? Wees extra alert op berichten over je boeking.",
+    "Betaal nooit via een link in een WhatsApp- of sms-bericht over je reservering.",
+    "Twijfel je? Bel het hotel zelf via het nummer op de officiële website of gebruik de app van het boekingsplatform.",
+    "Al betaald? Bel direct je bank en doe aangifte bij de politie.",
+    "Hotels: waarschuw gasten met een toekomstig verblijf en vertel via welke kanalen je betaalverzoeken stuurt."
+  ],
+  "faq": [
+    {
+      "q": "Welke gegevens zijn gelekt bij Lighthouse?",
+      "a": "Namen, telefoonnummers, e-mailadressen en verblijfsdata van reserveringen met een verblijf op of na 7 december. Creditcardgegevens, wachtwoorden en rekeningnummers zijn voor zover bekend niet gelekt."
+    },
+    {
+      "q": "Welke hotels zijn getroffen?",
+      "a": "Lighthouse heeft geen lijst gepubliceerd. Het getroffen onderdeel, de channel manager, wordt door ongeveer 1.200 hotels gebruikt, onder meer in Nederland en België."
+    },
+    {
+      "q": "Is dit hetzelfde lek als in juni?",
+      "a": "Nee. Volgens Lighthouse staat dit lek los van het datalek bij hotelboekingen in juni. Deze keer kwamen aanvallers binnen via malware op een computer van een hotel."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [
+      "Retail"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Lighthouse datalek",
+    "hotel datalek",
+    "nep betaalverzoek WhatsApp hotel",
+    "channel manager hack",
+    "Booking.com phishing"
+  ],
+  "image_query": "hotel reception desk",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NOS",
+      "title": "Opnieuw datalek bij hotels, gasten benaderd via WhatsApp",
+      "url": "https://nos.nl/l/2643307"
+    }
+  ],
+  "published": "2026-12-11T12:25:10+00:00",
+  "model": "redactie",
+  "ig_title": "Datalek hotelboekingen: pas op voor nep-betaalverzoeken",
+  "ig_highlight": "nep-betaalverzoeken",
+  "linkedin_tekst": "Bij het Gentse softwarebedrijf Lighthouse zijn reserveringsgegevens van hotelgasten gestolen, ook van hotels in Nederland en België. Aanvallers kwamen binnen via malware op een computer van een hotel.\n\nOplichters sturen gasten al nep-betaalverzoeken via WhatsApp. Hotels doen er goed aan hun gasten nu te waarschuwen en duidelijk te maken via welke kanalen ze betaalverzoeken sturen.\n\nAlle details:",
+  "linkedin": true,
+  "instagram": true
+}

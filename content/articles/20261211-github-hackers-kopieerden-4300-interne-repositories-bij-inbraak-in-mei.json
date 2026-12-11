@@ -1,0 +1,65 @@
+{
+  "id": "20261211-github-hackers-kopieerden-4300-interne-repositories-bij-inbraak-in-mei",
+  "slug": "github-hackers-kopieerden-4300-interne-repositories-bij-inbraak-in-mei",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "GitHub: hackers kopieerden 4.300 interne repositories bij inbraak in mei",
+  "tldr": "Bij de inbraak in mei hebben aanvallers ongeveer 4.300 interne repositories van GitHub gekopieerd, meer dan eerst gedacht. Ze kwamen binnen via een besmette VS Code-extensie op de laptop van een medewerker. Volgens GitHub zijn klantgegevens niet geraakt.",
+  "meta_description": "GitHub: aanvallers kopieerden bij de inbraak van mei ongeveer 4.300 interne repositories via een besmette VS Code-extensie. Klantdata niet geraakt.",
+  "body": "GitHub heeft bekendgemaakt dat aanvallers bij een inbraak in mei ongeveer **4.300 interne repositories** hebben gekopieerd, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/). Eerder ging het bedrijf uit van zo'n 3.800. Volgens GitHub zijn gegevens van klanten niet geraakt: er is geen bewijs dat de aanvallers bij repositories, organisaties of enterprises van klanten zijn gekomen.\n\n## Hoe kwamen de aanvallers binnen?\n\nDe inbraak begon bij een supply-chainaanval. Een kwaadaardige versie van de Visual Studio Code-extensie Nx Console, besmet via een aanval op npm-pakketten van TanStack, stal een OAuth-token van de GitHub-commandoregeltool van de laptop van een medewerker. Met dat token kregen de aanvallers toegang. GitHub meldde de inbraak op 20 mei, vier dagen nadat de laptop was besmet, en trok toen onder meer een privésleutel in waarmee updates van GitHub Enterprise Server worden ondertekend.\n\nUit het vervolgonderzoek blijkt nu dat de aanvallers ook in 11 interne repositories zonder toestemming GitHub Actions-workflows hebben gestart om de geheimen (secrets) van die workflows buit te maken. Ook doorzochten ze de interne GitHub-API en de Slack-omgeving van GitHub op wachtwoorden en sleutels. GitHub heeft de aanval niet officieel aan een groep toegeschreven. De criminele groep TeamPCP bood een dag voor de bekendmaking \"zo'n 4.000 repo's met privécode\" te koop aan.\n\n## Wat kun je hiervan leren?\n\nHet incident laat zien hoe één besmette ontwikkelaarsextensie toegang kan geven tot een hele organisatie. Ontwikkelaars installeren vaak extensies en pakketten zonder ze te controleren, en tokens op een laptop zijn een aantrekkelijk doelwit. Eerder deze maand zagen we ook [nepversies van Windows-apps op GitHub](/artikel/honderden-nepversies-van-windows-apps-op-github-verspreiden-wachtwoordsteler/) die wachtwoorden stalen. Meer over wachtwoorden en sleutels veilig bewaren lees je in [onze uitleg over wachtwoordmanagers](/artikel/wachtwoordmanager/).",
+  "actions": [
+    "Controleer welke VS Code-extensies en npm-pakketten je ontwikkelaars gebruiken en verwijder wat niet nodig is.",
+    "Geef tokens zo weinig rechten en een zo kort mogelijke geldigheid als mogelijk.",
+    "Beperk welke secrets GitHub Actions-workflows kunnen gebruiken en roteer ze regelmatig.",
+    "Gebruik je GitHub Enterprise Server? Installeer alleen updates die met de nieuwe sleutel zijn ondertekend."
+  ],
+  "faq": [
+    {
+      "q": "Zijn mijn repositories op GitHub gelekt?",
+      "a": "Volgens GitHub niet. Het onderzoek vond geen bewijs dat de aanvallers toegang hadden tot repositories, organisaties of enterprises van klanten."
+    },
+    {
+      "q": "Wie zit achter de GitHub-inbraak?",
+      "a": "GitHub heeft de aanval niet officieel toegeschreven. De criminele groep TeamPCP bood een dag voor de bekendmaking privécode van GitHub te koop aan."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": [
+      "Open source",
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "GitHub hack",
+    "GitHub inbraak 4300 repositories",
+    "Nx Console",
+    "TeamPCP",
+    "supply chain aanval"
+  ],
+  "image_query": "programming code screen",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
+    }
+  ],
+  "published": "2026-12-11T12:25:10+00:00",
+  "model": "redactie"
+}
