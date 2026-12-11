@@ -58,7 +58,15 @@
     "Mandiant"
   ],
   "image_query": "server room network",
-  "image": null,
+  "image": {
+    "id": 1359518,
+    "file": "chinese-spionagegroep-misbruikte-sharepoint-zero-day-en-verstopte-bootkit-in-netscaler.jpg",
+    "alt": "Chinese spionagegroep misbruikte SharePoint-zero-day en verstopte bootkit in NetScaler",
+    "credit": "webandi",
+    "credit_url": "https://pixabay.com/users/webandi-1460261/",
+    "page_url": "https://pixabay.com/photos/it-switch-network-data-processing-1359518/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
