@@ -52,7 +52,15 @@
     "meteorjson"
   ],
   "image_query": "programming code screen",
-  "image": null,
+  "image": {
+    "id": 583537,
+    "file": "ongedichte-lekken-in-python-bibliotheek-orjson-maken-code-uitvoeren-mogelijk.jpg",
+    "alt": "Ongedichte lekken in populaire Python-bibliotheek orjson maken code uitvoeren mogelijk",
+    "credit": "kuszapro",
+    "credit_url": "https://pixabay.com/users/kuszapro-369349/",
+    "page_url": "https://pixabay.com/photos/source-code-code-programming-c-583537/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": false,
