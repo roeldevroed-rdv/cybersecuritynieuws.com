@@ -1,0 +1,81 @@
+{
+  "id": "20261211-storing-ziggo-modems-zakelijke-klanten-bleek-cyberaanval",
+  "slug": "storing-ziggo-modems-zakelijke-klanten-bleek-cyberaanval",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Storing bij 11.000 zakelijke Ziggo-modems bleek een cyberaanval",
+  "tldr": "De storing waardoor Ziggo eind augustus de modems van 11.000 zakelijke klanten moest vervangen, kwam door een cyberaanval. Aanvallers misbruikten een onbekend lek in de firmware en maakten de modems op afstand onbruikbaar. Volgens Ziggo zijn er geen klantgegevens gestolen.",
+  "meta_description": "Ziggo verving in augustus 11.000 modems van zakelijke klanten. Nu blijkt: een cyberaanval via een onbekend firmwarelek maakte ze onbruikbaar.",
+  "body": "De storing waardoor Ziggo eind augustus de modems van 11.000 zakelijke klanten moest vervangen, was geen technisch defect maar een cyberaanval. Dat heeft VodafoneZiggo bekendgemaakt, meldt [NU.nl](https://www.nu.nl/tech/6419532/cyberaanval-was-reden-dat-ziggo-11000-modems-van-zakelijke-klanten-verving.html). Aanvallers misbruikten een tot dan toe onbekende kwetsbaarheid in de firmware van de modems en maakten de apparaten daarmee op afstand onbruikbaar.\n\n## Wat is er precies gebeurd?\n\nEind augustus vielen bij duizenden zakelijke klanten van Ziggo de internetverbindingen uit. Ziggo sprak toen van een technisch defect en besloot de modems te vervangen. Volgens de provider waren er op het moment van de uitval geen aanwijzingen voor een aanval. Pas forensisch onderzoek liet zien dat het om een bewuste actie ging, schrijft [Security.NL](https://www.security.nl/posting/965443/Ziggo+verving+wegens+cyberaanval+11_000+modems+van+zakelijke+klanten) op basis van De Telegraaf.\n\nDe modems waren niet op afstand te herstellen en moesten daarom fysiek worden omgeruild. Sommige klanten zaten daardoor meer dan een week zonder internet. Alle kwetsbare modems zijn inmiddels vervangen. Ziggo maakt geen details over de kwetsbaarheid bekend en noemt ook niet om welk type modem het gaat.\n\n## Wat waren de gevolgen?\n\nDe uitval raakte allerlei organisaties. Op scholen werkten digitale lesmethoden niet, sommige huisartsen waren telefonisch onbereikbaar en in een aantal gemeenten konden inwoners geen paspoort of rijbewijs ophalen. Bij ondernemers vielen kassasystemen uit, waardoor klanten niet konden pinnen.\n\nVolgens Ziggo zijn er bij de aanval geen klantgegevens gestolen. De provider weet niet wat het doel van de aanvallers was, meldt [Tweakers](https://tweakers.net/nieuws/255530/ziggos-storing-in-zakelijke-modems-kwam-door-cyberaanval.html). Wie erachter zit, is niet bekend.\n\n## Waarom is dit opvallend?\n\nAanvallen die apparaten bewust en blijvend onbruikbaar maken, zijn zeldzaam. Meestal gaat het aanvallers om gegevens of losgeld. Dat het hier om modems van een grote provider ging, laat zien hoe kwetsbaar netwerkapparatuur aan de rand van het netwerk is. Eerder deze maand bleek bijvoorbeeld ook dat [routers van GL.iNet op afstand waren overgenomen](/artikel/gl-inet-routers-gehackt-via-goodcloud-bedrijf-gaf-zelf-ook-reverse-shells-toe/).\n\nOpvallend is ook dat de oorzaak pas maanden later naar buiten komt. Klanten en organisaties die toen getroffen werden, hoorden destijds alleen van een storing.",
+  "actions": [
+    "Zakelijke Ziggo-klant met een vervangen modem? Je hoeft niets te doen: de kwetsbare modems zijn allemaal omgeruild.",
+    "Zorg dat bedrijfskritische zaken zoals pinnen en telefonie een terugvaloptie hebben, bijvoorbeeld een 4G- of 5G-verbinding als back-up.",
+    "Leg vast wat je doet als internet een week uitvalt: wie belt wie, en hoe blijf je bereikbaar voor klanten?",
+    "Houd netwerkapparatuur die je zelf beheert, zoals routers en firewalls, up-to-date en vervang apparaten die geen updates meer krijgen."
+  ],
+  "faq": [
+    {
+      "q": "Zijn er klantgegevens gestolen bij de aanval op Ziggo?",
+      "a": "Volgens Ziggo niet. De aanvallers maakten de modems onbruikbaar, maar er zijn volgens de provider geen gegevens van klanten buitgemaakt."
+    },
+    {
+      "q": "Welke Ziggo-klanten waren getroffen?",
+      "a": "Het ging om ongeveer 11.000 zakelijke klanten met een specifiek type modem. Ziggo heeft niet bekendgemaakt om welk model het gaat."
+    },
+    {
+      "q": "Moet ik als Ziggo-klant nu iets doen?",
+      "a": "Nee. Ziggo zegt dat alle kwetsbare modems inmiddels zijn vervangen. Thuisgebruikers waren volgens de berichten niet getroffen."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [
+      "Telecom"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Ziggo",
+    "VodafoneZiggo",
+    "modem",
+    "cyberaanval",
+    "firmware",
+    "storing",
+    "zakelijke klanten"
+  ],
+  "image_query": "network router cables",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NU.nl",
+      "title": "Cyberaanval was reden dat Ziggo 11.000 modems van zakelijke klanten verving",
+      "url": "https://www.nu.nl/tech/6419532/cyberaanval-was-reden-dat-ziggo-11000-modems-van-zakelijke-klanten-verving.html"
+    },
+    {
+      "name": "Tweakers",
+      "title": "Ziggo's 'storing' in zakelijke modems kwam door cyberaanval",
+      "url": "https://tweakers.net/nieuws/255530/ziggos-storing-in-zakelijke-modems-kwam-door-cyberaanval.html"
+    },
+    {
+      "name": "Security.NL",
+      "title": "Ziggo verving wegens cyberaanval 11.000 modems van zakelijke klanten",
+      "url": "https://www.security.nl/posting/965443/Ziggo+verving+wegens+cyberaanval+11_000+modems+van+zakelijke+klanten"
+    }
+  ],
+  "published": "2026-12-11T14:56:52+00:00",
+  "model": "redactie"
+}
