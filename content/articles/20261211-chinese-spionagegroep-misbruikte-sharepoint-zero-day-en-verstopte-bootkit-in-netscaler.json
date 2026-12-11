@@ -1,0 +1,89 @@
+{
+  "id": "20261211-chinese-spionagegroep-misbruikte-sharepoint-zero-day-en-verstopte-bootkit-in-netscaler",
+  "slug": "chinese-spionagegroep-misbruikte-sharepoint-zero-day-en-verstopte-bootkit-in-netscaler",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Chinese spionagegroep misbruikte SharePoint-zero-day en verstopte bootkit in NetScaler",
+  "tldr": "Een vermoedelijk Chinese spionagegroep, Plume Castle, misbruikte een lek in SharePoint (CVE-2026-56164) al twee maanden voordat Microsoft het dichtte. Op Citrix NetScaler-apparaten plaatste de groep een bootkit die herstarten, resetten en zelfs firmware-updates overleeft. Doelwitten waren onder meer telecom- en luchtvaartbedrijven in Europa en Noord-Amerika.",
+  "meta_description": "Spionagegroep Plume Castle misbruikte SharePoint-lek CVE-2026-56164 als zero-day en plaatste een hardnekkige bootkit op NetScaler. Patchen alleen is niet genoeg.",
+  "body": "Een vermoedelijk Chinese spionagegroep heeft een lek in Microsoft SharePoint Server misbruikt toen er nog geen update voor bestond. Dat schrijven Google Threat Intelligence Group (GTIG) en Mandiant in een [uitgebreid rapport](https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework). De groep, die Google Plume Castle noemt (eerder UNC6851), richtte zich op telecombedrijven, de luchtvaartsector en andere organisaties in Noord-Amerika en Europa. Ook [Security Affairs](https://securityaffairs.com/205275/apt/sharepoint-zero-day-exploited-two-months-before-patch-as-hackers-compromise-netscaler-firewalls.html) bericht erover.\n\n## Welk SharePoint-lek werd misbruikt?\n\nHet gaat om CVE-2026-56164, een lek waarmee aanvallers de inlogcontrole van SharePoint kunnen omzeilen. Plume Castle misbruikte het al in mei 2026. Microsoft bracht pas in juli een update uit, nadat Mandiant de details had doorgegeven. De groep gebruikte het lek om terug te komen op SharePoint-servers die na een eerdere inbraak al waren bijgewerkt. Op Windows-servers draaide de malware vooral in het werkgeheugen, waardoor beveiligingssoftware hem nauwelijks opmerkte.\n\n## Waarom is de NetScaler-bootkit zo gevaarlijk?\n\nOp Citrix NetScaler-apparaten, die veel organisaties gebruiken als toegangspoort tot hun netwerk, plaatste de groep een bootkit genaamd FLASHHILL. Die nestelt zich in het opstartgedeelte van het apparaat. Volgens Google overleeft hij herstarts, het terugzetten van de configuratie, het installeren van updates en in sommige gevallen zelfs een firmware-upgrade. Hoe de aanvallers de NetScaler-apparaten binnenkwamen, is niet bekend.\n\nGoogle waarschuwt daarom dat patchen of herstarten alleen de aanvallers niet buiten de deur zet als ze eenmaal binnen zijn. Bij een vermoeden van inbraak adviseert NetScaler om eerst sporen veilig te stellen en het apparaat daarna volledig opnieuw op te bouwen in plaats van het te proberen op te schonen.\n\nEerder deze week dichtte Citrix nog [vier kritieke lekken in NetScaler ADC en Gateway](/artikel/citrix-dicht-vier-kritieke-lekken-in-netscaler-adc-en-gateway/). Wie NetScaler of SharePoint beheert, doet er goed aan beide grondig na te lopen.",
+  "actions": [
+    "Controleer of de SharePoint-updates van juli 2026 en later zijn geïnstalleerd.",
+    "Zoek op SharePoint-servers naar ViewState-fouten (Event ID 1316) en onverwachte certificaataanvragen in Active Directory Certificate Services.",
+    "Controleer de NetScaler-configuratie op onbekende regels die reageren op headers zoals Sec-Fetch-VpnAuth en Sec-Fetch-Vpnmfa.",
+    "Vermoed je een inbraak op een NetScaler? Stel eerst bewijs veilig en bouw het apparaat daarna volledig opnieuw op volgens Citrix-advies CTX694799.",
+    "Gebruik de detectie- en zoektips uit het rapport van Google om te controleren of je getroffen bent."
+  ],
+  "faq": [
+    {
+      "q": "Wie is Plume Castle?",
+      "a": "Een spionagegroep die volgens Google vermoedelijk vanuit China werkt. De groep gaat uit van lange, onopvallende inbraken en steelt onder meer bedrijfsgeheimen. Microsoft volgt overlappende activiteit onder de naam Storm-2562."
+    },
+    {
+      "q": "Ben ik veilig als ik SharePoint heb bijgewerkt?",
+      "a": "De update dicht het lek, maar verwijdert geen aanvallers die al binnen zijn. Controleer daarom ook op sporen van inbraak, zoals Google die in het rapport beschrijft."
+    },
+    {
+      "q": "Waarom helpt een firmware-update niet tegen de NetScaler-bootkit?",
+      "a": "De bootkit nestelt zich in het opstartgedeelte van het apparaat en kan bij updates terugkomen. Citrix adviseert daarom het apparaat bij een vermoeden van inbraak volledig opnieuw op te bouwen."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Europa",
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [
+      "Telecom"
+    ],
+    "technologie": [
+      "Microsoft",
+      "Firewalls & VPN"
+    ]
+  },
+  "keywords": [
+    "SharePoint",
+    "CVE-2026-56164",
+    "NetScaler",
+    "Citrix",
+    "Plume Castle",
+    "bootkit",
+    "FLASHHILL",
+    "spionage",
+    "Mandiant"
+  ],
+  "image_query": "server room network",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": true,
+  "cves": [
+    "CVE-2026-56164"
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-56164",
+      "product": "Microsoft SharePoint Server"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google Threat Intelligence Group",
+      "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework"
+    },
+    {
+      "name": "Security Affairs",
+      "title": "SharePoint Zero-Day Exploited Two Months Before Patch as Hackers Compromise NetScaler Firewalls",
+      "url": "https://securityaffairs.com/205275/apt/sharepoint-zero-day-exploited-two-months-before-patch-as-hackers-compromise-netscaler-firewalls.html"
+    }
+  ],
+  "published": "2026-12-11T22:24:50+00:00",
+  "model": "redactie"
+}
