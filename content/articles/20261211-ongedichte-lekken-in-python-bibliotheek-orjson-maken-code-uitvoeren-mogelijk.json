@@ -1,0 +1,76 @@
+{
+  "id": "20261211-ongedichte-lekken-in-python-bibliotheek-orjson-maken-code-uitvoeren-mogelijk",
+  "slug": "ongedichte-lekken-in-python-bibliotheek-orjson-maken-code-uitvoeren-mogelijk",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Ongedichte lekken in populaire Python-bibliotheek orjson maken code uitvoeren mogelijk",
+  "tldr": "In orjson, een Python-bibliotheek voor JSON met 238 miljoen downloads per maand, zitten kritieke lekken waarmee aanvallers code kunnen uitvoeren. Er is geen update: de maintainer reageerde maandenlang niet. Onderzoekers adviseren over te stappen op een alternatief.",
+  "meta_description": "Kritieke lekken in Python-bibliotheek orjson (238 miljoen downloads per maand) zijn niet gedicht. Onderzoekers adviseren ontwikkelaars over te stappen.",
+  "body": "In **orjson**, een veelgebruikte Python-bibliotheek voor het verwerken van JSON-gegevens, zitten meerdere kritieke kwetsbaarheden die nog niet zijn gedicht. Aanvallers kunnen er onder bepaalde omstandigheden eigen code mee uitvoeren, gevoelige gegevens inzien of hogere rechten krijgen, melden [BleepingComputer](https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/) en [The Hacker News](https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html). De lekken werden gevonden door het beveiligingsbedrijf Trail of Bits en, los daarvan, door OpenAI.\n\n## Waarom is dit zo groot?\n\norjson is populair omdat het veel sneller is dan de standaard JSON-module van Python. De bibliotheek wordt **238 miljoen keer per maand** gedownload. Volgens Trail of Bits zijn ongeveer 3.000 softwarepakketten er direct van afhankelijk en nog eens 17.000 indirect. Veel webapplicaties, API's en dataverwerkingssystemen gebruiken orjson dus, vaak zonder dat beheerders het weten.\n\nDe aanvallen werken als een applicatie JSON verwerkt waar een aanvaller invloed op heeft, bijvoorbeeld gegevens die via een webformulier of API binnenkomen. Beide onderzoeksteams lieten in tests zien dat misbruik mogelijk is. Er zijn geen meldingen dat de lekken al in het wild worden misbruikt.\n\n## Waarom is er geen update?\n\nDe onderzoekers probeerden maandenlang de maintainer van orjson te bereiken. Ook de Python Software Foundation en het Amerikaanse CERT/CC raakten betrokken. De maintainer bevestigde de lekken niet en reageerde later niet meer. In de tussentijd verschenen twee nieuwe versies, maar ook de nieuwste, **3.13.0**, dicht de lekken niet. Daarom hebben de onderzoekers de details nu openbaar gemaakt.\n\nTrail of Bits heeft een gerepareerde kopie gemaakt, **meteorjson**, die dezelfde werking heeft als orjson 3.13. Het bedrijf zegt die tot 31 mei 2027 te onderhouden.\n\nHet laat zien hoe kwetsbaar softwareketens zijn als een veelgebruikt onderdeel van één persoon afhangt. Eerder zagen we hoe [aanvallers GitHub-projecten misbruiken](/artikel/noord-koreaanse-hackers-besmetten-duizenden-github-projecten-polinrider/) om ontwikkelaars te raken.",
+  "actions": [
+    "Controleer of orjson in je Python-projecten zit, ook als indirecte afhankelijkheid (bijvoorbeeld met pip show of pipdeptree).",
+    "Stap over op de standaard json-module van Python, pydantic_core of de gerepareerde fork meteorjson.",
+    "Kun je nog niet overstappen? Beperk welke JSON-gegevens van buitenaf in orjson terechtkomen en houd extra toezicht op die systemen.",
+    "Vraag leveranciers van software die je gebruikt of hun producten orjson bevatten en wat ze eraan doen."
+  ],
+  "faq": [
+    {
+      "q": "Wat is orjson?",
+      "a": "Een open-source Python-bibliotheek om snel JSON-gegevens te lezen en te schrijven. Hij wordt veel gebruikt in webapplicaties en API's en 238 miljoen keer per maand gedownload."
+    },
+    {
+      "q": "Is er een update voor orjson?",
+      "a": "Nee. Ook de nieuwste versie 3.13.0 dicht de lekken niet. De onderzoekers adviseren over te stappen op een alternatief, zoals de standaard json-module of de fork meteorjson."
+    },
+    {
+      "q": "Worden de lekken al misbruikt?",
+      "a": "Daar zijn geen meldingen van. De onderzoekers hebben wel laten zien dat misbruik in de praktijk mogelijk is."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Open source",
+      "Linux"
+    ]
+  },
+  "keywords": [
+    "orjson",
+    "Python",
+    "JSON",
+    "Trail of Bits",
+    "OpenAI",
+    "open source",
+    "supply chain",
+    "meteorjson"
+  ],
+  "image_query": "programming code screen",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Unpatched critical orjson Python library flaws allow code execution",
+      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"
+    },
+    {
+      "name": "The Hacker News",
+      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+      "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
+    }
+  ],
+  "published": "2026-12-11T18:24:40+00:00",
+  "model": "redactie"
+}
