@@ -1,0 +1,71 @@
+{
+  "id": "20261211-datalek-bij-betaaldienst-apexx-raakt-500000-passagiers-van-ryanair",
+  "slug": "datalek-bij-betaaldienst-apexx-raakt-500000-passagiers-van-ryanair",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalek bij betaaldienst APEXX raakt 500.000 passagiers van Ryanair",
+  "tldr": "Bij APEXX, een externe betaaldienst van Ryanair, zijn gegevens van ongeveer 500.000 passagiers gelekt. Het gaat om namen, contactgegevens en boekingsnummers; betaalgegevens zijn volgens Ryanair niet buitgemaakt. Reken wel op nepberichten die je boeking als lokmiddel gebruiken.",
+  "meta_description": "Bij betaaldienst APEXX zijn namen, contactgegevens en boekingsnummers van 500.000 Ryanair-passagiers gelekt. Zo herken je de nepberichten die volgen.",
+  "body": "Bij APEXX, een externe betaaldienst die betalingen voor Ryanair verwerkt, zijn gegevens van ongeveer 500.000 passagiers in verkeerde handen gekomen. Dat heeft de Ierse luchtvaartmaatschappij vrijdag bekendgemaakt, meldden [BleepingComputer](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/) en de Ierse omroep [RTÉ](https://www.rte.ie/news/ireland/2026/1211/1602644-ryanair-data-breach-customers/).\n\n## Welke gegevens zijn gelekt?\n\nVolgens Ryanair gaat het om namen, contactgegevens en boekingsnummers. Betaalgegevens zoals creditcardnummers zijn volgens de maatschappij niet getroffen. Het lek zat in de systemen van APEXX; de eigen IT-systemen van Ryanair zijn niet geraakt.\n\nRyanair zegt alle getroffen klanten in te lichten en maatregelen te nemen zodat niemand ongemerkt aan de boekingen kan komen. APEXX verwerkt voorlopig geen betalingen meer voor Ryanair tot het incident is opgelost. De toezichthouders voor gegevensbescherming zijn ingelicht. Hoeveel Nederlanders en Belgen tussen de getroffen passagiers zitten, is niet bekendgemaakt. Ryanair vliegt vanaf onder meer Eindhoven, Maastricht, Charleroi en Brussels South, dus de kans is groot dat ook passagiers uit Nederland en België getroffen zijn. Wanneer het lek precies ontstond en hoe lang aanvallers toegang hadden, heeft Ryanair niet gezegd.\n\n## Waarom is een boekingsnummer gevaarlijk?\n\nMet een naam, e-mailadres of telefoonnummer en een echt boekingsnummer kunnen oplichters heel geloofwaardige berichten sturen. Denk aan een mail of WhatsApp over een \"mislukte betaling\", een \"wijziging van je vlucht\" of een \"terugbetaling\" waarvoor je je bankgegevens moet invullen. Omdat het boekingsnummer klopt, lijkt zo'n bericht echt. Oplichters spelen daarbij vaak in op tijdsdruk: \"je vlucht wordt binnen 24 uur geannuleerd\" of \"bevestig vandaag nog je stoel\". Echte luchtvaartmaatschappijen vragen nooit via een link in een sms of WhatsApp om opnieuw te betalen.\n\nDezelfde truc zagen we deze week bij het [datalek bij hotelsoftware Lighthouse](/artikel/datalek-hotelsoftware-lighthouse-gasten-krijgen-nep-betaalverzoeken/), waar gasten nep-betaalverzoeken kregen met hun echte reserveringsgegevens. Lees ook hoe je [nepmail van je bank herkent](/artikel/nepmail-bank-herkennen/) en [wat je doet na een datalek](/artikel/datalek-wat-nu/).",
+  "actions": [
+    "Heb je bij Ryanair geboekt? Let op mails, sms'jes en WhatsApp-berichten over je boeking, ook als ze je boekingsnummer noemen.",
+    "Klik niet op links in zulke berichten. Log zelf in via de app of de website van Ryanair om je boeking te controleren.",
+    "Geef nooit bank- of creditcardgegevens door via een link in een bericht over een terugbetaling of mislukte betaling.",
+    "Twijfel je over een bericht? Meld het bij de Fraudehelpdesk en verwijder het."
+  ],
+  "faq": [
+    {
+      "q": "Zijn mijn betaalgegevens gelekt bij Ryanair?",
+      "a": "Volgens Ryanair niet. Gelekt zijn namen, contactgegevens en boekingsnummers. Creditcard- en betaalgegevens zijn volgens de maatschappij niet getroffen."
+    },
+    {
+      "q": "Hoe weet ik of ik getroffen ben?",
+      "a": "Ryanair zegt alle getroffen passagiers zelf in te lichten. Wees wel voorzichtig: oplichters kunnen een nep-melding over het datalek sturen. Controleer meldingen via de app of website van Ryanair zelf."
+    },
+    {
+      "q": "Wat is APEXX?",
+      "a": "APEXX is een externe betaaldienst die betalingen voor Ryanair verwerkte. Het lek zat in de systemen van APEXX, niet in die van Ryanair zelf."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Europa"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "Ryanair",
+    "APEXX",
+    "datalek",
+    "boekingsnummer",
+    "phishing",
+    "luchtvaart"
+  ],
+  "image_query": "airplane airport travel",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+    },
+    {
+      "name": "RTÉ",
+      "title": "Data breach impacts 500k customers - Ryanair",
+      "url": "https://www.rte.ie/news/ireland/2026/1211/1602644-ryanair-data-breach-customers/"
+    }
+  ],
+  "published": "2026-12-11T20:27:19+00:00",
+  "model": "redactie"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "20261211-aanvallers-misbruiken-kritiek-lek-in-vite-ontwikkelservers",
+  "slug": "aanvallers-misbruiken-kritiek-lek-in-vite-ontwikkelservers",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Aanvallers misbruiken kritiek lek in Vite-ontwikkelservers om malware te plaatsen",
+  "tldr": "Een kritiek lek in de populaire webontwikkeltool Vite (CVE-2026-140097) wordt actief misbruikt. Aanvallers nemen ontwikkelservers over die via het netwerk bereikbaar zijn en installeren de Havoc-malware. Updaten helpt, maar een al gehackte machine is daarmee niet schoon.",
+  "meta_description": "Kritiek Vite-lek CVE-2026-140097 wordt misbruikt om Havoc-malware te installeren op ontwikkelservers. Update Vite en controleer of je server open stond.",
+  "body": "Aanvallers misbruiken een kritiek lek in Vite, een veelgebruikte tool waarmee ontwikkelaars websites en webapps bouwen en testen. Via het lek, CVE-2026-140097 met een ernstscore van 9,1, kunnen ze bestanden uitlezen en code uitvoeren op een Vite-ontwikkelserver. Dat meldden [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html) en [SecurityOnline](https://securityonline.info/cve-2026-140097-vite-dev-server-rce-exploited/) op basis van onderzoek van Unit 42, de onderzoeksafdeling van Palo Alto Networks.\n\n## Wie loopt risico?\n\nAlleen Vite-ontwikkelservers die bewust bereikbaar zijn gemaakt via het netwerk zijn kwetsbaar, bijvoorbeeld met de optie `--host` of op een testserver in de cloud. Een ontwikkelserver die alleen op de eigen computer draait, is niet zomaar van buitenaf te bereiken. Gewone bezoekers van websites die met Vite zijn gebouwd lopen geen risico: het gaat om de servers van ontwikkelaars.\n\n## Wat doen de aanvallers?\n\nUnit 42 zag op 10 december dat aanvallers na het binnendringen een programma downloadden dat de Havoc-malware in het geheugen laadt. Daarmee kunnen ze de machine op afstand besturen. De malware zat verstopt in gegevens over batterijchemie om beveiligingssoftware te misleiden, en het verkeer naar de aanvallers was vermomd als gewoon beheerverkeer. Wie erachter zit, is niet bekend. Volgens SecurityOnline was het lek al in november gedicht, maar draaien nog veel ontwikkelservers met een oude versie. Ook belangrijk: de aanvallers hielden met een apart programma in de gaten of de gehackte server bleef draaien. Een update dicht dus het lek, maar haalt de malware niet van een machine die al is overgenomen.\n\nOntwikkelmachines zijn een aantrekkelijk doelwit: er staan vaak wachtwoorden, API-sleutels en toegang tot broncode op. Eerder zagen we hoe [hackers via GitHub-sleutels bij HashiCorp binnenkwamen](/artikel/hashicorp-gehackt-via-github-sleutels-voor-ondertekenen-van-terraform-en-vault-gestolen/).",
+  "actions": [
+    "Update Vite naar versie 6.4.6, 7.3.8, 8.1.7, 8.2.5 of 8.3.7 (of vite-plus naar 1.5.1).",
+    "Zet ontwikkelservers nooit open naar internet. Gebruik `--host` alleen in een afgeschermd netwerk.",
+    "Stond een Vite-server open? Ga uit van inbraak: controleer op onbekende processen en vervang wachtwoorden en API-sleutels die op die machine stonden.",
+    "Controleer het netwerkverkeer op verbindingen met verify.windows-upgrade.app, het domein dat de aanvallers gebruikten."
+  ],
+  "faq": [
+    {
+      "q": "Wat is Vite?",
+      "a": "Vite is een populaire tool waarmee ontwikkelaars websites en webapps bouwen en tijdens het ontwikkelen lokaal testen. Het lek zit in de ontwikkelserver, niet in de uiteindelijke website."
+    },
+    {
+      "q": "Ben ik veilig na de update?",
+      "a": "De update dicht het lek, maar verwijdert geen malware. Stond je ontwikkelserver via het netwerk open, controleer de machine dan op inbraak en vervang de wachtwoorden en sleutels die erop stonden."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Open source"
+    ]
+  },
+  "keywords": [
+    "Vite",
+    "CVE-2026-140097",
+    "Havoc",
+    "ontwikkelserver",
+    "Unit 42",
+    "kwetsbaarheid"
+  ],
+  "image_query": "programming code laptop",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-140097"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Hacker News",
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+    },
+    {
+      "name": "SecurityOnline",
+      "title": "CVE-2026-140097: Vite RCE Actively Exploited, Patch Now",
+      "url": "https://securityonline.info/cve-2026-140097-vite-dev-server-rce-exploited/"
+    }
+  ],
+  "published": "2026-12-11T20:27:19+00:00",
+  "model": "redactie"
+}
