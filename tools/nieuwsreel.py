@@ -12,6 +12,8 @@ de eerste 2,8 s, grotere ondertitels hoger in beeld (*kernwoorden* in script.txt
    {"regel": 5, "type": "lijst", "kop": "Wat zou er buit zijn?", "items": ["..."], "badge": "Niet bevestigd"},
    {"regel": 4, "type": "logos", "kop": "Tijdelijk onbruikbaar", "items": [{"logo": "bol.png", "woord": "bol"}, ...]}]
   (logos: witte kaarten over de presentator; elk logo verschijnt als het merk in die regel genoemd wordt)
+   {"regel": 2, "tot": 3, "type": "bericht", "afzender": "Hotel Reserveringen", "tekst": "...", "link": "boeking-check.example"}
+  (bericht: nagemaakt chatbericht op telefoonscherm voor 'Echt of nep?'; nooit echte namen/nummers)
 
 - Opener (±4 s): logo, rubriek, korte kop met blauw gemarkeerde woorden, eigen nieuwstune (tikkende puls + akkoordslagen).
 - Ondertiteling in huisstijl (wit op merkblauw), getimed op de pauzes in de spraak: elke zin uit
@@ -554,6 +556,62 @@ def stempel_frames(spec: dict, secs: float):
         yield img.tobytes()
 
 
+def bericht_frames(spec: dict, secs: float):
+    """Nagemaakt chatbericht op een telefoonscherm (transparant, RGBA) voor 'Echt of nep?'-reels.
+    Altijd generiek: afzender zonder echte naam/nummer. spec: afzender, tekst, link (optioneel), tijd."""
+    afz = spec.get("afzender", "Onbekend nummer")
+    tekst = spec.get("tekst", "")
+    link = spec.get("link", "")
+    tijd = spec.get("tijd", "10:42")
+    pw, ph = 760, int(spec.get("hoogte", 680))
+    phone = Image.new("RGBA", (pw + 40, ph + 40), (0, 0, 0, 0))
+    d = ImageDraw.Draw(phone)
+    d.rounded_rectangle([20, 20, 20 + pw, 20 + ph], radius=70, fill=(20, 22, 28, 250), outline=(70, 74, 84, 255), width=6)
+    sx0, sy0, sx1, sy1 = 44, 44, pw - 4, ph - 4
+    d.rounded_rectangle([sx0, sy0, sx1, sy1], radius=52, fill=(236, 229, 221, 255))
+    d.rounded_rectangle([sx0, sy0, sx1, sy0 + 150], radius=52, fill=(7, 94, 84, 255))
+    d.rectangle([sx0, sy0 + 100, sx1, sy0 + 150], fill=(7, 94, 84, 255))
+    d.ellipse([sx0 + 30, sy0 + 45, sx0 + 110, sy0 + 125], fill=(200, 205, 210, 255))
+    fh, fsm = _font("Carlito-Bold.ttf", 40), _font("Carlito-Regular.ttf", 28)
+    d.text((sx0 + 130, sy0 + 48), afz, font=fh, fill=WIT)
+    d.text((sx0 + 130, sy0 + 92), "online", font=fsm, fill=(210, 235, 230))
+    fb, fl = _font("Carlito-Regular.ttf", 40), _font("Carlito-Bold.ttf", 38)
+    maxw = sx1 - sx0 - 140
+    lines = []
+    for par in tekst.split("\n"):
+        cur = ""
+        for w in par.split():
+            test = (cur + " " + w).strip()
+            if d.textlength(test, font=fb) > maxw and cur:
+                lines.append(cur); cur = w
+            else:
+                cur = test
+        lines.append(cur)
+    lh = 50
+    bh = len(lines) * lh + (60 if link else 0) + 80
+    bx0, by0 = sx0 + 36, sy0 + 210
+    bx1 = sx1 - 60
+    d.rounded_rectangle([bx0, by0, bx1, by0 + bh], radius=24, fill=WIT + (255,))
+    y = by0 + 26
+    for l in lines:
+        d.text((bx0 + 28, y), l, font=fb, fill=(25, 25, 25)); y += lh
+    if link:
+        d.text((bx0 + 28, y + 6), link, font=fl, fill=(30, 110, 220)); y += 60
+    tw = d.textlength(tijd, font=fsm)
+    d.text((bx1 - 24 - tw, by0 + bh - 42), tijd, font=fsm, fill=(130, 130, 130))
+    n = int(secs * FPS)
+    for fi in range(n):
+        t = fi / FPS
+        p_in = _ease(min(1.0, t / 0.45))
+        a = min(1.0, t / 0.2) * (1 - max(0.0, (t - (secs - 0.25)) / 0.25))
+        c = phone
+        if a < 1:
+            c = phone.copy(); c.putalpha(c.getchannel("A").point(lambda v: int(v * a)))
+        img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        img.alpha_composite(c, ((W - c.width) // 2, int(spec.get("y", 260) + 120 * (1 - p_in))))
+        yield img.tobytes()
+
+
 def logos_frames(spec: dict, secs: float, ats: list[float]):
     """Merklogo's als witte kaarten over de presentator (transparant, RGBA), elk logo verschijnt
     op het moment dat het merk wordt genoemd (ats = starttijd per logo, in s vanaf begin van dit tussenbeeld)."""
@@ -702,7 +760,7 @@ def build(video: Path, slug: str, script: str, out: Path, social: bool = False, 
                 continue
             b0 = max(b0, 0.0)
             dur = b1 - b0
-            stempel = spec.get("type") in ("stempel", "logos")
+            stempel = spec.get("type") in ("stempel", "logos", "bericht")
             ats = []
             if spec.get("type") == "logos":  # logo verschijnt als het merk genoemd wordt (positie in de regel)
                 plain = re.sub(r"[*|]", "", units[r_i]).replace("  ", " ")
@@ -719,6 +777,7 @@ def build(video: Path, slug: str, script: str, out: Path, social: bool = False, 
             bp = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgba" if stempel else "rgb24",
                                    "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", *enc, str(bfile)], stdin=subprocess.PIPE)
             gen = (logos_frames(spec, dur, ats) if spec.get("type") == "logos" else
+                   bericht_frames(spec, dur) if spec.get("type") == "bericht" else
                    stempel_frames(spec, dur) if stempel else broll_frames(spec, dur, seed=k + 3))
             for fr in gen:
                 bp.stdin.write(fr)
