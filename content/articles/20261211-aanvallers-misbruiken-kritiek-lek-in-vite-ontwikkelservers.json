@@ -45,7 +45,15 @@
     "kwetsbaarheid"
   ],
   "image_query": "programming code laptop",
-  "image": null,
+  "image": {
+    "id": 2443766,
+    "file": "aanvallers-misbruiken-kritiek-lek-in-vite-ontwikkelservers.jpg",
+    "alt": "Aanvallers misbruiken kritiek lek in Vite-ontwikkelservers om malware te plaatsen",
+    "credit": "TeeFarm",
+    "credit_url": "https://pixabay.com/users/TeeFarm-199315/",
+    "page_url": "https://pixabay.com/photos/web-designer-coder-html-css-html5-2443766/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": false,

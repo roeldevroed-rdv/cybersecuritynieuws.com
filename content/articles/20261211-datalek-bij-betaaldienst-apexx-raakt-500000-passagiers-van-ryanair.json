@@ -47,7 +47,15 @@
     "luchtvaart"
   ],
   "image_query": "airplane airport travel",
-  "image": null,
+  "image": {
+    "id": 1362587,
+    "file": "datalek-bij-betaaldienst-apexx-raakt-500000-passagiers-van-ryanair.jpg",
+    "alt": "Datalek bij betaaldienst APEXX raakt 500.000 passagiers van Ryanair",
+    "credit": "garten-gg",
+    "credit_url": "https://pixabay.com/users/garten-gg-201217/",
+    "page_url": "https://pixabay.com/photos/plane-vacations-sun-tourism-summer-1362587/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
