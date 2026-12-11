@@ -20,20 +20,43 @@
   }
 
   // ---- Cookiebalk (Google Analytics, Consent Mode v2; standaard geweigerd) ----
+  // Keuze per categorie in localStorage 'csn-cookies' als JSON {"statistieken": true/false}; oude waarden 'ja'/'nee' blijven geldig.
   var bar = document.getElementById("cookiebar");
   if (bar) {
-    var keuze = null;
-    try { keuze = localStorage.getItem("csn-cookies"); } catch (e) {}
-    if (!keuze) bar.hidden = false;
+    var keuzePanel = document.getElementById("cookiebar-keuze");
+    var statBox = document.getElementById("cookie-statistieken");
+    var kiesKnop = bar.querySelector('[data-cookies="kiezen"]');
+    var lees = function () {
+      var k = null;
+      try { k = localStorage.getItem("csn-cookies"); } catch (e) {}
+      if (!k) return null;
+      if (k === "ja") return {statistieken: true};
+      if (k === "nee") return {statistieken: false};
+      try { return JSON.parse(k); } catch (e) { return null; }
+    };
+    var bewaar = function (stat) {
+      try { localStorage.setItem("csn-cookies", JSON.stringify({statistieken: !!stat})); } catch (e) {}
+      if (typeof gtag === "function") gtag("consent", "update", {analytics_storage: stat ? "granted" : "denied"});
+      bar.hidden = true;
+    };
+    var toon = function (metKeuze) {
+      var huidig = lees();
+      statBox.checked = !!(huidig && huidig.statistieken);
+      keuzePanel.hidden = !metKeuze;
+      kiesKnop.setAttribute("aria-expanded", metKeuze ? "true" : "false");
+      bar.hidden = false;
+    };
+    if (!lees()) toon(false);
     bar.addEventListener("click", function (ev) {
       var b = ev.target.closest("[data-cookies]"); if (!b) return;
-      var ja = b.getAttribute("data-cookies") === "ja";
-      try { localStorage.setItem("csn-cookies", ja ? "ja" : "nee"); } catch (e) {}
-      if (typeof gtag === "function") gtag("consent", "update", {analytics_storage: ja ? "granted" : "denied"});
-      bar.hidden = true;
+      var actie = b.getAttribute("data-cookies");
+      if (actie === "alles") bewaar(true);
+      else if (actie === "geen") bewaar(false);
+      else if (actie === "opslaan") bewaar(statBox.checked);
+      else if (actie === "kiezen") { var open = keuzePanel.hidden; keuzePanel.hidden = !open; kiesKnop.setAttribute("aria-expanded", open ? "true" : "false"); }
     });
     document.querySelectorAll("[data-cookie-instellingen]").forEach(function (a) {
-      a.addEventListener("click", function (ev) { ev.preventDefault(); bar.hidden = false; });
+      a.addEventListener("click", function (ev) { ev.preventDefault(); toon(true); });
     });
   }
 

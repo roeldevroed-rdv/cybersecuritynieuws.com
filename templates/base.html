@@ -5,7 +5,7 @@
   {% if analytics.ga4 %}<script>
   window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);}
   gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
-  try { if (localStorage.getItem('csn-cookies') === 'ja') gtag('consent', 'update', {analytics_storage: 'granted'}); } catch (e) {}
+  try { var k = localStorage.getItem('csn-cookies'); if (k === 'ja' || (k && k.charAt(0) === '{' && JSON.parse(k).statistieken)) gtag('consent', 'update', {analytics_storage: 'granted'}); } catch (e) {}
   gtag('js', new Date()); gtag('config', '{{ analytics.ga4 }}');
   </script>
   <script async src="https://www.googletagmanager.com/gtag/js?id={{ analytics.ga4 }}"></script>{% endif %}
@@ -123,9 +123,24 @@
   </div>
   <div class="wrap footer__bottom small muted">© {{ year }} {{ site.domain }} · <a href="/colofon/">Colofon</a> · <a href="/privacy/">Privacy</a> · <a href="/cookies/">Cookies</a>{% if analytics.ga4 %} · <a href="#" data-cookie-instellingen>Cookie-instellingen</a>{% endif %}</div>
 </footer>
-{% if analytics.ga4 %}<div class="cookiebar" id="cookiebar" role="dialog" aria-label="Cookies" hidden>
-  <p>🍪 <strong>Zin in een cyberkoekje?</strong> Met deze cookies (Google Analytics) zien we welke onderwerpen je interessant vindt, zodat we daar meer over schrijven. <a href="/cookies/">Info</a></p>
-  <div class="cookiebar__knoppen"><button type="button" class="btn btn--small" data-cookies="ja">Graag</button><button type="button" class="btn btn--small" data-cookies="nee">Nee, dank je</button></div>
+{% if analytics.ga4 %}<div class="cookiebar" id="cookiebar" role="dialog" aria-labelledby="cookiebar-h" hidden>
+  <div class="cookiebar__main">
+    <p><strong id="cookiebar-h">Cookies op CyberSecurityNieuws.com</strong> We gebruiken alleen cookies die nodig zijn voor de site, en met jouw toestemming Google Analytics om te zien welke onderwerpen je leest. Geen advertentiecookies. <a href="/cookies/">Meer info</a></p>
+    <div class="cookiebar__knoppen">
+      <button type="button" class="btn btn--small" data-cookies="alles">Alles accepteren</button>
+      <button type="button" class="btn btn--small" data-cookies="geen">Alles weigeren</button>
+      <button type="button" class="btn btn--small btn--ghost" data-cookies="kiezen" aria-expanded="false" aria-controls="cookiebar-keuze">Zelf kiezen</button>
+    </div>
+  </div>
+  <div class="cookiebar__keuze" id="cookiebar-keuze" hidden>
+    <label class="cookie-cat"><input type="checkbox" checked disabled><span><strong>Noodzakelijk</strong> (altijd aan)<br><span class="muted">Onthoudt je keuzes op deze site, zoals donkere weergave en deze cookie-instelling. Blijft op je eigen apparaat.</span></span></label>
+    <label class="cookie-cat"><input type="checkbox" id="cookie-statistieken"><span><strong>Statistieken</strong> (Google Analytics)<br><span class="muted">Laat ons zien welke artikelen gelezen worden, zodat we daar meer over schrijven. We gebruiken dit niet voor advertenties.</span></span></label>
+    <div class="cookiebar__knoppen">
+      <button type="button" class="btn btn--small" data-cookies="opslaan">Keuze opslaan</button>
+      <button type="button" class="btn btn--small" data-cookies="alles">Alles accepteren</button>
+      <button type="button" class="btn btn--small" data-cookies="geen">Alles weigeren</button>
+    </div>
+  </div>
 </div>{% endif %}
 <script src="/static/app.js?v={{ asset_v }}" defer></script>
 {% block scripts %}{% endblock %}
