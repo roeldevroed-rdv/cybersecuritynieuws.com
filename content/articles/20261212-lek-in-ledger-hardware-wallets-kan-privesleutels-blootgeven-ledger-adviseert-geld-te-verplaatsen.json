@@ -1,0 +1,72 @@
+{
+  "id": "20261212-lek-in-ledger-hardware-wallets-kan-privesleutels-blootgeven-ledger-adviseert-geld-te-verplaatsen",
+  "slug": "lek-in-ledger-hardware-wallets-kan-privesleutels-blootgeven-ledger-adviseert-geld-te-verplaatsen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Lek in Ledger-hardwarewallets kan privésleutels blootgeven: Ledger adviseert geld te verplaatsen",
+  "tldr": "Door een fout in de software van Ledger kan een aanvaller na genoeg ondertekende transacties de privésleutel van een cryptowallet achterhalen. Het gaat om Taproot-accounts in de Bitcoin-app ouder dan versie 2.6.0 en zeven andere apps. Ledger adviseert getroffen gebruikers te updaten en daarna hun geld naar een nieuw account te verplaatsen.",
+  "meta_description": "Fout in Ledger-wallets kan privésleutels blootgeven bij Bitcoin Taproot en zeven andere apps. Ledger adviseert updaten en geld naar een nieuw account te verplaatsen.",
+  "body": "Hardwarewalletmaker Ledger waarschuwt voor een fout waardoor aanvallers de privésleutel van sommige cryptowallets kunnen achterhalen. Dat lukt als die sleutel genoeg transacties heeft ondertekend. Ledger raadt getroffen gebruikers aan hun software bij te werken en daarna hun geld naar een nieuw account te verplaatsen, meldden [The Hacker News](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html) en [TokenPost](https://www.tokenpost.com/news/technology/73736).\n\n## Wie loopt risico?\n\nHet gaat om Taproot-accounts die bitcoin hebben verstuurd met een Ledger Bitcoin-app ouder dan versie 2.6.0. Daarnaast zijn zeven andere apps die op Ledger-apparaten draaien getroffen, waaronder die voor Kaspa en Qtum. Bronnen verschillen over de precieze lijst, dus controleer de officiële melding van Ledger als je een minder bekende munt op je Ledger gebruikt.\n\nDe oorzaak zit in de softwarebouwstenen (SDK) van Ledger. De willekeurige getallen die bij het ondertekenen van transacties worden gebruikt, waren niet willekeurig genoeg. Wie genoeg handtekeningen van dezelfde sleutel verzamelt, kan daaruit de privésleutel berekenen. Met die sleutel kan iemand je crypto wegsluizen.\n\nVolgens Ledger is je herstelzin (de lijst met 24 woorden) niet getroffen. Het probleem zit in de sleutels van de getroffen accounts zelf, daarom is alleen updaten niet genoeg.\n\n## Is er al geld gestolen?\n\nDat is niet helemaal duidelijk. Ledger meldde verdachte uitgaande transacties van in totaal ongeveer 1 bitcoin, maar onafhankelijke onderzoekers schatten de schade hoger in. Ledger heeft niet gezegd of er ook geld is gestolen via de zeven andere apps, en ook niet wanneer het bedrijf de fout ontdekte.\n\nVerwacht ook nepmails en sms'jes die zogenaamd van Ledger komen en je vragen om je herstelzin in te vullen. Ledger vraagt daar nooit om. Lees meer over het herkennen van [phishing](/artikel/wat-is-phishing/).",
+  "actions": [
+    "Werk de firmware en apps op je Ledger bij via Ledger Live.",
+    "Heb je met een Taproot-account bitcoin verstuurd met een Bitcoin-app ouder dan 2.6.0? Verplaats je bitcoin na de update naar een nieuw account.",
+    "Gebruik je een van de andere getroffen apps en onderteken je vaak vanaf hetzelfde adres? Verplaats je tegoed na de update ook naar een nieuw account.",
+    "Vul je herstelzin nooit in op een website of in een app na een mail of sms. Ledger vraagt daar nooit om."
+  ],
+  "faq": [
+    {
+      "q": "Is mijn herstelzin van Ledger in gevaar?",
+      "a": "Volgens Ledger niet. Het probleem zit in de manier waarop transacties worden ondertekend. Daardoor kan de privésleutel van een account uitlekken, maar je herstelzin zelf is niet getroffen."
+    },
+    {
+      "q": "Waarom moet ik mijn geld verplaatsen als ik al heb geüpdatet?",
+      "a": "De update voorkomt nieuwe zwakke handtekeningen, maar handtekeningen die je al eerder plaatste blijven bestaan op de blockchain. Een aanvaller kan daaruit nog steeds de sleutel berekenen. Daarom adviseert Ledger het geld naar een nieuw account te verplaatsen."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": [
+      "Crypto"
+    ]
+  },
+  "keywords": [
+    "Ledger",
+    "hardwarewallet",
+    "privésleutel",
+    "bitcoin",
+    "Taproot",
+    "crypto",
+    "kwetsbaarheid"
+  ],
+  "image_query": "bitcoin cryptocurrency hardware",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Hacker News",
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
+    },
+    {
+      "name": "TokenPost",
+      "title": "Ledger Broadens Security Warning to Eight Crypto Applications",
+      "url": "https://www.tokenpost.com/news/technology/73736"
+    }
+  ],
+  "published": "2026-12-12T14:24:27+00:00",
+  "model": "redactie"
+}
