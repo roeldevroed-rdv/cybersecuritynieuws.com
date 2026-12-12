@@ -1,0 +1,1037 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	 xmlns:media="http://search.yahoo.com/mrss/" >
+
+<channel>
+	<title>Computable.nl</title>
+	<atom:link href="https://www.computable.nl/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.computable.nl</link>
+	<description>Computable.nl is het platform voor ict-professionals, met ondermeer dagelijks ict-nieuws, tienduizenden ict-achtergrondartikelen en expert-opinies.</description>
+	<lastBuildDate>Fri, 11 Dec 2026 15:33:17 +0000</lastBuildDate>
+	<language>nl-NL</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://www.computable.nl/wp-content/uploads/2023/06/cropped-favicon-55x55.png</url>
+	<title>Computable.nl</title>
+	<link>https://www.computable.nl</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Dutch Data Prize beloont herbruikbare onderzoeksdata</title>
+		<link>https://www.computable.nl/2026/12/11/dutch-data-prize-beloont-herbruikbare-onderzoeksdata/</link>
+					<comments>https://www.computable.nl/2026/12/11/dutch-data-prize-beloont-herbruikbare-onderzoeksdata/#respond</comments>
+		
+		<dc:creator><![CDATA[Cees Visser]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 15:00:00 +0000</pubDate>
+				<category><![CDATA[Data Quality]]></category>
+		<category><![CDATA[Onderwijs]]></category>
+		<category><![CDATA[Zorg]]></category>
+		<category><![CDATA[data]]></category>
+		<category><![CDATA[Fair]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=465964</guid>
+
+					<description><![CDATA[De Dutch Data Prize 2026 is toegekend aan drie onderzoeksprojecten die wetenschappelijke data en bijbehorende software volgens de Fair-principes beschikbaar maken. De winnaars werden op 3 december bekendgemaakt tijdens een bijeenkomst in het Trippenhuis van de KNAW.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><strong>De Dutch Data Prize 2026 is toegekend aan drie onderzoeksprojecten die wetenschappelijke data en bijbehorende software volgens de Fair-principes beschikbaar maken. De winnaars werden op 3 december bekendgemaakt tijdens een bijeenkomst in het Trippenhuis van de Koninklijke Nederlandse Akademie van Wetenschappen (KNAW) in Amsterdam. Er waren bijna vijftig inzendingen.</strong></p>
+
+
+
+<p class="wp-block-paragraph">In de categorie Social Sciences &amp; Humanities won Gülce Günaydın van de Vrije Universiteit Amsterdam met CoDa (Cooperation Databank), een databank over menselijke samenwerking. Johannes De Groeve van de Universiteit van Amsterdam kreeg de prijs in de categorie Natural &amp; Engineering Sciences voor zijn tabs R package, software voor onderzoek naar verschuivende ecosystemen. In de categorie Life Sciences &amp; Health ging de onderscheiding naar Paul Elbers van Amsterdam UMC voor AmsterdamUMCdb v1.0.2, een database met gegevens van intensivecarepatiënten.</p>
+
+
+
+<p class="wp-block-paragraph">De <a href="https://www.surf.nl/nieuws/winnaars-dutch-data-prize-2026-bekend?utm_medium=email&amp;utm_campaign=2026-12-10%20SURFNieuws%20NL&amp;utm_kwd=winnaars-dutch-data-prize-2026-bekend&amp;utm_source=newsletter&amp;utm_content=onderzoek" target="_blank" rel="noopener">drie winnaars</a> ontvangen elk 3.500 euro om hun onderzoeksdata verder te verbeteren. Dat kan bijvoorbeeld door documentatie en metadata uit te breiden, datasets beter online toegankelijk te maken of workshops en symposia te organiseren.</p>
+
+
+
+<h5 class="wp-block-heading">Vindbaar</h5>
+
+
+
+<p class="wp-block-paragraph">Fair staat voor <em>Findable, Accessible, Interoperable en Reusable</em>: vindbaar, toegankelijk, uitwisselbaar en herbruikbaar. Deze principes moeten ertoe leiden dat onderzoeksgegevens niet alleen beschikbaar blijven, maar ook door andere onderzoekers kunnen worden teruggevonden, begrepen en opnieuw gebruikt.</p>
+
+
+
+<p class="wp-block-paragraph">Naast de drie juryprijzen werd een publieksprijs uitgereikt. Die ging naar Goetgevonden, een project van Joris Oddens van het Huygens Instituut (KNAW Humanities Cluster).</p>
+
+
+
+<p class="wp-block-paragraph">De Dutch Data Prize wordt sinds 2010 tweejaarlijks uitgereikt door Research Data Netherlands (RDNL). De onderscheiding stimuleert open science, de controleerbaarheid van wetenschappelijk onderzoek en het hergebruik van onderzoeksgegevens. Ook wil de prijs goed datamanagement zichtbaarder maken en andere onderzoekers inspireren om hun data volgens de Fair-principes te beheren.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/11/dutch-data-prize-beloont-herbruikbare-onderzoeksdata/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2026/05/shutterstock_2040555032.jpg" medium="image" />	</item>
+		<item>
+		<title>Opensource helpt overheid met privacy en uitvoering toeslagen</title>
+		<link>https://www.computable.nl/2026/12/11/opensource-helpt-overheid-met-privacy-en-uitvoering-toeslagen/</link>
+					<comments>https://www.computable.nl/2026/12/11/opensource-helpt-overheid-met-privacy-en-uitvoering-toeslagen/#respond</comments>
+		
+		<dc:creator><![CDATA[Cees Visser]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 14:15:00 +0000</pubDate>
+				<category><![CDATA[Overheid]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Data Privacy]]></category>
+		<category><![CDATA[Regulatory Compliance]]></category>
+		<category><![CDATA[chatbot]]></category>
+		<category><![CDATA[Opensource]]></category>
+		<category><![CDATA[subsidie]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=465955</guid>
+
+					<description><![CDATA[Het Innovatiebudget Digitale Overheid heeft dertien digitaliseringsprojecten een vliegende start gegeven. Twee opvallende resultaten zijn een opensourcetool voor automatische anonimisering van documenten en een flexibel rekenhart voor de uitvoering van complexe overheidsregelingen.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><strong>Het Innovatiebudget Digitale Overheid heeft dertien digitaliseringsprojecten een vliegende start gegeven. Twee opvallende resultaten zijn een opensourcetool voor automatische anonimisering van documenten en een flexibel rekenhart voor de uitvoering van complexe overheidsregelingen. Dat blijkt uit de publicatie over de resultaten van de innovatieronde 2025.</strong></p>
+
+
+
+<p class="wp-block-paragraph">Het project ‘Anonimiseren bij de bron’ ontwikkelde een opensourcetool die persoonsgegevens in documenten automatisch herkent en anonimiseert. De software is beschikbaar als Nextcloud-app en kan binnen de eigen infrastructuur van een overheidsorganisatie worden geïnstalleerd. Daarmee blijven privacygevoelige gegevens binnen de eigen omgeving. De oplossing bevat ook een module die een voorstel doet voor de juridische onderbouwing van de anonimisering.</p>
+
+
+
+<p class="wp-block-paragraph">Een eerste werkende versie is getest door 21 ambtenaren van twee gemeentelijke organisaties. Open Webconcept neemt het producteigenaarschap over en wil vanaf januari 2027 inzetten op landelijke opschaling.</p>
+
+
+
+<h5 class="wp-block-heading">Rule</h5>
+
+
+
+<p class="wp-block-paragraph">Een tweede project leverde een modern rekenhart op, een zogenoemde <em>business rule engine</em>. Deze software kan complexe overheidsregels, bijvoorbeeld voor toeslagen, automatisch uitvoeren. Het systeem vraagt daarvoor alleen de gegevens op die strikt noodzakelijk zijn en maakt inzichtelijk hoe een berekening tot stand komt.</p>
+
+
+
+<p class="wp-block-paragraph">De opensourcesoftware kan duizenden berekeningen per seconde uitvoeren en wordt inmiddels gebruikt bij de ontwikkeling van een herziene kinderopvangtoeslag. Het ministerie van Financiën, Dienst Toeslagen en het ministerie van Binnenlandse Zaken en Koninkrijksrelaties zijn bij het project betrokken.</p>
+
+
+
+<h5 class="wp-block-heading">Steun</h5>
+
+
+
+<p class="wp-block-paragraph">De twee projecten maken deel uit van dertien initiatieven die in 2025 steun kregen uit het Innovatiebudget Digitale Overheid. De resultaten variëren van ai-toepassingen en gegevensuitwisseling tot digitale transparantie en dienstverlening.</p>
+
+
+
+<p class="wp-block-paragraph">Een nieuwe aanvraagronde voor het jaarlijkse innovatiebudget begint op 1 maart 2027. Overheidsorganisaties uit Nederland en het Caribisch deel van het Koninkrijk kunnen voorstellen indienen.</p>
+
+
+
+<div class="wp-block-group has-jbu-info-light-color-background-color has-background"><div class="wp-block-group__inner-container is-layout-constrained wp-block-group-is-layout-constrained">
+<p class="wp-block-paragraph"><br><strong>De overige 11</strong></p>
+
+
+
+<p class="wp-block-paragraph">Elf andere innovaties uit het overheidsbudget zijn:</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Brede Welvaart Scan</strong> – Digitale ai-tool die beleidsmakers helpt de maatschappelijke gevolgen van beleidskeuzes te beoordelen.</li>
+
+
+
+<li><strong>BronConnect</strong> – Ontsluit overheidsgegevens op een uniforme manier voor onder meer de Europese digitale wallet.</li>
+
+
+
+<li><strong>Datapro112</strong> – Combineert incidentgegevens van zeven veiligheidsregio&#8217;s voor betere data-analyse en brandweerzorg.</li>
+
+
+
+<li><strong>3DBAG</strong> – Ontwikkelt algoritmes om onderdoorgangen automatisch te herkennen en te verwerken in driedimensionale gebouwmodellen.</li>
+
+
+
+<li><strong>Integraal klantbeeld</strong> – Brengt gemeentelijke klantgegevens uit verschillende systemen samen in één overzicht.</li>
+
+
+
+<li><strong>Minder burgers in de knel</strong> – Zet ai in om de gevolgen van nieuwe en gewijzigde wetgeving voor gemeenten te analyseren.</li>
+
+
+
+<li><strong>Start Lokale Impact Multiplier (Slim)</strong> – Ontwikkelt een coöperatief betaalnetwerk om gemeentelijke bestedingen langer in de lokale economie te houden.</li>
+
+
+
+<li><strong>Tina-transcriptie</strong> – Opensource-ai-toepassing die gesprekken automatisch transcribeert en samenvat, met ondersteuning voor Nederlands, Fries en regionale dialecten.</li>
+
+
+
+<li><strong>Tot Uw Dienst</strong> – Combineert bestaande digitale voorzieningen, waaronder een EDI-wallet, om inwoners met één aanvraag meerdere sociale voorzieningen te laten aanvragen.</li>
+
+
+
+<li><strong>TransparantieApp</strong> – Geeft burgers inzicht in welke persoonsgegevens overheidsorganisaties verwerken en hoe dat gebeurt.</li>
+
+
+
+<li><strong>Virtuele Assistent</strong> – Zestien gemeenten ontwikkelden gezamenlijk een opensource-ai-chatbot voor gemeentelijke websites.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><em>Bron: de officiële publicatie &#8216;Innovatiebudget Digitale Overheid 2025 – Resultaten en impact in beeld&#8217;.</em><br></p>
+</div></div>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/11/opensource-helpt-overheid-met-privacy-en-uitvoering-toeslagen/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2026/10/shutterstock_238107649.jpg" medium="image" />	</item>
+		<item>
+		<title>Ai gaat de personal computer opnieuw uitvinden</title>
+		<link>https://www.computable.nl/2026/12/11/ai-gaat-de-personal-computer-opnieuw-uitvinden/</link>
+					<comments>https://www.computable.nl/2026/12/11/ai-gaat-de-personal-computer-opnieuw-uitvinden/#respond</comments>
+		
+		<dc:creator><![CDATA[Robbert Hoeffnagel]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 14:00:00 +0000</pubDate>
+				<category><![CDATA[Digitale werkplek]]></category>
+		<category><![CDATA[Software & Development]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Besturingssystemen]]></category>
+		<category><![CDATA[pc]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=464713</guid>
+
+					<description><![CDATA[Al tientallen jaren werken we op vrijwel dezelfde manier met onze desktop of laptop. We openen applicaties, zoeken bestanden, navigeren door directories en schakelen voortdurend tussen programma's. Waarom past die computer zich niet aan de gebruiker aan?]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><strong>Al tientallen jaren werken we op vrijwel dezelfde manier met onze desktop of laptop. We openen applicaties, zoeken bestanden, navigeren door directories en schakelen voortdurend tussen programma&#8217;s. Maar waarom moeten gebruikers zich eigenlijk nog steeds aanpassen aan de manier waarop hun computer is ingericht? Waarom past die computer zich niet aan de gebruiker aan?</strong></p>
+
+
+
+<p class="wp-block-paragraph">Nu ai steeds meer taken zelfstandig kan uitvoeren, wordt die vraag steeds relevanter. Een nieuwe generatie ai-georiënteerde besturingssystemen moet de personal computer eindelijk echt persoonlijk maken. Dat zou weleens ingrijpende gevolgen kunnen hebben voor de manier waarop organisaties hun werkplekken inrichten, applicaties beheren en gegevens beveiligen.</p>
+
+
+
+<p class="wp-block-paragraph">Wie vandaag een nieuwe pc installeert, krijgt in grote lijnen dezelfde werkomgeving voorgeschoteld als miljoenen andere gebruikers. Of het nu gaat om Windows, macOS of een Linux-distributie, de uitgangspunten zijn vergelijkbaar. Er is een desktop, een bestandsbeheerder, een verzameling applicaties en een browser. De gebruiker moet vervolgens zelf zijn werkomgeving inrichten.</p>
+
+
+
+<p class="wp-block-paragraph">Dat is eigenlijk opmerkelijk. De computer weet nauwelijks iets over degene die ermee werkt. Hij weet niet welke websites een journalist dagelijks raadpleegt, welke datasets een onderzoeker regelmatig combineert of welke documenten een projectmanager bij een bepaald project nodig heeft. Hij begrijpt evenmin dat de ene gebruiker voortdurend op de hoogte wil blijven van nieuwe ontwikkelingen, terwijl een ander juist zo min mogelijk onderbroken wil worden.</p>
+
+
+
+<p class="wp-block-paragraph">Natuurlijk kunnen applicaties voorkeuren onthouden en zijn er allerlei mogelijkheden om workflows te automatiseren. Maar die kennis blijft dan&nbsp;beperkt tot afzonderlijke programma&#8217;s. De browser kent onze favoriete websites, de mailclient onze correspondentie en de bestandsbeheerder de directorystructuur. De gebruiker moet zelf de verbanden daartussen leggen.</p>
+
+
+
+<h5 class="wp-block-heading">De applicatie als beperking</h5>
+
+
+
+<p class="wp-block-paragraph">Die versnippering is voor een belangrijk deel het gevolg van de applicatiegerichte architectuur van de traditionele desktop. Gegevens zijn ondergebracht in bestanden, applicaties en afzonderlijke diensten. Wie informatie wil combineren, moet weten waar die staat en met welke software deze toegankelijk is.</p>
+
+
+
+<p class="wp-block-paragraph">Generatieve ai heeft daar tot nu toe maar beperkt verandering in gebracht. Aanvankelijk verscheen ai vooral als afzonderlijke applicatie of chatbot. Vervolgens werd de technologie geïntegreerd in browsers, kantoorsoftware, ontwikkelomgevingen en andere toepassingen. Microsoft Copilot is daarvan voor velen een bekend voorbeeld.</p>
+
+
+
+<p class="wp-block-paragraph">Dat kan nuttig zijn, maar verandert weinig aan het onderliggende model. De gebruiker blijft verantwoordelijk voor het organiseren van zijn werk en het kiezen van de juiste applicaties. Ai helpt vervolgens bij het uitvoeren van afzonderlijke taken.</p>
+
+
+
+<h5 class="wp-block-heading">Heel anders werken</h5>
+
+
+
+<p class="wp-block-paragraph">Een fundamenteel andere benadering ontstaat wanneer ai niet als toevoeging aan applicaties wordt beschouwd, maar als onderdeel van de computeromgeving zelf. De gebruiker vertelt de computer wat hij wil bereiken. Het systeem zoekt uit&nbsp;vervolgens welke informatie, applicaties en handelingen daarvoor nodig zijn.</p>
+
+
+
+<p class="wp-block-paragraph">Daarmee verschuift de rol van het besturingssysteem. Het beheert niet langer uitsluitend hardware, processen, bestanden en toegangsrechten, maar krijgt ook een rol bij het begrijpen en ondersteunen van het werk van de gebruiker.</p>
+
+
+
+<h5 class="wp-block-heading">Software die zich laat vormen</h5>
+
+
+
+<p class="wp-block-paragraph">Een interessant concept hierbij is “malleable software”, letterlijk software die zich laat vervormen. Het uitgangspunt is dat gebruikers niet langer volledig afhankelijk zijn van de functies en interfaces die een softwareontwikkelaar vooraf heeft bedacht. Zij kunnen software aanpassen, uitbreiden of zelfs laten genereren op basis van hun eigen behoeften.</p>
+
+
+
+<p class="wp-block-paragraph">Stel dat een financieel analist dagelijks gegevens uit verschillende systemen verzamelt en in een dashboard combineert. In plaats van daarvoor een bestaande applicatie te configureren of zelf code te schrijven, beschrijft hij welke informatie hij wil zien en hoe deze moet worden gepresenteerd. Een ai-agent kan vervolgens de benodigde interface en functionaliteit samenstellen. Veranderen de behoeften, dan kan de ai-agent de software vervolgens weer veranderen.</p>
+
+
+
+<p class="wp-block-paragraph">Dit gaat verder dan personalisering via instellingen en voorkeuren. Bij malleable software is de functionaliteit zelf aanpasbaar. Generatieve ai maakt deze benadering toegankelijker, doordat gebruikers hun wensen in natuurlijke taal kunnen formuleren.&nbsp;In de video <a href="https://www.youtube.com/watch?v=ps-VCoIo_FQ\" target="_blank" rel="noopener">“Wilding the Personal Computer: A demonstration of an open source computer for the AI era”</a> presenteert een medewerker van het bedrijf <a href="https://telepath.computer/blog/introducing-television/" target="_blank" rel="noopener">Telepath</a>&nbsp;een visie op een dergelijke nieuwe computeromgeving. Qwen – een taalmodel van Alibaba – wordt hierbij gebruikt en maakt het voor de gebruiker mogelijk om via gesproken tekst zijn of haar wensen aan de computer door te geven. Qwen&nbsp;onderzoekt hierop de intentie van de gebruiker en voert de opdrachten uit, zonder dat de gebruiker hiervoor zelf applicaties behoeft aan te roepen of te openen.</p>
+
+
+
+<h5 class="wp-block-heading">Verschillende routes naar een ai-besturingssysteem</h5>
+
+
+
+<p class="wp-block-paragraph">Telepath is niet de enige die hieraan werkt. Er bestaat inmiddels een hele groep van projecten die vaak met net weer even een andere invalshoek dit idee benaderen.&nbsp;Kijk bijvoorbeeld eens naar <a href="https://kora.fun/" target="_blank" rel="noopener">KORA</a>, dat samen met het Saoedische ai-bedrijf HUMAIN werkt aan <a href="https://www.humain.com/en/os" target="_blank" rel="noopener">HUMAIN OS</a>. Dit moet een op Linux gebaseerd besturingssysteem worden waarin ai, context en gebruikersintentie centraal staan. De architectuur moet op basis van een opdracht kunnen bepalen welke gegevens, modellen en applicaties nodig zijn en waar de verwerking het beste kan plaatsvinden.</p>
+
+
+
+<p class="wp-block-paragraph">De partijen presenteerden in augustus 2026 een vroege versie en mikken op commerciële beschikbaarheid in 2027. De webextensie “fun” van het KORA-project doet wellicht anders vermoeden, maar het&nbsp;project heeft wel degelijk&nbsp;een zakelijke ambitie.</p>
+
+
+
+<h5 class="wp-block-heading">The Operating System for Intelligence</h5>
+
+
+
+<p class="wp-block-paragraph">Een technisch andere benadering vinden we bij <a href="https://www.vedaos.org/" target="_blank" rel="noopener">Veda</a>. Hier is niet gekozen voor uitbreiding van Linux of Windows, maar voor een geheel nieuw besturingssysteem dat grotendeels in Rust is geschreven. Het omvat onder meer een eigen microkernel, venstersysteem en applicaties. Die applicaties stellen hun functies rechtstreeks beschikbaar aan de geïntegreerde ai-agent. De agent hoeft daardoor niet voortdurend schermafbeeldingen te interpreteren en muisklikken te simuleren. Interessant is bovendien dat het besturingssysteem zelf toestemming afdwingt voor gevoelige of destructieve handelingen. Veda is open source, maar bevindt zich nog in een vroeg ontwikkelstadium.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://magenticos.com/blog/what-is-an-agent-native-operating-system/" target="_blank" rel="noopener">MagenticOS</a>&nbsp;gaat conceptueel nog een stap verder. De ontwikkelaars stellen dat een werkelijk agent-native besturingssysteem niet simpelweg een traditionele desktop met een ai-assistent moet zijn. De agent wordt zelf het primaire interactiemodel. Daarmee verdwijnt in hun visie de noodzaak om de klassieke verzameling vensters, applicaties en achtergrondprocessen als uitgangspunt voor de gebruikersinterface te nemen. Dit is voorlopig vooral een alternatieve architectuurvisie, geen bewezen vervanger voor een bestaande bedrijfsdesktop. Er is een wachtliojst voor wie straks de eerste werkende versie wil uitproberen.</p>
+
+
+
+<p class="wp-block-paragraph">Het experimentele <a href="https://vibeos.sh/" target="_blank" rel="noopener">vibeOS</a>&nbsp;sluit juist weer sterk aan op het idee van malleable software. Het project biedt een desktopomgeving in de browser, met een Linux-omgeving en een ai-agent die “on the fly” nieuwe applicaties genereert&nbsp;of bestaande functionaliteit aanpast. De gebruiker kan bijvoorbeeld vragen om een dashboard voor bepaalde bestanden, waarna de agent de benodigde software maakt. vibeOS is open source en nadrukkelijk nog een experiment, geen productierijp besturingssysteem dat rechtstreeks op de hardware van een bedrijfs-pc wordt geïnstalleerd.</p>
+
+
+
+<h5 class="wp-block-heading">Ook Microsoft kijkt verder dan Windows</h5>
+
+
+
+<p class="wp-block-paragraph">Ook Microsoft onderzoekt hoe een computeromgeving eruit kan zien wanneer agents in plaats van applicaties het uitgangspunt vormen. Met <a href="https://commandline.microsoft.com/project-solara-build-2026/" target="_blank" rel="noopener">Project Solara</a>&nbsp;presenteerde het bedrijf in juni 2026 een chip-to-cloudplatform voor zogenoemde “agent-first devices”.</p>
+
+
+
+<p class="wp-block-paragraph">De achterliggende gedachte is dat de computeromgeving niet meer aan één apparaat gebonden hoeft te zijn. ai-agents, gebruikerscontext en taken kunnen zich over verschillende apparaten en cloudvoorzieningen uitstrekken. Azure speelt daarbij een rol in het beheren van de gedeelde systeemstatus.</p>
+
+
+
+<p class="wp-block-paragraph">Project Solara is daarmee iets anders dan een nieuwe versie van Windows met extra Copilot-functionaliteit. Microsoft onderzoekt een architectuur waarin de agent de verbindende factor wordt tussen apparaten, applicaties en werkzaamheden. Dat betekent overigens niet dat Windows op korte termijn verdwijnt of dat Solara al een algemeen beschikbaar alternatief vormt. Solara lijkt vooralsnog vooral een onderzoeksproject.</p>
+
+
+
+<h5 class="wp-block-heading">Command Line</h5>
+
+
+
+<p class="wp-block-paragraph">Naast deze projecten werkt Microsoft Research aan technologie die agents beter met bestaande computers laat samenwerken. <a href="https://www.microsoft.com/en-us/research/blog/magenticlite-magenticbrain-fara1-5-an-agentic-experience-optimized-for-small-models/" target="_blank" rel="noopener">MagenticLite</a>&nbsp;kan bijvoorbeeld browserhandelingen en lokale bestandsbewerkingen in één workflow combineren. Dat is geen nieuw besturingssysteem, maar wel een voorbeeld van de onderliggende technologie die een agentgerichte computeromgeving mogelijk moet maken.</p>
+
+
+
+<p class="wp-block-paragraph">Als we dan toch met wat meer exotische ontwikkelingen bezig zijn, kijk dan ook eens naar een applicatie als <a href="https://github.com/jstrieb/urlpages" target="_blank" rel="noopener">URLpages</a>. Toegegeven, dit is geen samensmelting van ai en os, maar het geeft verassende mogelijkheden. Het interessante aan URLpages is dat de traditionele grenzen tussen een document en een applicatie beginnen te verdwijnen. Binnen dezelfde omgeving kun je tekst schrijven, datasets verwerken, gegevens visualiseren en interactieve functionaliteit toevoegen. Ben je als gebruiker bijvoorbeeld een rapport op basis van verkoopcijfers aan het schrijven, dan kun je in wat in eerste instantie een tekstdocument lijkt ook analyses op de onderliggende dataset uitvoeren en de resultaten daarvan presenteren in dat document. Waarmee de gebruiker dus een omgeving gebruikt waarin tekst, spreadsheet en data analytics door elkaar heen gebruikt kunnen worden, zonder dat hiervoor aparte applicaties behoeven te worden gebruikt.</p>
+
+
+
+<h5 class="wp-block-heading">Nieuwe vraagstukken voor it-beheer</h5>
+
+
+
+<p class="wp-block-paragraph">Dit soort ontwikkelingen klinken erg interessant. Maar voor it-afdelingen zijn de mogelijke gevolgen aanzienlijk. Het huidige werkplekbeheer is grotendeels ingericht rond apparaten, gebruikersaccounts, applicaties en vooraf vastgelegde toegangsrechten. Maar wat gebeurt er wanneer een ai-agent zelfstandig gegevens uit verschillende applicaties combineert, nieuwe software genereert of namens een medewerker handelingen uitvoert?</p>
+
+
+
+<p class="wp-block-paragraph">Dan ontstaan talloze vragen over autorisatie, auditing en gegevensbescherming. Welke rechten krijgt een agent? Hoe wordt vastgesteld welke gegevens hij mag combineren? Wie is verantwoordelijk wanneer een agent een fout maakt? Hoe kan een organisatie controleren welke acties zijn uitgevoerd?&nbsp;En hoe zit het met security of governance?</p>
+
+
+
+<p class="wp-block-paragraph">Ook softwarebeheer verandert dan. Als gebruikers hun eigen applicaties kunnen laten genereren, wordt het moeilijker om vast te houden aan een volledig gestandaardiseerde softwareomgeving. Tegelijkertijd kan een organisatie minder afhankelijk worden van omvangrijke applicatiepakketten wanneer specifieke functionaliteit naar behoefte kan worden samengesteld.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Een ander aandachtspunt is digitale autonomie. Een besturingssysteem dat de gewoonten, werkzaamheden en informatiebehoeften van gebruikers leert kennen, kan bijzonder waardevolle context verzamelen. De vraag wie die informatie beheert, waar zij wordt opgeslagen&nbsp;(welke jurisdictie) en welke ai-modellen toegang krijgen, wordt daarmee nog belangrijker dan het nu al is. Lokale verwerking, open standaarden en de mogelijkheid om van ai-leverancier te wisselen gaan&nbsp;hierbij ook een belangrijke rol spelen.</p>
+
+
+
+<h5 class="wp-block-heading">Wordt de pc eindelijk persoonlijk?</h5>
+
+
+
+<p class="wp-block-paragraph">Het is nog te vroeg om te voorspellen welke van deze benaderingen succesvol wordt. Veel projecten zijn experimenteel en zijn soms niet meer dan onderzoeken. Ze hebben nog een lange weg te gaan op het gebied van hardwareondersteuning, compatibiliteit, beveiliging en beheerbaarheid.</p>
+
+
+
+<p class="wp-block-paragraph">Maar de richting is interessant. Decennialang betekende personal computing vooral dat iedereen over een eigen computer kon beschikken. De software op die computers bleef echter grotendeels hetzelfde.</p>
+
+
+
+<p class="wp-block-paragraph">Ai maakt een andere interpretatie mogelijk: een computer die niet alleen van jou is, maar ook begrijpt hoe jij werkt en zich daaraan kan aanpassen. Misschien is dat wel de belangrijkste verandering die ai op de desktop teweeg kan brengen. Niet dat we sneller met bestaande applicaties kunnen werken, maar dat we straks steeds minder hoeven na te denken over welke applicaties we eigenlijk nodig hebben.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/11/ai-gaat-de-personal-computer-opnieuw-uitvinden/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2026/12/windows_pc.png" medium="image" /><media:content url="https://www.youtube.com/embed/ps-VCoIo_FQ" medium="video" width="1280" height="720">
+			<media:player url="https://www.youtube.com/embed/ps-VCoIo_FQ" />
+			<media:title type="plain">&quot;Wilding the Personal Computer: A demonstration of an open source computer for the AI era&quot;</media:title>
+			<media:description type="html"><![CDATA[At MozFest 2026 in Barcelona, Telepath co-founder and CEO Stephen Hood talks about the shape of the next personal computer, and demonstrates one (powered by ...]]></media:description>
+			<media:thumbnail url="https://www.computable.nl/wp-content/uploads/2026/12/windows_pc.png" />
+			<media:rating scheme="urn:simple">nonadult</media:rating>
+		</media:content>
+	</item>
+		<item>
+		<title>Kort: NCSC maant tot actie na misbruik Microsoft-lek, HP isoleert ai-agents (en meer)</title>
+		<link>https://www.computable.nl/2026/12/11/kort-ncsc-maant-tot-actie-na-misbruik-microsoft-lek-hp-isoleert-ai-agents-en-meer/</link>
+					<comments>https://www.computable.nl/2026/12/11/kort-ncsc-maant-tot-actie-na-misbruik-microsoft-lek-hp-isoleert-ai-agents-en-meer/#respond</comments>
+		
+		<dc:creator><![CDATA[Cees Visser]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 11:30:00 +0000</pubDate>
+				<category><![CDATA[AI Agents]]></category>
+		<category><![CDATA[Application Architecture]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Network Security]]></category>
+		<category><![CDATA[Overheid]]></category>
+		<category><![CDATA[Security & Risk]]></category>
+		<category><![CDATA[Threat Detection]]></category>
+		<category><![CDATA[Apps]]></category>
+		<category><![CDATA[Beveiligingslek]]></category>
+		<category><![CDATA[Kort]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=465934</guid>
+
+					<description><![CDATA[NCSC spoort bedrijven aan na misbruik Microsoft-lek, HP maakt schaduw-ai zichtbaar en isoleert ai-agents, Brabant House of Cyber helpt fabrikanten met productbeveiliging, Ignite Group breidt dienstverlening aan it-bedrijven uit, en Leopol.ai combineert verkeersinformatie met digitale blaastest.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><strong>In dit nieuwsoverzicht: NCSC spoort bedrijven aan na misbruik Microsoft-lek, HP maakt schaduw-ai</strong> <strong>zichtbaar en isoleert ai-agents, Brabant House of Cyber helpt fabrikanten met productbeveiliging, Ignite Group breidt dienstverlening aan it-bedrijven uit, en Leopol.ai combineert verkeersinformatie met digitale blaastest.</strong></p>
+
+
+
+<h5 class="wp-block-heading">NCSC waarschuwt voor grootschalige aanvallen op Microsoft IIS-servers</h5>
+
+
+
+<p class="wp-block-paragraph">Het Nationaal Cyber Security Centrum (NCSC) <a href="https://www.ncsc.nl/alerts/update-actief-misbruik-van-kwetsbaarheid-in-microsoft-net-framework" target="_blank" rel="noopener">waarschuwt</a> organisaties voor grootschalige aanvalspogingen op Microsoft Internet Information Services (IIS)-webservers. Deze servers maken websites, -applicaties en &#8211; diensten beschikbaar via internet of een bedrijfsnetwerk. Zo maken aanvallers actief misbruik van een ernstige kwetsbaarheid in Microsoft .NET Framework. Alleen het installeren van de eerder deze week verschenen beveiligingsupdate volstaat niet. Volgens beveiligingsbedrijf Huntress zijn wereldwijd bijna 2.700 organisaties getroffen.</p>
+
+
+
+<p class="wp-block-paragraph">Het gaat om twee kwetsbaarheden: CVE-2026-142748, ook bekend als NemesIIS, in .NET Framework (CVSS-score 9,8) en CVE-2026-145705 in Windows HTTP.sys. De eerste maakt uitvoering van code op afstand mogelijk zonder authenticatie. Voor de tweede kwetsbaarheid zijn nog geen bevestigde gevallen van actief misbruik gemeld.</p>
+
+
+
+<p class="wp-block-paragraph">Omdat aanvallers mogelijk al toegang hebben verkregen, adviseert het NCSC beheerders om servers na het patchen te herstarten, logs te controleren op <em>webshells</em> en zowel ASP.NET-machinekeys als cloud-inloggegevens te vervangen.</p>
+
+
+
+<h5 class="wp-block-heading">HP zet ai-agents in hardwarematige sandbox</h5>
+
+
+
+<p class="wp-block-paragraph">HP introduceert <a href="https://www.hp.com/us-en/ai-solutions/wolf-ai-security.html" target="_blank" rel="noopener">HP Wolf for AI</a> om de veiligheidsrisico&#8217;s van ai op zakelijke pc&#8217;s te beperken. De oplossing geeft it-afdelingen inzicht in ongeautoriseerd ai-gebruik (schaduw-ai) en moet voorkomen dat zelfstandig werkende ai-agents bij fouten of aanvallen schade aanrichten aan bedrijfsdata.</p>
+
+
+
+<p class="wp-block-paragraph">Elke ai-agent draait in een eigen, hardwarematig afgeschermde <em>micro-VM-sandbox</em>. Daardoor blijft schadelijk gedrag geïsoleerd, bijvoorbeeld na een <em>prompt-injection-</em>aanval, zelfs als het besturingssysteem is gecompromitteerd. Daarnaast kan de software lokale ai-modellen, <em>skills</em> en mcp-servers (<em>model context protocol</em>; open standaard die ai-modellen op een gestandaardiseerde manier met andere systemen laat communiceren) op het endpoint detecteren. Promptbeveiliging moet voorkomen dat gevoelige gegevens uitlekken.</p>
+
+
+
+<p class="wp-block-paragraph">Voor ontwikkelaars brengt HP ook een gratis Community Edition uit, waarmee ze in een veilige sandbox met agentic ai kunnen experimenteren. Wordt de Community Edition later deze maand verwacht, de commerciële oplossing volgt in 2027.</p>
+
+
+
+<h5 class="wp-block-heading">Brabant ontwikkelt hulpmiddelen voor veilige hightechproducten</h5>
+
+
+
+<p class="wp-block-paragraph">Brabant House of Cyber introduceert twee <a href="https://brabanthouseofcyber.nl/innovation/" target="_blank" rel="noopener">hulpmiddelen</a> die hightechbedrijven ondersteunen bij het digitaal beveiligen van hun producten. Met het Transition Handbook en de Innovation Radar wil het samenwerkingsverband fabrikanten en toeleveranciers helpen om hun productbeveiliging te verbeteren en zich voor te bereiden op strengere Europese eisen, waaronder de Cyber Resilience Act (CRA).</p>
+
+
+
+<p class="wp-block-paragraph">Het Transition Handbook is een praktische gids voor bedrijven die productbeveiliging structureel willen verbeteren. De Innovation Radar brengt samen met bedrijven en kennisinstellingen in kaart welke technologische ontwikkelingen en uitdagingen rond productveiligheid prioriteit verdienen.</p>
+
+
+
+<p class="wp-block-paragraph">Het initiatief moet de digitale veiligheid in productieketens versterken. Een kwetsbaarheid in één gedeelde softwarecomponent kan immers gevolgen hebben voor een hele keten van fabrikanten en toeleveranciers. Bij de samenwerking zijn TNO, BOM, Brainport Development, Avans en TU/e betrokken.</p>
+
+
+
+<h5 class="wp-block-heading">Ignite Group lijft WBSO-specialist Innocision in</h5>
+
+
+
+<p class="wp-block-paragraph">Subsidieadviesbureau <a href="https://ignite-group.com/nl/" target="_blank" rel="noopener">Ignite Group</a> neemt zijn Rotterdamse branchegenoot Innocision over. Met de overname haalt het bedrijf specialistische kennis van softwareontwikkeling en de WBSO-regeling in huis. Daarmee wil Ignite Group zijn dienstverlening aan Nederlandse IT-bedrijven uitbreiden.</p>
+
+
+
+<p class="wp-block-paragraph">De <a href="https://ondernemersplein.overheid.nl/subsidies-en-regelingen/wbso/" target="_blank" rel="noopener">WBSO</a> (Wet bevordering speur- en ontwikkelingswerk) is een fiscale regeling die belastingvoordeel geeft voor technische innovatie en research &amp; development. Het aanvragen daarvan vormt voor softwareontwikkelaars regelmatig een knelpunt. De fiscale regeling gaat uit van een vooraf omschreven ontwikkeltraject, terwijl softwareontwikkeling in de praktijk vaak iteratief en in korte sprints verloopt. Ook het groeiende aantal AI-projecten stelt nieuwe eisen aan de beoordeling van aanvragen.</p>
+
+
+
+<p class="wp-block-paragraph">De zeven medewerkers van Innocision zijn gespecialiseerd in het vertalen van agile ontwikkeltrajecten naar onderbouwde WBSO-aanvragen. Bestaande klanten behouden hun vaste adviseurs, maar krijgen via Ignite Group ook toegang tot bredere nationale en Europese innovatieregelingen.</p>
+
+
+
+<h5 class="wp-block-heading">Belgische verkeersapp introduceert smartphone-alcoholtester</h5>
+
+
+
+<p class="wp-block-paragraph">De Belgische verkeers- en navigatieapp van de Gentse startup TrapSpotter breidt zijn activiteiten uit onder de nieuwe naam <a href="https://leopol.ai/" target="_blank" rel="noopener">Leopol.ai</a>. Het platform combineert verkeersinformatie met alcoholpreventie en een bijbehorende blaastest voor de smartphone. De app, die eerder tot controverse leidde door het live melden van politiecontroles, richt zich met de nieuwe opzet ook op verkeersveiligheid.</p>
+
+
+
+<p class="wp-block-paragraph">De 7,5 gram wegende Leopol Mini Smart Sensor sluit via usb-C aan op Android-toestellen en iPhones vanaf model 15. De meetwaarden worden via Bluetooth uitgelezen in de app. De fabrikant presenteert de sensor als een hulpmiddel voor indicatieve alcoholmetingen. De uitslag is geen officiële blaastest en biedt geen garantie dat iemand veilig of wettelijk mag rijden.</p>
+
+
+
+<p class="wp-block-paragraph">Het platform beschikt daarnaast over een ai-assistent op basis van het Franse Mistral AI voor routevragen en biedt integratie met Apple CarPlay en Android Auto.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/11/kort-ncsc-maant-tot-actie-na-misbruik-microsoft-lek-hp-isoleert-ai-agents-en-meer/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2026/01/shutterstock_2510323041-Tina-Ji-16x9-1.jpg" medium="image" />	</item>
+		<item>
+		<title>IBM ziet binnen 10 jaar 30 miljard omzet uit quantum</title>
+		<link>https://www.computable.nl/2026/12/11/ibm-ziet-binnen-10-jaar-30-miljard-omzet-uit-quantum/</link>
+					<comments>https://www.computable.nl/2026/12/11/ibm-ziet-binnen-10-jaar-30-miljard-omzet-uit-quantum/#respond</comments>
+		
+		<dc:creator><![CDATA[Alfred Monterie]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 06:15:00 +0000</pubDate>
+				<category><![CDATA[Quantum Computing]]></category>
+		<category><![CDATA[Cloud & Infrastructure]]></category>
+		<category><![CDATA[Cryptography & Quantum Security]]></category>
+		<category><![CDATA[Data & AI]]></category>
+		<category><![CDATA[Data Infrastructure]]></category>
+		<category><![CDATA[Datacenter & Infrastructure]]></category>
+		<category><![CDATA[IT Industry news]]></category>
+		<category><![CDATA[IT Strategy & Governance]]></category>
+		<category><![CDATA[IT Strategy & Transformation]]></category>
+		<category><![CDATA[Security & Risk]]></category>
+		<category><![CDATA[Chips]]></category>
+		<category><![CDATA[Cryptografie]]></category>
+		<category><![CDATA[Processoren]]></category>
+		<category><![CDATA[quantum]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=465910</guid>
+
+					<description><![CDATA[IBM verwacht binnen een decennium jaarlijks een omzet van dertig miljard dollar uit quantumtechnologie te kunnen halen. Tegen 2030 wordt een jaarlijkse orderportefeuille van bijna vijf miljard dollar geraamd.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><strong>IBM verwacht binnen een decennium jaarlijks een omzet van dertig miljard dollar uit quantumtechnologie te kunnen halen. Tegen 2030 wordt een jaarlijkse orderportefeuille van bijna vijf miljard dollar geraamd. </strong></p>
+
+
+
+<p class="wp-block-paragraph">IBM zei tijdens een bijeenkomst met investeerders en beursanalisten de nodige vorderingen te boeken richting fouttolerante quantumcomputers.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Arvind Krishna, topman van IBM, sprak zijn tevredenheid uit over het tempo waarmee zijn bedrijf in de hele waardeketen van quantumcomputing mijlpalen behaalt: van hardware en software tot productie en een wereldwijd ecosysteem van klanten en partners. ‘Het tempo waarin we op al deze gebieden vooruitgang boeken is ongeëvenaard,’ aldus Krishna.</p>
+
+
+
+<h5 class="wp-block-heading">Unieke positie</h5>
+
+
+
+<p class="wp-block-paragraph">Hij is er zeker van dat IBM hierdoor in een unieke positie verkeert om de enorme economische kansen die in het verschiet liggen te benutten. Daarom durft hij nu ook omzetprognoses te doen.</p>
+
+
+
+<p class="wp-block-paragraph">IBM groeit sterk op het gebied van quantumtechnologie dankzij een stevige basis. Het bedrijf beschikt over &#8217;s werelds grootste netwerk van quantumcomputers, de meest gebruikte quantumsoftware en een groot netwerk van ongeveer 350 klanten en partners die deze technologie al in de praktijk inzetten.</p>
+
+
+
+<h5 class="wp-block-heading">Investeren</h5>
+
+
+
+<p class="wp-block-paragraph">Afgelopen mei kondigde IBM plannen aan om de komende vijf jaar meer dan tien miljard dollar te investeren in quantumcomputing. Deze investeringen hebben betrekking op onderzoek en ontwikkeling, kapitaaluitgaven, het opschalen van productie, partnerschappen binnen het ecosysteem, en fusies en overnames.</p>
+
+
+
+<p class="wp-block-paragraph">In juli presenteerden IBM en zijn partners een reeks demonstraties waaruit blijkt dat quantumcomputers berekeningen kunnen uitvoeren die buiten het bereik liggen van de beste klassieke rekenmethoden. Belangrijk hierbij is dat er validatiemethoden werden geïntroduceerd om vertrouwen te wekken in de resultaten van quantumcomputers, zelfs wanneer de vraagstukken zo complex zijn dat klassieke computers de antwoorden niet meer kunnen verifiëren.</p>
+
+
+
+<h5 class="wp-block-heading">Post-quantumcryptografie</h5>
+
+
+
+<p class="wp-block-paragraph">IBM heeft jarenlang geïnvesteerd in de ontwikkeling van post-quantumbeveiliging. Zo was het bedrijf medeontwikkelaar van drie van de eerste vier standaarden voor post-quantumcryptografie van het National Institute of Standards and Technology (NIST). Deze inspanningen zijn verweven in het gehele portfolio van IBM.</p>
+
+
+
+<p class="wp-block-paragraph">Het it-concern is zelf eerder dit decennium begonnen met de overgang naar post-quantumbeveiliging en heeft onlangs een routekaart gepubliceerd waarmee andere organisaties hun eigen transitie kunnen voorbereiden en uitvoeren.</p>
+
+
+
+<h5 class="wp-block-heading">IBM Quantum Nighthawk r2</h5>
+
+
+
+<p class="wp-block-paragraph">Snellere en nauwkeurigere hardware effent het pad naar de volgende generatie systemen: Dit jaar introduceerde IBM zijn tot nu toe krachtigste processor, de IBM Quantum Nighthawk r2. Deze processor voert tot 100.000 quantumcircuits per seconde uit en kan tot 7.500 operaties nauwkeurig verwerken op 120 qubits.</p>
+
+
+
+<p class="wp-block-paragraph">Big Blue wil volgend jaar zijn quantumcomputers verder uitbreiden. Met de nieuwe Nighthawk r3-chip wil het bedrijf tienduizendberekeningen uitvoeren met 520 qubits. Daarna wil IBM twee van deze chips rechtstreeks aan elkaar koppelen, waardoor één systeem ontstaat met meer dan duizend qubits. Daarnaast boekte het bedrijf in 2026 vooruitgang met koelsystemen en verbindingen over lange afstanden. Die technologieën zijn belangrijk voor de volgende generatie quantumcomputers van IBM.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/11/ibm-ziet-binnen-10-jaar-30-miljard-omzet-uit-quantum/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2026/02/shutterstock_2621003425.jpg" medium="image" />	</item>
+		<item>
+		<title>Van cloud tot kan­toor­soft­wa­re: AWS ontdekt de eind­ge­brui­ker</title>
+		<link>https://www.computable.nl/2026/12/11/van-cloud-tot-kantoorsoftware-aws-ontdekt-de-eindgebruiker/</link>
+					<comments>https://www.computable.nl/2026/12/11/van-cloud-tot-kantoorsoftware-aws-ontdekt-de-eindgebruiker/#respond</comments>
+		
+		<dc:creator><![CDATA[William Visterin]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+				<category><![CDATA[Digitale werkplek]]></category>
+		<category><![CDATA[Cloud & Infrastructure]]></category>
+		<category><![CDATA[Hybrid & Multi-Cloud]]></category>
+		<category><![CDATA[Workplace Platforms]]></category>
+		<category><![CDATA[Cloud]]></category>
+		<category><![CDATA[Werkplek]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=465898</guid>
+
+					<description><![CDATA[Twintig jaar nadat Amazon Web Services de cloudmarkt mee vormgaf, begeeft het bedrijf zich nadrukkelijker op de markt van kantoorsoftware. Met Quick Docs, Quick Sheets en Quick Slides lanceert AWS alternatieven voor Word, Excel en PowerPoint. Achter die aankondiging schuilt een bredere ambitie.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><strong>Twintig jaar nadat Amazon Web Services (AWS) de cloudmarkt mee vormgaf, begeeft het bedrijf zich nadrukkelijker op de markt van kantoorsoftware. Met Quick Docs, Quick Sheets en Quick Slides lanceert AWS alternatieven voor Word, Excel en PowerPoint. Achter die aankondiging schuilt een bredere ambitie.</strong></p>
+
+
+
+<p class="wp-block-paragraph">‘Dit is groot nieuws’, zo reageerde de Amerikaanse technologieanalist Sarbjeet Johal, ceo van Stackpane, in een LinkedIn-post op de AWS-aankondiging rond Quick. Want met deze aankondiging maakt AWS de cirkel rond. ‘Er gaapte een groot gat in het portfolio van AWS op het vlak van productiviteitsapplicaties en de concurrentie met Microsoft en Google, stelt Johal. Die kloof zou volgens hem nu kunnen worden gedicht’. &nbsp;Vijf vaststellingen.</p>
+
+
+
+<h5 class="wp-block-heading">1. Geen kantoorsoftware met ai, maar ai met kantoorsoftware</h5>
+
+
+
+<p class="wp-block-paragraph">De drie toepassingen (Quick Docs, Quick Sheets en Quick Slides) maken deel uit van Amazon Quick, de ai-werkomgeving voor bedrijven.</p>
+
+
+
+<p class="wp-block-paragraph">Het onderscheid met traditionele kantoorsoftware zit volgens AWS in de architectuur: de toepassingen zijn van meet af aan ontworpen voor samenwerking tussen medewerkers en ai-agenten. Die kunnen bijvoorbeeld cijfers in spreadsheets actualiseren vanuit bedrijfsdatabanken, opmerkingen beantwoorden en wijzigingen voorstellen.</p>
+
+
+
+<p class="wp-block-paragraph">‘We zien dat klanten steeds vaker binnen Quick willen blijven werken, in plaats van voortdurend tussen verschillende applicaties te schakelen’, stelde AWS-ceo Matt Garman (foto) tijdens zijn keynote op re:Invent, waar hij de nieuwe Quick-applicaties aankondigde.<br><br>Quick Docs verschijnt in december in preview, Quick Sheets en Quick Slides volgen in januari.</p>
+
+
+
+<h5 class="wp-block-heading">2. AWS wil voorbij de it-afdeling</h5>
+
+
+
+<p class="wp-block-paragraph">‘Quick brengt ai binnen het bereik van al je medewerkers’, aldus Garman. Daarmee boort AWS ook een ander publiek aan: van financiële directies tot marketing- en juridische afdelingen.</p>
+
+
+
+<p class="wp-block-paragraph">Ook Jeroen Jacobs van Cloudar, een Belgische it-dienstverlener die zich als bedrijf en partner volledig op AWS richt en ook actief is in Nederland, merkt een strategische evolutie. ‘Je ziet de algemene trend dat AWS ook meer naar de business wil. Via partners, met partners, maar ook een stukje met een serviceaanbod.’</p>
+
+
+
+<h5 class="wp-block-heading">3. Van de cloud naar de laptop</h5>
+
+
+
+<p class="wp-block-paragraph">Dat AWS ambities heeft op de zakelijke werkplek, blijkt ook uit een samenwerking met HP. Vanaf 2027 moet Quick beschikbaar komen op bepaalde ai-pc’s van HP.<br><br>Opvallend daarbij is de hybride aanpak: een deel van de ai-verwerking gebeurt in de cloud, een ander deel op het toestel zelf. Dat moet onder meer de kosten van het tokenverbruik drukken. AWS krijgt er bovendien een distributiekanaal richting de eindgebruiker bij.</p>
+
+
+
+<h5 class="wp-block-heading">4. De eerste grote klanten zijn binnen</h5>
+
+
+
+<p class="wp-block-paragraph">AWS kan intussen enkele indrukwekkende referenties voorleggen. De grote verzekeraar Allianz telt naar eigen zeggen honderdduizend Quick-gebruikers, terwijl 3M de toepassing uitrolt naar dertigduizend medewerkers. Ook BMW Group, Hyundai en Mondelez behoren tot de eerste gebruikers.</p>
+
+
+
+<p class="wp-block-paragraph">Daarnaast introduceert AWS een catalogus met gespecialiseerde ai-toepassingen voor zeven sectoren, waaronder financiële dienstverlening, energie en life sciences. Quick moet dus meer worden dan een generieke kantooromgeving.</p>
+
+
+
+<p class="wp-block-paragraph">Quick biedt ook perspectieven voor het partnerecosysteem. ‘Het is een grote verandering voor AWS en onze klanten, maar biedt onze partners ook nieuwe kansen om business uit te bouwen, vertelt Danielle Gorlick, de nieuwe managing director van AWS voor Noord-Europa, inclusief de Benelux. Ze verwijst in die context onder meer naar lokale partners als Xebia, Devoteam en Cloudar.</p>
+
+
+
+<h5 class="wp-block-heading">5. Toch is AWS laat op het feest</h5>
+
+
+
+<p class="wp-block-paragraph">Microsoft en Google beschikken niet alleen over een gevestigde gebruikersbasis, maar integreren zelf volop ai in hun kantoorsoftware. Bovendien is het gebruik van Quick nog iets anders dan het daadwerkelijk vervangen van Word, Excel of PowerPoint. Of klanten als Allianz en 3M ook die stap zullen zetten, is niet duidelijk.</p>
+
+
+
+<p class="wp-block-paragraph">Opvallend bovendien: Quick behoorde niet tot de selectie van re:Invent-aankondigingen die AWS vooraf onder embargo aan de verzamelde vakpers presenteerde. Ook tijdens de recente grote persconferentie van HP met nieuwe productlanceringen kwam Quick nauwelijks aan bod.</p>
+
+
+
+<p class="wp-block-paragraph">Hoe hoog kantoorsoftware daadwerkelijk op de strategische agenda van AWS staat, moet dus nog blijken. Maar de omslag naar ai biedt Amazon wel een kans om een markt te betreden die decennialang grotendeels buiten zijn bereik lag.</p>
+
+
+
+<p class="wp-block-paragraph">Analist Sarbjeet Johal ziet alvast mogelijkheden: ‘Het is een nieuw hoofdstuk in het verhaal van AWS’, meent hij. Het kan, volgens hem, &nbsp;de marktwaarde van het bedrijf verhogen, ‘Op voorwaarde dat de uitvoering vlot verloopt en portabiliteit en interoperabiliteit centraal blijven staan.’</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/11/van-cloud-tot-kantoorsoftware-aws-ontdekt-de-eindgebruiker/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2026/12/Matt-Garman_AWSreInvent20261-1536x1024-1.jpg" medium="image" />	</item>
+		<item>
+		<title>Ai kan beveiliging versnellen. Maar wie bewijst dat het veilig is?</title>
+		<link>https://www.computable.nl/2026/12/10/ai-kan-beveiliging-versnellen-maar-wie-bewijst-dat-het-veilig-is/</link>
+					<comments>https://www.computable.nl/2026/12/10/ai-kan-beveiliging-versnellen-maar-wie-bewijst-dat-het-veilig-is/#respond</comments>
+		
+		<dc:creator><![CDATA[Externe auteurs]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 16:24:56 +0000</pubDate>
+				<category><![CDATA[IT Strategy & Governance]]></category>
+		<category><![CDATA[Data & AI]]></category>
+		<category><![CDATA[Data & AI Governance]]></category>
+		<category><![CDATA[Security & Risk]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Cyber Resilience Act]]></category>
+		<category><![CDATA[EU AI Act]]></category>
+		<category><![CDATA[NIS2]]></category>
+		<category><![CDATA[resilience]]></category>
+		<category><![CDATA[security]]></category>
+		<category><![CDATA[Zero trust]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=465862</guid>
+
+					<description><![CDATA[AI kan aanvallen helpen herkennen en zelfs nieuwe software ontwikkelen. Maar hoe weten we of die software én de hardware waarop zij draait betrouwbaar zijn?]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">OPINIE &#8211; <strong>Ai kan aanvallen helpen herkennen en zelfs nieuwe software ontwikkelen. Maar hoe weten we of die software én de hardware waarop zij draait betrouwbaar zijn?</strong></p>
+
+
+
+<p class="wp-block-paragraph">In discussies over cybersecurity wordt steeds vaker voorgesteld om ai een groter deel van de verdediging te laten uitvoeren. Dat is begrijpelijk. De hoeveelheid beveiligingsgegevens groeit en aanvallen kunnen sneller verlopen dan mensen kunnen reageren. Ai kan afwijkingen herkennen, broncode onderzoeken en maatregelen voorstellen.</p>
+
+
+
+<p class="wp-block-paragraph">Een aantrekkelijk idee gaat verder: kunnen we met ai nieuwe software of firmware ontwikkelen voor apparatuur waarvan de herkomst of betrouwbaarheid onzeker is? Daarmee zou kostbare hardware langer bruikbaar blijven. Maar wie bewijst dat de nieuwe software veilig is? En waarop baseren we het vertrouwen in het apparaat waarop zij draait?</p>
+
+
+
+<h5 class="wp-block-heading">Een inbraak is niet het einde van de beveiliging</h5>
+
+
+
+<p class="wp-block-paragraph">Ik werk al jaren vanuit het uitgangspunt <em>assume breach</em>: ontwerp alsof een aanvaller op enig moment binnenkomt. Voorkomen blijft nodig, maar minstens zo belangrijk is wat iemand na binnenkomst kan zien, kopiëren, veranderen of gebruiken. Dat vraagt om versleuteling, zorgvuldig sleutelbeheer, fijnmazige autorisatie en scheiding tussen systemen. Een versleuteld bestand helpt weinig als een aanvaller via dezelfde weg ook de sleutel kan bemachtigen.</p>
+
+
+
+<p class="wp-block-paragraph">Zero trust past daarbij. Een netwerkpositie of geslaagde aanmelding is geen vrijbrief voor onbeperkte toegang. De Europese <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32022L2555" target="_blank" rel="noopener">NIS2-richtlijn</a> schrijft zero trust niet voor als afzonderlijke architectuur, maar verlangt voor organisaties binnen haar toepassingsgebied onder meer risicogebaseerde beveiliging, toegangscontrole en beleid voor cryptografie. Hoe die maatregelen worden ingericht, blijft een ontwerpbeslissing.</p>
+
+
+
+<h5 class="wp-block-heading">Waar ai helpt, en waar het moet stoppen</h5>
+
+
+
+<p class="wp-block-paragraph">Ai kan verbanden leggen tussen netwerkstromen, configuratiewijzigingen, identiteitsgegevens en gebeurtenissen in applicaties. Daarmee kan een analist sneller verdachte patronen onderzoeken. Maar een afwijking is nog geen aanval. Een onterechte blokkade kan een bedrijfsproces stilleggen, terwijl een echte aanval juist buiten de detectie valt.</p>
+
+
+
+<p class="wp-block-paragraph">Daarom maak ik onderscheid tussen signaleren, adviseren en ingrijpen. Een verdachte sessie tijdelijk beperken kan verantwoord zijn wanneer de gevolgen beheersbaar zijn en herstel is geregeld. Firmware vervangen, cryptografische sleutels intrekken of productiesystemen uitschakelen is iets anders. Daar hoort een expliciet bevoegd besluit bij, tenzij vooraf aantoonbaar veilige grenzen voor automatische uitvoering zijn vastgesteld.</p>
+
+
+
+<p class="wp-block-paragraph">De <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32024R1689" target="_blank" rel="noopener">AI-verordening</a> stelt voor ai-systemen die onder de hoogrisicoregels vallen eisen aan onder meer risicobeheersing, robuustheid en menselijk toezicht. Niet iedere toepassing voor securitymonitoring behoort tot die categorie. De architectuurvraag blijft echter dezelfde: welke bevoegdheden krijgt een ai-agent, wie stelt die vast en hoe controleren we zijn handelen?</p>
+
+
+
+<h5 class="wp-block-heading">Kun je onbetrouwbare hardware betrouwbaar programmeren?</h5>
+
+
+
+<p class="wp-block-paragraph">Het idee om bestaande apparatuur met door ai onderzochte of herschreven software opnieuw in te zetten verdient aandacht. Het kan een alternatief bieden voor grootschalige vervanging. Maar die aanpak kent grenzen. Broncode moet beschikbaar zijn om haar te kunnen onderzoeken. Zelfs volledige inzage in het besturingssysteem vertelt nog niet wat er gebeurt in een beheercontroller, netwerkchip of gesloten firmware. Het aantreffen van geen afwijkingen is bovendien geen bewijs dat verborgen functionaliteit ontbreekt.</p>
+
+
+
+<p class="wp-block-paragraph">Ook door ai geschreven software moet worden gebouwd, getest, ondertekend en gecontroleerd uitgerold. De <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32024R2847" target="_blank" rel="noopener">Cyber Resilience Act</a> stelt voor producten binnen haar toepassingsgebied eisen aan beveiliging, kwetsbaarhedenbeheer en updates. Sinds 11 september 2026 gelden de meldverplichtingen uit artikel 14; de meeste materiële producteisen gelden vanaf 11 december 2027. Regelgeving is echter geen bewijs dat een specifieke softwareversie veilig is.</p>
+
+
+
+<p class="wp-block-paragraph">Een digitale handtekening kan, als de verificatie betrouwbaar is ingericht, de herkomst en integriteit van software aantonen. Zij zegt niet dat de software geen kwetsbaarheden bevat of dat de onderliggende hardware veilig is. Ook de opstartketen en de vertrouwenscomponent waarin verificatiesleutels zijn verankerd, moeten te beoordelen zijn. Een nieuw bios maakt een onbekende hardwarematige vertrouwensbasis niet vanzelf betrouwbaar.</p>
+
+
+
+<p class="wp-block-paragraph">Soms kun je zulke apparatuur alleen verantwoord blijven gebruiken in een afzonderlijk netwerksegment, met minimale rechten, gecontroleerde verbindingen en een bewuste acceptatie van het restrisico. Bij andere toepassingen, vooral waar identiteit of sleutels worden beheerd, kan vervanging de enige verdedigbare uitkomst zijn.</p>
+
+
+
+<h5 class="wp-block-heading">Certificeren is niet hetzelfde als onbeperkt vertrouwen</h5>
+
+
+
+<p class="wp-block-paragraph">Met de Europese <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32024R0482" target="_blank" rel="noopener">EUCC-regeling</a> bestaat een kader voor onafhankelijke beveiligingsevaluatie op basis van Common Criteria. Dat is nuttig, maar het certificaat heeft een afgebakende betekenis. Het betreft een omschreven product, versie, configuratie en beveiligingsfunctie, beoordeeld onder bepaalde aannames. Het bewijst niet dat iedere latere update of de gehele toeleveringsketen vrij is van kwetsbaarheden.</p>
+
+
+
+<p class="wp-block-paragraph">Een architect moet daarom verder kijken dan het certificaat: wat staat in het <em>Security Target</em>, welke configuratie is onderzocht en welke componenten vallen buiten de beoordeling? Ook moet de feitelijke apparaatstatus betrouwbaar zijn vast te stellen. Een apparaat dat zijn eigen gezondheid rapporteert via mogelijk gecompromitteerde software, levert nog geen onafhankelijk bewijs.</p>
+
+
+
+<h5 class="wp-block-heading">Identiteit en sleutels bepalen de grens</h5>
+
+
+
+<p class="wp-block-paragraph">Bij zero trust gaat veel aandacht naar netwerktoegang. Ik vind de identiteit achter die toegang en de bescherming van cryptografische sleutels minstens zo belangrijk. Met een gestolen geprivilegieerde identiteit kan een aanvaller immers gebruikmaken van technisch correct werkende toegangscontrole.</p>
+
+
+
+<p class="wp-block-paragraph">Identiteit, apparaatstatus, autorisatiebeleid en sleutelbeheer moeten samen worden beoordeeld. Bevoegdheden volgen uit verifieerbare kenmerken en vastgesteld beleid. Een ai-model mag afwijkend gedrag signaleren, maar een aannemelijke modeluitkomst is geen cryptografisch bewijs en geen formele grondslag voor toegang. Dat geldt des te sterker voor ai-agenten die zelf rechten kunnen toekennen of infrastructuur kunnen wijzigen.</p>
+
+
+
+<h5 class="wp-block-heading">De beslissing blijft bestuurlijk</h5>
+
+
+
+<p class="wp-block-paragraph">Onzekerheid over hardware, firmware en toeleveringsketens verdwijnt niet door ai toe te passen. Organisaties moeten weten wat zij gebruiken, wie updates levert, welke alternatieven beschikbaar zijn en hoe lang een kritieke dienst kan doorwerken wanneer een leverancier of beheeromgeving uitvalt. Technische teams kunnen risico’s beperken en opties onderbouwen; de eigenaar moet beslissen welk resterend risico aanvaardbaar is.</p>
+
+
+
+<p class="wp-block-paragraph">Ai kan beveiligingsteams veel werk uit handen nemen. Laat haar zoeken naar patronen, broncode onderzoeken en maatregelen voorstellen. Laat cryptografische controles aantonen wat zij daadwerkelijk kunnen aantonen en verbind bevoegdheden aan vastgesteld beleid. Waar de betrouwbaarheid van hardware onbekend blijft, moet die onzekerheid zichtbaar blijven in de besluitvorming.</p>
+
+
+
+<p class="wp-block-paragraph">We hoeven niet te eisen dat ai onfeilbaar is voordat we haar inzetten. We moeten wel voorkomen dat overtuigende antwoorden worden aangezien voor bewijs. Een beveiligingsarchitectuur mag uiteindelijk niet afhangen van de vraag of een model het waarschijnlijk goed heeft.</p>
+
+
+
+<p class="has-jbu-info-light-color-background-color has-background wp-block-paragraph"><strong>Frans Bolk is oprichter en cto van Mob.id en houdt zich al jaren bezig met digitale identiteit, cryptografie, zero trust en beveiligingsarchitectuur. </strong></p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/10/ai-kan-beveiliging-versnellen-maar-wie-bewijst-dat-het-veilig-is/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2026/12/shutterstock_2684318903.jpg" medium="image" />	</item>
+		<item>
+		<title>Delftse ai-startup LatentWorlds haalt 31 miljoen dollar op</title>
+		<link>https://www.computable.nl/2026/12/10/delftse-ai-startup-latentworlds-haalt-31-miljoen-dollar-op/</link>
+					<comments>https://www.computable.nl/2026/12/10/delftse-ai-startup-latentworlds-haalt-31-miljoen-dollar-op/#respond</comments>
+		
+		<dc:creator><![CDATA[Alfred Monterie]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 15:31:34 +0000</pubDate>
+				<category><![CDATA[Robotics]]></category>
+		<category><![CDATA[Connected Industry]]></category>
+		<category><![CDATA[Data & AI]]></category>
+		<category><![CDATA[Factory Automation]]></category>
+		<category><![CDATA[Industry & OT]]></category>
+		<category><![CDATA[IT Industry news]]></category>
+		<category><![CDATA[IT Strategy & Governance]]></category>
+		<category><![CDATA[Smart Production]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Data platform]]></category>
+		<category><![CDATA[Innovatie]]></category>
+		<category><![CDATA[Investering]]></category>
+		<category><![CDATA[Robotica]]></category>
+		<category><![CDATA[Startups]]></category>
+		<category><![CDATA[zelfrijdend]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=465820</guid>
+
+					<description><![CDATA[LatentWorlds, een ai-bedrijf met hoofdvestiging in Delft, krijgt een eerste bedrijfsfinanciering van 31 miljoen dollar. Voor een zogenoemde seed-ronde (zaai-financiering) waarmee de startup zijn product en een eerste bewijs van commercieel succes opbouwt, is dat zeer veel beginkapitaal.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><strong>LatentWorlds, een ai-bedrijf met hoofdvestiging in Delft, krijgt een eerste bedrijfsfinanciering van 31 miljoen dollar. Voor een zogenoemde seed-ronde (zaai-financiering) waarmee de startup zijn product en een eerste bewijs van commercieel succes opbouwt, is dat zeer veel beginkapitaal. </strong></p>
+
+
+
+<p class="wp-block-paragraph">Het Delftse bedrijf ontwikkelt een dataplatform dat specifiek is ontworpen voor robots en zelfrijdende auto’s; de backend voor de inzet van fysieke ai. Het legt multimodale gegevens vast, haalt gesynchroniseerde sensor- en log-gegevens op en genereert reproduceerbare datasets voor zowel debugging als training van ai-modellen.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Volgens mede-oprichter Alejandro Daniel Noel vereist het nieuwe tijdperk van fysieke intelligentie een infrastructuur die het ondersteunt. ‘Hij zegt: ‘Hoewel het niveau van fysieke intelligentie toeneemt, blijft er een dramatische kloof bestaan tussen implementaties in de praktijk en prototype-oplossingen. Het is duidelijk dat fysieke ai haar potentieel nog niet heeft benut.’</p>
+
+
+
+<p class="wp-block-paragraph">LatentWorlds-ceo Cristian Meo voegt toe: ‘Robotica-teams verliezen vaak te veel tijd aan het beheren van data-pijplijnen. Dit gaat ten koste van de ontwikkeling van hun kernproduct.’</p>
+
+
+
+<h5 class="wp-block-heading">TU Delft</h5>
+
+
+
+<p class="wp-block-paragraph">De ai-starter lost dit op: van betrouwbare dataregistratie – van de &#8216;edge&#8217; naar de cloud – tot het opnieuw afspelen van incidenten, versiebeheer van datasets en operationele workflows op ‘fleet scale’. LatentWorlds biedt oplossingen in een beheerde cloud, een VPC (waarde-propositiecanvas) van de klant, hybride omgevingen of on-premise. Meo claimt dat zijn platform naadloos integreert in een bestaande tech-stack, zonder dat deze vervangen hoeft te worden.</p>
+
+
+
+<p class="wp-block-paragraph">Meo en Noel kennen elkaar van hun studie aan de TU Delft. Noel won daar eerder met een team een Big Data Challenge waarbij hij het effect van het weer op de online-supermarkt PicNic bestudeerde. Michiel Muller, eerder baas bij Picnic, behoort nu ook tot de investeerders van het eerste uur. De seed-ronde wordt geleid door Northzone.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/10/delftse-ai-startup-latentworlds-haalt-31-miljoen-dollar-op/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2026/09/shutterstock_2737956965.jpg" medium="image" />	</item>
+		<item>
+		<title>Nederlandse it-sector profiteert van komst digitale euro</title>
+		<link>https://www.computable.nl/2026/12/10/nederlandse-it-sector-profiteert-van-komst-digitale-euro/</link>
+					<comments>https://www.computable.nl/2026/12/10/nederlandse-it-sector-profiteert-van-komst-digitale-euro/#respond</comments>
+		
+		<dc:creator><![CDATA[Alfred Monterie]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 15:12:13 +0000</pubDate>
+				<category><![CDATA[IT Strategy & Governance]]></category>
+		<category><![CDATA[Financiële dienstverlening]]></category>
+		<category><![CDATA[IT Financial Management]]></category>
+		<category><![CDATA[Overheid]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=465799</guid>
+
+					<description><![CDATA[De digitale euro, een elektronisch betaalmiddel dat de Europese Centrale Bank (ECB) gaat uitgeven, komt vanaf 2029 beschikbaar. Naar verwachting zal dit in de loop van dat jaar zijn. De invoering van de digitale euro betekent goed nieuws voor de it-sector.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><strong>De digitale euro, een elektronisch betaalmiddel dat de Europese Centrale Bank (ECB) gaat uitgeven, komt vanaf 2029 beschikbaar. Naar verwachting zal dit in de loop van dat jaar zijn. De invoering van de digitale euro betekent goed nieuws voor de it-sector. </strong></p>
+
+
+
+<p class="wp-block-paragraph">Over de invoering van deze digitale vorm van contant geld heeft de EU <a href="https://www.consilium.europa.eu/nl/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/" data-type="link" data-id="https://www.consilium.europa.eu/nl/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/" target="_blank" rel="noopener">een akkoord</a> bereikt. De Raad van de Europese Unie en het Europese Parlement werden het ook eens over de waarborgen voor dit soort contant euro-geld. </p>
+
+
+
+<p class="wp-block-paragraph">De invoering van de digitale euro kan een nieuwe investeringsgolf veroorzaken in betaalsoftware, digitale identiteiten, cybersecurity en Europese digitale infrastructuur. Volgens <a href="https://www.betaalvereniging.nl/en/knowledge-base/european-legislation/digital-euro/" data-type="link" data-id="https://www.betaalvereniging.nl/en/knowledge-base/european-legislation/digital-euro/" target="_blank" rel="noopener">de Nederlandse Betaalvereniging</a> gaat hiervan een disruptieve werking uit op de markt voor bestaande betaalinstrumenten en -methoden. </p>
+
+
+
+<h5 class="wp-block-heading">Nieuwe kansen voor Nederlandse fintechs en it-bedrijven</h5>
+
+
+
+<p class="wp-block-paragraph">Voor de Nederlandse it-sector ontstaan hierdoor kansen. Banken, overheid en ECB starten omvangrijke it-projecten. Nederlandse fintechs en betaaldienstverleners kunnen inspringen op de behoefte aan een Europese betaal-infrastructuur die niet meer (sterk) afhankelijk is van Amerikaanse leveranciers. Een nieuwe it-markt zal ontstaan.</p>
+
+
+
+<p class="wp-block-paragraph">Het akkoord luidt een nieuw tijdperk in voor de gemeenschappelijke munt van Europa en maakt deze klaar voor het digitale tijdperk. Een jaar geleden hadden de EU-landen hier al <a href="https://www.computable.nl/2025/12/19/eu-landen-akkoord-over-digitale-euro/" data-type="link" data-id="https://www.computable.nl/2025/12/19/eu-landen-akkoord-over-digitale-euro/">overeenstemming</a> over bereikt. een akkoord over gesloten. Afgelopen februari gaf het Europarlement <a href="https://www.computable.nl/2026/02/12/europarlement-geeft-groen-licht-voor-digitale-euro/" data-type="link" data-id="https://www.computable.nl/2026/02/12/europarlement-geeft-groen-licht-voor-digitale-euro/">het groene licht</a>. Daarna volgden de onderhandelingen tussen de Raad en het Europarlement die afgelopen nacht tot een overeenkomst leidden.</p>
+
+
+
+<h5 class="wp-block-heading">Offline digitale euro biedt meer privacy&nbsp;</h5>
+
+
+
+<p class="wp-block-paragraph">Er komt een online en een offline versie van <a href="https://www.dnb.nl/betalen/digitale-euro/" data-type="link" data-id="https://www.dnb.nl/betalen/digitale-euro/" target="_blank" rel="noopener">de digitale euro</a>. Bij de online versie is privacy hetzelfde als bij andere digitale betaalmethoden, zoals pinnen of betalen met een telefoon. De offline digitale euro biedt meer privacy en lijkt sterk op een betaling met contant geld. Banken zien alleen welk bedrag erbij is gekomen of eraf is gegaan, niet van of naar wie het is overgemaakt.</p>
+
+
+
+<p class="wp-block-paragraph">De digitale euro wordt niet programmeerbaar. Dat betekent dat de overheid of de ECB niet kan bepalen wat mensen met de digitale euro kunnen kopen. Gegevens over betalingen zijn voor de overheid of de ECB niet te herleiden tot individuele gebruikers. Overheden volgen geen persoonlijke transacties en doen dat ook in de toekomst niet.</p>
+
+
+
+<h5 class="wp-block-heading">Voordelen van nieuw betaalmiddel</h5>
+
+
+
+<p class="wp-block-paragraph">Met de digitale euro kunnen burgers gratis, eenvoudig en veilig in het eurogebied transacties doen. De veerkracht en strategische autonomie van Europa zullen erdoor worden versterkt. Lidstaten worden verplicht om de beschikbaarheid van contant geld op hun grondgebied te garanderen.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">De mogelijkheid voor Europese burgers om contant geld te blijven gebruiken voor dagelijkse betalingen wordt gewaarborgd. Het nieuwe betaalsysteem gaat kaartbetalingen verwerken zonder afhankelijk te zijn van Visa, Mastercard of andere Amerikaanse kaart-organisaties.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">In veel EU-lidstaten gebeurt dat nu via infrastructuur van buiten de EU, waarbij gegevens worden opgeslagen in landen buiten de EU. Zo bleek onlangs het Internationaal Strafhof in Den Haag kwetsbaar. Amerikaanse sancties zorgden ervoor dat verschillende rechters niet meer bij hun geld konden.</p>
+
+
+
+<h5 class="wp-block-heading">EU meer autonoom en crisisbestendig</h5>
+
+
+
+<p class="wp-block-paragraph">Daarentegen gaat de digitale euro werken als een echte publieke voorziening die rechtstreeks wordt ondersteund door de Europese Centrale Bank. Het nieuwe betaalmiddel rust op een volledig autonome, Europese publieke infrastructuur en governance.</p>
+
+
+
+<p class="wp-block-paragraph">Gebruikers krijgen de beschikking over een digitale portemonnee (wallet), die eenvoudig valt op te waarderen vanuit hun reguliere bankrekening. Het systeem zal zelfs zonder internetverbinding kunnen worden gebruikt, wat de crisisbestendigheid van Europa versterkt.</p>
+
+
+
+<h5 class="wp-block-heading">Basisdiensten gratis</h5>
+
+
+
+<p class="wp-block-paragraph">Volgens het bereikte akkoord zullen basisdiensten – zoals het aanhouden, versturen en ontvangen van digitale euro’s op een digitale rekening – voor consumenten kosteloos zijn. Aanbieders van betaaldiensten (PSP’s) mogen wel kosten in rekening brengen voor aanvullende diensten.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Daarnaast bevat de tekst maatregelen om te waarborgen dat ook kwetsbare groepen toegang hebben tot de digitale euro. De wetgeving stelt ook limieten vast voor het bedrag aan digitale euro’s dat op enig moment in een digitale portemonnee kan worden aangehouden. Daarmee wordt tegemoetgekomen aan de vrees van banken dat de digitale euro geld wegtrekt van bankrekeningen en deposito’s.</p>
+
+
+
+<h5 class="wp-block-heading">Retailers moeten software aanpassen</h5>
+
+
+
+<p class="wp-block-paragraph">Vanaf het moment dat de digitale euro voor het publiek wordt geïntroduceerd, krijgen bedrijven achttien maanden de tijd om deze te accepteren bij fysieke verkooppunten. Tijdens deze overgangsperiode kunnen bedrijven gebruikmaken van technische en logistieke ondersteuning. Lidstaten worden verplicht maatregelen te treffen ter bescherming van de toegang tot contant geld in geval van wijdverspreide en ernstige verstoring van elektronische betalingen.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Het feit dat consumenten straks rechtstreeks aan elkaar betalen zonder tussenkomst van een bank of (Amerikaanse) betaalverwerker, betekent voor de it-sector nieuwe kansen. Gebruikers moeten bovendien met de digitale euro zowel online als in fysieke winkel kunnen afrekenen, zonder tussenkomst van Amerikaanse techgiganten. De digitale euro betekent dus met name veranderingen in de it-infrastructuur waar de Nederlandse tech sector op kan inhaken.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/10/nederlandse-it-sector-profiteert-van-komst-digitale-euro/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2025/12/shutterstock_2314803285.jpg" medium="image" />	</item>
+		<item>
+		<title>Kort: 3,4 miljoen voor deftechbedrijf LiveDrop, Dutch AI Regulatory Sandbox geopend (en meer)</title>
+		<link>https://www.computable.nl/2026/12/10/kort-34-miljoen-voor-deftechbedrijf-livedrop-dutch-ai-regulatory-sandbox-geopend-en-meer/</link>
+					<comments>https://www.computable.nl/2026/12/10/kort-34-miljoen-voor-deftechbedrijf-livedrop-dutch-ai-regulatory-sandbox-geopend-en-meer/#respond</comments>
+		
+		<dc:creator><![CDATA[Rik Sanders]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+				<category><![CDATA[IT Industry news]]></category>
+		<category><![CDATA[AI Governance]]></category>
+		<category><![CDATA[Business Applications]]></category>
+		<category><![CDATA[Data & AI]]></category>
+		<category><![CDATA[Data & AI Governance]]></category>
+		<category><![CDATA[Data Operations]]></category>
+		<category><![CDATA[Financiële dienstverlening]]></category>
+		<category><![CDATA[IT Strategy & Governance]]></category>
+		<category><![CDATA[Overheid]]></category>
+		<category><![CDATA[Security & Risk]]></category>
+		<category><![CDATA[Software & Development]]></category>
+		<category><![CDATA[AI Act]]></category>
+		<category><![CDATA[Cyberverzekering]]></category>
+		<category><![CDATA[Deftech]]></category>
+		<category><![CDATA[Developer]]></category>
+		<category><![CDATA[ERP]]></category>
+		<category><![CDATA[ethiek]]></category>
+		<category><![CDATA[Fintech]]></category>
+		<category><![CDATA[Guardrails]]></category>
+		<category><![CDATA[Kort]]></category>
+		<category><![CDATA[Overname]]></category>
+		<category><![CDATA[Sandbox]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=465601</guid>
+
+					<description><![CDATA[In dit nieuwsoverzicht: Groeikapitaal voor LiveDrop, Aon biedt cyberverzekering mkb, Microsoft wil wettelijke grenzen aan ai, Keylane winkelt in Duitsland en toezichthouders helpen ontwikkelaars door ai-regelwoud.]]></description>
+										<content:encoded><![CDATA[<p class="wp-block-paragraph"><strong>In dit nieuwsoverzicht: Groeikapitaal voor LiveDrop, Aon biedt cyberverzekering mkb, Microsoft wil wettelijke grenzen aan ai, Keylane winkelt in Duitsland en toezichthouders helpen ontwikkelaars door ai-regelwoud.</strong></p><h5 class="wp-block-heading">LiveDrop haalt 3,4 miljoen op voor groei binnen Navo</h5><p class="wp-block-paragraph">Het Eindhovense defensietechnologiebedrijf <a href="https://livedrop.eu/news" data-type="link" data-id="https://livedrop.eu/news" target="_blank" rel="noopener">LiveDrop</a> heeft 3,4 miljoen euro opgehaald in een financieringsronde onder leiding van Waves Capital Partners. Ook bestaande aandeelhouders Value Creation Capital, SecFund en Kadmos Capital investeren mee.</p><p class="wp-block-paragraph">LiveDrop gebruikt het kapitaal om uit te breiden binnen Navo-landen, het personeelsbestand te verdubbelen en zijn technologie te integreren met defensiesystemen.</p><p class="wp-block-paragraph">De software maakt veilige data-uitwisseling mogelijk zonder netwerkverbinding. Bestanden worden omgezet in dynamische codes die via een beeldscherm en camera worden overgedragen. Speciale hardware is niet nodig. De technologie wordt al operationeel gebruikt door verschillende krijgsmachten en in meerdere NAVO-landen getest tijdens oefeningen.</p><h5 class="wp-block-heading">Aon verzekert ook cyberincidenten bij it-leveranciers</h5><p class="wp-block-paragraph">Verzekeringsmakelaar Aon introduceert CyberOne, een cyberverzekering voor kleine en middelgrote organisaties met een omzet tot honderd miljoen euro. De verzekering houdt rekening met cyberincidenten bij externe it-dienstverleners.</p><p class="wp-block-paragraph">Volgens <a href="https://www.aon.com/" data-type="link" data-id="https://www.aon.com/" target="_blank" rel="noopener">Aon</a> onderschatten bedrijven de gevolgen van cyberaanvallen bij hun leveranciers. Uitbesteding van it betekent niet dat ook de financiële en operationele risico’s verdwijnen.</p><p class="wp-block-paragraph">CyberOne biedt dekking voor bedrijfsschade, <a href="https://www.computable.nl/topics/ransomware/">ransomware</a>, hardwareschade en aansprakelijkheidsclaims. Ook directe hulp bij een cyberincident valt onder de verzekering. Voor assistentiekosten en bedrijfsschade geldt geen eigen risico. Bij bedrijfsschade geldt wel een wachttijd. Aon hanteert Nederlandse polisvoorwaarden en een vereenvoudigde aanvraagprocedure.</p><h5 class="wp-block-heading">Microsoft wil strengere Amerikaanse wetgeving voor ai</h5><p class="wp-block-paragraph">Microsoft roept het Amerikaanse Congres op om in de eerste helft van 2027 uitgebreide wetgeving voor ai-veiligheid aan te nemen. Volgens Brad Smith, president en vicevoorzitter van het in Redmond gevestigde concern, is zelfregulering door technologiebedrijven onvoldoende.</p><p class="wp-block-paragraph">Smith stelt <a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/" data-type="link" data-id="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/" target="_blank" rel="noopener">in een blog</a> vijf maatregelen voor. Zo moeten wettelijke grenzen worden gesteld aan risicovolle ai-toepassingen en moeten geavanceerde ai-modellen vóór marktintroductie een veiligheidstoets ondergaan. Ook wil hij dat cloudproviders controleren wie toegang krijgt tot risicovolle ai-functionaliteiten.</p><p class="wp-block-paragraph">Verder pleit Smith voor betere bescherming van kritieke infrastructuur, een effectievere aanpak van ai-incidenten en internationale afspraken over veiligheidsnormen en regelgeving.</p><h5 class="wp-block-heading">Keylane neemt Duitse softwareleverancier Emil over</h5><p class="wp-block-paragraph">Het Utrechtse softwarebedrijf Keylane neemt Emil Group over, een leverancier van kernsystemen voor verzekeraars met vestigingen in Berlijn en Zürich. De overname, ondersteund door de Britse investeringsmaatschappij Pollen Street (meerderheidsaandeelhouder), moet begin 2027 worden afgerond. Emil ontwikkelt een cloudplatform voor polisadministratie, acceptatie en schadeafhandeling, met ingebouwde ai-functionaliteit. Tot de klanten behoren AXA Switzerland, RheinLand Group en Sanitas.</p><p class="wp-block-paragraph">Met de overname versterkt Keylane <a href="https://keylane.com/de/blog/category/neuigkeiten-2/" data-type="link" data-id="https://keylane.com/de/blog/category/neuigkeiten-2/" target="_blank" rel="noopener">zijn positie</a> in Duitsland, Oostenrijk en Zwitserland. De oprichters van EMIL, Bastian Knutzen en Chris Maslowski, krijgen de leiding over de activiteiten van Keylane in deze regio. Beide softwareplatforms blijven beschikbaar. Ook wordt Keylane Automate toegankelijk voor Emil-klanten.</p><h5 class="wp-block-heading">Toezichthouders helpen ai-ontwikkelaars met Europese regels</h5><p class="wp-block-paragraph">De Autoriteit Persoonsgegevens (AP) en Rijksinspectie Digitale Infrastructuur (RDI) hebben de Dutch AI Regulatory Sandbox geopend. Dit initiatief biedt ontwikkelaars begeleiding bij het toepassen van de Europese ai-verordening.</p><p class="wp-block-paragraph">Staatssecretaris Willemijn Aerdts (Digitale Economie en Soevereiniteit) verrichtte de opening. Ontwikkelaars kunnen juridische en technische vragen voorleggen aan toezichthouders voordat hun ai-systemen op de markt komen. Ook ingrijpende wijzigingen aan bestaande systemen komen in aanmerking.</p><p class="wp-block-paragraph">Andere toezichthouders sluiten zich later aan. De AP en RDI willen daarnaast inzicht krijgen in knelpunten bij de regelgeving. Ontwikkelaars kunnen zich tot en met 31 januari 2027 aanmelden aan de eerste ronde in de sandbox. Meer informatie: <a href="https://dars.rdi.nl" target="_blank" rel="noopener">dars.rdi.nl</a>.</p><p class="wp-block-paragraph"></p>]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/10/kort-34-miljoen-voor-deftechbedrijf-livedrop-dutch-ai-regulatory-sandbox-geopend-en-meer/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2026/12/geld.jpg" medium="image" />	</item>
+	</channel>
+</rss>

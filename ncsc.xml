@@ -1,0 +1,358 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>NCSC Security Advisories</title>
+    <link>https://advisories.ncsc.nl/rss/advisories</link>
+    <description>Security Advisories van het NCSC</description>
+    <copyright>Copyright 2026 - NCSC-NL</copyright>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <language>nl-NL</language>
+    <lastBuildDate>Fri, 11 Dec 2026 08:59:38 +0000</lastBuildDate>
+    <webMaster>kwetsbaarheden@ncsc.nl</webMaster>
+    <item>
+      <title>NCSC-2026-0565 [1.00] [M/H] Kwetsbaarheden verholpen in GitLab Enterprise Edition door GitLab</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0565</link>
+      <description>GitLab heeft meerdere kwetsbaarheden verholpen in GitLab Enterprise Edition (EE) versies variërend van 2.1 tot voor 19.4.12, 19.5 tot voor 19.5.10, en 19.6 tot voor 19.6.3. De kwetsbaarheden betreffen verschillende aspecten van GitLab EE, waaronder onjuiste validatie van gebruikersinput, ontbrekende of foutieve autorisatiecontroles, en onjuiste verwerking van externe serverresponses. Hierdoor kunnen geauthenticeerde gebruikers onder andere scan- en pipeline-executiebeleid omzeilen, ongeautoriseerde toegang krijgen tot contactinformatie, systeemnotities toevoegen zonder juiste permissies, compliance pipelineconfiguraties verwijderen, Duo two-factor authenticatie-instellingen wijzigen, sessies van andere gebruikers verstoren, en toegang verkrijgen tot AI-modellen en deployment approval details buiten hun toegangsrechten. Daarnaast kunnen ongeauthenticeerde gebruikers toegang krijgen tot GitLab Pages sites zonder geldige clientcertificaten en kunnen zowel geauthenticeerde als ongeauthenticeerde gebruikers denial-of-service veroorzaken door het triggeren van excessief geheugenverbruik. Deze kwetsbaarheden beïnvloeden onder meer de beveiligingsmechanismen van CI/CD pipelines, toegangscontrole op groepsniveau, sessiebeheer, en resource management binnen GitLab EE.</description>
+      <guid isPermaLink="false">NCSC-2026-0565 [1.00]</guid>
+      <pubDate>Fri, 11 Dec 2026 08:59:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0564 [1.00] [M/H] Kwetsbaarheden verholpen in N-able N-central</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0564</link>
+      <description>N-able heeft meerdere kwetsbaarheden verholpen in N-able N-central (versies voorafgaand aan 2026.4.1 HF5). De kwetsbaarheden betreffen verschillende onderdelen van N-able N-central. Een kwetsbaarheid in de device filter import feature maakt het mogelijk voor een geauthenticeerde aanvaller met lage privileges om willekeurige SQL-commando's uit te voeren via speciaal vervaardigde device filters, wat kan leiden tot ongeautoriseerde database-manipulatie. Daarnaast kunnen systeem scripts die met root-privileges draaien en gebruikmaken van een niet-gevalideerde UI Port instelling, worden misbruikt om als root willekeurige OS-commando's uit te voeren. Verder kunnen in de webinterface user-supplied tekst onjuist worden geëvalueerd als OGNL-expressies, waardoor een geauthenticeerde aanvaller bestanden kan schrijven en code kan uitvoeren onder het N-central service account. Ook is er een kwetsbaarheid waarbij een geauthenticeerde gebruiker met lage privileges een profielinstelling kan manipuleren om een kwaadaardige Java-klasse te laden en uit te voeren. De custom branding feature bevat onvoldoende validatie van gebruikersinvoer, wat leidt tot injectie van kwaadaardige LESS-directieven en daarmee code-executie op de server. Onvoldoende permissiecontroles maken het mogelijk voor lage-privilege gebruikers om toegang te krijgen tot en wijzigingen aan te brengen in outbound mail relay instellingen en om automatiseringsbeleid van andere klanten in te zien. Tenslotte zijn er cross-site scripting (XSS) kwetsbaarheden in de webinterface, zowel via crafted links (reflected XSS) als via opgeslagen kwaadaardige input (stored XSS), die het mogelijk maken om scripts uit te voeren in de browsers van geauthenticeerde gebruikers met hun privileges.</description>
+      <guid isPermaLink="false">NCSC-2026-0564 [1.00]</guid>
+      <pubDate>Fri, 11 Dec 2026 08:53:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0563 [1.00] [M/H] Kwetsbaarheden verholpen in SolarWinds Web Help Desk</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0563</link>
+      <description>SolarWinds heeft meerdere kwetsbaarheden verholpen in SolarWinds Web Help Desk. De kwetsbaarheden betreffen onder andere een beveiligingsprobleem waarbij niet-geauthenticeerde gebruikers gevoelige informatie kunnen opvragen zonder de juiste autorisatie. Daarnaast zijn er meerdere kwetsbaarheden die remote code execution mogelijk maken: één waarbij een aanvaller met geldige gebruikersreferenties willekeurige code kan uitvoeren door een speciaal vervaardigde payload te versturen, en een andere waarbij een aanvaller met geauthenticeerde administratieve rechten code kan uitvoeren. Verder is er een kwetsbaarheid in de toegangcontrole die geauthenticeerde gebruikers in staat stelt hun privileges te verhogen naar administratorniveau door onjuiste handhaving van toegangsrechten.</description>
+      <guid isPermaLink="false">NCSC-2026-0563 [1.00]</guid>
+      <pubDate>Fri, 11 Dec 2026 08:26:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0562 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Windows componenten</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0562</link>
+      <description>Microsoft heeft op 10 december 2026 buiten de reguliere beveiligingsupdatecyclus vijf aanvullende kwetsbaarheden bekendgemaakt. Voor twee van deze kwetsbaarheden heeft het NCSC reeds een advisory uitgebracht met een inschaling van H/H. De overige drie kwetsbaarheden bevinden zich in Windows Admin Center, Windows Distributed File System (DFS) en Microsoft AutoUpdate (MAU). Een kwaadwillende kan de kwetsbaarheden misbruiken om verhoogde rechten te verkrijgen op het kwetsbare systeem. Voor succesvol misbruik moet de kwaadwillende reeds over bepaalde toegangsrechten beschikken.
+
+De kwetsbaarheid met kenmerk CVE-2026-145711 in Windows Admin Center stelt een geauthenticeerde kwaadwillende in staat om op afstand verhoogde rechten te verkrijgen.
+
+De kwetsbaarheid met kenmerk CVE-2026-145712 bevindt zich in Windows Distributed File System (DFS). Een geauthenticeerde kwaadwillende kan deze kwetsbaarheid misbruiken om lokaal verhoogde rechten te verkrijgen.
+
+Door misbruik te maken van de kwetsbaarheid met kenmerk CVE-2026-145713 in Microsoft AutoUpdate (MAU) kan een geauthenticeerde kwaadwillende lokaal verhoogde rechten verkrijgen.</description>
+      <guid isPermaLink="false">NCSC-2026-0562 [1.00]</guid>
+      <pubDate>Fri, 11 Dec 2026 08:19:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0561 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft Internet Information Services (IIS)</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0561</link>
+      <description>Microsoft heeft meerdere kwetsbaarheden verholpen in Internet Information Services (IIS) die verband houdt met ASP.NET. Een niet-geauthenticeerde kwaadwillende kan op afstand toegangsbeperkingen omzeilen bij webapplicaties die ASP.NET Forms Authentication gebruiken en specifieke paden via configuratieregels afschermen. Afhankelijk van de applicatie kan dit leiden tot toegang tot gevoelige gegevens of afgeschermde functies, verstoring van de dienstverlening of uitvoering van willekeurige code. Microsoft adviseert de Windows-beveiligingsupdate van 10 december met voorrang te installeren op getroffen IIS-servers die vanaf het internet bereikbaar zijn.
+
+Microsoft meldt dat er al actief misbruik is waargenomen.</description>
+      <guid isPermaLink="false">NCSC-2026-0561 [1.00]</guid>
+      <pubDate>Thu, 10 Dec 2026 22:25:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0560 [1.00] [H/H] Kwetsbaarheden verholpen in Citrix NetScaler</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0560</link>
+      <description>Citrix heeft meerdere kwetsbaarheden verholpen in NetScaler ADC, NetScaler Gateway en NetScaler SVM. De kwetsbaarheden bevinden zich in verschillende versies van NetScaler 13.1 en 14.1, waaronder de FIPS- en NDcPP-versies. Van de in totaal 12 kwetsbaarheden hebben vier kwetsbaarheden een kritieke CVSS-score. De kwetsbaarheden hebben CVSS-score variërend van 7.7 tot 9.4. Een kwaadwillende kan de kwetsbaarheden misbruiken om authenticatie te omzeilen, verhoogde rechten te verkrijgen, toegang te krijgen tot gevoelige informatie, een Denial-of-Service (DoS) te veroorzaken en mogelijk willekeurige code op afstand uit te voeren. Vooralsnog zijn er geen openbare berichten over misbruik of pogingen tot misbruik van de kwetsbaarheden.
+
+De meest kritieke kwetsbaarheid met kenmerk CVE-2026-141110, met CVSS-score 9.4, stelt een kwaadwillende in staat om authenticatie te omzeilen en toegang te verkrijgen tot afgeschermde onderdelen van NetScaler SVM. Voor succesvol misbruik van deze kwetsbaarheid zijn geen authenticatie, verhoogde rechten of interactie van een gebruiker vereist. Wel moet de kwaadwillende toegang hebben tot de beheerinterface van NetScaler SVM.
+
+De kwetsbaarheden met kenmerken CVE-2026-141111, CVE-2026-141112 en CVE-2026-141113, ieder met CVSS-score 9.3, stellen een kwaadwillende in staat om op afstand een DoS te veroorzaken en mogelijk willekeurige code uit te voeren. Voor succesvol misbruik van deze kwetsbaarheden zijn geen authenticatie, verhoogde rechten of interactie van een gebruiker vereist. Wel moet aan specifieke configuratievoorwaarden zijn voldaan.
+
+De kwetsbaarheid met kenmerk CVE-2026-141120, met CVSS-basisscore 8.8, stelt een kwaadwillende in staat om op afstand toegang te krijgen tot gevoelige informatie of een DoS te veroorzaken. In tegenstelling tot meerdere andere kwetsbaarheden is voor misbruik van deze kwetsbaarheid geen specifieke configuratie vereist. Alle implementaties van kwetsbare versies van NetScaler ADC en NetScaler Gateway zijn hierdoor getroffen.</description>
+      <guid isPermaLink="false">NCSC-2026-0560 [1.00]</guid>
+      <pubDate>Thu, 10 Dec 2026 14:43:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0559 [1.00] [M/H] Kwetsbaarheden verholpen in Palo Alto Networks PAN-OS</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0559</link>
+      <description>Palo Alto Networks heeft kwetsbaarheden met een CVSS-score van 8.3 en 8.6.verholpen,  in PAN-OS software, specifiek voor PA-Series en VM-Series firewalls, evenals Panorama management platforms. De kwetsbaarheden bevinden zich in verschillende versies van PAN-OS 10.2, 11.1, 11.2, 12.1 en 12.2. Een kwaadwillende kan de kwetsbaarheden misbruiken om een Denial-of-Service (DoS) te veroorzaken, ongeautoriseerde verzoeken naar interne diensten te versturen en willekeurige code met rootrechten uit te voeren.
+
+De kwetsbaarheid met kenmerk CVE-2026-0342, met CVSS-score 8.3, stelt een kwaadwillende in staat om op afstand een DoS te veroorzaken of ongeautoriseerde verzoeken vanuit de firewall naar interne diensten te versturen. Voor succesvol misbruik van deze kwetsbaarheid zijn geen authenticatie, verhoogde rechten of interactie van een gebruiker vereist. Wel moet een SAML-authenticatieprofiel zijn geconfigureerd en actief in gebruik zijn. Herhaaldelijk misbruik kan ertoe leiden dat de firewall in onderhoudsmodus terechtkomt.
+
+De kwetsbaarheid met kenmerk CVE-2026-0343, met CVSS-basisscore 8.6, stelt een kwaadwillende in staat om op afstand willekeurige code met rootrechten uit te voeren. Voor succesvol misbruik van deze kwetsbaarheid zijn beheerdersrechten vereist.
+
+Palo Alto Networks geeft aan pogingen tot misbruik van de kwetsbaarheid met kenmerk CVE-2026-0342 te hebben waargenomen. Vooralsnog is geen succesvol misbruik bevestigd.</description>
+      <guid isPermaLink="false">NCSC-2026-0559 [1.00]</guid>
+      <pubDate>Thu, 10 Dec 2026 14:12:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0558 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Dreamweaver Desktop</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0558</link>
+      <description>Adobe heeft 12 kwetsbaarheden verholpen in Adobe Dreamweaver voor Windows en macOS. Van deze kwetsbaarheden zijn er drie als kritiek, zeven als hoog, één als middel en één als laag ingeschaald. De kwetsbaarheden hebben CVSS-scores variërend van 3.6 tot 9.6.
+
+De kwetsbaarheden bevinden zich in Adobe Dreamweaver versie 21.8.2 en ouder. Een kwaadwillende kan de kwetsbaarheden misbruiken om willekeurige code uit te voeren en willekeurige bestanden te lezen of te schrijven op het kwetsbare systeem.
+
+De meest kritieke kwetsbaarheid met kenmerk CVE-2026-141165, met CVSS-score 9.6 stelt een kwaadwillende in staat om op afstand willekeurige code uit te voeren. Voor succesvol misbruik van deze kwetsbaarheid zijn geen authenticatie of verhoogde rechten vereist, maar is wel interactie van een gebruiker noodzakelijk.
+
+Daarnaast kan een kwaadwillende enkele kwetsbaarheden lokaal misbruiken zonder dat interactie van een gebruiker noodzakelijk is.</description>
+      <guid isPermaLink="false">NCSC-2026-0558 [1.00]</guid>
+      <pubDate>Thu, 10 Dec 2026 12:12:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0557 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Acrobat Reader</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0557</link>
+      <description>Adobe heeft 36 kwetsbaarheden verholpen in Adobe Acrobat, Acrobat Reader en Acrobat 2024. Van deze kwetsbaarheden zijn er 18 als hoog en 18 als middel ingeschaald. De kwetsbaarheden hebben CVSS-scores van 4.3 tot 8.6. Een kwaadwillende kan de kwetsbaarheden misbruiken om willekeurige code uit te voeren, toegang te krijgen tot gevoelige informatie, verhoogde rechten te verkrijgen, beveiligingsmaatregelen te omzeilen of de applicatie onbeschikbaar te maken.
+
+Bij de meeste kwetsbaarheden waarmee willekeurige code kan worden uitgevoerd, is interactie van een gebruiker vereist, bijvoorbeeld door het openen van een speciaal vervaardigd PDF-bestand. Bij succesvol misbruik kan een kwaadwillende code uitvoeren met de rechten van de aangemelde gebruiker.</description>
+      <guid isPermaLink="false">NCSC-2026-0557 [1.00]</guid>
+      <pubDate>Thu, 10 Dec 2026 12:08:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0556 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Experience Manager</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0556</link>
+      <description>Adobe heeft kwetsbaarheden verholpen in Adobe Experience Manager. 
+
+De kwetsbaarheden bevinden zich in de volgende versies:
+
+- Adobe Experience Manager Cloud Service versie 2026.10.29023 en ouder;
+- Adobe Experience Manager 6.5 Service Pack 26 en ouder;
+- Adobe Experience Manager 6.5 LTS Service Pack 3 en ouder. Adobe heeft beide kwetsbaarheden als kritiek aangemerkt. Een kwaadwillende kan de kwetsbaarheden misbruiken om op afstand willekeurige code uit te voeren op het kwetsbare systeem. Voor het misbruiken van beide kwetsbaarheden is geen interactie van een gebruiker noodzakelijk. Adobe geeft aan dat er vooralsnog geen actief misbruik van de kwetsbaarheden bekend is.
+
+De meest kritieke kwetsbaarheid met kenmerk CVE-2026-141501, met een CVSS-score van 9.9, bevindt zich in de wijze waarop Adobe Experience Manager de generatie van code controleert. Voor succesvol misbruik van deze kwetsbaarheid dient een kwaadwillende te beschikken over beperkte toegangsrechten.
+
+De kwetsbaarheid met kenmerk CVE-2026-141500, met een CVSS-score van 9.0, bevindt zich in de wijze waarop Adobe Experience Manager XML External Entities (XXE) verwerkt. Voor succesvol misbruik van deze kwetsbaarheid is geen authenticatie vereist, maar dient een kwaadwillende aan specifieke voorwaarden te voldoen.
+</description>
+      <guid isPermaLink="false">NCSC-2026-0556 [1.00]</guid>
+      <pubDate>Thu, 10 Dec 2026 10:59:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0555 [1.00] [M/H] Kwetsbaarheden verholpen in meerdere Fortinet producten</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0555</link>
+      <description>Fortinet heeft kwetsbaarheden verholpen in de producten FortiWeb, FortiMail, FortiNDR, FortiRecorder, FortiVoice, FortiSIEM, FortiOS, FortiAnalyzer, FortiManager en FortiAuthenticator. De kwetsbaarheden betreffen onvoldoende authenticatie- en toegangscontroles en fouten bij de verwerking van invoer en netwerkverkeer in diverse Fortinet-producten. Een kwaadwillende kan deze problemen misbruiken om authenticatie te omzeilen, beheerdersacties uit te voeren, code of commando’s uit te voeren, gevoelige informatie te verkrijgen of toegang tot gebruikersaccounts te krijgen.
+
+Daarnaast kunnen verschillende kwetsbaarheden leiden tot overbelasting of het vastlopen van onderdelen, waardoor de dienstverlening wordt verstoord. De gevolgen en voorwaarden voor misbruik verschillen per product, versie en configuratie. Voor een deel van de kwetsbaarheden zijn geen geldige inloggegevens of gebruikersinteractie vereist.</description>
+      <guid isPermaLink="false">NCSC-2026-0555 [1.00]</guid>
+      <pubDate>Thu, 10 Dec 2026 09:10:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0554 [1.00] [M/H] Kwetsbaarheden verholpen in Drupal Webform module en andere modules</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0554</link>
+      <description>Drupal heeft kwetsbaarheden verholpen in de Drupal Webform module en diverse andere modules zoals Persistent Visitor Parameters, BankID, Spambot, Augmentor AI, Keycloak User Sync, Entity Print en Publish Content. Drupal Core is niet getroffen. Van de in totaal 31 kwetsbaarheden heeft Drupal er 12 als kritiek aangemerkt. Van de 31 kwetsbaarheden kunnen er 12 zonder voorafgaande authenticatie worden misbruikt.
+
+Een kwaadwillende kan de kwetsbaarheden misbruiken om:
+- willekeurigecode uit te voeren;
+- toegang te verkrijgen tot gevoelige gegevens;
+- gegevens te wijzigen of te verwijderen;
+- authenticatie- en autorisatiemechanismen te omzeilen;
+- gebruikersaccounts over te nemen;
+- Cross-Site Scripting-aanvallen (XSS) uit te voeren
+- Server-Side Request Forgery-aanvallen (SSRF) uit te voeren.
+
+Voor het succesvol misbruiken van een aantal kwetsbaarheden dient een kwaadwillende te beschikken over specifieke gebruikersrechten of dient de getroffen module op een specifieke wijze te zijn geconfigureerd.
+
+Voor de kwetsbaarheid met kenmerk CVE-2026-148970 is volgens Drupal een Proof of Concept beschikbaar. Een kwaadwillende kan deze kwetsbaarheid in de Webform-module zonder voorafgaande authenticatie misbruiken om, afhankelijk van de configuratie, willekeurige code uit te voeren.</description>
+      <guid isPermaLink="false">NCSC-2026-0554 [1.00]</guid>
+      <pubDate>Thu, 10 Dec 2026 08:28:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0553 [1.00] [H/H] Kwetsbaarheid verholpen in Cisco Secure Email Gateway</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0553</link>
+      <description>Cisco heeft een kwetsbaarheid verholpen in Cisco AsyncOS voor de Cisco Secure Email Gateway. De kwetsbaarheid met kenmerk CVE-2026-131530 heeft een CVSS-score van 6.5, maar is door Cisco als kritiek beoordeeld. De kwetsbaarheid betreft code-injectie in de Anti-Spam-engine en wordt veroorzaakt door onvoldoende beveiliging bij het verwerken van e-mailheaders.
+Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken door een speciaal vervaardigd e-mailbericht met kwaadaardige code in bepaalde SMTP-headers naar een kwetsbaar systeem te versturen. Succesvol misbruik kan leiden tot het uitvoeren van willekeurige commando's met rootrechten op het onderliggende besturingssysteem.
+
+Cisco heeft de kwetsbaarheid als kritiek beoordeeld omdat meerdere beveiligingsproblemen worden gecombineerd tot een aanvalsketen. Hoewel de afzonderlijke zwakke plekken volgens Cisco maximaal als Medium worden beoordeeld, kan de combinatie leiden tot het verkrijgen van rootrechten.
+Voor misbruik zijn geen geldige inloggegevens of gebruikersinteractie vereist. Succesvol misbruik kan leiden tot volledige compromittering van een kwetsbare Cisco Secure Email Gateway.
+
+Cisco meld dat de kwetsbaarheid actief wordt misbruikt.</description>
+      <guid isPermaLink="false">NCSC-2026-0553 [1.00]</guid>
+      <pubDate>Thu, 10 Dec 2026 07:33:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0552 [1.00] [H/H] Kwetsbaarheid verholpen in F5 Networks BIG-IP Access Policy Manager</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0552</link>
+      <description>F5 Networks heeft een kwetsbaarheid verholpen in BIG-IP Access Policy Manager (APM).
+
+ De kwetsbaarheid stelt een ongeauthenticeerde kwaadwillende in staat om malafide code uit te voeren. Hiertoe dient de kwaadwillende malafide netwerkverkeer naar het kwetsbare systeem te versturen en moet Virtual Desktop Infrastructure (VDI) geconfigureerd zijn.
+
+F5 Networks geeft aan dat de kwetsbaarheid actief wordt misbruikt.</description>
+      <guid isPermaLink="false">NCSC-2026-0552 [1.00]</guid>
+      <pubDate>Wed, 09 Dec 2026 15:40:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0551 [1.00] [M/H] Kwetsbaarheden verholpen in WatchGuard Fireware OS</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0551</link>
+      <description>WatchGuard heeft meerdere kwetsbaarheden verholpen in Fireware OS. De kwetsbaarheden bevinden zich in verschillende componenten van Fireware OS, waaronder de IKEv1 en IKEv2 daemon (iked), FTP en WebFTP proxy's, SIP/H.323 proxy, kernel modules (zoals FireCluster, Multi-WAN en IP Spoofing), Management Server en CLI interfaces. Aanvallers kunnen deze kwetsbaarheden misbruiken via speciaal vervaardigd netwerkverkeer of berichten, soms zonder authenticatie, om onder andere arbitrary code uit te voeren met verhoogde privileges, denial-of-service te veroorzaken, authenticatiecontroles te omzeilen, interne netwerksegmenten te benaderen, configuraties te wijzigen, en cryptografische sleutels te bemachtigen. Sommige kwetsbaarheden vereisen lokale toegang of een trusted certificaat, terwijl andere op afstand en zonder authenticatie kunnen worden geëxploiteerd. De kwetsbaarheden beïnvloeden onder meer de integriteit, beschikbaarheid en vertrouwelijkheid van het systeem en de VPN- en netwerkfunctionaliteiten van Fireware OS.</description>
+      <guid isPermaLink="false">NCSC-2026-0551 [1.00]</guid>
+      <pubDate>Wed, 09 Dec 2026 11:11:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0550 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0550</link>
+      <description>Microsoft heeft kwetsbaarheden verholpen in .NET Framework en in de Windows HTTP.sys component. De kwetsbaarheid met kenmerk CVE-2026-142748 heeft een CVSS-score van 9.8 en betreft code-injectie binnen de dynamische compilatiefunctionaliteit van ASP.NET. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om willekeurige code uit te voeren op een kwetsbare IIS-server. Hiervoor is geen gebruikersinteractie vereist.
+
+De kwetsbaarheid met kenmerk CVE-2026-145705 heeft een CVSS-score van 7.5 en betreft een out-of-bounds read in Windows HTTP.sys. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om gevoelige informatie uit het geheugen van de server uit te lezen. Onderzoekers hebben aangetoond dat onder specifieke omstandigheden cryptografische sleutels uit het configuratiebestand web.config kunnen worden verkregen, waarmee vervolgens willekeurige code op de server kan worden uitgevoerd.
+
+Microsoft heeft beveiligingsupdates uitgebracht om beide kwetsbaarheden te verhelpen. Voor CVE-2026-142748 adviseert Microsoft de toepasselijke beveiligingsupdates voor .NET Framework te installeren en getroffen servers opnieuw op te starten. Voor CVE-2026-145705 heeft Microsoft beveiligingsupdates voor de getroffen Windows-versies beschikbaar gesteld.
+
+Microsoft heeft daarnaast voor CVE-2026-142748 aanvullende beveiligingsmaatregelen gepubliceerd in de vorm van specifieke regels voor Azure Web Application Firewall (WAF). Deze maatregelen bieden aanvullende bescherming, maar vervangen de beveiligingsupdates niet. Raadpleeg het MSRC-portaal voor aanvullende informatie. 
+
+Voor CVE-2026-142748 zijn exploitpogingen waargenomen. Daarnaast is publieke exploitcode beschikbaar. Het NCSC verwacht op korte termijn meer pogingen tot misbruik van deze kwetsbaarheid. 
+</description>
+      <guid isPermaLink="false">NCSC-2026-0550 [1.00]</guid>
+      <pubDate>Wed, 09 Dec 2026 10:20:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0549 [1.00] [M/H] Kwetsbaarheden verholpen in Ivanti IT Service Management en Virtual Traffic Manager</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0549</link>
+      <description>Ivanti heeft kwetsbaarheden verholpen in Ivanti IT Service Management en Ivanti Virtual Traffic Manager. In Ivanti IT Service Management versies eerder dan 2026.3.1.3, inclusief bepaalde on-premises implementaties, bestaat een deserialisatiekwetsbaarheid die het mogelijk maakt voor niet-geauthenticeerde aanvallers om op afstand willekeurige code uit te voeren. Daarnaast is er een SQL-injectie kwetsbaarheid aanwezig in dezelfde versies, waarbij geauthenticeerde aanvallers op afstand willekeurige SQL-queries kunnen uitvoeren tegen de backend database, wat kan leiden tot ongeautoriseerde datamanipulatie of -onthulling. Voor Ivanti Virtual Traffic Manager versies eerder dan 22.9R7 is er een kwetsbaarheid die het mogelijk maakt voor niet-geauthenticeerde aanvallers om de administrator authenticatie te omzeilen en volledige administratieve toegang te verkrijgen. Tevens is er een OS command injection kwetsbaarheid in deze versies, waarbij geauthenticeerde beheerders op afstand willekeurige besturingssysteemcommando's kunnen uitvoeren via onvoldoende inputvalidatie in de managementinterface. Verder bevat de Windows Narrator component een authenticatiebypass kwetsbaarheid die fysieke toegang vereist en het mogelijk maakt om privileges te verhogen door een alternatieve authenticatiepad te gebruiken.</description>
+      <guid isPermaLink="false">NCSC-2026-0549 [1.00]</guid>
+      <pubDate>Wed, 09 Dec 2026 09:22:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0548 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe ColdFusion</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0548</link>
+      <description>Adobe heeft meerdere kwetsbaarheden verholpen in Adobe ColdFusion. De kwetsbaarheden in Adobe ColdFusion omvatten onder andere XML External Entity (XXE) problemen, improper input validatie, incorrecte autorisatie, path traversal, reflected Cross-Site Scripting (XSS), code injection, Cross-Site Request Forgery (CSRF), deserialisatie van onbetrouwbare data, informatie-exposure, kwetsbaarheden in sessiecookie-instellingen, Server-Side Request Forgery (SSRF) en een time-of-check to time-of-use (TOCTOU) race condition. 
+
+Deze kwetsbaarheden maken het mogelijk voor aanvallers om zonder gebruikersinteractie of met minimale gebruikersinteractie arbitrary code uit te voeren, privileges te escaleren, ongeautoriseerde toegang te verkrijgen tot gevoelige bestanden en interne resources, en kwaadaardige scripts uit te voeren in de context van gebruikerssessies. Sommige kwetsbaarheden vereisen dat een gebruiker een speciaal vervaardigde URL bezoekt of een kwaadaardig bestand opent, terwijl andere kunnen worden misbruikt zonder enige gebruikersinteractie. De kwetsbaarheden beïnvloeden verschillende componenten en mechanismen binnen ColdFusion, zoals XML-verwerking, codegeneratie, inputvalidatie, autorisatiecontroles, sessiebeheer en server-side request handling. 
+
+De exploitatie van deze kwetsbaarheden kan leiden tot ongeautoriseerde toegang tot vertrouwelijke informatie, manipulatie van systeemgedrag, en het omzeilen van beveiligingsmaatregelen binnen ColdFusion-omgevingen.</description>
+      <guid isPermaLink="false">NCSC-2026-0548 [1.00]</guid>
+      <pubDate>Wed, 09 Dec 2026 09:21:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0547 [1.00] [M/H] Kwetsbaarheden verholpen in Google Android</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0547</link>
+      <description>Google heeft meerdere kwetsbaarheden verholpen in diverse Android-componenten. De kwetsbaarheden betreffen voornamelijk fouten in permissiecontroles, logica- en synchronisatiefouten, race conditions, onjuiste inputvalidatie, use-after-free-condities en geheugenbeschadiging. Deze fouten maken het mogelijk voor een aanvaller met lokale toegang om zonder extra privileges of gebruikersinteractie privileges te escaleren, informatie te lekken, of denial-of-service te veroorzaken. Sommige kwetsbaarheden kunnen ook op afstand worden misbruikt zonder gebruikersinteractie, wat kan leiden tot privilege-escalatie, code-executie of systeemcompromis.</description>
+      <guid isPermaLink="false">NCSC-2026-0547 [1.00]</guid>
+      <pubDate>Wed, 09 Dec 2026 09:19:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0546 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Dynamics</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0546</link>
+      <description>Microsoft heeft kwetsbaarheden verholpen in diverse Dynamics componenten. Een kwaadwillende kan de kwetsbaarheden misbruiken om aanvallen uit te voeren die kunnen leiden tot de categorieën schade zoals benoemd in onderstaande tabel:
+
+```
+|------------------|------|-------------------------------------|
+| CVE-ID           | CVSS | Impact                              |
+|------------------|------|-------------------------------------|
+| CVE-2026-134143  | 8.80 | Uitvoeren van willekeurige code     | 
+| CVE-2026-134144  | 8.80 | Uitvoeren van willekeurige code     | 
+|------------------|------|-------------------------------------|
+
+```</description>
+      <guid isPermaLink="false">NCSC-2026-0546 [1.00]</guid>
+      <pubDate>Wed, 09 Dec 2026 07:11:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0545 [1.01] [M/H] Kwetsbaarheden verholpen in Microsoft System Center</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0545</link>
+      <description>Microsoft heeft kwetsbaarheden verholpen in System Center.
+
+ Een kwaadwillende kan de kwetsbaarheden misbruiken om aanvallen uit te voeren die kunnen leiden tot de categorieën schade zoals benoemd in onderstaande tabel:
+
+```
+|------------------|------|-------------------------------------|
+| CVE-ID           | CVSS | Impact                              |
+|------------------|------|-------------------------------------|
+| CVE-2026-135332  | 9.80 | Uitvoeren van willekeurige code     | 
+| CVE-2026-125568  | 8.60 | Denial-of-Service                   | 
+|------------------|------|-------------------------------------|
+```</description>
+      <guid isPermaLink="false">NCSC-2026-0545 [1.01]</guid>
+      <pubDate>Tue, 08 Dec 2026 20:20:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0544 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Developer Tools</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0544</link>
+      <description>Microsoft heeft kwetsbaarheden verholpen in diverse Developer Tools. Een kwaadwillende kan de kwetsbaarheden misbruiken om aanvallen uit te voeren die kunnen leiden tot de categorieën schade zoals benoemd in onderstaande tabel.
+
+De vereiste voorwaarden voor succesvol misbruik verschillen per kwetsbaarheid. Afhankelijk van de kwetsbaarheid kan misbruik gebruikersinteractie vereisen, zoals het openen of verwerken van een malafide bronbestand, of plaatsvinden via een kwetsbare applicatie of dienst.
+
+```
+|------------------|------|-------------------------------------|
+| CVE-ID           | CVSS | Impact                              |
+|------------------|------|-------------------------------------|
+| CVE-2026-139933  | 9.10 | Voordoen als andere gebruiker       | 
+| CVE-2026-135352  | 9.80 | Uitvoeren van willekeurige code     | 
+| CVE-2026-142748  | 9.80 | Uitvoeren van willekeurige code     | 
+| CVE-2026-130223  | 8.80 | Verkrijgen van verhoogde rechten    | 
+| CVE-2026-122789  | 8.80 | Uitvoeren van willekeurige code     | 
+| CVE-2026-139931  | 8.80 | Uitvoeren van willekeurige code     | 
+|------------------|------|-------------------------------------|
+```</description>
+      <guid isPermaLink="false">NCSC-2026-0544 [1.00]</guid>
+      <pubDate>Tue, 08 Dec 2026 19:28:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0543 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft SQL Server</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0543</link>
+      <description>Microsoft heeft kwetsbaarheden verholpen in diverse componenten van SQL Server.
+
+ Een kwaadwillende kan de kwetsbaarheden misbruiken om aanvallen uit te voeren die kunnen leiden tot de categorieën schade zoals benoemd in onderstaande tabel.
+
+```
+|------------------|------|-------------------------------------|
+| CVE-ID           | CVSS | Impact                              |
+|------------------|------|-------------------------------------|
+| CVE-2026-124234  | 8.80 | Uitvoeren van willekeurige code     | 
+| CVE-2026-124237  | 8.80 | Verkrijgen van verhoogde rechten    | 
+| CVE-2026-124240  | 8.80 | Uitvoeren van willekeurige code     | 
+| CVE-2026-124242  | 8.80 | Verkrijgen van verhoogde rechten    | 
+| CVE-2026-133380  | 8.80 | Verkrijgen van verhoogde rechten    | 
+| CVE-2026-133384  | 8.80 | Verkrijgen van verhoogde rechten    | 
+| CVE-2026-133392  | 8.80 | Uitvoeren van willekeurige code     | 
+| CVE-2026-134071  | 8.80 | Verkrijgen van verhoogde rechten    | 
+| CVE-2026-134081  | 8.80 | Verkrijgen van verhoogde rechten    | 
+| CVE-2026-134096  | 8.80 | Verkrijgen van verhoogde rechten    | 
+| CVE-2026-134100  | 8.80 | Uitvoeren van willekeurige code     | 
+| CVE-2026-134102  | 8.80 | Verkrijgen van verhoogde rechten    | 
+| CVE-2026-134103  | 8.80 | Uitvoeren van willekeurige code     | 
+| CVE-2026-134115  | 8.80 | Uitvoeren van willekeurige code     | 
+| CVE-2026-142732  | 8.80 | Verkrijgen van verhoogde rechten    | 
+| CVE-2026-142762  | 8.80 | Uitvoeren van willekeurige code     | 
+| CVE-2026-67634   | 8.80 | Uitvoeren van willekeurige code     | 
+| CVE-2026-67640   | 8.80 | Uitvoeren van willekeurige code     | 
+|------------------|------|-------------------------------------|
+
+```</description>
+      <guid isPermaLink="false">NCSC-2026-0543 [1.00]</guid>
+      <pubDate>Tue, 08 Dec 2026 19:24:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0542 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Azure</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0542</link>
+      <description>Microsoft heeft meerdere kwetsbaarheden verholpen in diverse Azure componenten. Een kwaadwillende kan de kwetsbaarheden misbruiken om aanvallen uit te voeren die kunnen leiden tot de categorieën schade, zoals genoemd in onderstaande tabel.
+
+```
+|------------------|------|-------------------------------------|
+| CVE-ID           | CVSS | Impact                              |
+|------------------|------|-------------------------------------|
+| CVE-2026-139934  | 9.80 | Verkrijgen van verhoogde rechten    | 
+| CVE-2026-136558  | 9.90 | Verkrijgen van verhoogde rechten    | 
+| CVE-2026-44816   | 9.90 | Verkrijgen van verhoogde rechten    | 
+| CVE-2026-45493   | 9.90 | Uitvoeren van willekeurige code     | 
+| CVE-2026-96240   | 9.90 | Verkrijgen van verhoogde rechten    | 
+|------------------|------|-------------------------------------|
+
+```</description>
+      <guid isPermaLink="false">NCSC-2026-0542 [1.00]</guid>
+      <pubDate>Tue, 08 Dec 2026 19:22:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0541 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Office</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0541</link>
+      <description>Microsoft heeft kwetsbaarheden verholpen in diverse Office producten.
+
+ Een kwaadwillende kan de kwetsbaarheden misbruiken om aanvallen uit te voeren die kunnen leiden tot de categorieën schade, zoals genoemd in onderstaande tabel.
+
+```
+|------------------|------|-------------------------------------|
+| CVE-ID           | CVSS | Impact                              |
+|------------------|------|-------------------------------------|
+| CVE-2026-130196  | 9.80 | Uitvoeren van willekeurige code     | 
+| CVE-2026-136562  | 9.80 | Uitvoeren van willekeurige code     | 
+| CVE-2026-141666  | 9.80 | Uitvoeren van willekeurige code     | 
+| CVE-2026-130095  | 9.80 | Uitvoeren van willekeurige code     | 
+| CVE-2026-130098  | 9.80 | Uitvoeren van willekeurige code     | 
+| CVE-2026-130134  | 9.80 | Uitvoeren van willekeurige code     | 
+| CVE-2026-131664  | 9.80 | Uitvoeren van willekeurige code     | 
+|------------------|------|-------------------------------------|
+```</description>
+      <guid isPermaLink="false">NCSC-2026-0541 [1.00]</guid>
+      <pubDate>Tue, 08 Dec 2026 19:17:22 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

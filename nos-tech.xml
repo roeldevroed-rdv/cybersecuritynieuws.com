@@ -1,0 +1,437 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet href="/public/style.xsl" type="text/xsl"?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:dcterms="http://purl.org/dc/terms/" version="2.0">
+  <channel>
+    <title><![CDATA[NOS Tech]]></title>
+    <link><![CDATA[https://nos.nl]]></link>
+    <description><![CDATA[NOS Tech]]></description>
+    <language>nl</language>
+    <copyright>Copyright NOS</copyright>
+    <pubDate>Sat, 12 Dec 2026 12:02:31 +0100</pubDate>
+    <webMaster>digitalemediatechniek@nos.nl (NOS Digitale Media)</webMaster>
+    <item>
+      <title><![CDATA[Van Bill Gates tot Harry en Meghan: miljoenen paspoortgegevens gelekt door hack]]></title>
+      <link>https://nos.nl/l/2643343</link>
+      <description><![CDATA[
+        <p>De persoonsgegevens van tal van politici, leden van koninklijke huizen en andere beroemdheden liggen op straat. Dat is het werk van de Amerikaanse beveiligingsonderzoeker Eaton Zveare. Hij zegt toegang te hebben gekregen tot de paspoortgegevens van miljoenen mensen door in te breken in de immigratie- en douanesystemen van zes landen. Om de ernst van de beveiligingslekken aan te tonen, publiceerde hij afbeeldingen van de persoonsgegevens.</p>
+        <p>Zveare, die zichzelf omschrijft als ethisch hacker, presenteerde zijn onderzoek <em>God Mode at the Border</em> gisteren op de cybersecurityconferentie <a href="https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/">Black Hat Europe</a> in Londen. Ook lichtte hij zijn bevindingen toe in een uitgebreid bericht op <a href="https://eaton-works.com/2026/12/10/god-mode-at-the-border/#worlds-elite-exposed">zijn eigen blog</a>. De Nigeriaanse regering <a href="https://x.com/nigimmigration/status/2131154665710727310">heeft inmiddels bevestigd</a> dat er sprake is geweest van een grootschalig lek in de database.</p>
+        <p>De Amerikaan zegt het afgelopen jaar te zijn binnengedrongen in de systemen van Nigeria, Zambia, Fiji, Ethiopië, Sri Lanka en Ghana. Hij kwam de kwetsbaarheden in Nigeria op het spoor na zoekopdrachten via zoekmachine Bing. "Ik was geschokt hoe gemakkelijk het was om binnen te komen", zegt hij daarover.</p>
+        <p>De beveiligingsproblemen in dat land waren volgens Zveare zo talrijk dat hij zijn volledige presentatie tijdens de Black Hat-conferentie eraan had kunnen wijden.</p>
+        <h2>Tal van beroemdheden</h2>
+        <p>Op zijn blog deelt Zveare onder meer afbeeldingen van de paspoorten van de Franse president Emmanuel Macron, de Indiase premier Narendra Modi, EU-buitenlandchef Kaja Kallas, Microsoft-oprichter Bill Gates en OpenAI-topman Sam Altman. OpenAI heeft inmiddels bevestigd dat Altman getroffen is en een nieuw paspoort heeft.</p>
+        <p>Ook de gegevens van de Britse prins Harry en zijn vrouw Meghan, de Deense koningin Mary, de Zweedse kroonprinses Victoria en de Britse nationale veiligheidsadviseur Jonathan Powell heeft Zveare gepubliceerd. De Britse premier Andy Burnham zei tijdens een werkbezoek tegen de BBC dat de hack gevolgen heeft voor de Britse veiligheid en dat het ministerie van Binnenlandse Zaken onderzoek doet.</p>
+        <p>De lijst met getroffen prominenten is volgens Zveare verre van compleet. "Er zijn er nog veel meer te vinden als je zoekt naar beroemde mensen die Nigeria bezochten, of als je de persberichten van de overheid bekijkt."</p>
+        <p>Op basis van de door Zveare gedeelde data deed de Duitse <a href="https://www.tagesschau.de/investigativ/br-recherche/einreise-sicherheitsluecken-100.html">publieke omroep ARD</a> zelf onderzoek. Daaruit bleek dat ook gegevens van tal van Duitse hooggeplaatste politici op straat liggen. Het gaat onder anderen om bondspresident Steinmeier, Bondsdagvoorzitter Klöckner, minister Wadephul van Buitenlandse Zaken en oud-bondskanselier Scholz.</p>
+        <p>Tegenover de ARD hebben meerdere Duitse politici de authenticiteit van de gegevens bevestigd. De Duitse binnenlandse inlichtingendienst houdt er rekening mee dat buitenlandse diensten de gelekte gegevens verzamelen en analyseren. De persoonsgegevens kunnen volgens de dienst worden gebruikt voor cyberaanvallen, spionage, sabotage en informatiemanipulatie.</p>
+        <h2>Alle lekken gedicht</h2>
+        <p>Zveare begon vorig jaar al met het informeren van de betrokken landen. Inmiddels zijn alle door hem ontdekte beveiligingslekken gedicht, zegt hij <a href="https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data">tegen technologiewebsite TechCrunch</a>. Ook de nationale cybersecuritydienst van Fiji bevestigt dat de gemelde beveiligingsproblemen zijn verholpen. Sri Lanka onderzoekt of er persoonsgegevens zijn gelekt.</p>
+        <p>Al langer waarschuwen overheden voor de snel toenemende risico's op het gebied van cyberbeveiliging, mede door de opkomst van kunstmatige intelligentie. Zveare benadrukt dat hij bij zijn onderzoek geen gebruik heeft gemaakt van AI.</p>
+        <p>Met de publicatie wil hij laten zien hoe kwetsbaar systemen zijn waarin de persoonsgegevens van miljarden mensen worden opgeslagen en dat de risico's van zulke beveiligingslekken niet alleen theoretisch hoeven te zijn. "Dit is zeer reëel", zegt hij tegen de BBC. "Dit is wat er bloot kwam te liggen. Dit is waaraan gewone mensen blootgesteld hadden kunnen worden."</p>]]></description>
+      <enclosure type="image/webp" url="https://images.cdn.nos.nl/2/H/F/e/J/6/CmtU1bDGxkFjaswEjBighvrEzj1Vgw2V52jKBKv/8x4x1904x1071-1024x576.webp"/>
+      <pubDate>Fri, 11 Dec 2026 15:15:56 +0100</pubDate>
+      <guid isPermaLink="true">https://nos.nl/l/2643343</guid>
+    </item>
+    <item>
+      <title><![CDATA[Prijzenregen voor GTA VI bij Game Awards, ook uitgeroepen tot game van het jaar]]></title>
+      <link>https://nos.nl/l/2643292</link>
+      <description><![CDATA[
+        <p><em>Grand Theft Auto VI</em> heeft de Game Awards gedomineerd door acht prijzen in de wacht te slepen. Ook de belangrijkste prijs, die voor game van het jaar, werd door het spel gewonnen.</p>
+        <p>Het is voor het eerst dat gamemaker Rockstar Games ook de belangrijkste gameprijs wint. In 2018 won Rockstar met <em>Red Dead Redemption 2</em> vier prijzen, maar ging de prijs voor beste game <a href="https://nos.nl/artikel/2262400-god-of-war-en-red-dead-redemption-2-in-de-prijzen-bij-the-game-awards">naar <em>God of War</em></a>. De <a href="https://www.youtube.com/watch?v=2BzzL39yxYU">Game Awards</a>, zeg maar de Oscars van de game-industrie, werden vannacht in Los Angeles voor de dertiende keer uitgereikt.</p>
+        <p>"Het was het feestje van <em>GTA</em>. Ze zaten boven alles en iedereen", zegt gamejournalist Len Maessen. Volgens haar maakte vooral geld het verschil bij de belangrijkste prijsuitreiking binnen de game-industrie: andere gameontwikkelaars konden niet tippen aan het budget van naar schatting 1,5 miljard dollar dat Rockstar voor <em>GTA VI</em> had.</p>
+        <p>"Ergens voelt het een beetje oneerlijk misschien, dit jaar hebben we in de niche namelijk best veel bijzondere games gezien", zegt Maessen. Ze wijst onder meer op de winnaar in de categorie beste rollenspel, <em>The Blood of Dawnwalker</em>, en op titels van de Japanse gamemaker Capcom.</p>
+        <h2>Acht van de negen prijzen</h2>
+        <p><em>GTA VI </em>was in negen categorieën genomineerd. Naast de prijs voor beste game won het spel onder meer de prijzen voor beste verhaal, beste regie en beste muziek. Ook de publieksprijs ging naar de game uit de <em>Grand Theft Auto</em>-serie.</p>
+        <p>Manni L. Perez, die hoofdpersonage Lucia Caminos vertolkt, won de publieksprijs voor haar acteerprestaties. Ze kreeg een staande ovatie van het publiek. Alleen in de categorie beste artistieke vormgeving viste Rockstar achter het net: die ging naar <em>The Legend of Zelda: Ocarina of Time</em> van Nintendo.</p>
+        <p>Ondanks de prijzenregen brak Rockstar vannacht niet het record voor de meeste prijzen tijdens één editie. Bij de Game Awards van vorig jaar won de game <em>Clair Obscur: Expedition 33</em> <a href="https://nos.nl/artikel/2594258-clair-obscur-expedition-33-recordwinnaar-game-awards-met-negen-prijzen">liefst negen prijzen</a>. Toch is <em>GTA VI</em> met tien prijzen in totaal de meest bekroonde game in de geschiedenis van de Game Awards. Zowel in 2024 als in 2025 werd het spel uitgeroepen tot de game waar het meest naar werd uitgekeken.</p>
+        <p>Bij het in ontvangst nemen van de belangrijkste prijs benadrukte Rob Nelson, hoofd ontwikkeling bij Rockstar Games, dat gamemakers voldoende tijd en middelen moeten krijgen om kwalitatief goede games te ontwikkelen die mensen in hun eentje kunnen spelen. "Wat alle genomineerde games in deze categorie vanavond gemeen hebben, is dat mensen nog steeds behoefte hebben aan geweldige singleplayer-ervaringen", zei Nelson verder.</p>
+        <h2>Recordomzet</h2>
+        <p><em>Grand Theft Auto VI</em> verscheen op 19 november, dertien jaar nadat de voorganger <em>GTA V</em> uitkwam. Volgens Rockstar waren er voor de officiële lancering al 32,5 miljoen exemplaren verkocht. Op de eerste verkoopdag werd <a href="https://nos.nl/artikel/2640349-maker-gta-vi-recordomzet-na-eerste-verkoopdag-van-3-8-miljard-dollar">een recordomzet</a> van 3,79 miljard dollar (omgerekend 3,46 miljard euro) behaald.</p>
+        <p>In <em>GTA VI</em> staat het criminele duo Lucia en Jason, een soort Bonnie en Clyde, centraal. Het spel speelt zich af in de fictieve staat Leonida, gebaseerd op de Amerikaanse staat Florida, met de stad Vice City als variant op Miami. Naast het plegen van misdrijven kunnen spelers vrij rondrijden, winkelen of bijvoorbeeld naar de sportschool gaan.</p>
+        <p>Ook was er tijdens de prijsuitreiking aandacht voor de oorlog in Gaza. Jake Strasser, ontwikkelaar van <em>Big Walk</em>, dat onder meer een prijs won in de categorie games met maatschappelijke impact, riep op tot een boycot van Xbox-games. Dat deed hij vanwege de zakelijke banden die Microsoft, het bedrijf achter Xbox, met het Israëlische ministerie van Defensie onderhoudt. Hij riep <a href="https://www.youtube.com/watch?v=if594p-3nQk">"Free Palestine"</a>, waarop een langdurig applaus volgde.</p>
+        <p>De Game Awards worden jaarlijks ook aangegrepen om nieuwe games aan te kondigen. Onder de aanwezigen waren onder anderen Giancarlo Esposito, Lady Gaga en Keanu Reeves. Lady Gaga verraste het publiek met de aankondiging dat ze een personage zal vertolken in de in 2028 te verschijnen game <em><a href="https://www.youtube.com/watch?v=ep9S983_0yk">The Witcher 4</a></em>.</p>]]></description>
+      <enclosure type="image/webp" url="https://images.cdn.nos.nl/3/A/h/n/J/e/jzJAVg5tNGXwbfKRJBXvihK8SuqJayAq23V4Ft/8x193x3984x2241-1024x576.webp"/>
+      <pubDate>Fri, 11 Dec 2026 09:45:53 +0100</pubDate>
+      <guid isPermaLink="true">https://nos.nl/l/2643292</guid>
+    </item>
+    <item>
+      <title><![CDATA[Waarschuwing: hackers misbruiken ernstig lek in Microsoft-software voor bedrijven]]></title>
+      <link>https://nos.nl/l/2643247</link>
+      <description><![CDATA[
+        <p>Hackers proberen op grote schaal misbruik te maken van een ernstig beveiligingslek in software van Microsoft. Het Nationaal Cyber Security Centrum (NCSC) waarschuwt bedrijven voor de kwetsbaarheid en adviseert om snel maatregelen te nemen.</p>
+        <p>Het lek zit in Microsoft .NET en Windows HTTP.sys. Dat is software die bedrijven en andere organisaties gebruiken om websites, online applicaties en digitale diensten te laten draaien. Hackers kunnen via het lek op afstand toegang krijgen tot servers, zonder dat ze daarvoor een wachtwoord nodig hebben. Eenmaal binnen kunnen ze onder meer gegevens stelen en schadelijke software installeren.</p>
+        <p>Voor consumenten vormt het lek niet direct een bedreiging. Wel kunnen zij indirect worden geraakt, bijvoorbeeld als hackers persoonsgegevens buitmaken bij bedrijven waarvan ze klant zijn. Dat is de afgelopen tijd al meermaals voorgekomen.</p>
+        <h2>Updaten niet voldoende</h2>
+        <p>Microsoft heeft dinsdag een beveiligingsupdate uitgebracht om het lek te verhelpen. Bedrijven die deze update nog niet hebben geïnstalleerd, zijn mogelijk kwetsbaar.</p>
+        <p>Maar volgens het NCSC is alleen updaten niet voldoende. Hackers kunnen namelijk al zijn binnengedrongen en toegang hebben gekregen tot onder meer beveiligingssleutels. Daarmee kunnen ze ook na het installeren van de update opnieuw toegang krijgen.</p>
+        <p>Daarom adviseert het NCSC om de systemen na update ook opnieuw op te starten, te controleren of er misbruik is gemaakt en eventueel een IT-dienstverlener in te schakelen.</p>
+        <h2>Nog veel onduidelijk</h2>
+        <p>Volgens cybersecuritybedrijf Huntress zouden inmiddels zo'n 3000 organisaties zijn getroffen. Het is nog onduidelijk wat hackers bij deze organisaties precies hebben gedaan met de kwetsbaarheden en wat de mogelijke gevolgen zijn.</p>]]></description>
+      <enclosure type="image/webp" url="https://images.cdn.nos.nl/2/E/Z/r/m/i/WQLx3vxMPHwyZKxh5JcL6XJnP87jDR8YJnujEYu/8x243x3984x2241-1024x576.webp"/>
+      <pubDate>Thu, 10 Dec 2026 22:17:26 +0100</pubDate>
+      <guid isPermaLink="true">https://nos.nl/l/2643247</guid>
+    </item>
+    <item>
+      <title><![CDATA[Waarom een Amerikaans wetsvoorstel de Nederlandse chipmachinemaker ASML pijn doet]]></title>
+      <link>https://nos.nl/l/2643209</link>
+      <description><![CDATA[
+        <p>Minister Sjoerd Sjoerdsma (Buitenlandse Handel) probeert vandaag op het aller-allerlaatste moment te voorkomen dat een Amerikaans wetsvoorstel wordt aangenomen. De wet kan grote gevolgen hebben voor de Nederlandse chipmachinemaker ASML, die daardoor veel moeilijker zaken kan doen in China.</p>
+        <p>Sjoerdsma <a href="https://nos.nl/artikel/2643093-minister-sjoerdsma-ziet-weinig-kans-om-amerikaanse-anti-asml-wet-tegen-te-houden">zei gisteren</a> in Washington dat hij de kans dat de wet wordt aangenomen inschat op "meer dan 90 procent". In het openbaar is hij het vooral die zijn onvrede uitspreekt. Wat zegt ASML zelf eigenlijk? Het bedrijf noemt drie redenen waarom de zogeheten MATCH Act schadelijk is voor het bedrijf: geld, innovatie en de concurrentiepositie op lange termijn.</p>
+        <h2>Schade van miljarden euro's</h2>
+        <p>Allereerst zijn er directe gevolgen voor de omzet van ASML als het bedrijf geen zaken meer kan doen in China. Het land is een belangrijke markt voor het bedrijf, zei financieel topman Roger Dassen eerder dit jaar in een <a href="https://www.bnr.nl/nieuws/tech-innovatie/10616175/asml-topman-roger-dassen-noemt-amerikaanse-match-act-draconische-maatregel">podcast</a> van BNR.</p>
+        <p>ASML verwacht dit jaar een omzet van 44 of 45 miljard euro, waarvan 20 procent uit China. "Dat sommetje is snel gemaakt", zei Dassen. Als ASML onder de huidige omstandigheden helemaal geen zaken meer mag doen in China, zou de schade dus neerkomen op ongeveer 9 miljard euro.</p>
+        <h2>Minder vernieuwing mogelijk</h2>
+        <p>Dat heeft gevolgen voor de groei van het bedrijf, zei ASML-lobbyist Sebastian Reyn gisteren in de Tweede Kamer. Hij was daar omdat Kamerleden informatie wilden over de handelsrelatie met China.</p>
+        <p>Voor ASML is "het allerbelangrijkste" dat het bedrijf technologisch leider blijft, zei Reyn. "Daarvoor is nodig dat we blijven innoveren." Hij wees erop dat voor vernieuwing geld nodig is, dat deels afkomstig is van de omzet die ASML in China haalt.</p>
+        <p>Het Veldhovense bedrijf investeert jaarlijks miljarden euro's in onderzoek en ontwikkeling. Het geld gaat voornamelijk naar de ontwikkeling van de nieuwste ASML-machines. Dat zijn machines die werken met <a href="https://nos.nl/artikel/2319764-hoe-asml-een-grote-gok-waagde-en-daarmee-monopolist-werd">EUV-technologie</a>. ASML is het enige bedrijf ter wereld dat chipmachines met deze technologie kan maken.</p>
+        <p>ASML mag de EUV-machines al niet in China verkopen. De inkomsten uit dat land komen van een oude generatie: DUV-machines. Toch is dat een belangrijke inkomstenbron voor ASML: de DUV-machines worden vooral aan Chinese chipmakers verkocht.</p>
+        <p>"China is de belangrijkste DUV-markt ter wereld", zei Reyn. Het zijn machines waarmee chips gemaakt kunnen worden die vooral terechtkomen in alledaagse producten zoals broodroosters, elektrische tandenborstels en auto's, zei hij. Maar de chips kunnen ook gebruikt worden voor een militair doel.</p>
+        <p>Dat is voor de voorstanders van de MATCH Act een belangrijk punt. De Amerikaanse politici noemen het een kwestie van nationale veiligheid om de toegang tot chiptechnologie voor Chinese bedrijven en het Chinese leger dwars te zitten.</p>
+        <h2>Risico op Chinese concurrentie</h2>
+        <p>Als ASML geen zaken meer kan doen in China, kan dat uiteindelijk juist het tegenovergestelde resultaat hebben, zegt het bedrijf. Als China ook geen toegang meer heeft tot DUV-chipmachines, zal het land alleen maar harder werken om chiptechnologie zelf verder te ontwikkelen.</p>
+        <p>"Het risico is dat deze technologie op een gegeven moment gaat concurreren met de technologie die we hier hebben", zei ASML-topman Christophe Fouquet vorige maand tegen de Amerikaanse nieuwssite <a href="https://www.semafor.com/article/11/25/2026/asml-makes-the-case-for-selling-chips-to-china">Semafor</a>.</p>
+        <p>De afgelopen dertig jaar komt bijna honderd procent van de chipmachines die in China wordt verkocht van ASML, zei Fouquet. "Dat betekent dat ze geaccepteerd hebben dat ze afhankelijk zijn van onze technologie, in de veronderstelling dat ze er toegang toe hadden."</p>
+        <p>"De enige reden waarom dat zou kunnen veranderen, is de overtuiging daar dat ze er geen toegang toe hebben. En dan is er natuurlijk geen andere keuze om te proberen om iets anders te ontwikkelen. Ik vind dat gewoon logisch. Als wij in hun schoenen stonden, zouden we denk ik precies hetzelfde doen."</p>
+        <h2>Waardoor de MATCH Act een Nederlands bedrijf kan raken</h2>
+        <p>De MATCH Act is onderdeel van de Amerikaanse defensiebegroting, die waarschijnlijk binnenkort wordt aangenomen. De wet is zo ontworpen dat de Verenigde Staten kan bepalen of het Nederlandse bedrijf ASML zijn machines kan verkopen in China. Dat komt omdat in ASML-machines ook Amerikaanse technologie is verwerkt.</p>]]></description>
+      <enclosure type="image/webp" url="https://images.cdn.nos.nl/6/2/T/L/g/b/Q5yX9g9FimfkS1X2EbiZ2Fmv5KfSdvFzG4Pzwyz/8x212x3984x2241-1024x576.webp"/>
+      <pubDate>Thu, 10 Dec 2026 17:41:24 +0100</pubDate>
+      <guid isPermaLink="true">https://nos.nl/l/2643209</guid>
+    </item>
+    <item>
+      <title><![CDATA[Ligging waterstofleidingen Maasvlakte eenvoudig online te vinden]]></title>
+      <link>https://nos.nl/l/2643173</link>
+      <description><![CDATA[
+        <p>De ligging van pijpleidingen met waterstofgas op de Maasvlakte is eenvoudig te achterhalen, blijkt uit onderzoek van de NOS. Politie en Openbaar Ministerie <a href="https://nos.nl/artikel/2643096-politie-en-om-onderzoeken-mogelijke-opzet-bij-waterstofbrand-maasvlakte-rotterdam">onderzoeken</a> inmiddels of er sprake was van opzet bij de waterstofbrand op de Maasvlakte van begin deze week.</p>
+        <p>Kwaadwillenden kunnen met weinig moeite achterhalen waar kabels liggen, hoe diep onder de grond en hoe dik de wand van leidingen is.</p>
+        <p>De gegevens zijn te vinden in openbare bronnen waar ook informatie over andere soorten leidingen en kabels te vinden is. In die data is nauwkeurig aangegeven welke leidingen waterstof bevatten.</p>
+        <p>"Dit past niet in het huidige tijdsbeeld. Je moet het kwaadwillenden in elke stap zo moeilijk mogelijk maken om ergens misbruik van te maken", zegt Bart van den Berg, die bij Instituut Clingendael onderzoek doet naar veiligheid en defensie. "Daar hoort ook bij dat je dit soort informatie niet te makkelijk vindbaar maakt."</p>
+        <p>De data zijn gepubliceerd door het ministerie van Infrastructuur en Waterstaat. De gedachte is dat burgers zelf informatie moeten kunnen opzoeken over de veiligheid en het leefklimaat in hun buurt. Ook voor bedrijven die bijvoorbeeld in de grond willen graven of bij hulpdiensten tijdens incidenten is het belangrijk om te kunnen zien waar de leidingen liggen, stelt het ministerie.</p>
+        <p>"Het is mogelijk dat ontwikkelingen zoals die van deze week leiden tot een andere afweging", laat het ministerie weten in een schriftelijke reactie. De Gasunie, die het waterstofnetwerk coördineert, wil niet reageren op vragen van de NOS.</p>
+        <h2>Nadrukkelijk op tafel</h2>
+        <p>Of er bij de waterstofbrand op de Maasvlakte sprake is van opzet, is nog niet zeker. Het scenario <a href="https://nos.nl/artikel/2643156-kabinet-scenario-dat-ande%E2%89%88-land-achter-waterstoflek-zit-nadrukkelijk-op-tafel">ligt</a> volgens minister Van Weel van Justitie en Veiligheid "nadrukkelijk op tafel". "We hebben meer van dit soort acties gezien de laatste tijd."</p>
+        <p>De data staan online zodat omwonenden bijvoorbeeld kunnen zien welke gevaarlijke leidingen er in hun buurt liggen. Ook in andere landen gebeurt dat vaak. In Duitsland <a href="https://www.zfk.de/politik/regulierung/netzdaten-transparenz-kritische-infrastruktur-gestufte-zugaenge">wil</a> de bondsregering de toegang daartoe inperken. In de Verenigde Staten <a href="https://www.govexec.com/technology/2001/10/agencies-pull-sensitive-information-from-web-sites/10277/">gebeurde</a> dat al na de aanslagen van 11 september 2001.</p>
+        <p>"We komen uit een periode waarin het min of meer standaard was om dit soort informatie openbaar te maken", zegt Rowin Jansen, universitair docent veiligheidsrecht aan de Radboud Universiteit. "Nu zien we dat dit soort informatie kan worden misbruikt. Kwaadwillenden kunnen proberen om de samenleving ermee te ontwrichten."</p>
+        <p>De Open State Foundation, die zich inzet voor toegang tot informatie van de overheid, waarschuwt dat de balans ook niet moet doorslaan. "Deze gegevens zijn met een reden openbaar. Inwoners moeten kunnen weten welke risico's zij in hun eigen leefomgeving lopen. Journalisten, onderzoekers en maatschappelijke organisaties moeten kunnen controleren hoe de overheid met<br /> die risico's omgaat", aldus de organisatie in een schriftelijke reactie.</p>
+        <h2>Direct offline</h2>
+        <p>Jansen wijst erop dat publiceren van dit soort informatie in de praktijk niet altijd verplicht is, zeker als er veiligheidsredenen zijn om dat niet te doen. "En waar dat wel zo is, moeten we snel kijken naar strengere wetgeving."</p>
+        <p>Afgelopen jaar <a href="https://www.nrc.nl/nieuws/2026/04/30/stroomkabels-en-pijpleidingen-van-defensie-zijn-cruciaal-voor-de-veiligheid-toch-reikt-de-overheid-ze-op-een-presenteerblaadje-aan-a4925513">publiceerde</a> NRC al over pijpleidingen en stroomkabels van Defensie die gevoelig zijn, maar toch eenvoudig vindbaar. Daarop gaf minister Yesilgöz van Defensie opdracht om gevoelige informatie direct offline te halen.</p>
+        <h2>Dreigingsbeeld</h2>
+        <p>Burgemeester Schouten van Rotterdam wil een apart dreigingsbeeld voor de Rotterdamse haven, los van het dreigingsbeeld voor Nederland, vanwege de grote rol die de haven speelt bij de toegang tot Europa. Dat zei ze vrijdagmiddag in de gemeenteraad.</p>
+        <p>Gemeenteraadslid Sebastiaan Bonte van Leefbaar Rotterdam pleit hier al langer voor, laat hij weten. "Een aparte status voor de Rotterdamse haven met verregaande bevoegdheden om te handhaven. De haven is een internationaal logistiek knooppunt. We moeten harder straffen als daar strafbare feiten worden gepleegd."</p>
+        <p>Minister van Justitie en Veiligheid Van Weel laat weten dat de Nationaal Coördinator Terrorismebestrijding en Veiligheid (NCTV) niet met een apart dreigingsbeeld voor de haven komt. "We hebben een landelijk dreigingsbeeld voor alle entiteiten. We hebben naast de Rotterdamse ook de haven van Vlissingen, Eemshaven, de urariumfabriek in Almelo, dreiging richting defensiebedrijven zoals bij Destinus onlangs in Enschede. Dat landelijke dreigingsbeeld staat."</p>]]></description>
+      <enclosure type="image/webp" url="https://images.cdn.nos.nl/4/F/m/N/L/h/canvLN9Vu4vSX6bQs2LU3fEv7x2do52YRy1vnei/8x212x3984x2241-1024x576.webp"/>
+      <pubDate>Thu, 10 Dec 2026 12:47:01 +0100</pubDate>
+      <guid isPermaLink="true">https://nos.nl/l/2643173</guid>
+    </item>
+    <item>
+      <title><![CDATA[Nvidia verlaagt salaris Huang naar 1 dollar en vreest boetes om leveringen naar Taiwan]]></title>
+      <link>https://nos.nl/l/2643125</link>
+      <description><![CDATA[
+        <p>De Amerikaanse chipgigant Nvidia heeft het jaarlijkse salaris van topman Jensen Huang verlaagd naar 1 dollar naar aanleiding van alle commotie rond zijn buitenechtelijke escapades. Huang zou dit jaar 1,5 miljoen dollar aan salaris krijgen, bonussen niet meegerekend.</p>
+        <p>Het korten van zijn inkomen is vooral een symbolische maatregel. Persbureau Bloomberg schat het vermogen van Huang op 109 miljard dollar, onder meer door zijn aandelen in Nvidia. Dat betekent dat hij zal profiteren als de koers van Nvidia weer stijgt.</p>
+        <p>Huang heeft er bij zijn terugkeer ook mee ingestemd dat hij tot eind 2028 geen bonussen ontvangt.</p>
+        <h2>Kwartaalverslag</h2>
+        <p>De loonsverlaging blijkt uit het kwartaalverslag van het bedrijf, dat gisteren <a href="https://nos.nl/artikel/2642883-geplaagde-chipmaker-nvidia-worstelt-met-eigen-cijfers-deadline-nadert">na enige vertraging</a> alsnog werd gepubliceerd. Nvidia schrijft daarin ook dat het mogelijk te maken krijgt met boetes en sancties vanwege leveringen aan een klant in Taiwan.<strong> </strong></p>
+        <p>Die leveringen zouden ingaan tegen de Amerikaanse exportregels, maar op welke manier is niet bekend. Als de verkopen tegen de regels waren, "zullen we dit zelf melden", aldus Nvidia. Het bedrijf zegt verder dat mogelijke boetes "aanzienlijk" kunnen zijn.</p>
+        <p>Taiwan is een belangrijke afzetmarkt voor Nvidia. Uit de kwartaalcijfers blijkt dat het bedrijf alleen al in Taiwan een omzet had van 30 miljard dollar, ongeveer een derde van de totale omzet.</p>
+        <p>Mogelijk wordt er komende dag meer duidelijk over de klant in Taiwan. Huang moet dan achter gesloten deuren verschijnen voor de inlichtingencommissie van het Amerikaanse Huis van Afgevaardigden. Vorige week werd hij al ondervraagd door de <a href="https://nos.nl/artikel/2642151-huang-ging-door-met-affaire-ondanks-onderzoeken-naar-chipsmokkel-geloof-niet-dat-ze-spion-is">Senaat</a> en de <a href="https://nos.nl/artikel/2641918-nvidia-baas-elf-uur-verhoord-in-congres-geeft-toe-dat-chips-naar-china-zijn-doorgesluisd">Buitenlandse Zaken-commissie</a> van het Huis.</p>
+        <h2>Chinese spion</h2>
+        <p>De chipgigant had de cijfers eigenlijk afgelopen vrijdag moeten inleveren bij de beurstoezichthouder, maar vroeg uitstel. Als een van de redenen noemde het bedrijf de nasleep van de affaires van Huang, onder andere met een mogelijke Chinese spion. Huang moest vertrekken, maar mocht na inmenging van onder meer het Witte Huis na anderhalve week weer terugkomen.</p>
+        <p>Eind oktober werd bekend dat de Nvidia-baas een affaire had met Alice Huang (geen familie), volgens Amerikaanse inlichtingendiensten een Chinese spion. Zij was leidinggevende bij het bedrijf Megaspeed uit Singapore.</p>
+        <p>Dat bedrijf wordt door de Amerikaanse overheid verdacht van betrokkenheid bij chipssmokkel naar China. Vanwege exportrestricties in de VS mogen sommige chips van Nvidia niet aan China geleverd worden. Jensen Huang erkende dat hij een relatie met haar had, maar zei niet te geloven dat ze een spion is.</p>]]></description>
+      <enclosure type="image/webp" url="https://images.cdn.nos.nl/4/9/K/t/o/u/qgPzPbs4XVBFdaZKsy3jGL36KUemHAFEeaiEjR8/8x342x3984x2241-1024x576.webp"/>
+      <pubDate>Thu, 10 Dec 2026 02:25:45 +0100</pubDate>
+      <guid isPermaLink="true">https://nos.nl/l/2643125</guid>
+    </item>
+    <item>
+      <title><![CDATA[Stichting Lira klaagt Meta aan om AI-training op auteursrechtelijke teksten]]></title>
+      <link>https://nos.nl/l/2643028</link>
+      <description><![CDATA[
+        <p>De belangenbehartiger van tekstschrijvers, Stichting Lira, heeft Meta voor de rechter gesleept omdat het bedrijf auteursrechtelijk beschermde teksten gebruikt voor het trainen van AI-modellen. De belangenvereniging wil via de rechter regelen dat Meta daarmee stopt.</p>
+        <p>De Auteursbond en Nederlandse Vereniging van Journalisten (NVJ) steunen de dagvaarding, meldt stichting Lira <a href="https://www.lira.nl/">in een persbericht.</a></p>
+        <p>Volgens Lira maakt Meta "op grote schaal gebruik van boeken, artikelen en andere publicaties die illegaal zijn verzameld". Schrijvers van die teksten hebben daar geen toestemming voor gegeven, en worden er ook niet voor betaald.</p>
+        <p>De dagvaarding doet denken aan een zaak in de VS, waar de krant <em>The New York Times </em>een procedure heeft aangespannen tegen SpaceXSI, het bedrijf achter AI-chatbot Grok. De krant zegt dat het bedrijf zonder toestemming miljoenen artikelen heeft gebruikt om Grok te trainen.</p>
+        <p><em>Hierover schreef de NOS gisteren dit artikel:</em></p>
+        <p>Vorig jaar werd al duidelijk dat Nederlandse schrijvers <a href="https://nos.nl/nieuwsuur/artikel/2576486-schrijvers-woedend-na-diefstal-door-meta-ruim-600-meldingen-bij-auteursbond">woedend zijn op Meta</a>. De Auteursbond ontving toen na een oproep ruim 600 meldingen van schrijvers die zich benadeeld voelen doordat techbedrijven teksten hebben gebruikt uit de illegale online database LibGen (Library Genesis).</p>
+        <p>Naar aanleiding daarvan hebben de belangenverenigingen Meta eerder dit jaar gevraagd te stoppen met het gebruik van de teksten, maar het techbedrijf gaf geen bevredigende reactie.</p>
+        <p>Uit een analyse van <em>Nieuwsuur</em> bleek dat in de illegale database 7,5 miljoen boeken en 81 miljoen onderzoeksartikelen staan, waaronder duizenden boeken van Nederlandse auteurs.</p>
+        <p>Anja Sicking, voorzitter van de sectie Literaire auteurs, sprak van "maffiapraktijken". Schrijver Philip Huff zei tegen <em>Nieuwsuur </em>dat hij het "absurd" vindt wat Meta doet. Volgens hem komt Meta er mee weg omdat ze zo groot zijn. Sacha Bronwasser, auteur van bestseller <em>Luister</em>, zei zich "bestolen" te voelen.</p>
+        <p>Stichting Lira verwijst naar de illegale database LibGen waarin het werk van schrijvers, journalisten en vertalers is opgeslagen. Volgens de belangenbehartiger voor tekstschrijvers heeft Meta bewust voor deze bronnen gekozen, wetende dat die werken auteursrechtelijk zijn beschermd en illegaal online waren gezet.</p>
+        <p>Lira wil dat de rechter vaststelt dat het gebruik van dit werk illegaal is. Ook wil de stichting dat de AI-modellen die ermee zijn getraind, verboden worden.</p>
+        <p>"We zijn niet tegen AI an sich, maar wel op de manier waarop het nu wordt ingezet", zegt Michelle Mastenbroek, jurist bij Lira, tegen de NOS. "Het gebruiken van teksten, zonder daarvoor auteurs om toestemming te vragen, zeggenschap te geven of te betalen: daartegen verweren we ons."</p>]]></description>
+      <enclosure type="image/jpeg" url="https://images.cdn.nos.nl/1/5/L/N/q/p/nBxJQ4U4kynoKu6SJYdscmZFoHbzkFCWf5R2Gyq/8x81x1008x567-1008x567.jpg"/>
+      <pubDate>Wed, 9 Dec 2026 13:36:02 +0100</pubDate>
+      <guid isPermaLink="true">https://nos.nl/l/2643028</guid>
+    </item>
+    <item>
+      <title><![CDATA[UWV ziet minder werk op klantenservice, financiële afdelingen en reclame door AI]]></title>
+      <link>https://nos.nl/l/2642964</link>
+      <description><![CDATA[
+        <p>Kunstmatige intelligentie (AI) leidt tot minder werk bij de klantenservice, op financiële afdelingen en in de reclame en marketing. Dat concludeert het <a href="https://www.uwv.nl/nl/nieuws/uwv-effecten-van-ai-nu-al-zichtbaar-op-nederlandse-arbeidsmarkt">UWV</a>, de overheidsorganisatie voor werk en uitkeringen. Het is voor het eerst dat het UWV onderzoek heeft gedaan naar de daadwerkelijke invloed van AI-technologie op het aantal banen.</p>
+        <p>Het gaat dan om AI-programma's waarmee mensen onder meer teksten kunnen schrijven, video's kunnen maken en gesprekken kunnen voeren. Deze AI-technologie wordt met name sinds de komst van ChatGPT, in november 2022, snel doorontwikkeld.</p>
+        <p>"We zien in onder meer de klantenservice en de reclamewereld dat meer mensen een werkloosheidsuitkering aanvragen dan gemiddeld", zegt onderzoeker Frank Verduijn van het UWV. Bij financiële beroepen gaat het om mensen die bij bedrijven de geldstromen controleren en mensen die de financiële cijfers analyseren.</p>
+        <p>Ook in creatieve beroepen is minder werk door de invloed van AI, concludeert het UWV. Het gaat om fotografen, vertalers en schrijvers. Dat zijn vaak zzp'ers die niet in aanmerking komen voor een uitkering. "Daarom hebben we daar gekeken naar het aantal mensen dat dit werk doet", zegt Verduijn. "Ze hebben minder opdrachten en inkomsten door AI."</p>
+        <h2>Beroepen met minder werk door AI:</h2>
+        <p>Het UWV benoemt vijf beroepsgroepen waar minder werk is door de invloed van AI:</p>
+        <p>Behalve dat er minder werk is, verandert werk ook vaak door AI-technologie, zegt Verduijn. "Het kan zijn dat je door AI heel andere dingen moet gaan doen, omdat de technologie een aantal taken overneemt. Bijvoorbeeld in de klantenservice worden eenvoudige vragen beantwoord door een AI-chatbot. Het werk voor mensen verschuift dan naar de moeilijkere vragen."</p>
+        <p><em>Nieuwsuur bezocht dit jaar marketingbureau Monks, callcenterbedrijf Vanad en het bedrijf HappyNurse, dat personeel en werkgevers in de zorg bij elkaar brengt, om te bekijken welke impact AI op de werkvloer heeft:</em></p>
+        <p>"Het is een interessant onderzoek", zegt Femke Cnossen, die bij de Rijksuniversiteit Groningen de invloed van AI op de arbeidsmarkt onderzoekt. "We zien nu voor het eerst wat er echt op beroepsniveau gebeurt."</p>
+        <p>Wel merkt ze op dat het onderzoek niet het complete beeld geeft. "Het gaat vooral om mensen die hun baan verliezen. Wat je daarin niet ziet, zijn de jonge mensen die nog niet aan hun eerste baan zijn gekomen."</p>
+        <p>Cnossen onderzocht de impact van AI op startersbanen. "Het onderzoek richtte zich op de vraag of mensen vorig jaar en het jaar daarvoor na hun studie werk vonden. Daaruit bleek dat voor veel beroepen geen grote gevolgen zichtbaar zijn, behalve voor mensen die zijn afgestudeerd in de marketing, sales of als bedrijfseconoom. Het UWV-onderzoek bevestigt dat vooral daar wat gebeurt, maar op veel gebieden ook niet. Het leidt ook niet tot massawerkloosheid. Mensen vinden wel ander werk."</p>
+        <h2>Soms nauwelijks van invloed</h2>
+        <p>Het UWV concludeert ook dat AI in een aantal beroepen helemaal geen noemenswaardige invloed heeft, terwijl dat wel vaak wordt gezegd. "Dat zijn beroepen waarvan mensen vaak zeggen dat zij kwetsbaar zijn door AI", zegt UWV-onderzoeker Verduijn. "Sommige mensen roepen dat bepaalde beroepen hard geraakt worden. Wij wilden weten: klopt dat?"</p>
+        <p>"Het gaat bijvoorbeeld om administratieve beroepen. Deze beroepen zijn al erg gekrompen door de opkomst van de pc en internet. Die ontwikkeling heeft de afgelopen twintig jaar al plaatsgevonden. Wat daarvan is overgebleven, is het moeilijkere administratieve werk dat niet goed te automatiseren is."</p>
+        <p>Ook het beroep secretaresses op mbo-niveau 2 en 3 kromp al voor de opkomst van deze AI-technologie, schrijft het UWV. Het aantal mensen dat hierin werkt daalde volgens de organisatie tussen 2022 en 2023 wel opvallend hard. Dat komt mogelijk door de opkomst van AI-technologie, maar dat is niet zeker. Het aantal mensen dat als secretaresse werkt op mbo-niveau 4 en hbo-niveau stijgt juist, schrijft het UWV.</p>
+        <h2>Beroepen waar geen invloed van AI te zien is:</h2>
+        <p>Het UWV benoemt vijf beroepsgroepen waar geen of amper invloed van AI te zien is, terwijl dat wel vaak wordt gezegd:</p>
+        <p>"We voelen ons ook een beetje <em>mythbusters</em>", zegt Verduijn: iemand die bewijst dat een bepaalde stelling niet klopt. "Het zijn beroepen waarvan vaak wordt gezegd dat veel werk goed te automatiseren is en dat AI er veel impact gaat hebben. Dat valt tot nu toe dus erg mee."</p>
+        <p>Beroepen waarover vaak wordt gezegd dat er minder werk is vanwege AI, maar waar andere oorzaken ook een grote rol spelen, zijn onder meer financieel adviseurs bij banken, transportplanners, juristen, accountants en programmeurs. Reorganisaties of dat het in een sector economisch niet zo goed gaat, leiden voor deze beroepen bijvoorbeeld ook tot minder werk, zegt het UWV.</p>]]></description>
+      <enclosure type="image/webp" url="https://images.cdn.nos.nl/7/2/1/9/b/Z/t76Rv7Fp8hky3SZG1zYtvxwBmzxKNMBYJfuU9Xq/8x212x3984x2241-1024x576.webp"/>
+      <pubDate>Wed, 9 Dec 2026 06:00:01 +0100</pubDate>
+      <guid isPermaLink="true">https://nos.nl/l/2642964</guid>
+    </item>
+    <item>
+      <title><![CDATA[Geplaagde chipmaker Nvidia worstelt met eigen cijfers, deadline nadert]]></title>
+      <link>https://nos.nl/l/2642883</link>
+      <description><![CDATA[
+        <p>Op de financiële markten zijn opnieuw alle ogen gericht op chipmaker Nvidia. Het bedrijf en topman Jensen Huang worden geplaagd door schandalen. Aan de voortdurende onrust wordt een hoofdstuk toegevoegd.</p>
+        <p>Afgelopen vrijdag vroeg Nvidia uitstel aan voor het inleveren van de kwartaalcijfers, wegens zorgen over het tekortschieten van de interne controles. Iets wat zeer uitzonderlijk is.</p>
+        <h2>Wat is er precies aan de hand?</h2>
+        <p>Op 17 november maakte Nvidia de resultaten over het <a href="https://nos.nl/artikel/2639949-nvidia-verwacht-omzetstijging-ondanks-ophef-over-topman-huang">derde kwartaal bekend</a>. Grote Amerikaanse beursgenoteerde bedrijven zijn verplicht om na bekendmaking hun cijfers binnen veertig dagen officieel aan te leveren bij beurstoezichthouder SEC.</p>
+        <p>Doorgaans levert Nvidia deze cijfers ruim binnen de gestelde termijn aan. Vaak zelfs op dezelfde dag als de bekendmaking van de cijfers. Deze keer niet. Afgelopen vrijdag vroeg de chipmaker uitstel voor publicatie aan.</p>
+        <h2>Waarom heeft Nvidia uitstel aangevraagd?</h2>
+        <p>In het verzoek tot uitstel meldt Nvidia dat er zorgen zijn over "zwakheden" in de interne controles. Interne gedragscodes zouden niet zijn nageleefd. Dat heeft alles te maken met het schandaal rondom de chipgigant.</p>
+        <p>Eind oktober werd via internationale media bekend dat de Nvidia-topman een buitenechtelijke relatie had met Alice Huang (geen familie), volgens Amerikaanse inlichtingendiensten een Chinese spion. Daarnaast had hij twee affaires met medewerkers van Nvidia.</p>
+        <p>Alice Huang was leidinggevende bij het Singaporese bedrijf Megaspeed. Hij heeft de relatie toegegeven, maar gelooft niet dat zij een spion is. Met de affaire zou de topman de nationale veiligheid in het <a href="http://nos.nl/artikel/2641812-heeft-huang-nationale-veiligheid-in-gevaar-gebracht-topman-getuigt-voor-kritisch-congres">geding</a> hebben gebracht.</p>
+        <p>Megaspeed wordt door de Amerikaanse overheid verdacht van medewerking aan chipsmokkel richting China. Vanwege Amerikaanse exportbeperkingen mogen sommige Nvidia-chips niet aan China geleverd worden. Megaspeed ontkent betrokkenheid bij de smokkel.</p>
+        <p>Naast Huang had ook voormalig topman Ajay Puri een relatie met een leidinggevende van Super Micro Computer. Ook dit bedrijf is door Amerikaanse autoriteiten in verband gebracht met de chipsmokkel naar China. Volgens de interne gedragscode had de directeur deze relaties intern moeten melden.</p>
+        <p>Doordat dit is nagelaten, hebben medewerkers die gaan over de financiële verslaglegging mogelijk geen compleet beeld. De gebrekkige interne controles kunnen er volgens het bedrijf toe leiden dat in de toekomst eventuele fouten in financiële cijfers niet bijtijds worden ontdekt. Tegelijkertijd meldt Nvidia dat er geen twijfels zijn over de juistheid van eerder bij de SEC aangeleverde cijfers.</p>
+        <h2>Wat heeft dit voor invloed op Nvidia?</h2>
+        <p>"De reputatie van Nvidia heeft al een flinke deuk opgelopen. Het helpt niet als dit er nog bij komt", zegt Bob Homan, hoofd investment office bij ING. Sinds de eerste berichten over Jensen Huangs buitenechtelijke affaire is de koers van Nvidia met bijna veertig procent gedaald. Naast een beurskoers die verder onder druk kan komen te staan, ziet emeritus hoogleraar <em>corporate governance</em> Leen Paape nog een potentieel probleem. "Als uiteindelijk zou blijken dat cijfers niet kloppen kunnen aandeelhouders een massaclaim starten, omdat zij niet goed zijn ingelicht."</p>
+        <h2>Heeft dit invloed op de chipsector als geheel?</h2>
+        <p>Hoewel het uitstel van de kwartaalcijfers draait om een intern probleem bij Nvidia is het niet uitgesloten dat de rest van de chipmarkt geraakt wordt. "Nvidia is het middelpunt van de AI-sector. De ketenafhankelijkheid is groot en Nvidia heeft belangen in veel andere bedrijven in de sector. Als blijkt dat het echt mis is, kan dit ook andere partijen raken", zegt Homan.</p>
+        <h2>Wat gebeurt er als Nvidia morgen de cijfers niet oplevert?</h2>
+        <p>Nvidia moet de resultaten over het derde kwartaal uiterlijk morgenavond opleveren. Mocht de chipmaker dit niet doen dan kan beurstoezichthouder SEC maatregelen nemen. Een boete of het stilleggen van de handel is niet direct te verwachten.</p>
+        <p>In eerste instantie legt de SEC vaak maatregelen op die het lastiger maken om kapitaal op te halen of eigen aandelen in te kopen. Een boete kan Nvidia met gemak betalen, de imagoschade en gevolgen voor de beurswaarde zijn waarschijnlijk het grootst.</p>]]></description>
+      <enclosure type="image/webp" url="https://images.cdn.nos.nl/8/3/e/E/N/h/ugSAQwD9jFcvBqSiLp8abSHw59ebbexpLEeLBeX/8x276x3984x2241-1024x576.webp"/>
+      <pubDate>Tue, 8 Dec 2026 14:04:29 +0100</pubDate>
+      <guid isPermaLink="true">https://nos.nl/l/2642883</guid>
+    </item>
+    <item>
+      <title><![CDATA[Waarschuwing voor Nederlandse bedrijven: 'Versleutelde bestanden zijn straks te kraken']]></title>
+      <link>https://nos.nl/l/2642112</link>
+      <description><![CDATA[
+        <p>Het Nationaal Cyber Security Centrum (NCSC) waarschuwt Nederlandse bedrijven en instellingen dat versleutelde digitale berichten en bestanden in de toekomst gekraakt kunnen worden. Dat kan met behulp van zogeheten kwantumcomputers, die op een andere manier rekenen en daardoor veel sneller en krachtiger kunnen zijn dan normale computers.</p>
+        <p>De mededeling van het NCSC volgt op <a href="https://nos.nl/artikel/2642070-techreuzen-en-nsa-slaan-alarm-versleutelde-berichten-straks-niet-meer-veilig">een waarschuwing</a> van de Amerikaanse veiligheidsdienst NSA en meerdere grote techbedrijven, zoals Google, Apple en OpenAI. Zij slaan alarm en zeggen onder meer dat de beveiliging van informatie snel moet worden verbeterd, om bestand te zijn tegen toekomstige cyberaanvallen.</p>
+        <p>Versleutelde bestanden die nu nog veilig zijn, kunnen in de nabije toekomst mogelijk toch gekraakt worden, waarschuwt de NSA. Daarom pleit de veiligheidsdienst voor een nieuwe vorm van versleuteling (ook wel 'encryptie'), die wél veilig blijft tegen deze kwantumcomputers.</p>
+        <h2>'Kwantumproof'</h2>
+        <p>Ook Nederlandse bedrijven en overheden moeten alert zijn, zegt de directeur van het NCSC, Matthijs van Amelsfort. "Elke organisatie die internet gebruikt moet zich hierop voorbereiden. De encryptie die nu gebruikt wordt, kan door nieuwe kwantumcomputers gekraakt worden. Daarmee kunnen anderen toegang krijgen tot berichten en bestanden."</p>
+        <p>Van Amelsfort roept Nederlandse bedrijven en instellingen op om hun encryptie te updaten of verouderde systemen te vervangen. "Organisaties moeten in kaart hebben wat ze precies hebben versleuteld, welke techniek ze daarvoor hebben gebruikt en of die 'kwantumproof' is."</p>
+        <p>De risico's zitten bij al het verkeer dat over het internet gaat, maar ook bij back-up bestanden, waarschuwt de NCSC-directeur. "Als je nu versleutelde bestanden hebt opgeslagen die bij bijvoorbeeld een hack gestolen worden, kunnen die later alsnog gekraakt worden door kwantumcomputers. Dan zie je de gevolgen niet vandaag, maar wel in de toekomst."</p>
+        <h2>Q-Day</h2>
+        <p>Vormen van encryptie die niet gekraakt kunnen worden door kwantumcomputers zijn al beschikbaar, maar worden nog lang niet altijd gebruikt. Maar die oplossingen zijn er dus al wel, zegt Van Amelsfort. "Je kunt het vergelijken met de waterstanden. Toen we wisten dat die gingen stijgen, zijn we de dijken gaan verhogen. Dat geldt hier ook voor."</p>
+        <p>Het moment dat kwantumcomputers versleutelde bestanden kunnen breken, wordt in de cyberwereld 'Q-Day' genoemd, naar het Engelse woord <em>quantum</em>. Niemand weet precies wanneer dat zover is, beaamt Van Amelsfort. "In onze rapporten gingen we uit van tussen 2030 en 2040. Maar de technologische ontwikkelingen gaan heel snel, en dat heeft invloed op de snelheid waarop je moet handelen."</p>]]></description>
+      <enclosure type="image/webp" url="https://images.cdn.nos.nl/6/F/v/M/c/b/FfgWJr8KJ9fKNbCrre2wstwEmTML45suBmZbb3u/8x291x3984x2241-1024x576.webp"/>
+      <pubDate>Thu, 3 Dec 2026 17:09:14 +0100</pubDate>
+      <guid isPermaLink="true">https://nos.nl/l/2642112</guid>
+    </item>
+    <item>
+      <title><![CDATA[Techreuzen en NSA slaan alarm: versleutelde berichten straks niet meer veilig]]></title>
+      <link>https://nos.nl/l/2642070</link>
+      <description><![CDATA[
+        <p>De Amerikaanse inlichtingendienst NSA waarschuwt dat de beveiliging van informatie snel moet worden verbeterd om bestand te zijn tegen toekomstige cyberaanvallen. Het gaat om de beveiliging van informatie zoals WhatsApp-berichten of zeer gevoelige overheidsgegevens. Grote techbedrijven, waaronder Google, Apple en OpenAI, erkennen de risico's.</p>
+        <p>Informatie wordt beveiligd door middel van een technologie die versleuteling heet, ook wel encryptie genoemd. Daarbij worden gegevens met een wiskundige formule ontoegankelijk gemaakt voor buitenstaanders.</p>
+        <h2>Versleuteling beveiligt informatie</h2>
+        <p>Er zijn verschillende manieren om informatie te versleutelen. Sommige manieren zijn tientallen jaren oud. Voor een aantal geldt het advies om ze in de praktijk niet meer te gebruiken, omdat ze tegenwoordig eenvoudig gekraakt kunnen worden.</p>
+        <p>Bedrijven en organisaties gebruiken nu betere vormen van versleuteling om hun informatie te beveiligen.</p>
+        <p>Maar versleuteling die nog veilig is, kan in de toekomst mogelijk wél gekraakt worden, waarschuwt de NSA. Daarom zegt de Amerikaanse veiligheidsdienst dat overheden en bedrijven een nieuwe vorm van versleuteling moeten gebruiken.</p>
+        <h2>Versleuteling in de toekomst kraken</h2>
+        <p>De NSA doet die waarschuwing omdat grote Amerikaanse AI-bedrijven volgens de dienst hebben laten zien dat zij de mogelijkheid hebben om wiskundige doorbraken te creëren.</p>
+        <p>Omdat versleuteling werkt op basis van wiskunde kan dat gevolgen hebben voor de veiligheid van onze communicatie en digitale infrastructuur, waarschuwt de NSA.</p>
+        <p>De inlichtingendienst roept daarom op om versleuteling te gebruiken die ook met kwantumcomputers niet te kraken valt. Dat zijn computers die op een andere manier rekenen en daardoor veel sneller en krachtiger kunnen zijn dan normale computers.</p>
+        <h2>Betere versleuteling is beschikbaar</h2>
+        <p>Versleuteling die bestemd is tegen de kracht van kwantumcomputers is al beschikbaar, maar wordt in de praktijk weinig gebruikt.</p>
+        <p>Zo gebruikt Apple versleuteling die bestand is tegen kwantumcomputers voor zijn berichtendienst iMessage, zegt het <a href="https://support.apple.com/nl-nl/guide/security/secc7c82e533/web">bedrijf</a>. Meta, het bedrijf achter WhatsApp, is ook bezig om deze vorm van versleuteling <a href="https://engineering.fb.com/2026/04/16/security/post-quantum-cryptography-migration-at-meta-framework-lessons-and-takeaways/">toe te passen</a>.</p>
+        <p>Volgens de NSA is het nog niet gelukt om versleutelde informatie met AI te kraken. Maar de dienst ziet wel dat aanvallers de versleutelde informatie al aan het verzamelen zijn. Hackers kunnen de informatie namelijk wel stelen en bewaren tot ze die wél kunnen ontsleutelen.</p>]]></description>
+      <enclosure type="image/webp" url="https://images.cdn.nos.nl/1/6/w/t/4/C/tsGARHVbWgMKseRZqGftxTqDqveWGvhbrRRQRxU/0x417x4000x2250-1024x576.webp"/>
+      <pubDate>Thu, 3 Dec 2026 11:29:09 +0100</pubDate>
+      <guid isPermaLink="true">https://nos.nl/l/2642070</guid>
+    </item>
+    <item>
+      <title><![CDATA[Hack reserveringssysteem treft horeca: verzoek om aanbetaling via WhatsApp]]></title>
+      <link>https://nos.nl/l/2641965</link>
+      <description><![CDATA[
+        <p>Horecagelegenheden door het hele land hebben door een hack problemen met het reserveringssysteem. Klanten die een reservering plaatsen, kunnen een WhatsApp-bericht krijgen met het verzoek om een aanbetaling te doen. Hoeveel mensen daar op in zijn gegaan, is onbekend.</p>
+        <p>Het probleem ligt mogelijk bij reserveringssysteem Formitable, zegt een woordvoerder van Zenchef, waar Formitable sinds een paar jaar onder valt. Zenchef zelf heeft volgens de woordvoerder geen problemen.</p>
+        <p>Wat er precies aan de hand is, is nog niet duidelijk. Het bedrijf doet op dit moment onderzoek.</p>
+        <p>Ook sommige restaurants die werken met reserveringssysteem Guestplan of Meet Frank hebben te maken met de WhatsApp-fraude. Het gaat dan om horecagelegenheden die eerder bij Formitable zaten, laten de twee bedrijven weten. Zelf zeggen zij niet gehackt te zijn.</p>
+        <h2>De Librije getroffen</h2>
+        <p>Ook sterrenrestaurant De Librije in Zwolle is op die manier de dupe geworden van de hack. Het restaurant waarschuwt klanten op de website voor het bericht. "Ontvang je een WhatsApp-bericht uit naam van ons restaurant? Ga hier dan niet op in, klik niet op de link en reageer niet op het bericht."</p>
+        <p>De Librije stapte ongeveer een jaar geleden over van Formitable naar Guestplan, zegt Matthijs Pet, directeur bij Guestplan. "Maar zij zijn natuurlijk anderhalf jaar vooruit gereserveerd."</p>
+        <p>De reserveringen die al via Formitable waren gemaakt, zijn overgenomen. Daardoor ontvangen sommige klanten nu alsnog frauduleuze appjes.</p>]]></description>
+      <enclosure type="image/webp" url="https://images.cdn.nos.nl/2/6/Z/a/K/7/irYdLqsJ9pXaaH3wmdDgnoNdqndn8gvHdkuXH4/8x294x3984x2241-1024x576.webp"/>
+      <pubDate>Wed, 2 Dec 2026 14:09:07 +0100</pubDate>
+      <guid isPermaLink="true">https://nos.nl/l/2641965</guid>
+    </item>
+    <item>
+      <title><![CDATA[Datacenter geeft strijd tegen Tennet op, voorlopig geen stroomaansluiting]]></title>
+      <link>https://nos.nl/l/2641694</link>
+      <description><![CDATA[
+        <p>Het Australische datacenterbedrijf Goodman krijgt voorlopig geen stroomaansluiting van de landelijke netbeheerder Tennet. Het bedrijf eiste bij de rechter zo'n stroomaansluiting, maar trekt zich nu terug uit het hoger beroep tegen Tennet. Eerder verloor het bedrijf al een kort geding tegen de netbeheerder.</p>
+        <p>Vorige week stelde ook de Autoriteit Consument en Markt (ACM) dat Goodman geen recht heeft op een snelle aansluiting.</p>
+        <p>Goodman wil in de omgeving van luchthaven Schiphol een datacenter bouwen en vroeg daarvoor een stroomaansluiting van 110 megawatt aan. Ter vergelijking, zo'n stroomaansluiting is groot genoeg om tienduizenden huizen van stroom te voorzien.</p>
+        <h2>Overvol stroomnet</h2>
+        <p>Goodman kreeg eerder toezeggingen van Tennet dat die stroomaansluiting per 2029 beschikbaar zou zijn. Maar Tennet kwam begin dit jaar van die toezegging terug vanwege het overvolle stroomnet in de regio. "Een handvol andere bedrijven", zoals Tennet het zelf omschrijft, kreeg een soortgelijke boodschap. Het was de eerste keer dat Tennet het proces voor een stroomaansluiting pauzeerde.</p>
+        <p>Een woordvoerder van Tennet zegt dat er geen nieuwe afspraken zijn gemaakt met Goodman in de aanloop naar het hoger beroep. Het datacenterbedrijf krijgt geen schadevergoeding van Tennet en er is ook geen toezegging gedaan dat het alsnog snel een stroomaansluiting zal krijgen.</p>
+        <p>Het datacenter zou er op lange termijn trouwens alsnog kunnen komen, want Goodman staat gewoon op de wachtlijst voor een nieuwe stroomaansluiting. Tennet zei eerder dat het tot 2035 kan duren voordat het stroomnet in de regio voldoende is verzwaard om opnieuw zulke grote bedrijven aan te sluiten.</p>
+        <p>De NOS heeft Goodman meermaals gevraagd naar de reden voor het afblazen van het hoger beroep, maar het bedrijf was niet bereikbaar voor commentaar.</p>]]></description>
+      <enclosure type="image/webp" url="https://images.cdn.nos.nl/1/6/R/Y/y/Z/2a3acSoacyirMzPE6WF6KSPKAbjpqR9PPk61x2Z/0x407x4000x2250-1024x576.webp"/>
+      <pubDate>Mon, 30 Nov 2026 16:21:54 +0100</pubDate>
+      <guid isPermaLink="true">https://nos.nl/l/2641694</guid>
+    </item>
+    <item>
+      <title><![CDATA[Pushberichten met rare teksten door storing Telegraaf-app ]]></title>
+      <link>https://nos.nl/l/2641623</link>
+      <description><![CDATA[
+        <p>Gebruikers van de Telegraaf-app hebben vannacht meerdere pushberichten ontvangen met onbegrijpelijke teksten. Zo verschenen berichten met meldingen als 'p138-aid' en 'CUE-test' en meer van zulke teksten.</p>
+        <p>Het lijkt om test- en foutmeldingen te gaan. Het zijn in ieder geval berichten die niet verstuurd hadden moeten worden, zegt de krant.</p>
+        <p>Hoofdredacteur Kamran Ullah bevestigt dat er sprake was van een storing. "Door een storing zijn vannacht onbedoeld pushberichten verstuurd." Volgens Ullah zijn er meer dan twintig van zulke berichten verzonden.</p>
+        <h2>Storing verholpen</h2>
+        <p>Wat de oorzaak van de storing is, is nog onbekend. Technische teams waren vanmorgen nog "met man en macht bezig om het probleem te achterhalen en op te lossen", aldus de hoofdredacteur.</p>
+        <p>Aanleiding om te denken dat gebruikers een risico lopen door de vreemde berichten is er niet, benadrukt Ullah. "We hebben op dit moment geen enkel signaal dat hier iets anders aan de hand is dan een probleem in ons systeem".</p>
+        <p>Rond 07.45 uur meldde De Telegraaf dat de storing is verholpen. "Onze excuses voor het ongemak."</p>]]></description>
+      <enclosure type="image/webp" url="https://images.cdn.nos.nl/3/D/Z/n/L/z/Z8h9gaWrohmZuFH5k4nfgCgavuCnXwGzRdxuoXs/2x931x1200x675-1024x576.webp"/>
+      <pubDate>Mon, 30 Nov 2026 07:57:52 +0100</pubDate>
+      <guid isPermaLink="true">https://nos.nl/l/2641623</guid>
+    </item>
+    <item>
+      <title><![CDATA[Techbazen worden steeds machtiger, wat houdt ze nog in bedwang?]]></title>
+      <link>https://nos.nl/l/2641502</link>
+      <description><![CDATA[
+        <p>De macht van big tech-bazen blijft groeien. Ze bepalen wat we online zien, hun bedrijven slokken steeds meer elektriciteit op én kunnen volgens sommigen leiden tot een economische crash of zelfs het <a href="https://nos.nl/artikel/2630799-ai-topmannen-waarschuwen-ai-dreigt-ons-de-baas-te-worden">einde van de mensheid</a>.</p>
+        <p>Steeds luider klinkt de roep om die macht in te perken, zeker na de <a href="https://nos.nl/artikel/2640820-hoe-nvidia-topman-huang-terugkeerde-en-trump-daarvan-profiteert">rel bij Nvidia</a>. Maar dat is makkelijk gezegd en moeilijk gedaan.</p>
+        <p>Toch zien deskundigen een paar opties: keihard optreden als techbedrijven regels overtreden, vol inzetten op 'eerlijke' Europese AI en werk maken van rentmeestervennootschap, een vorm van maatschappelijk verantwoord ondernemen.</p>
+        <p>De kritiek dat Amerika verandert in een oligarchie, waar een kleine groep mensen de macht in handen heeft, is <a href="https://nos.nl/collectie/13980/artikel/2552477-big-tech-zit-vooraan-bij-de-inauguratie-van-donald-trump?utm_source=chatgpt.com">niet nieuw</a>. Er zijn al jaren <a href="https://nos.nl/artikel/2550872-techgigant-meta-stopt-samenwerking-met-factcheckers-in-de-vs">zorgen</a> over de manier waarop Mark Zuckerbergs Meta (van Instagram en Facebook) omgaat met nepnieuws. En Oekraïne is in de oorlog tegen Rusland <a href="https://app.nos.nl/shorthand/zo-veranderde-starlink-het-slagveld/index.html">zeer afhankelijk</a> van Elon Musks satellietbedrijf Starlink.</p>
+        <p>Maar wat deze week gebeurde is "next level", zegt Marietje Schaake. Ze is als AI-expert verbonden aan de universiteit van Oxford en keek met "afgrijzen en verbazing" naar de manier waarop president Trump de gevallen Nvidia-topman Jensen Huang <a href="https://nos.nl/artikel/2640820-hoe-nvidia-topman-huang-terugkeerde-en-trump-daarvan-profiteert">rehabiliteerde</a>.</p>
+        <p>Dat Huang aanpapte met een mogelijke spion uit China zou zelfs Trump te ver gaan, verwachtte Schaake. "Je moet bepaalde waarden in stand houden. Zijn terugkeer bij Nvidia gaat ten koste van de geloofwaardigheid van álle Amerikaanse bedrijven. Trump en zijn techbro's hebben een parallel machtsuniversum opgetuigd. Als je goede banden hebt met de regering, kom je overal mee weg."</p>
+        <p>Het is nu de vraag in hoeverre andere Amerikaanse politici de zaak-Huang laten rusten. Dinsdag moet hij zich melden in het Congres om verantwoording af te leggen over zijn relatie met de vermeende spion.</p>
+        <h2>Too big to fail</h2>
+        <p>De dagen dat Huang weg was, daalde Nvidia's beurswaarde fors. Dat heeft enorme gevolgen, legt hoogleraar Reijer Passchier (Digitalisering en Democratische Rechtsstaat) uit. "Als zij omvallen of instabiel worden, dreigt de AI-bubbel te knappen. Trump zal er alles aan doen om dat niet in zijn termijn te laten gebeuren."</p>
+        <p>Op dit moment is Nvidia's beurswaarde ruim 3,5 biljoen dollar. Dat is 11 procent van het Amerikaanse bruto binnenlands product (bbp). Het levert het bedrijf een zeer machtige en monopolistische positie op.</p>
+        <p>Passchiers gedachten gaan naar Standard Oil, een Amerikaanse oliemaatschappij die begin vorige eeuw zo groot werd dat de overheid besloot het op te knippen in tientallen kleinere bedrijven. De kans dat zoiets opnieuw gebeurt, is volgens hem klein. Maar hij ziet wel kansen voor minder ingrijpende maatregelen.</p>
+        <p>Zoals bedrijven verplichten te democratiseren. Zodat topmannen als Huang niet meer roekeloos hun gang kunnen gaan.</p>
+        <h2>Maersk en de Efteling</h2>
+        <p>Passchier ziet wel wat in rentmeestervennootschap. Dat is een bedrijfsvorm waarbij niet aandeelhouders de koers bepalen, maar een stichting. Die kan een maatschappelijke missie prevaleren boven winstbejag.</p>
+        <p>In Denemarken bestaat dat al. Dat het een succes kan zijn, bewijzen bierbrouwer Carlsberg, transportbedrijf Maersk en farmaceut Novo Nordisk. Het Nederlandse kabinet <a href="https://zoek.officielebekendmakingen.nl/ah-tk-20262027-77.html?utm_source=chatgpt.com">wil</a> de bedrijfsvorm ook invoeren. Er zijn enkele bedrijven - zoals <a href="https://www.efteling.com/nl/over-de-efteling/de-organisatie">De Efteling</a> - die het al proberen binnen de huidige wet- en regelgeving.</p>
+        <p>Verder pleit Passchier ervoor dat we hard optreden als Amerikaanse techbedrijven onze regels overtreden. "Stuur ze desnoods weg uit Europa." Eerder zei een deskundige tegen Nieuwsuur dat dit juridisch <a href="https://nos.nl/nieuwsuur/artikel/2620589-europa-loopt-ver-achter-in-ai-race-en-de-doemscenario-s-komen-nu-al-uit">niet eenvoudig is</a>.</p>
+        <p><em>Europa dreigt achterop te raken in de AI-race, bekijk daarover deze video:</em></p>
+        <p>Ondertussen moeten we volop inzetten op onze eigen AI: het <a href="https://nos.nl/nieuwsuur/artikel/2620589-europa-loopt-ver-achter-in-ai-race-en-de-doemscenario-s-komen-nu-al-uit">veelgehoorde argument</a> dat ons continent die slag heeft gemist, slaat Passchier in de wind.</p>
+        <p>"Wij kunnen AI maken die veel robuuster en verantwoordelijker is en beter voldoet aan privacyregels. Natuurlijk is onze AI nu nog niet van Silicon Valley-niveau, maar geef het wat tijd. Accepteer dat je de komende vijf jaar even geen ChatGPT-achtig programma kan gebruiken. Misschien kijken Amerika en China over een jaar of dertig wel jaloers naar ónze tech."</p>
+        <p>Vroeg of laat gaan mensen zich afkeren van big tech, denkt Passchier. Of het nou is omdat de AI-bubbel barst of om een andere reden. "In Amerika wordt een aantal mensen heel rijk. Maar over het algemeen staat het land er slecht voor: armoede neemt toe, zorg verslechtert. Blind achter Silicon Valley blijven aanlopen is een heilloze weg."</p>
+        <h2>Econoom Mathijs Bouman: 'AI-sprookje gaat een keer voorbij'</h2>
+        <p>"De beurswaardes van techbedrijven worden veel te hoog, zegt ook <a href="https://nos.nl/artikel/2640847-onrustige-beurzen-en-cyberaanvallen-dnb-ziet-risico-in-snelle-groei-ai">De Nederlandsche Bank</a>, want er zijn allerlei beloftes over toekomstige winsten die misschien nooit waargemaakt worden.</p>
+        <p>Er wordt gigantisch veel geïnvesteerd, maar beleggers worden zenuwachtig. De manier van financieren is heel onduidelijk en niet transparant, met Nvidia als soort centrale bank van alle big tech. Maar wie leent aan wie? En waar stapelt de schuld zich op?</p>
+        <p>De Europese Centrale Bank <a href="https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html">vindt</a> de situatie lijken op 2006/2007, toen we aan de vooravond stonden van de bankencrisis. Ook toen hadden we weinig zicht op onderlinge financieringsrelaties. Een nieuwe beurscrash heeft vergaande consequenties: alleen al Nederlandse pensioenfondsen zitten voor 120 miljard euro in Amerikaanse tech."</p>]]></description>
+      <enclosure type="image/webp" url="https://images.cdn.nos.nl/8/4/D/v/2/b/9Vj15pmQiJPvQrN8sVVUVsgi4GxoCLbuEoRovjM/2x102x2464x1386-1024x576.webp"/>
+      <pubDate>Sun, 29 Nov 2026 11:30:02 +0100</pubDate>
+      <guid isPermaLink="true">https://nos.nl/l/2641502</guid>
+    </item>
+    <item>
+      <title><![CDATA['Hackers breken in bij clouddienst Amerikaanse luchtmacht']]></title>
+      <link>https://nos.nl/l/2641242</link>
+      <description><![CDATA[
+        <p>Hackers hebben toegang gekregen tot het belangrijkste cloudplatform van de Amerikaanse luchtmacht. Dat meldt persbureau Reuters op basis van bronnen. Het gaat om Cloud One, waar onder meer data worden verzameld over radarsystemen en munitievoorraden op Amerikaanse luchtmachtbases.</p>
+        <p>Een aantal bronnen zegt dat het systeem niet meer naar behoren werkt, maar het is volgens Reuters nog onduidelijk hoe groot de impact is. Ook is niet bekend of de cybercriminelen data hebben gestolen.</p>
+        <p>De hack zou eerder deze maand zijn ontdekt bij een update van de software. Uit voorzorg zijn bepaalde activiteiten stilgelegd, zoals het migreren van applicaties naar de cloud.</p>
+        <h2>'Geen mededelingen over beveiligingsstatus'</h2>
+        <p>De Amerikaanse luchtmacht heeft de hack niet bevestigd. "We doen geen mededelingen over de beveiligingsstatus, kwetsbaarheden of operationele status van specifieke netwerken en systemen", staat in een verklaring aan Reuters.</p>
+        <p>Wel wil de luchtmacht kwijt dat er "voortdurend verstandige maatregelen worden genomen om informatie, systemen en operationele capaciteiten van het ministerie te beschermen". </p>
+        <h2>Niet eerste incident</h2>
+        <p>Het is niet het eerste recente cyberincident bij Amerikaanse overheidsdiensten. Zo waren er de afgelopen maanden hacks bij de inlichtingendiensten FBI en CIA.</p>
+        <p>Ook het ministerie van Defensie is vaker getroffen. In september werd bekend dat hackers gedurende negen maanden toegang hadden gehad tot persoonsgegevens van defensiepersoneel.</p>]]></description>
+      <enclosure type="image/webp" url="https://images.cdn.nos.nl/2/D/U/B/7/i/kpMBtFKVeJBH1Pn9yrmzcKk9TAtX18dGkDFXZjD/0x2x4000x2250-1024x576.webp"/>
+      <pubDate>Fri, 27 Nov 2026 13:34:48 +0100</pubDate>
+      <guid isPermaLink="true">https://nos.nl/l/2641242</guid>
+    </item>
+    <item>
+      <title><![CDATA[Rechter beslist over verbod op Meta-bril vanwege misbruik met stiekem filmen ]]></title>
+      <link>https://nos.nl/l/2641106</link>
+      <description><![CDATA[
+        <p>De Consumentenbond en de stichtingen Offlimits en The Firewall willen dat de camerabril van Meta verboden wordt. De drie organisaties pleitten daar vandaag voor in de rechtbank in Amsterdam. Meta, ook het bedrijf achter Facebook, Instagram en WhatsApp, verzet zich daartegen.</p>
+        <p>Meta heeft de bril gemaakt samen met EssilorLuxottica, het bedrijf achter onder meer Ray-Ban. Het montuur bevat een kleine camera. Een lampje gaat branden als de camera wordt gebruikt om te laten weten dat iemand een foto of video maakt. Maar volgens de organisaties die een verbod willen, is dat niet altijd duidelijk.</p>
+        <p>De camerabril kan gebruikt worden om mensen te filmen of te fotograferen zonder dat zij dat doorhebben, zegt de advocaat van Offlimits, een organisatie die strijdt tegen online grensoverschrijdend gedrag. Hij zegt de camerabril zelf op straat te hebben gedragen. "Ik voelde me een stiekeme gluurder, maar ik werd niet herkend als gluurder."</p>
+        <p>De organisaties wijzen ook op andere plekken waar stiekem beelden kunnen worden opgenomen: in kleedkamers, bij speeltuinen, op het strand en in de badkamer.</p>
+        <h2>Meta: 'Niet verantwoordelijk voor misbruik'</h2>
+        <p>Meta zegt dat de Meta-bril niet is ontworpen of wordt verkocht als stiekem-opnameapparaat. Het bedrijf zegt dat de bril bedoeld is voor normaal gebruik: zonder handen foto's maken, muziek luisteren, bellen en vragen stellen aan de AI-assistent.</p>
+        <p>Ook zegt het bedrijf dat het maatregelen heeft genomen om te voorkomen dat er opnames worden gemaakt als het lampje wordt afgedekt, bijvoorbeeld met een sticker. De eisers zeggen juist dat ook zonder sticker niet altijd duidelijk is dat het lampje brandt, bijvoorbeeld in zonlicht.</p>
+        <p>Volgens Meta kan het bedrijf niet verantwoordelijk worden gehouden voor misbruik door "een kleine groep gebruikers". Het bedrijf wijst erop dat in deze zaak maar een paar meldingen bij Offlimits zijn ingediend die gingen over misbruik van de Meta-bril in Nederland, terwijl de Meta-brillen al ruim een jaar te koop zijn.</p>
+        <p>Offlimits zegt dat er voldoende bewijs is voor grootschalig misbruik, en verwees daarvoor naar een recent artikel in <a href="https://www.telegraaf.nl/lifestyle/tech/honderden-nederlandse-vrouwen-stiekem-gefilmd-met-camerabril-zelfs-creepshots-van-seksfeesten-op-grote-schaal-gedeeld/159830132.html">De Telegraaf</a>. Volgens de krant werden stiekem gemaakte beelden op onder meer het strand, festivals en supermarkten van honderden Nederlandse vrouwen in een Telegram-groep gedeeld.</p>
+        <p>Dat Offlimits daar geen meldingen van krijgt, is volgens de stichting logisch. "Veel slachtoffers weten juist niet dat ze zijn gefilmd, daarom kunnen zij dus ook geen melding maken."</p>
+        <h2>Kabinet en toezichthouder pleiten niet voor verbod</h2>
+        <p>Meta vindt ook dat de rechter in deze zaak niet kan beslissen over een verbod of niet. Volgens het bedrijf hoort dat oordeel thuis bij de politiek of de toezichthouder.</p>
+        <p>Na vragen van Tweede Kamerleden zei het kabinet in september niets te zien in een algemeen verbod voor camerabrillen. De Autoriteit Persoonsgegevens zei vorige week dat "simpelweg verbieden" geen oplossing is, maar is wel uiterst kritisch.</p>
+        <p>De toezichthouder raadt mensen af de bril te kopen en adviseert cafés of festivals om camerabrillen in huisregels te verbieden. De brillen zijn volgens de AP op dit moment "onveilig vanwege de risico's voor gebruikers en omstanders".</p>
+        <p>Het advies volgt onder meer op een incident vorig jaar op een festival in Rotterdam, toen een man werd betrapt die met een camerabril stiekem vrouwen bij de toiletten filmde.</p>
+        <p>De rechter doet uiterlijk op 24 december uitspraak.</p>]]></description>
+      <enclosure type="image/webp" url="https://images.cdn.nos.nl/5/G/N/c/L/3/eoPXmquFjwJt6H2us1VUq8VrB8J6kJ3KahdSnEg/0x417x4000x2250-1024x576.webp"/>
+      <pubDate>Thu, 26 Nov 2026 14:20:13 +0100</pubDate>
+      <guid isPermaLink="true">https://nos.nl/l/2641106</guid>
+    </item>
+    <item>
+      <title><![CDATA[Miljoen datacenters van Musk in de ruimte? 'Maak me zorgen of het veilig kan']]></title>
+      <link>https://nos.nl/l/2641100</link>
+      <description><![CDATA[
+        <p>De Amerikaanse autoriteiten hebben Elon Musk toestemming gegeven om met zijn bedrijf SpaceX een miljoen datacenters in de ruimte te brengen. Wetenschappers zetten echter grote vraagtekens bij de haalbaarheid en de veiligheid van het plan. "Dat je het kan doen, wil niet zeggen dat je het ook móet doen", waarschuwt satellietdeskundige Marco Langbroek van de TU Delft.</p>
+        <p>Communicatiewaakhond FCC had geen bezwaar tegen de plannen van SpaceX om Starmind op te zetten, een enorm satellietnetwerk van datacenters bedoeld voor AI-toepassingen op aarde. Volgens <a href="https://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf">de afspraken</a> moet er voor 2033 ten minste één satelliet zijn gelanceerd, twee jaar later moeten dat er al 100.000 zijn. Voor eind 2040 moet alles operationeel zijn.</p>
+        <p>"Ik kan er met mijn hoofd niet bij", verzucht Langbroek. "Vanuit de veiligheid in de ruimte is het totaal onverstandig." Volgens hem gooit Musk de veiligheid van zo'n complex project "over de heg".</p>
+        <h2>Verkeersregelaar nodig</h2>
+        <p>Langbroek wijst erop dat de bestaande systemen al nauwelijks kunnen bijhouden waar precies alle satellieten vliegen. Dat zijn er naar schatting zo'n 17.000, waarvan er ongeveer 11.000 in de afgelopen paar jaar door Musks SpaceX zijn gelanceerd.</p>
+        <p>"We zien dat het huidige trackingnetwerk van het Amerikaanse leger het al met moeite kan bijhouden. Er worden minder vaak baanupdates gegeven en er treden vaker fouten op. Ook duurt het na lanceringen langer voordat een baan te zien is."</p>
+        <p>De kans op botsingen neemt daardoor toe. Er zouden zelfs kettingreacties kunnen ontstaan waarbij brokstukken van het ene apparaat weer een gevaar vormen voor het andere. "De moderne maatschappij is zo afhankelijk van satellieten dat als er iets misgaat in de ruimte, het ook heel grote gevolgen op aarde zal hebben."</p>
+        <h2>Veel weerstand</h2>
+        <p>Musk ziet Starmind als een oplossing voor het verzet tegen datacentra op aarde. Die vreten energie, slurpen koelwater en veroorzaken geluidsoverlast met hun constante gebrom. De tegenstand is groot: bij de recente verkiezingen in de VS stemden kiezers in 40 van 41 referenda voor strengere maatregelen.</p>
+        <p>Satellieten zouden die bezwaren wegnemen: in de ruimte hoort niemand het gebrom en stroom zouden de satellieten uit zonnepanelen krijgen. "Dit zal een enorme aanwinst zijn voor de VS en de wereld", beloofde Musk in reactie op het FCC-besluit.</p>
+        <p>De American Astronomical Society denkt daar anders over. De sterrenkundigen vrezen dat de nachtlucht zal oplichten met de talloze voorbijschietende satellieten. Dat gebeurt nu al door de minisatellietjes van Musks Starlink, die met het blote oog zichtbaar zijn. De nieuw voorgestelde satellieten zijn 30 bij 75 meter groot, ongeveer een kwart van de oppervlakte van het ISS.</p>
+        <h2>Invloed op klimaat</h2>
+        <p>Langbroek ziet nog een bezwaar: wat omhoog gaat, zal een keer ook weer neerkomen. "Bij de terugkeer in de dampkring van oude satellieten blijft materiaal achter in de bovenste atmosfeer. Dat is nu al merkbaar, aluminiumoxides die de ozonlaag aantasten. Los daarvan beïnvloedt het de temperatuurbalans in de atmosfeer. Dat heeft allerlei effecten op het klimaat en het weer. We weten daar nog weinig van af, maar hebben er wel grote zorgen over."</p>
+        <p>Van internationale regelgeving verwacht Langbroek weinig. "Als je dat wil regelen via bijvoorbeeld de VN, dan krijg je te maken met heel lange en trage procedures, terwijl dit in rap tempo doorgaat", stelt hij. "Je bent heel erg afhankelijk van het lancerende land, maar hier heeft de FCC gewoon een vergunning voor gegeven."</p>
+        <p>Wellicht dat praktische bezwaren nog een drempel zijn voor Musk: experts vragen zich af of datacenters hun warmte wel kwijt kunnen in de ruimte. Koeling is immers veel moeilijker in het isolerende vacuüm van de ruimte. Daar bestaat wel een techniek voor, maar die is op deze schaal nog nooit toegepast.</p>]]></description>
+      <enclosure type="image/webp" url="https://images.cdn.nos.nl/5/D/A/t/Z/w/zhmrPuj7gGtHuEn7HWmJMG6TJSGewLhscQoUYEb/8x391x3984x2241-1024x576.webp"/>
+      <pubDate>Thu, 26 Nov 2026 12:49:27 +0100</pubDate>
+      <guid isPermaLink="true">https://nos.nl/l/2641100</guid>
+    </item>
+    <item>
+      <title><![CDATA[AI-gebruik door bedrijven verdubbeld, inhaalslag bij mkb'ers]]></title>
+      <link>https://nos.nl/l/2641047</link>
+      <description><![CDATA[
+        <p>Het aantal bedrijven dat gebruikmaakt van kunstmatige intelligentie, oftewel AI, is in een jaar meer dan verdubbeld. 41 procent van de bedrijven maakt daar gebruik van. Een jaar eerder was dat nog 18 procent, meldt het Centraal Bureau voor de Statistiek (CBS).</p>
+        <p>Bij de grotere bedrijven is het gebruik van AI het hoogst, maar in het midden- en kleinbedrijf (mkb) is het gebruik het sterkst gegroeid. "Het lijkt erop dat de grote bedrijven bij nieuwe technologieën meteen de middelen en de mensen hebben om ermee aan de slag te gaan", legt CBS-onderzoeker Luuk Hovius uit.</p>
+        <p>"Nu we net een paar jaar verder zijn, lijken ook de kleine en middelgrote bedrijven het echt te gebruiken en te omarmen." Dat verklaart volgens Hovius waardoor die groei zo snel gaat.</p>
+        <p>AI wordt voornamelijk ingezet voor marketing of verkoop. Ook wordt het gebruikt voor de administratie van een bedrijf of voor bestuurszaken zoals de selectie van sollicitanten of het maken van de planning.</p>
+        <p>De toename van AI-gebruik is het sterkst bij boekhouding, controle en financieel beheer. Dat steeg van 17 procent in 2025 naar 30 procent dit jaar.</p>
+        <h2>AI in de horeca</h2>
+        <p>In de bouw en in de horeca wordt het minst gebruikgemaakt van AI. Maar het neemt in de horeca wel toe. "Daar wordt het voor verschillende dingen ingezet, denk bijvoorbeeld aan het maken van teksten voor sociale media, promotiemateriaal, maar ook voor het maken van roosters", zegt Hovius.</p>
+        <p>Het CBS heeft ook zzp'ers bevraagd hoe ze hiermee omgaan. Van hen gebruikt 60 procent weleens AI, vooral voor het opzoeken van informatie of het stellen van vragen.</p>
+        <p>Meer dan de helft van de bedrijven die één of meer AI-technologieën gebruiken, zegt dat het heeft geleid tot verhoging van de productiviteit. 30 procent zegt dat de inhoud van het werk is veranderd. Een kwart zegt dat AI-gebruik geen gevolgen heeft gehad voor het bedrijf.</p>]]></description>
+      <enclosure type="image/webp" url="https://images.cdn.nos.nl/3/F/8/v/H/x/9y8P8k9dFVEiPzcxcpjcCRDtzNCWasEy2GQtanA/0x197x4000x2250-1024x576.webp"/>
+      <pubDate>Thu, 26 Nov 2026 06:53:10 +0100</pubDate>
+      <guid isPermaLink="true">https://nos.nl/l/2641047</guid>
+    </item>
+    <item>
+      <title><![CDATA[Podcast De Dag: wat is de waarde van Jensen Huang?]]></title>
+      <link>https://nos.nl/l/2640979</link>
+      <description><![CDATA[
+        <p>Jensen Huang werd nog geen twee weken geleden weggestuurd bij chipbedrijf Nvidia, na onthullingen over meerdere affaires, waaronder met een vrouw die wordt verdacht van spionage voor China. Maar deze week keerde hij alweer terug als topman. Bij Nvidia werd hij met applaus ontvangen en de beurskoers van het Amerikaanse bedrijf schoot omhoog. Hoe kan één man zo belangrijk zijn voor een bedrijf?</p>
+        <h2>Luisteren?</h2>
+        <p>Deze aflevering van <em>De Dag</em> luister je via <a href="https://npo.nl/luister/podcasts/123-de-dag/148598">NPO Luister</a> en alle <a href="https://pod.link/1339219119/episode/V09fTk9TXzIwMzc1MjMw">andere podcastapps.</a><a href="https://pod.link/1339219119/episode/V09fTk9TXzIwMzc1NDQ5?t=1213"></a> Bevalt het? Vergeet je dan niet te abonneren.</p>
+        <p>In deze podcast bespreken we met AI-deskundige en geopolitiek onderzoeker Paul Verhagen wat Huang waard is. Volgens Verhagen leunt Nvidia voor een groot deel op de topman. "Jensen Huang wordt gezien als 'too big to fail'. Dat één persoon zo'n grote invloed heeft op de markt, laat zien hoe belangrijk hij is", en juist dat roept vragen op, volgens Verhagen.</p>
+        <h2>Trump</h2>
+        <p>Ook de bemoeienis van de Amerikaanse president bij de snelle terugkeer van Huang is opmerkelijk. Trump heeft persoonlijk gebeld met het bestuur van Nvidia. "Eigenlijk heeft hij beloofd dat hij de wetten niet gaat toepassen op Nvidia", zegt Verhagen.</p>
+        <p>Wat gebeurt er als economische belangen, politieke keuzes en de nationale veiligheid met elkaar verweven raken?</p>
+        <p>Reageren? Mail naar <a href="mailto:dedag@nos.nl">dedag@nos.nl</a>.</p>
+        <p>Presentatie en montage: Bart Tuinman<br /> Redactie: Judith Kutschenreuter<br /> Eindredactie: Rosanne Sies</p>]]></description>
+      <enclosure type="image/webp" url="https://images.cdn.nos.nl/3/2/H/6/G/6/8LHfxrvEoiiuME1bo9h3k1TwJMRMAraBzay4jGV/0x0x1920x1080-1024x576.webp"/>
+      <pubDate>Wed, 25 Nov 2026 15:31:27 +0100</pubDate>
+      <guid isPermaLink="true">https://nos.nl/l/2640979</guid>
+    </item>
+  </channel>
+</rss>

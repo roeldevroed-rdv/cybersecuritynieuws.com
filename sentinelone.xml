@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:slash="http://purl.org/rss/1.0/modules/slash/">
+<channel>
+  <title>SentinelOne</title>
+  <atom:link href="https://www.sentinelone.com/feed/" rel="self" type="application/rss+xml" />
+  <link>https://www.sentinelone.com/</link>
+  <description>Next Generation Endpoint Security</description>
+  <lastBuildDate>Fri, 11 Dec 2026 18:21:50 +0000</lastBuildDate>
+  <language>en-US</language>
+  <sy:updatePeriod>hourly</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <generator>SentinelOne Next.js RSS Generator</generator>
+  <item>
+    <title>The Good, the Bad and the Ugly in Cybersecurity - Week 50 (2026)</title>
+    <link>https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-50-8/</link>
+    <dc:creator><![CDATA[SentinelOne]]></dc:creator>
+    <pubDate>Fri, 11 Dec 2026 18:21:50 +0000</pubDate>
+    <category><![CDATA[Blog]]></category>
+    <category><![CDATA[The Good, the Bad and the Ugly]]></category>
+    <category><![CDATA[cyber]]></category>
+    <category><![CDATA[cyber news]]></category>
+    <category><![CDATA[weekly]]></category>
+    <guid isPermaLink="false">blt71591ddb79d80da9</guid>
+    <description><![CDATA[EU backs sanctions and police disrupt Chaos and LeakBase, Labour Party takes member systems offline, and attackers exploit NemesIIS flaw on IIS servers.]]></description>
+    <enclosure url="https://images.contentstack.io/v3/assets/blt53c99b43892c2378/blt959d75f52790865b/6b1c36993b4f7f5019d415fe/GBU_week50_2026.jpg" length="827926" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Cybersecurity 2027 | The Year Ahead in Agents, Trust and Resilience</title>
+    <link>https://www.sentinelone.com/blog/cybersecurity-2027-the-year-ahead-in-agents-trust-and-resilience/</link>
+    <dc:creator><![CDATA[SentinelLABS]]></dc:creator>
+    <pubDate>Thu, 10 Dec 2026 15:37:56 +0000</pubDate>
+    <category><![CDATA[Blog]]></category>
+    <category><![CDATA[From the Front Lines]]></category>
+    <category><![CDATA[sentinellabs]]></category>
+    <category><![CDATA[2027 predictions]]></category>
+    <category><![CDATA[cybersecurity predictions]]></category>
+    <guid isPermaLink="false">blt9d76362c0689a738</guid>
+    <description><![CDATA[SentinelLABS predicts what 2027 holds for cybersecurity, from agentic intrusions and hijacked AI agents to contested attribution and stalled recoveries.]]></description>
+    <enclosure url="https://images.contentstack.io/v3/assets/blt53c99b43892c2378/blt74151d28ce7afef5/6b19dc6b4541cd2d013a85bd/Cybersecurity2027_predictions.jpg" length="1739266" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Detecting NemesIIS Flaw: How SentinelOne Protects Against Unauthenticated Requests Running Code on IIS Servers</title>
+    <link>https://www.sentinelone.com/blog/detecting-nemesiis-flaw-how-sentinelone-protects-against-unauthenticated-requests-running-code-on-iis-servers/</link>
+    <dc:creator><![CDATA[SentinelOne]]></dc:creator>
+    <pubDate>Wed, 09 Dec 2026 22:34:25 +0000</pubDate>
+    <category><![CDATA[Blog]]></category>
+    <category><![CDATA[Company]]></category>
+    <category><![CDATA[nemisiis]]></category>
+    <category><![CDATA[iis server]]></category>
+    <category><![CDATA[asp.net]]></category>
+    <category><![CDATA[.net framework]]></category>
+    <guid isPermaLink="false">blt4f5fa67b5966dc3d</guid>
+    <description><![CDATA[Learn how to detect, hunt, and patch NemesIIS (CVE-2026-142748), an actively exploited ASP.NET and IIS code injection flaw, with SentinelOne protection.]]></description>
+    <enclosure url="https://images.contentstack.io/v3/assets/blt53c99b43892c2378/blt64fd9825f4d7eed3/6a836cb42f00b28518f06d6c/threat_intel_banner.jpg" length="166810" type="image/jpeg" />
+  </item>
+  <item>
+    <title>The Good, the Bad and the Ugly in Cybersecurity - Week 49 (2026)</title>
+    <link>https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-49-8/</link>
+    <dc:creator><![CDATA[SentinelOne]]></dc:creator>
+    <pubDate>Fri, 04 Dec 2026 18:30:09 +0000</pubDate>
+    <category><![CDATA[Blog]]></category>
+    <category><![CDATA[The Good, the Bad and the Ugly]]></category>
+    <category><![CDATA[cyber]]></category>
+    <category><![CDATA[cyber news]]></category>
+    <category><![CDATA[weekly]]></category>
+    <guid isPermaLink="false">bltb37c75617eeb0034</guid>
+    <description><![CDATA[FBI launches Countershift against AI-speed attacks, agentic attack frameworks hit federal agencies, and NSA urges immediate post-quantum migration.]]></description>
+    <enclosure url="https://images.contentstack.io/v3/assets/blt53c99b43892c2378/blteed06f907e943d39/6b12627b60c81c61b63fa93e/GBU_week49_2026.jpg" length="955760" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Answering the NSA&apos;s Post-Quantum Call | How SentinelOne Helps Customers Find Weak Encryption</title>
+    <link>https://www.sentinelone.com/blog/answering-the-nsa-s-post-quantum-call-how-sentinelone-helps-customers-find-weak-encryption/</link>
+    <dc:creator><![CDATA[SentinelOne]]></dc:creator>
+    <pubDate>Thu, 03 Dec 2026 22:38:51 +0000</pubDate>
+    <category><![CDATA[Blog]]></category>
+    <category><![CDATA[Company]]></category>
+    <category><![CDATA[nsa]]></category>
+    <category><![CDATA[national security systems]]></category>
+    <category><![CDATA[post-quantum cryptography]]></category>
+    <category><![CDATA[pqc]]></category>
+    <category><![CDATA[frontier ai]]></category>
+    <category><![CDATA[super intelligence]]></category>
+    <guid isPermaLink="false">blt9df00ceab9bb9bd3</guid>
+    <description><![CDATA[Learn how to accelerate your post-quantum cryptography migration and find weak encryption using SentinelOne's PQC Readiness dashboard and hunt queries.]]></description>
+    <enclosure url="https://images.contentstack.io/v3/assets/blt53c99b43892c2378/blt64fd9825f4d7eed3/6a836cb42f00b28518f06d6c/threat_intel_banner.jpg" length="166810" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Agents in the SOC: Data You Own, Verdicts You Can Inspect, Limits You Set</title>
+    <link>https://www.sentinelone.com/blog/agents-in-the-soc-data-you-own-verdicts-you-can-inspect-limits-you-set/</link>
+    <dc:creator><![CDATA[SentinelOne]]></dc:creator>
+    <pubDate>Wed, 02 Dec 2026 18:42:14 +0000</pubDate>
+    <category><![CDATA[Blog]]></category>
+    <category><![CDATA[Company]]></category>
+    <category><![CDATA[autonomous soc]]></category>
+    <category><![CDATA[soc tooling]]></category>
+    <category><![CDATA[ai soc]]></category>
+    <guid isPermaLink="false">bltedc390a12421a5ac</guid>
+    <description><![CDATA[Discover three questions SecOps teams must ask before trusting an autonomous SOC platform: data visibility, verdict justification, and response limits.]]></description>
+    <enclosure url="https://images.contentstack.io/v3/assets/blt53c99b43892c2378/blt02e4b7e9e1ff59c2/6b1062a2512379e954e2bfe2/Blog_DataYouOwn_1680x520_(1).jpg" length="1421525" type="image/jpeg" />
+  </item>
+  <item>
+    <title>LABScon26 Replay | Chips on the Move: Export Controls, Evasion, and the Race for Compute</title>
+    <link>https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute/</link>
+    <dc:creator><![CDATA[LABScon]]></dc:creator>
+    <pubDate>Wed, 02 Dec 2026 14:00:03 +0000</pubDate>
+    <category><![CDATA[SentinelLabs]]></category>
+    <category><![CDATA[LABScon]]></category>
+    <category><![CDATA[labscon]]></category>
+    <category><![CDATA[compute]]></category>
+    <guid isPermaLink="false">blt94447ccd18a08b5c</guid>
+    <description><![CDATA[Melissa Griffith asks when diverted chips become a strategic threat, contrasting drone parts in Ukraine with the uncertain flow of AI compute into China.]]></description>
+    <enclosure url="https://images.contentstack.io/v3/assets/blt53c99b43892c2378/blt8e8fcb38b5224897/6b0ef112c5d779d6c4ae2c36/lc26_melissa_ftr.jpg" length="486977" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Blinding LLM Agents | Open-Source Tool Aims to Defeat AI-Assisted Reverse Engineering</title>
+    <link>https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/</link>
+    <dc:creator><![CDATA[Gabriel Bernadett-Shapiro]]></dc:creator>
+    <pubDate>Mon, 30 Nov 2026 14:00:00 +0000</pubDate>
+    <category><![CDATA[SentinelLabs]]></category>
+    <category><![CDATA[AI Research]]></category>
+    <category><![CDATA[ai]]></category>
+    <category><![CDATA[obfuscation]]></category>
+    <guid isPermaLink="false">blt8e29af53bfd9e6f6</guid>
+    <description><![CDATA[An open-source tool built to defeat AI-assisted reverse engineering slows but fails to stop analysis, and its traps can double as detection signatures.]]></description>
+    <enclosure url="https://images.contentstack.io/v3/assets/blt53c99b43892c2378/blt9cfa36ab932867e7/6b05a4911312d13f8c30ee49/BLA_ftr.jpg" length="682301" type="image/jpeg" />
+  </item>
+  <item>
+    <title>The Good, the Bad and the Ugly in Cybersecurity - Week 48 (2026)</title>
+    <link>https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-48-8/</link>
+    <dc:creator><![CDATA[SentinelOne]]></dc:creator>
+    <pubDate>Fri, 27 Nov 2026 14:00:00 +0000</pubDate>
+    <category><![CDATA[Blog]]></category>
+    <category><![CDATA[The Good, the Bad and the Ugly]]></category>
+    <category><![CDATA[cyber]]></category>
+    <category><![CDATA[cyber news]]></category>
+    <category><![CDATA[weekly]]></category>
+    <guid isPermaLink="false">blteb4e5e915f19347b</guid>
+    <description><![CDATA[Police disrupt 57 illegal streaming services, Com affiliates hijack cloud accounts via vishing, and ARTEX AI is reportedly used to breach a CIA system.]]></description>
+    <enclosure url="https://images.contentstack.io/v3/assets/blt53c99b43892c2378/blta21f7208f09d150b/6b091c46afd7864d2db3d557/GBU_week48_2026.jpg" length="984519" type="image/jpeg" />
+  </item>
+  <item>
+    <title>The Good, the Bad and the Ugly in Cybersecurity - Week 47 (2026)</title>
+    <link>https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-47-8</link>
+    <dc:creator><![CDATA[SentinelOne]]></dc:creator>
+    <pubDate>Fri, 20 Nov 2026 16:14:03 +0000</pubDate>
+    <category><![CDATA[Blog]]></category>
+    <category><![CDATA[The Good, the Bad and the Ugly]]></category>
+    <category><![CDATA[cyber]]></category>
+    <category><![CDATA[cyber news]]></category>
+    <category><![CDATA[weekly]]></category>
+    <guid isPermaLink="false">blt99808f9c96525aaa</guid>
+    <description><![CDATA[Alleged 8-Digits Team affiliate faces 27 years, FBI warns of AI-driven ARTEX intrusions, and Java4Shell flaw opens Java apps to pre-auth RCE.]]></description>
+    <enclosure url="https://images.contentstack.io/v3/assets/blt53c99b43892c2378/bltbbbb47c8813f68e3/6affdc8394cb82031f781be7/GBU_week47_2026.jpg" length="1168705" type="image/jpeg" />
+  </item>
+  <item>
+    <title>The New Analyst Learning Curve: Training and Retaining Talent in the Autonomous SOC</title>
+    <link>https://www.sentinelone.com/blog/the-new-analyst-learning-curve-training-and-retaining-talent-in-the-autonomous-soc/</link>
+    <dc:creator><![CDATA[Arijeet Ghatak]]></dc:creator>
+    <pubDate>Fri, 20 Nov 2026 14:00:03 +0000</pubDate>
+    <category><![CDATA[Blog]]></category>
+    <category><![CDATA[Company]]></category>
+    <category><![CDATA[autonomous soc]]></category>
+    <category><![CDATA[senior analyst]]></category>
+    <category><![CDATA[agentic investigation]]></category>
+    <category><![CDATA[soc]]></category>
+    <category><![CDATA[security analyst]]></category>
+    <guid isPermaLink="false">blt8d1d3289d964a79e</guid>
+    <description><![CDATA[Explore how SOC leaders can rebuild the analyst learning curve as agentic AI automates triage, preserving critical investigative judgment and bench talent.]]></description>
+    <enclosure url="https://images.contentstack.io/v3/assets/blt53c99b43892c2378/blt10793b507a2b9b70/6affef42447474cb86000b39/Blog_New_Analyst_Learning_Curve.jpg" length="358306" type="image/jpeg" />
+  </item>
+  <item>
+    <title>LABScon26 Replay | Governing Just-in-Time Intelligence: AI, Dual-Use Capabilities, and the Limits of Guardrails</title>
+    <link>https://www.sentinelone.com/labs/labscon26-replay-governing-just-in-time-intelligence-ai-dual-use-capabilities-and-the-limits-of-guardrails/</link>
+    <dc:creator><![CDATA[LABScon]]></dc:creator>
+    <pubDate>Wed, 18 Nov 2026 14:00:00 +0000</pubDate>
+    <category><![CDATA[SentinelLabs]]></category>
+    <category><![CDATA[LABScon]]></category>
+    <category><![CDATA[ai]]></category>
+    <category><![CDATA[governance]]></category>
+    <guid isPermaLink="false">bltdf4d8210842e3e18</guid>
+    <description><![CDATA[ICRC’s Mauro Vignati argues AI guardrails can’t fix a deeper problem: a 70-year-old distribution model now applied to dual-use cognitive capabilities.]]></description>
+    <enclosure url="https://images.contentstack.io/v3/assets/blt53c99b43892c2378/bltf0d6eb4fdce2acfe/6afc8dac99559c1960e0acc8/labscon_mauro_ftr.jpg" length="437951" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Defending Against Java4Shell: Vulnerability in OpenJDK Enables RCE on AVX-512 CPUs</title>
+    <link>https://www.sentinelone.com/blog/java4shell-vulnerability-in-openjdk-enables-rce-on-avx-512-cpus/</link>
+    <dc:creator><![CDATA[SentinelOne]]></dc:creator>
+    <pubDate>Tue, 17 Nov 2026 22:19:19 +0000</pubDate>
+    <category><![CDATA[Blog]]></category>
+    <category><![CDATA[Company]]></category>
+    <guid isPermaLink="false">bltb4318d7fe61b09c7</guid>
+    <description><![CDATA[On November 17, 2026, security researchers at Calif disclosed Java4Shell (CVE-2026-114938, CVSS 4.0: 9.2 Critical), a memory-corruption vulnerability in OpenJDK’s Base64 decoder that allows malformed Base64 input to trigger remote code execution (RCE).]]></description>
+    <enclosure url="https://images.contentstack.io/v3/assets/blt53c99b43892c2378/bltbb11a1187f77c544/6afcbf89671008fdd7cf2236/Blog_Java4Shell_1680x520.png" length="6187349" type="image/png" />
+  </item>
+  <item>
+    <title>ARTEX Unmasked | The Rise of AI-Powered ARTEX in Cybercrime &amp; Espionage</title>
+    <link>https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/</link>
+    <dc:creator><![CDATA[SentinelOne]]></dc:creator>
+    <pubDate>Fri, 13 Nov 2026 21:23:19 +0000</pubDate>
+    <category><![CDATA[Blog]]></category>
+    <category><![CDATA[Company]]></category>
+    <category><![CDATA[artex]]></category>
+    <category><![CDATA[pentesting]]></category>
+    <category><![CDATA[ai agent]]></category>
+    <category><![CDATA[cyberespionage]]></category>
+    <guid isPermaLink="false">bltd938faa88c8aa251</guid>
+    <description><![CDATA[Learn how SentinelOne Behavioral AI, Singularity AI SIEM, and Purple AI detect and stop autonomous ARTEX attacks across cloud, identity, and endpoints.]]></description>
+    <enclosure url="https://images.contentstack.io/v3/assets/blt53c99b43892c2378/bltde1054de554304f0/6afcbe9ba2c08e2e90706f47/blog-artex-unmasked.webp" length="2355486" type="image/webp" />
+  </item>
+  <item>
+    <title>The Good, the Bad and the Ugly in Cybersecurity - Week 46 (2026)</title>
+    <link>https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-46-8</link>
+    <dc:creator><![CDATA[SentinelOne]]></dc:creator>
+    <pubDate>Fri, 13 Nov 2026 17:46:55 +0000</pubDate>
+    <category><![CDATA[Blog]]></category>
+    <category><![CDATA[The Good, the Bad and the Ugly]]></category>
+    <category><![CDATA[cyber]]></category>
+    <category><![CDATA[cyber news]]></category>
+    <category><![CDATA[weekly]]></category>
+    <guid isPermaLink="false">bltb22db5ad057c72e8</guid>
+    <description><![CDATA[Authorities dismantle crypto scams and seize malware ops, Turla deploys Cereal to spy on governments, and attackers breach Railway to steal AI secrets.]]></description>
+    <enclosure url="https://images.contentstack.io/v3/assets/blt53c99b43892c2378/blta12d80f8121fef98/6af74c72956eb6b1fc88c3c8/GBU_week46_2026.jpg" length="796689" type="image/jpeg" />
+  </item>
+  <item>
+    <title>LABScon26 Replay | Let’s Get Physical: Why Cybersecurity Needs Hardware-Based Security to Survive AI</title>
+    <link>https://www.sentinelone.com/labs/labscon26-replay-let-s-get-physical-why-cybersecurity-needs-hardware-based-security-to-survive-ai/</link>
+    <dc:creator><![CDATA[LABScon]]></dc:creator>
+    <pubDate>Thu, 12 Nov 2026 14:00:02 +0000</pubDate>
+    <category><![CDATA[SentinelLabs]]></category>
+    <category><![CDATA[LABScon]]></category>
+    <category><![CDATA[labscon]]></category>
+    <category><![CDATA[ai security]]></category>
+    <category><![CDATA[hardware]]></category>
+    <guid isPermaLink="false">bltde65705bf43b6d96</guid>
+    <description><![CDATA[Adyen’s Dino Dai Zovi shows how hardware security proven in payments can contain AI-driven attacks, even when vulnerabilities cannot be patched.]]></description>
+    <enclosure url="https://images.contentstack.io/v3/assets/blt53c99b43892c2378/bltc882b9af6329a5a4/6af43ef1ebc5745b33ac3aab/labscon26_dino_ftr.jpg" length="516304" type="image/jpeg" />
+  </item>
+  <item>
+    <title>The Good, the Bad and the Ugly in Cybersecurity - Week 45 (2026)</title>
+    <link>https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-45-8</link>
+    <dc:creator><![CDATA[SentinelOne]]></dc:creator>
+    <pubDate>Fri, 06 Nov 2026 18:30:54 +0000</pubDate>
+    <category><![CDATA[Blog]]></category>
+    <category><![CDATA[The Good, the Bad and the Ugly]]></category>
+    <category><![CDATA[cyber]]></category>
+    <category><![CDATA[cyber news]]></category>
+    <category><![CDATA[weekly]]></category>
+    <guid isPermaLink="false">bltbb7ca0944fca1e28</guid>
+    <description><![CDATA[Authorities dismantle investment scams and cybercrime networks, scammers abuse Teams and AD CS, and cyberattacks disrupt European refrigeration systems.]]></description>
+    <enclosure url="https://images.contentstack.io/v3/assets/blt53c99b43892c2378/bltdd61c072953b418c/6aed70e7cc7e9fb026ce0fa5/GBU_week45_2026.jpg" length="758729" type="image/jpeg" />
+  </item>
+  <item>
+    <title>VerifiedIDA | Making LLM-Driven Reverse Engineering Inspectable, Continuable and Reusable</title>
+    <link>https://www.sentinelone.com/labs/verifiedida-making-llm-driven-reverse-engineering-inspectable-continuable-and-reusable/</link>
+    <dc:creator><![CDATA[Gabriel Bernadett-Shapiro]]></dc:creator>
+    <pubDate>Wed, 04 Nov 2026 14:00:03 +0000</pubDate>
+    <category><![CDATA[SentinelLabs]]></category>
+    <category><![CDATA[AI Research]]></category>
+    <category><![CDATA[llm]]></category>
+    <category><![CDATA[reverse engineering]]></category>
+    <guid isPermaLink="false">bltffd49ffaf3ad58ae</guid>
+    <description><![CDATA[LLM reverse engineering scales only if analysis stays inspectable. A new standard and its open-source IDA Pro implementation tie annotations to evidence.]]></description>
+    <enclosure url="https://images.contentstack.io/v3/assets/blt53c99b43892c2378/blt4e4c2045bbed6ccc/6aea3c57ee4b673d923e9951/VerifiedIDA_ftr.jpg" length="556628" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Defrost and Disrupt | An Assessment of Europe’s Refrigeration Attacks</title>
+    <link>https://www.sentinelone.com/labs/defrost-and-disrupt-an-assessment-of-europe-s-refrigeration-attacks/</link>
+    <dc:creator><![CDATA[Tom Hegel]]></dc:creator>
+    <pubDate>Tue, 03 Nov 2026 14:57:27 +0000</pubDate>
+    <category><![CDATA[SentinelLabs]]></category>
+    <category><![CDATA[Security & Intelligence]]></category>
+    <category><![CDATA[disruption]]></category>
+    <guid isPermaLink="false">bltf375f8221ebc389d</guid>
+    <description><![CDATA[Store fridges and freezers warmed overnight in six countries on November 2-3. Russian-aligned groups are credible suspects, but attribution remains open.]]></description>
+    <enclosure url="https://images.contentstack.io/v3/assets/blt53c99b43892c2378/bltc4b8416b7c48392e/6ae9eec4d1a90d6a4c3f9fc2/2.jpg" length="716436" type="image/jpeg" />
+  </item>
+  <item>
+    <title>The Good, the Bad and the Ugly in Cybersecurity - Week 44 (2026)</title>
+    <link>https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-44-8/</link>
+    <dc:creator><![CDATA[SentinelOne]]></dc:creator>
+    <pubDate>Fri, 30 Oct 2026 17:29:33 +0000</pubDate>
+    <category><![CDATA[Blog]]></category>
+    <category><![CDATA[The Good, the Bad and the Ugly]]></category>
+    <category><![CDATA[cyber]]></category>
+    <category><![CDATA[cyber news]]></category>
+    <category><![CDATA[weekly]]></category>
+    <guid isPermaLink="false">bltc5f7e28959d751e3</guid>
+    <description><![CDATA[PHP2SHELL’s complexity stalls mass exploitation, attackers chain it with Fragnesia to root firewalls, and a silent Brotli fix leaves Node2Shell exposed.]]></description>
+    <enclosure url="https://images.contentstack.io/v3/assets/blt53c99b43892c2378/blt4f4cff1c329a76ed/6ae43a14aaf3517a5b2d99b5/GBU_week44_2026.jpg" length="1147565" type="image/jpeg" />
+  </item>
+</channel>
+</rss>

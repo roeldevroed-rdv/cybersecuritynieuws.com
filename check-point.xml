@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Check Point Blog</title>
+	<atom:link href="https://blog.checkpoint.com/feed/" rel="self" type="application/rss+xml" />
+	<link>https://blog.checkpoint.com/</link>
+	<description>Blog</description>
+	<lastBuildDate>Thu, 10 Dec 2026 20:52:25 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.1.4</generator>
+
+<image>
+	<url>https://blog.checkpoint.com/wp-content/uploads/2023/10/cropped-favicon-512x512-1-32x32.png</url>
+	<title>Check Point Blog</title>
+	<link>https://blog.checkpoint.com/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Zero Trust Is Not Enough for AI Security: How Agents Fail Together</title>
+		<link>https://blog.checkpoint.com/security/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/</link>
+		
+		<dc:creator><![CDATA[raphaelge@checkpoint.com]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 13:00:01 +0000</pubDate>
+				<category><![CDATA[AI Security]]></category>
+		<category><![CDATA[Security]]></category>
+		<category><![CDATA[research]]></category>
+		<category><![CDATA[security]]></category>
+		<guid isPermaLink="false">https://blog.checkpoint.com/?p=250052</guid>
+
+					<description><![CDATA[<img width="1600" height="800" src="https://blog.checkpoint.com/wp-content/uploads/2026/12/AI-Multiagent-Blog-banner_800x400-1.png" class="webfeedsFeaturedVisual wp-post-image" alt="" style="display: block; margin-bottom: 5px; clear:both;max-width: 100%;" link_thumbnail="" decoding="async" fetchpriority="high" srcset="https://blog.checkpoint.com/wp-content/uploads/2026/12/AI-Multiagent-Blog-banner_800x400-1.png 1600w, https://blog.checkpoint.com/wp-content/uploads/2026/12/AI-Multiagent-Blog-banner_800x400-1-300x150.png 300w, https://blog.checkpoint.com/wp-content/uploads/2026/12/AI-Multiagent-Blog-banner_800x400-1-1024x512.png 1024w, https://blog.checkpoint.com/wp-content/uploads/2026/12/AI-Multiagent-Blog-banner_800x400-1-768x384.png 768w, https://blog.checkpoint.com/wp-content/uploads/2026/12/AI-Multiagent-Blog-banner_800x400-1-1536x768.png 1536w, https://blog.checkpoint.com/wp-content/uploads/2026/12/AI-Multiagent-Blog-banner_800x400-1-400x200.png 400w, https://blog.checkpoint.com/wp-content/uploads/2026/12/AI-Multiagent-Blog-banner_800x400-1-600x300.png 600w, https://blog.checkpoint.com/wp-content/uploads/2026/12/AI-Multiagent-Blog-banner_800x400-1-800x400.png 800w, https://blog.checkpoint.com/wp-content/uploads/2026/12/AI-Multiagent-Blog-banner_800x400-1-1200x600.png 1200w, https://blog.checkpoint.com/wp-content/uploads/2026/12/AI-Multiagent-Blog-banner_800x400-1-1320x660.png 1320w" sizes="(max-width: 1600px) 100vw, 1600px" /><p>Zero Trust Is Not Enough for AI Security: How Agents Fail Together As companies move from individual AI agents to teams of agents working together, securing each agent individually does not guarantee that the wider system will behave safely. Authorized agents can share inaccurate information, influence one another or make decisions that compound into larger failures. Check Point Research identifies 10 failure modes that can emerge from interactions between AI agents, without requiring an attacker or compromised identity. The research introduces the GSF-Risk Framework, a practical way for security teams to understand where these failures can originate and what should [&#8230;]</p>
+<p>The post <a href="https://blog.checkpoint.com/security/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/">Zero Trust Is Not Enough for AI Security: How Agents Fail Together</a> appeared first on <a href="https://blog.checkpoint.com">Check Point Blog</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Check Point Research observed mass exploitation attempts of NemesIIS (CVE-2026-142748) impacting 11% of organizations worldwide</title>
+		<link>https://blog.checkpoint.com/security/check-point-research-observed-mass-exploitation-attempts-of-nemesiis-cve-2026-142748/</link>
+		
+		<dc:creator><![CDATA[matthewsu@checkpoint.com]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 12:09:19 +0000</pubDate>
+				<category><![CDATA[Security]]></category>
+		<guid isPermaLink="false">https://blog.checkpoint.com/?p=250061</guid>
+
+					<description><![CDATA[<img width="1600" height="800" src="https://blog.checkpoint.com/wp-content/uploads/2026/12/NemesIIS.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="" style="display: block; margin-bottom: 5px; clear:both;max-width: 100%;" link_thumbnail="" decoding="async" srcset="https://blog.checkpoint.com/wp-content/uploads/2026/12/NemesIIS.jpg 1600w, https://blog.checkpoint.com/wp-content/uploads/2026/12/NemesIIS-300x150.jpg 300w, https://blog.checkpoint.com/wp-content/uploads/2026/12/NemesIIS-1024x512.jpg 1024w, https://blog.checkpoint.com/wp-content/uploads/2026/12/NemesIIS-768x384.jpg 768w, https://blog.checkpoint.com/wp-content/uploads/2026/12/NemesIIS-1536x768.jpg 1536w, https://blog.checkpoint.com/wp-content/uploads/2026/12/NemesIIS-400x200.jpg 400w, https://blog.checkpoint.com/wp-content/uploads/2026/12/NemesIIS-600x300.jpg 600w, https://blog.checkpoint.com/wp-content/uploads/2026/12/NemesIIS-800x400.jpg 800w, https://blog.checkpoint.com/wp-content/uploads/2026/12/NemesIIS-1200x600.jpg 1200w, https://blog.checkpoint.com/wp-content/uploads/2026/12/NemesIIS-1320x660.jpg 1320w" sizes="(max-width: 1600px) 100vw, 1600px" /><p>Check Point customers remain protected Check Point preemptively blocked exploitation attempts through its Web Application Firewall (WAF) and has released Intrusion Prevention System (IPS) protections against CVE-2026-142748. Customers with IPS enabled on their Check Point Security Gateways are protected against this vulnerability. What are we currently seeing? On December 9, 2026, Check Point observed widespread exploitation attempts targeting NemesIIS (CVE-2026-142748), identifying more than 625,000 attempts within the first 30 hours of monitoring, impacting 11% of organizations worldwide. Publicly disclosed on December 8, NemesIIS is a critical remote code execution vulnerability affecting classic ASP.NET on .NET Framework hosted on Microsoft IIS. [&#8230;]</p>
+<p>The post <a href="https://blog.checkpoint.com/security/check-point-research-observed-mass-exploitation-attempts-of-nemesiis-cve-2026-142748/">Check Point Research observed mass exploitation attempts of NemesIIS (CVE-2026-142748) impacting 11% of organizations worldwide</a> appeared first on <a href="https://blog.checkpoint.com">Check Point Blog</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>What 2026 Gartner Email Security Critical Capabilities Means for Your Shortlist</title>
+		<link>https://blog.checkpoint.com/security/what-2026-gartner-email-security-critical-capabilities-means-for-your-shortlist/</link>
+		
+		<dc:creator><![CDATA[raphaelge@checkpoint.com]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 13:00:42 +0000</pubDate>
+				<category><![CDATA[Email Security]]></category>
+		<category><![CDATA[Security]]></category>
+		<category><![CDATA[AI-Era Threat Defense]]></category>
+		<category><![CDATA[Business Email Compromise]]></category>
+		<category><![CDATA[Check Point Email Security]]></category>
+		<category><![CDATA[Core Email Protection]]></category>
+		<category><![CDATA[Email Security Buyer's Guide]]></category>
+		<category><![CDATA[Gartner Critical Capabilities]]></category>
+		<category><![CDATA[Phishing Protection]]></category>
+		<guid isPermaLink="false">https://blog.checkpoint.com/?p=250041</guid>
+
+					<description><![CDATA[<img width="800" height="400" src="https://blog.checkpoint.com/wp-content/uploads/2026/11/gartner-mq-blog-thumb.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="" style="display: block; margin-bottom: 5px; clear:both;max-width: 100%;" link_thumbnail="" decoding="async" srcset="https://blog.checkpoint.com/wp-content/uploads/2026/11/gartner-mq-blog-thumb.jpg 800w, https://blog.checkpoint.com/wp-content/uploads/2026/11/gartner-mq-blog-thumb-300x150.jpg 300w, https://blog.checkpoint.com/wp-content/uploads/2026/11/gartner-mq-blog-thumb-768x384.jpg 768w, https://blog.checkpoint.com/wp-content/uploads/2026/11/gartner-mq-blog-thumb-400x200.jpg 400w, https://blog.checkpoint.com/wp-content/uploads/2026/11/gartner-mq-blog-thumb-600x300.jpg 600w" sizes="(max-width: 800px) 100vw, 800px" /><p>Why buyers should evaluate email security by Use Case, not feature counts, and how Check Point Email Security scored across all five Gartner Use Cases Phishing, business email compromise, fraud and data loss keep landing in the same place: the inbox, and increasingly the collaboration tools and AI workflows around it. The newly published Gartner Critical Capabilities for Email Security evaluates 19 providers across five Use Cases and 12 capabilities, such as Content Analysis, Artifact Analysis, Outbound Protection and AI Defense. We are pleased that Check Point Email Security (formerly Harmony Email &#38; Collaboration) is included. The research is useful [&#8230;]</p>
+<p>The post <a href="https://blog.checkpoint.com/security/what-2026-gartner-email-security-critical-capabilities-means-for-your-shortlist/">What 2026 Gartner Email Security Critical Capabilities Means for Your Shortlist</a> appeared first on <a href="https://blog.checkpoint.com">Check Point Blog</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Caspian Raven: Cyber Espionage Targets Central Asia&#8217;s Energy and Defense Sectors</title>
+		<link>https://blog.checkpoint.com/security/caspian-raven-cyber-espionage-targets-central-asias-energy-and-defense-sectors/</link>
+		
+		<dc:creator><![CDATA[raphaelge@checkpoint.com]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 13:00:38 +0000</pubDate>
+				<category><![CDATA[Research]]></category>
+		<category><![CDATA[Security]]></category>
+		<category><![CDATA[AI security]]></category>
+		<category><![CDATA[security]]></category>
+		<guid isPermaLink="false">https://blog.checkpoint.com/?p=250035</guid>
+
+					<description><![CDATA[<img width="1600" height="800" src="https://blog.checkpoint.com/wp-content/uploads/2026/12/Caspian-Raven-blog-banner.png" class="webfeedsFeaturedVisual wp-post-image" alt="" style="display: block; margin-bottom: 5px; clear:both;max-width: 100%;" link_thumbnail="" decoding="async" loading="lazy" srcset="https://blog.checkpoint.com/wp-content/uploads/2026/12/Caspian-Raven-blog-banner.png 1600w, https://blog.checkpoint.com/wp-content/uploads/2026/12/Caspian-Raven-blog-banner-300x150.png 300w, https://blog.checkpoint.com/wp-content/uploads/2026/12/Caspian-Raven-blog-banner-1024x512.png 1024w, https://blog.checkpoint.com/wp-content/uploads/2026/12/Caspian-Raven-blog-banner-768x384.png 768w, https://blog.checkpoint.com/wp-content/uploads/2026/12/Caspian-Raven-blog-banner-1536x768.png 1536w, https://blog.checkpoint.com/wp-content/uploads/2026/12/Caspian-Raven-blog-banner-400x200.png 400w, https://blog.checkpoint.com/wp-content/uploads/2026/12/Caspian-Raven-blog-banner-600x300.png 600w, https://blog.checkpoint.com/wp-content/uploads/2026/12/Caspian-Raven-blog-banner-800x400.png 800w, https://blog.checkpoint.com/wp-content/uploads/2026/12/Caspian-Raven-blog-banner-1200x600.png 1200w, https://blog.checkpoint.com/wp-content/uploads/2026/12/Caspian-Raven-blog-banner-1320x660.png 1320w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><p>Check Point Research (CPR) has uncovered a cyber espionage campaign targeting energy, defense, government and aviation organizations across Central Asia and the Caucasus. Tracked as Caspian Raven, the suspected Russian state-aligned operation targeted 36 organizations and systems between April and early November 2026, with confirmed network compromises and data theft. The investigation reveals how the attackers combined phishing, stolen credentials and legitimate remote-access tools to collect sensitive communications while concealing their operations. Key Findings Check Point Research tracked Caspian Raven from April to November 2026, identifying 36 targets across energy, defense, government and aviation sectors. CPR confirmed data exfiltration in [&#8230;]</p>
+<p>The post <a href="https://blog.checkpoint.com/security/caspian-raven-cyber-espionage-targets-central-asias-energy-and-defense-sectors/">Caspian Raven: Cyber Espionage Targets Central Asia&#8217;s Energy and Defense Sectors</a> appeared first on <a href="https://blog.checkpoint.com">Check Point Blog</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>The Biggest Takeaway from the AI Cryptography News: Build for the Next Change</title>
+		<link>https://blog.checkpoint.com/security/the-biggest-takeaway-from-the-ai-cryptography-news-build-for-the-next-change/</link>
+		
+		<dc:creator><![CDATA[raphaelge@checkpoint.com]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 13:00:26 +0000</pubDate>
+				<category><![CDATA[AI Security]]></category>
+		<category><![CDATA[Security]]></category>
+		<category><![CDATA[AI]]></category>
+		<guid isPermaLink="false">https://blog.checkpoint.com/?p=250044</guid>
+
+					<description><![CDATA[<img width="800" height="400" src="https://blog.checkpoint.com/wp-content/uploads/2026/12/PQC-banner-1.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="" style="display: block; margin-bottom: 5px; clear:both;max-width: 100%;" link_thumbnail="" decoding="async" loading="lazy" srcset="https://blog.checkpoint.com/wp-content/uploads/2026/12/PQC-banner-1.jpg 800w, https://blog.checkpoint.com/wp-content/uploads/2026/12/PQC-banner-1-300x150.jpg 300w, https://blog.checkpoint.com/wp-content/uploads/2026/12/PQC-banner-1-768x384.jpg 768w, https://blog.checkpoint.com/wp-content/uploads/2026/12/PQC-banner-1-400x200.jpg 400w, https://blog.checkpoint.com/wp-content/uploads/2026/12/PQC-banner-1-600x300.jpg 600w" sizes="auto, (max-width: 800px) 100vw, 800px" /><p>AI has already changed how we write code, find vulnerabilities, and defend networks. This week, it reached cryptography, the layer most of security depends on. Let&#8217;s look at the facts. On November 30, Anthropic published research describing a theoretical quantum attack on the lattice math that underpins ML-KEM and ML-DSA, the NIST post-quantum standards organizations are being asked to adopt. Two days later, the NSA told the owners, operators, and vendors of national security systems to immediately accelerate their move to post-quantum cryptography, citing discoveries that frontier AI companies had privately disclosed to the U.S. government. That same day, Amazon, [&#8230;]</p>
+<p>The post <a href="https://blog.checkpoint.com/security/the-biggest-takeaway-from-the-ai-cryptography-news-build-for-the-next-change/">The Biggest Takeaway from the AI Cryptography News: Build for the Next Change</a> appeared first on <a href="https://blog.checkpoint.com">Check Point Blog</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>ChameleonKit Tailors Phishing Pages to Corporate Mailboxes and Makes Them Harder to Investigate</title>
+		<link>https://blog.checkpoint.com/security/chameleonkit-tailors-phishing-pages-to-corporate-mailboxes-and-makes-them-harder-to-investigate/</link>
+		
+		<dc:creator><![CDATA[raphaelge@checkpoint.com]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 13:00:13 +0000</pubDate>
+				<category><![CDATA[Exposure Management]]></category>
+		<category><![CDATA[Research]]></category>
+		<category><![CDATA[Security]]></category>
+		<category><![CDATA[research]]></category>
+		<guid isPermaLink="false">https://blog.checkpoint.com/?p=249977</guid>
+
+					<description><![CDATA[<img width="1350" height="675" src="https://blog.checkpoint.com/wp-content/uploads/2026/12/20.png" class="webfeedsFeaturedVisual wp-post-image" alt="" style="display: block; margin-bottom: 5px; clear:both;max-width: 100%;" link_thumbnail="" decoding="async" loading="lazy" srcset="https://blog.checkpoint.com/wp-content/uploads/2026/12/20.png 1350w, https://blog.checkpoint.com/wp-content/uploads/2026/12/20-300x150.png 300w, https://blog.checkpoint.com/wp-content/uploads/2026/12/20-1024x512.png 1024w, https://blog.checkpoint.com/wp-content/uploads/2026/12/20-768x384.png 768w, https://blog.checkpoint.com/wp-content/uploads/2026/12/20-400x200.png 400w, https://blog.checkpoint.com/wp-content/uploads/2026/12/20-600x300.png 600w, https://blog.checkpoint.com/wp-content/uploads/2026/12/20-800x400.png 800w, https://blog.checkpoint.com/wp-content/uploads/2026/12/20-1200x600.png 1200w, https://blog.checkpoint.com/wp-content/uploads/2026/12/20-1320x660.png 1320w" sizes="auto, (max-width: 1350px) 100vw, 1350px" /><p>ChameleonKit can make credential theft look like an ordinary login problem. A recipient reaches a familiar-looking email sign-in page, enters a password, and receives an error. The kit allows another attempt before redirecting them elsewhere, potentially to the real provider. Behind that sequence, its code reports submitted credentials and requests that the visitor be blocked from returning to the phishing content. For investigators, the same link may lead to a different experience entirely. Check Point Exposure Management researchers examined the framework in the new report, No Malware Required, Part 2: Inside the ChameleonKit Behind the Fake Adobe Reader Lure, identifying [&#8230;]</p>
+<p>The post <a href="https://blog.checkpoint.com/security/chameleonkit-tailors-phishing-pages-to-corporate-mailboxes-and-makes-them-harder-to-investigate/">ChameleonKit Tailors Phishing Pages to Corporate Mailboxes and Makes Them Harder to Investigate</a> appeared first on <a href="https://blog.checkpoint.com">Check Point Blog</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>When the Cloud Changes by the Minute, Shouldn’t Your Security Policy Too?</title>
+		<link>https://blog.checkpoint.com/security/when-the-cloud-changes-by-the-minute-shouldnt-your-security-policy-too/</link>
+		
+		<dc:creator><![CDATA[raphaelge@checkpoint.com]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 13:00:13 +0000</pubDate>
+				<category><![CDATA[Hybrid Mesh]]></category>
+		<category><![CDATA[Security]]></category>
+		<category><![CDATA[cloud security]]></category>
+		<category><![CDATA[Cloud Security Posture Management]]></category>
+		<category><![CDATA[Cloud Workload Protection]]></category>
+		<category><![CDATA[Dynamic Security Policies]]></category>
+		<category><![CDATA[Hybrid Cloud Security]]></category>
+		<category><![CDATA[Security Automation]]></category>
+		<category><![CDATA[Zero Trust]]></category>
+		<guid isPermaLink="false">https://blog.checkpoint.com/?p=250000</guid>
+
+					<description><![CDATA[<img width="800" height="400" src="https://blog.checkpoint.com/wp-content/uploads/2026/12/36435-HybridMesh-blog-CLOUD.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="" style="display: block; margin-bottom: 5px; clear:both;max-width: 100%;" link_thumbnail="" decoding="async" loading="lazy" srcset="https://blog.checkpoint.com/wp-content/uploads/2026/12/36435-HybridMesh-blog-CLOUD.jpg 800w, https://blog.checkpoint.com/wp-content/uploads/2026/12/36435-HybridMesh-blog-CLOUD-300x150.jpg 300w, https://blog.checkpoint.com/wp-content/uploads/2026/12/36435-HybridMesh-blog-CLOUD-768x384.jpg 768w, https://blog.checkpoint.com/wp-content/uploads/2026/12/36435-HybridMesh-blog-CLOUD-400x200.jpg 400w, https://blog.checkpoint.com/wp-content/uploads/2026/12/36435-HybridMesh-blog-CLOUD-600x300.jpg 600w" sizes="auto, (max-width: 800px) 100vw, 800px" /><p>Static Controls Create Risk in Environments Built to Change Cloud capabilities set organizations up for success in the long term by being able to evolve and adapt without requiring security teams to manually perform every step behind the scenes. Workloads can rise and fall, applications can expand into new regions or accounts, teams can adopt new services and connect new APIs — all without requiring infrastructure to be built at every turn. But when security still depends on static rules and manual updates, policy can quickly fall behind the environment it is meant to protect. The Cloud Doesn’t Have One [&#8230;]</p>
+<p>The post <a href="https://blog.checkpoint.com/security/when-the-cloud-changes-by-the-minute-shouldnt-your-security-policy-too/">When the Cloud Changes by the Minute, Shouldn’t Your Security Policy Too?</a> appeared first on <a href="https://blog.checkpoint.com">Check Point Blog</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Check Point Exposure Management Adds Post-Quantum Readiness Scanning</title>
+		<link>https://blog.checkpoint.com/exposure-management/check-point-exposure-management-adds-post-quantum-readiness-scanning/</link>
+		
+		<dc:creator><![CDATA[raphaelge@checkpoint.com]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 13:00:28 +0000</pubDate>
+				<category><![CDATA[Exposure Management]]></category>
+		<category><![CDATA[Check Point Exposure Management]]></category>
+		<guid isPermaLink="false">https://blog.checkpoint.com/?p=250028</guid>
+
+					<description><![CDATA[<img width="1350" height="675" src="https://blog.checkpoint.com/wp-content/uploads/2026/12/Blog-Banners-6.png" class="webfeedsFeaturedVisual wp-post-image" alt="" style="display: block; margin-bottom: 5px; clear:both;max-width: 100%;" link_thumbnail="" decoding="async" loading="lazy" srcset="https://blog.checkpoint.com/wp-content/uploads/2026/12/Blog-Banners-6.png 1350w, https://blog.checkpoint.com/wp-content/uploads/2026/12/Blog-Banners-6-300x150.png 300w, https://blog.checkpoint.com/wp-content/uploads/2026/12/Blog-Banners-6-1024x512.png 1024w, https://blog.checkpoint.com/wp-content/uploads/2026/12/Blog-Banners-6-768x384.png 768w, https://blog.checkpoint.com/wp-content/uploads/2026/12/Blog-Banners-6-400x200.png 400w, https://blog.checkpoint.com/wp-content/uploads/2026/12/Blog-Banners-6-600x300.png 600w, https://blog.checkpoint.com/wp-content/uploads/2026/12/Blog-Banners-6-800x400.png 800w, https://blog.checkpoint.com/wp-content/uploads/2026/12/Blog-Banners-6-1200x600.png 1200w, https://blog.checkpoint.com/wp-content/uploads/2026/12/Blog-Banners-6-1320x660.png 1320w" sizes="auto, (max-width: 1350px) 100vw, 1350px" /><p>Organizations accelerating their move to post-quantum cryptography need to identify which services require changes. For internet-facing applications, that means checking more than whether a connection is encrypted. Security teams need to understand the key exchange a service supports and whether its certificate chain faces an upcoming trust restriction. Check Point Exposure Management’s new Post-Quantum Readiness capability scans monitored domains and subdomains for these conditions. A dedicated dashboard lists the affected services, their technical details, and finding status, helping teams identify where upgrades require follow-up. Why the assessment is needed now The NSA’s December 2 advisory calls on owners, operators, and [&#8230;]</p>
+<p>The post <a href="https://blog.checkpoint.com/exposure-management/check-point-exposure-management-adds-post-quantum-readiness-scanning/">Check Point Exposure Management Adds Post-Quantum Readiness Scanning</a> appeared first on <a href="https://blog.checkpoint.com">Check Point Blog</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>November 2026 Cyber Threat Landscape: Record Ransomware, Rising GenAI Risk and n0n Taking the Top Spot</title>
+		<link>https://blog.checkpoint.com/security/november-2026-cyber-threat-landscape-record-ransomware-rising-genai-risk-and-n0n-taking-the-top-spot/</link>
+		
+		<dc:creator><![CDATA[raphaelge@checkpoint.com]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 13:00:20 +0000</pubDate>
+				<category><![CDATA[Research]]></category>
+		<category><![CDATA[Security]]></category>
+		<category><![CDATA[AI security]]></category>
+		<category><![CDATA[security]]></category>
+		<guid isPermaLink="false">https://blog.checkpoint.com/?p=250016</guid>
+
+					<description><![CDATA[<img width="800" height="400" src="https://blog.checkpoint.com/wp-content/uploads/2026/12/37939-blog-NOV-stats-1-1.jpg" class="webfeedsFeaturedVisual wp-post-image" alt="" style="display: block; margin-bottom: 5px; clear:both;max-width: 100%;" link_thumbnail="" decoding="async" loading="lazy" srcset="https://blog.checkpoint.com/wp-content/uploads/2026/12/37939-blog-NOV-stats-1-1.jpg 800w, https://blog.checkpoint.com/wp-content/uploads/2026/12/37939-blog-NOV-stats-1-1-300x150.jpg 300w, https://blog.checkpoint.com/wp-content/uploads/2026/12/37939-blog-NOV-stats-1-1-768x384.jpg 768w, https://blog.checkpoint.com/wp-content/uploads/2026/12/37939-blog-NOV-stats-1-1-400x200.jpg 400w, https://blog.checkpoint.com/wp-content/uploads/2026/12/37939-blog-NOV-stats-1-1-600x300.jpg 600w" sizes="auto, (max-width: 800px) 100vw, 800px" /><p>Key takeaways Organizations experienced 2,332 weekly cyber attacks on average in November, down 9% month over month but up 16% year over year. Education remained the most targeted sector, averaging 5,599 weekly attacks per organization, a 20% year-over-year increase. Africa faced the highest volume at 3,801 weekly attacks per organization and also recorded the sharpest regional rise, at 41% year over year. One in every 31 enterprise GenAI prompts posed a high risk of sensitive data leakage, affecting 86% of organizations that regularly use GenAI tools. One in every 135 emails was classified as phishing, down from 1 in 128 [&#8230;]</p>
+<p>The post <a href="https://blog.checkpoint.com/security/november-2026-cyber-threat-landscape-record-ransomware-rising-genai-risk-and-n0n-taking-the-top-spot/">November 2026 Cyber Threat Landscape: Record Ransomware, Rising GenAI Risk and n0n Taking the Top Spot</a> appeared first on <a href="https://blog.checkpoint.com">Check Point Blog</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Agent Kill Switch: One Click Stops an AI Agent Session</title>
+		<link>https://blog.checkpoint.com/ai-security/agent-kill-switch/</link>
+		
+		<dc:creator><![CDATA[maciejd@checkpoint.com]]></dc:creator>
+		<pubDate>Mon, 07 Dec 2026 21:52:33 +0000</pubDate>
+				<category><![CDATA[AI Security]]></category>
+		<guid isPermaLink="false">https://blog.checkpoint.com/?p=250006</guid>
+
+					<description><![CDATA[<img width="1600" height="800" src="https://blog.checkpoint.com/wp-content/uploads/2026/12/kill-switch-ai-agents-featured-banner.png" class="webfeedsFeaturedVisual wp-post-image" alt="" style="display: block; margin-bottom: 5px; clear:both;max-width: 100%;" link_thumbnail="" decoding="async" loading="lazy" srcset="https://blog.checkpoint.com/wp-content/uploads/2026/12/kill-switch-ai-agents-featured-banner.png 1600w, https://blog.checkpoint.com/wp-content/uploads/2026/12/kill-switch-ai-agents-featured-banner-300x150.png 300w, https://blog.checkpoint.com/wp-content/uploads/2026/12/kill-switch-ai-agents-featured-banner-1024x512.png 1024w, https://blog.checkpoint.com/wp-content/uploads/2026/12/kill-switch-ai-agents-featured-banner-768x384.png 768w, https://blog.checkpoint.com/wp-content/uploads/2026/12/kill-switch-ai-agents-featured-banner-1536x768.png 1536w, https://blog.checkpoint.com/wp-content/uploads/2026/12/kill-switch-ai-agents-featured-banner-400x200.png 400w, https://blog.checkpoint.com/wp-content/uploads/2026/12/kill-switch-ai-agents-featured-banner-600x300.png 600w, https://blog.checkpoint.com/wp-content/uploads/2026/12/kill-switch-ai-agents-featured-banner-800x400.png 800w, https://blog.checkpoint.com/wp-content/uploads/2026/12/kill-switch-ai-agents-featured-banner-1200x600.png 1200w, https://blog.checkpoint.com/wp-content/uploads/2026/12/kill-switch-ai-agents-featured-banner-1320x660.png 1320w" sizes="auto, (max-width: 1600px) 100vw, 1600px" /><p>Key takeaways From the Check Point Infinity Portal, security teams can stop an individual AI agent session on a user’s device, then restore it after reviewing what happened. →Watch sessions live. See which agent is running, who’s using it, on which device, and what it did most recently →Stop a single session. The agent’s next action is blocked on the device immediately, and the user sees that an administrator stopped the session →Restore it when you’re ready. Once you’ve reviewed the activity, let the agent continue under your existing policy See how Check Point secures the AI agents your employees [&#8230;]</p>
+<p>The post <a href="https://blog.checkpoint.com/ai-security/agent-kill-switch/">Agent Kill Switch: One Click Stops an AI Agent Session</a> appeared first on <a href="https://blog.checkpoint.com">Check Point Blog</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+	</channel>
+</rss>

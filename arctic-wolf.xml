@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Arctic Wolf</title>
+	<atom:link href="https://arcticwolf.com/feed/" rel="self" type="application/rss+xml" />
+	<link>https://arcticwolf.com/</link>
+	<description>The Leaders in Security Operations</description>
+	<lastBuildDate>Sat, 12 Dec 2026 02:00:44 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.1.5</generator>
+
+<image>
+	<url>https://arcticwolf.com/wp-content/uploads/2019/11/aw-favicon-rebrand-150x150.png</url>
+	<title>Arctic Wolf</title>
+	<link>https://arcticwolf.com/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>A Panel Isn&#8217;t a Promise. Why an Incident Response Retainer Matters Now</title>
+		<link>https://arcticwolf.com/resources/blog/why-an-incident-response-retainer-matters-now/</link>
+		
+		<dc:creator><![CDATA[Josh Cronk]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 19:01:03 +0000</pubDate>
+				<category><![CDATA[Blog]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=143503</guid>
+
+					<description><![CDATA[Incident response demand is surging across the industry. Here&#8217;s what that means for your response plan. Attackers are now operating at machine speed, and the need for incident response (IR) is climbing with them. October was the busiest month on record for our IR team, which handled 78% more cases from organizations not protected by <a href="https://arcticwolf.com/resources/blog/why-an-incident-response-retainer-matters-now/" class="more-link">...<span class="screen-reader-text">  A Panel Isn&#8217;t a Promise. Why an Incident Response Retainer Matters Now</span></a>]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>マシンスピード時代：2027年のAIとサイバーセキュリティに関する8つの予測</title>
+		<link>https://arcticwolf.com/resources/blog-ja/the-era-of-machine-speed-8-predictions-for-ai-and-cybersecurity-in-2027/</link>
+		
+		<dc:creator><![CDATA[Dan Schiappa]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 21:30:35 +0000</pubDate>
+				<category><![CDATA[Blog - JA]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=143433</guid>
+
+					<description><![CDATA[AIは防御、攻撃、セキュリティ運用の経済性をどう変えるのか サイバーセキュリティは、常に経済合理性をめぐる競争でした。 長年、防御側はある単純な前提に基づいて対策を講じてきました。組織への攻撃を十分に困難にすれば、ほとんどの攻撃者は、より容易に攻撃できる標的へと移るというものです。必ずしも完璧なセキュリティを構築することが成功なのではありません。攻撃にかかる労力に見合わないと思わせるだけの障壁を設けることが重要だったのです。 最近、かつて自動車に取り付けられていた「The Club」という盗難防止装置について考えていたとき、このことを思い出しました。この装置はハンドルに取り付けてロックし、窃盗犯が車を運転して持ち去るのを防ぐためのものでした。 私の印象に残ったのは、装置そのものではありません。その装置が役に立つのかと尋ねられた車泥棒の話です。彼は、数秒で取り外せると認めました。しかし、装置を取り付けた車を狙うかと聞かれると、「狙わない」と答えたのです。突破できないからではなく、別の車を盗むよりも手間がかかるからでした。 何十年もの間、サイバーセキュリティもほぼ同じ考え方で機能してきました。攻撃を不可能にすることが目的だったわけではありません。攻撃者が別の標的を選ぶよう、攻撃にかかる費用や時間、労力を十分に増やすことが目的でした。 しかし、その時代は終わりを迎えつつあります。AIはサイバー攻撃の経済性を根本から変えています。自律型システムは疲れることも、関心を失うこともありません。攻撃に労力をかける価値がないと判断することもありません。防御策を継続的に検証し、リアルタイムで戦術を適応させ、これまで人間の攻撃者を制約してきた限界にとらわれず、数日、数週間、あるいはそれ以上にわたって攻撃を続けることができます。 その結果、状況は大きく変わりつつあります。もはや「攻撃者はいずれ諦める」という考えを前提にセキュリティを構築することはできません。組織は、決して攻撃をやめない敵対者に備える必要があります。 同時に、AIは防御のあり方も同じ速さで変革しています。かつて大規模な専門アナリストチームを必要としていたセキュリティ運用も、人間の専門家と連携するインテリジェントなシステムによって、ますます実行できるようになっています。これからの時代に求められるのは、AIで人々の生産性を少しずつ高めることではありません。セキュリティ業務の進め方そのものを根本から見直すことです。 この1年間、私たちは、組織がAIの実験段階から中核業務への組み込みへと移行する様子を見てきました。攻撃者はAIを利用して攻撃活動を拡大し、オープンソースモデルは既存のAIプロバイダーに挑み、自律型システム、マシンアイデンティティ、インテリジェントな物理インフラをめぐって、まったく新しいリスクが生まれています。 本レポートでは、サイバーセキュリティの次の時代を形作ると私たちが考える変化について、8つの予測を紹介します。 新たな課題をもたらす変化もあれば、ほんの数年前には想像もできなかった機会を生み出す変化もあります。これらが示しているのは、セキュリティ運用そのものがマシンスピードで行われる、あらゆる規模の組織が高度な機能を利用できるようになり、デジタルリスクと物理的リスクの境界がますます曖昧になる未来です。 私たちは、推論し、行動し、適応し、マシンスピードで稼働するエージェント型システムが主役となる時代に入りつつあります。この時代に成功するのは、こうしたシステムを効果的に管理し、協働する方法を身につけた組織です。 一つ、ますます明確になっていることがあります。過去20年間のサイバーセキュリティを形作ってきた前提は、これからの20年間には通用しないということです。 成功を収めるのは、そうした前提にいち早く疑問を投げかける組織です。 未来を見据えるうえで、何よりも重要な原則があります。それは、AIに可能な限り多くのことを任せ、AIが行き詰まったときに人間が監督するということです。 この転換が、サイバーセキュリティの次の時代を形作るでしょう。 ダン・シアッパ テクノロジーおよびサービス担当社長 Arctic Wolf® 予測1：エージェント型セキュリティ運用がSOCを再定義する AI時代のこれまでの多くの期間、セキュリティチームはAIを生産性向上のためのツールと捉えてきました。初期の導入では、アナリストの負荷軽減、定型業務の自動化、増え続けるアラートの処理支援に重点が置かれていました。こうした用途によって効率は大きく向上しましたが、調査と意思決定を人間が主導する従来の運用モデルは、ほぼそのまま維持されていました。 2027年には、このモデルがさらに進化するでしょう。組織は、攻撃の速度と規模が増し、これまで以上に迅速な対応が求められる脅威環境に直面しています。AIを活用したフィッシング攻撃、自動化された脆弱性の発見、エージェント主導の攻撃フレームワークによって、攻撃の機会を見つけてから実際に悪用するまでの時間が短縮されています。同時に、セキュリティチームは人材不足、予算の制約、運用の複雑化にも引き続き直面しています。攻撃の速度が加速し、規模が容易に拡大し、ますます迅速な対応が求められる 2027年には、エージェント型セキュリティ運用への移行が加速するでしょう。AIエージェントが想定された境界を越え、意図しない行動を取り、予想以上に自律的に動作した最近のインシデントは、これらのシステムが急速に進化していることを浮き彫りにしました。組織はすでに、検知エンジニアリング、調査、脅威ハンティング、対応のオーケストレーション、運用分析などにAIエージェントを導入しています。エージェント型システムは個々のタスクを支援するだけでなく、セキュリティライフサイクル全体の活動を調整し、複雑なワークフローを実行しながら、状況の変化に応じて適応するようになっています。 こうした動きは、より大きな変化を反映しています。AIは、アナリストを支援するツールから、定められたガードレールの範囲内で推論し、行動し、稼働するシステムへと急速に進化しています。 組織はすでに、その運用面への影響を実感し始めています。航空、銀行、政府、テクノロジー分野のシステムで最近発生した全国規模の障害は、マシンスピードで運用することの難しさを示す一例です。複数の事例について、報道では、高度化するAIシステムが発見した脆弱性への対応を組織が急いだ結果、複雑なレガシー環境全体に修正を展開する過程で障害が発生したと伝えられています。 AIによる脆弱性の発見が加速するにつれ、組織には、セキュリティ、レジリエンス、運用の安定性のバランスを保ちながら、リスクをより迅速に特定し、優先順位を付け、対応することが一層求められます。攻撃側と防御側の双方がこうした能力を取り入れるなか、そのバランスを保つうえでエージェント型システムの重要性はますます高まるでしょう。セキュリティチームは、現代の脅威に対抗するために必要なスピード、規模、継続性を確保するとともに、AIによって明らかになる増大するリスクを組織が管理できるよう、こうしたシステムを活用するようになります。 この進化は、アラートのトリアージにとどまりません。セキュリティチームはAIを活用して検知機能を構築し、インシデントを調査し、ワークフローを自動化し、対応策を策定し、運用を継続的に改善するようになります。こうした機能が成熟するにつれ、組織はAIを、個別の生産性向上ツールの集合体ではなく、セキュリティオペレーションセンター（SOC）を構成する運用基盤の一部として捉えるようになるでしょう。 人間の専門知識は引き続き重要ですが、その活かし方は変わります。アナリストは、定型的なアラートの確認や反復的な調査に時間を費やすのではなく、結果の検証、曖昧な状況の解消、リスク管理、そして業務を担うシステムの改善に注力するようになります。人間の価値は、手作業で実行することよりも、監督することにますます置かれるでしょう。また、人間のアナリストは、AIだけでは推測できない運用上・ビジネス上の文脈を提供します。それにより組織は、意思決定の優先順位を付け、微妙な状況を読み取り、セキュリティ対策を現実のリスクに即したものにできます。 この影響は甚大であり、特に組織がサイバーセキュリティの専門人材の採用や定着に苦慮している状況においてはなおさらです。エージェント型システムにより、セキュリティチームは人員を同程度に増やすことなく、能力を拡張できるようになります。かつては別々の機能部門にまたがって複数の専門家が従事していた業務も、継続的に稼働するインテリジェントなシステムを通じて調整されるようになっていくでしょう。 この変化は、組織がセキュリティプラットフォームを評価する方法にも影響を及ぼすでしょう。購入者は、単なる自動化にとどまらず、そのソリューションが調査の調整、インテリジェンスの統合、アクションの推奨、そしてセキュリティ運用全体における成果の向上を実現できるかどうかを評価するようになるでしょう。成功の鍵は、アナリストがどれだけ迅速に作業できるかという点よりも、人間とインテリジェントシステムがどれだけ効果的に連携できるかにかかっているのです。 2027年に最も効果的なSOCは、アナリストチームの規模によって定義されるものではありません。それらは、どの程度のセキュリティ業務が自律的に完了できるか、専門家がプロセスをどの程度効果的に指導できるか、そして組織が急速に変化する脅威環境にどの程度迅速に適応できるかによって定義されるでしょう。 この10年の終わりまでに、セキュリティのリーダーたちは、エージェント型運用をSOCの機能強化としてではなく、その基盤となる運用モデルとして捉えるようになるでしょう。 予測2：AIが「抑止を前提としたセキュリティ」の時代を終わらせる 何十年もの間、サイバーセキュリティは「組織を攻撃するのが十分に困難な状態にし、攻撃者がより攻撃しやすい標的に移るようにする」という単純な前提に依存してきました。セキュリティへの投資は、障壁を作り出し、コストを増大させ、攻撃者が特定の組織を「攻撃する価値がある」と見なす可能性を低減するように設計されていました。 このアプローチが生まれたのは、攻撃者も防御側と多くの制約を共有していた時代です。侵入にはいずれも時間、リソース、専門知識、そして人間の注意力が必要でした。困難な標的を何週間も追い続けた攻撃者は、その労力を別の場所に費やしたほうがよいと判断することが少なくありませんでした。 こうした経済性は変わりつつあります。AIによって、攻撃者は、かつて貴重な時間を費やしていた多くの活動を自動化できるようになっています。ARTEXのような自律型攻撃フレームワークや、同種のエージェント主導型ペネトレーションテストツールの登場は、サイバー攻撃が今後どのように進化するかを垣間見せています。かつては経験豊富なオペレーターに限られていた能力が、パッケージ化・自動化され、大規模に実行されるようになりつつあります。 エージェント型の攻撃者は、過去20年間のサイバーセキュリティを形作ってきた多くの前提を揺るがすでしょう。脆弱性の発見、偵察、フィッシング攻撃、認証情報を狙う攻撃、マルウェア開発は、ますます高速化・大規模化しています。人間の攻撃者とは異なり、エージェント型システムは継続的に稼働し、戦術を適応させながら、複数の攻撃経路を同時に追うことができます。こうした能力が成熟するにつれ、組織は、持続的かつ連携され、リアルタイムで進化する攻撃にますます直面することになるでしょう。 その結果、攻撃を長期間続けるためのコストが低い脅威環境が生まれます。組織は、24時間体制で活動し、長期にわたって圧力をかけ続け、ほんの数年前なら現実的ではなかった規模で防御策を試す攻撃者に、ますます直面するでしょう。攻撃者が際限なく試行を続けられる状況では、かつて攻撃を思いとどまらせていた対策だけでは不十分になる可能性があります。 セキュリティ責任者は、抑止からレジリエンスへと重点を移すことで対応するでしょう。攻撃者がいずれ諦めると想定するのではなく、攻撃をより迅速に検知し、封じ込め、復旧するための能力を優先するようになります。継続的な監視、攻撃経路の可視化、自動化された対応、マシンスピードでの意思決定が、現代のセキュリティプログラムの基盤となるでしょう。 同じく重要なのは、セキュリティ運用を継続的に行う必要があるという点です。定期評価、計画的なスキャン、手作業によるレビューサイクルを中心としたプロセスは、以前の時代に合わせて設計されたものです。絶え間なく攻撃を続ける自律型の攻撃者から組織を守るには、より動的なアプローチが必要です。 マシンスピードで対応できる体制を構築した組織は、攻撃者に別の標的へ移るよう促すことを目的とした対策に依存する組織よりも、はるかに有利な立場に立つでしょう。 予測3：AIがサイバーセキュリティ史上最大規模の攻撃者層の拡大をもたらす サイバーセキュリティは長い間、ある単純な現実によって制約を受けてきました。それは、高度な攻撃を仕掛けるには専門的なスキルが必要だったということです。 過去10年間にわたりサイバー犯罪は拡大し続けたものの、高度な攻撃を実行できる個人の数は比較的限られたままでした。技術的な専門知識が、参入に対する自然な障壁となっていたのです。 AIは、その参入障壁を下げています。ARTEXなどのオープンソースの攻撃用AIフレームワークや、その他のエージェント主導型攻撃プラットフォームが急速に普及していることは、高度な攻撃能力がいかに速く幅広い層に利用可能になっているかを示しています。かつては経験豊富なオペレーターを必要とした活動も、人間の関与を最小限に抑えながら、多段階の攻撃キャンペーンを計画・実行し、状況に応じて適応できるシステムによって、ますます自動化されています。 脆弱性の調査、コード生成、フィッシングコンテンツの作成、標的の偵察、マルウェアの改変などが、技術的な知識や経験が限られた人でも実行しやすくなっています。 この変化は、ランサムウェア・アズ・ア・サービス（RaaS）がもたらした変革に似ています。RaaSは、高度な攻撃能力をパッケージ化されたサービスとして提供することで、サイバー犯罪の裾野を広げました。AIは、こうした能力を効果的に使うために必要な専門知識を減らし、利用の裾野をさらに広げる可能性があります。 最も重大な影響は、より高度な攻撃者の出現ではなく、攻撃者の数が飛躍的に増加することかもしれません。 国家主体の攻撃者や組織犯罪グループは、AIを活用した活動の革新を続け、多額の投資を行うでしょう。同時に、機会をうかがう犯罪者、詐欺師、ハクティビスト、個人的な恨みや不満を動機に行動する人々など、より幅広い層が、ますます高性能なツールを利用できるようになります。 その影響は、従来型のサイバー犯罪にとどまりません。組織は、フィッシング、詐欺、なりすまし、恐喝、ソーシャルエンジニアリング攻撃の増加に直面することになるでしょう。その多くは、高度に個別化され、低コストで実行されるようになります。 今後数年間における最大の課題は、少数のエリート級の攻撃者ではありません。かつてはエリート級の攻撃者だけが持っていた能力を備える、はるかに大きな攻撃者集団です。 予測 <a href="https://arcticwolf.com/resources/blog-ja/the-era-of-machine-speed-8-predictions-for-ai-and-cybersecurity-in-2027/" class="more-link">...<span class="screen-reader-text">  マシンスピード時代：2027年のAIとサイバーセキュリティに関する8つの予測</span></a>]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Vulnerability Management</title>
+		<link>https://arcticwolf.com/resources/glossary/vulnerability-management/</link>
+		
+		<dc:creator><![CDATA[Arctic Wolf]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 18:04:16 +0000</pubDate>
+				<category><![CDATA[Glossary]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=70119</guid>
+
+					<description><![CDATA[What Is Vulnerability Management? Vulnerability management is the continuous process of finding, assessing, prioritizing, and fixing security weaknesses in an organization’s software, systems, and configurations. Security and IT teams use it to shrink the window attackers have to exploit known flaws. The work repeats as a cycle because new vulnerabilities and new assets appear every <a href="https://arcticwolf.com/resources/glossary/vulnerability-management/" class="more-link">...<span class="screen-reader-text">  Vulnerability Management</span></a>]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>How the Arctic Wolf Portal Delivers Visibility, Access and Self-Service Capabilities</title>
+		<link>https://arcticwolf.com/resources/technical-videos/how-the-unified-portal-delivers-visibility-and-functionality/</link>
+		
+		<dc:creator><![CDATA[Arctic Wolf]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 16:36:16 +0000</pubDate>
+				<category><![CDATA[Technical Videos]]></category>
+		<category><![CDATA[Managed Detection and Response]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=125353</guid>
+
+					<description><![CDATA[Powered by the Aurora Super Intelligence Platform, the Arctic Wolf Portal gives you visibility and response capabilities for the AI threat era. Watch this walkthrough to see how the portal helps you track your security health and take action.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>NemesIIS (CVE-2026-142748), Unauthenticated Remote Code Execution in ASP.NET on .NET Framework, Exploited Within Hours of Disclosure</title>
+		<link>https://arcticwolf.com/resources/blog/nemesiis-cve-2026-142748-unauthenticated-remote-code-execution-in-asp-net-on-net-framework-exploited/</link>
+		
+		<dc:creator><![CDATA[Arctic Wolf Labs]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 23:29:40 +0000</pubDate>
+				<category><![CDATA[Blog]]></category>
+		<category><![CDATA[Adversary Research]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=143289</guid>
+
+					<description><![CDATA[UPDATED Dec. 11 with additional Indicators of Compromise (IOCs) and new details of a Rust backdoor, a coinminer, and ransomware we’re tracking relating to this exploit. Executive Summary Arctic Wolf has observed successful exploitation of CVE-2026-142748 (NemesIIS), a critical-severity vulnerability impacting the ASP.NET component of the .NET Framework. Following successful exploitation, threat actors have executed <a href="https://arcticwolf.com/resources/blog/nemesiis-cve-2026-142748-unauthenticated-remote-code-execution-in-asp-net-on-net-framework-exploited/" class="more-link">...<span class="screen-reader-text">  NemesIIS (CVE-2026-142748), Unauthenticated Remote Code Execution in ASP.NET on .NET Framework, Exploited Within Hours of Disclosure</span></a>]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>The Hidden Economics of Building an Agentic SOC</title>
+		<link>https://arcticwolf.com/resources/on-demand-webinar-uk/the-hidden-economics-of-building-an-agentic-soc/</link>
+		
+		<dc:creator><![CDATA[Arctic Wolf]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 17:35:09 +0000</pubDate>
+				<category><![CDATA[On-Demand Webinar - UK]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=142695</guid>
+
+					<description><![CDATA[See what it actually costs to build and operate an agentic SOC in-house, and how the turnkey, agent-led Aurora® Agentic SOC helps you realize the value of agentic AI without that cost and complexity.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Behind the Matrix: Arctic Wolf and the Shift Toward Autonomous Security Operations</title>
+		<link>https://arcticwolf.com/resources/blog/behind-the-matrix-arctic-wolf-and-the-shift-toward-autonomous-security-operations/</link>
+		
+		<dc:creator><![CDATA[Arctic Wolf]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 17:00:45 +0000</pubDate>
+				<category><![CDATA[Blog]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=142661</guid>
+
+					<description><![CDATA[Andrew Aken (AVP &#38; Principal Advisor)​, Sofia Ali (Practice Director &#38; Principal Analyst)​ &#124; QKS Group Imagine a security analyst beginning the day with hundreds of alerts awaiting investigation. While some may indicate genuine threats, many result from routine activities or behavior that appears suspicious without being malicious. Identifying which events matter requires analysts to <a href="https://arcticwolf.com/resources/blog/behind-the-matrix-arctic-wolf-and-the-shift-toward-autonomous-security-operations/" class="more-link">...<span class="screen-reader-text">  Behind the Matrix: Arctic Wolf and the Shift Toward Autonomous Security Operations</span></a>]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Leading Analyst Firm Ranks Arctic Wolf as the Fastest Growing Vendor in Managed Detection and Response Worldwide in 2025</title>
+		<link>https://arcticwolf.com/resources/press-releases/leading-analyst-firm-ranks-arctic-wolf-as-the-fastest-growing-vendor-in-managed-detection-and-response-worldwide-in-2025/</link>
+		
+		<dc:creator><![CDATA[Arctic Wolf]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 15:55:33 +0000</pubDate>
+				<category><![CDATA[Press Releases]]></category>
+		<category><![CDATA[Press Releases - UK]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=142621</guid>
+
+					<description><![CDATA[Worldwide Managed Detection and Response (MDR) Market Shares Report shows Arctic Wolf grew 50.9 percent in 2025, the fastest pace among the top 10 vendors EDEN PRAIRIE, Minn. – Thursday, December 8, 2026 – Arctic Wolf®, the cybersecurity and AI company, today announced it has been identified as the fastest-growing of the top 10 managed <a href="https://arcticwolf.com/resources/press-releases/leading-analyst-firm-ranks-arctic-wolf-as-the-fastest-growing-vendor-in-managed-detection-and-response-worldwide-in-2025/" class="more-link">...<span class="screen-reader-text">  Leading Analyst Firm Ranks Arctic Wolf as the Fastest Growing Vendor in Managed Detection and Response Worldwide in 2025</span></a>]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>How to Use Arctic Wolf’s Data Explorer for Self-Service Access to Your Security Data</title>
+		<link>https://arcticwolf.com/resources/technical-videos/how-to-leverage-arctic-wolfs-data-explorer/</link>
+		
+		<dc:creator><![CDATA[Arctic Wolf]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 15:27:46 +0000</pubDate>
+				<category><![CDATA[Technical Videos]]></category>
+		<category><![CDATA[Managed Detection and Response]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=117480</guid>
+
+					<description><![CDATA[This video will look at the different options available within Data Explorer to search enriched security data, review raw logs, and build visualizations.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>How the Arctic Wolf Mobile App Enables Customers to Stay Informed and Respond Faster</title>
+		<link>https://arcticwolf.com/resources/technical-videos/how-the-arctic-wolf-mobile-app-enables-customers-to-stay-informed-and-respond-faster/</link>
+		
+		<dc:creator><![CDATA[Arctic Wolf]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 14:00:14 +0000</pubDate>
+				<category><![CDATA[Technical Videos]]></category>
+		<category><![CDATA[Managed Detection and Response]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=136149</guid>
+
+					<description><![CDATA[In this demo, you will see the how the Arctic Wolf mobile app delivers the power of the Aurora Platform to the palm of your hand. This secure, always on access ensures that you can maintain oversight, view tickets, respond faster and have peace of mind anywhere, anytime.]]></description>
+		
+		
+		
+			</item>
+	</channel>
+</rss>
