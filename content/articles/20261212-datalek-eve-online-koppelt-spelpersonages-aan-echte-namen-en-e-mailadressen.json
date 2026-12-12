@@ -1,0 +1,67 @@
+{
+  "id": "20261212-datalek-eve-online-koppelt-spelpersonages-aan-echte-namen-en-e-mailadressen",
+  "slug": "datalek-eve-online-koppelt-spelpersonages-aan-echte-namen-en-e-mailadressen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalek bij EVE Online koppelt spelpersonages aan echte namen en e-mailadressen",
+  "tldr": "Een aanvaller heeft accountgegevens van spelers van EVE Online gestolen. Daarmee kan hij zien welke personages bij hetzelfde account horen, met het bijbehorende e-mailadres en soms de echte naam en geboortedatum. Wachtwoorden en betaalgegevens zijn niet buitgemaakt. Spelers moeten rekening houden met phishing.",
+  "meta_description": "Datalek bij EVE Online: e-mailadressen, gebruikersnamen en personages gestolen, bij oudere accounts ook naam en geboortedatum. Wachtwoorden zijn veilig.",
+  "body": "Fenris Creations, de IJslandse maker van het ruimtespel EVE Online (voorheen CCP Games), meldt een datalek. Een aanvaller stal gegevens waarmee spelpersonages te koppelen zijn aan de echte persoon achter het account, meldden [BleepingComputer](https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/) en [MMOHuts](https://mmohuts.com/news/eve-online-account-data-exposed-in-security-incident). Ook accounts van EVE Vanguard zijn getroffen.\n\n## Welke gegevens zijn gestolen?\n\nBij de meeste accounts gaat het om het e-mailadres, de gebruikersnaam en de namen van de personages. Daarmee kan de aanvaller zien welke personages bij hetzelfde account horen. Bij een deel van de accounts, vooral die van vóór juni 2019, zijn ook de volledige naam en de geboortedatum buitgemaakt.\n\nWachtwoorden en betaalgegevens zijn volgens Fenris niet gestolen. Personages, bezittingen en ISK (het spelgeld) zijn niet direct getroffen. Het bedrijf heeft geen aanwijzingen dat accounts zijn overgenomen of dat de gegevens online zijn gezet. Hoeveel spelers zijn getroffen, heeft Fenris niet bekendgemaakt.\n\n## Hoe kwam de aanvaller binnen?\n\nDe aanvaller gebruikte volgens de berichtgeving interne inloggegevens voor de inlogdienst van EVE Online, die hij had gevonden op een van de websites van het bedrijf. Fenris ontdekte de inbraak op 9 december, enkele dagen nadat die begon.\n\n## Waarom is dit vervelend voor spelers?\n\nIn EVE Online spelen veel mensen anoniem, en tussen spelersgroepen gaat het er soms fel aan toe. Als personages aan een echte naam te koppelen zijn, kan dat leiden tot intimidatie buiten het spel. Daarnaast kunnen oplichters de gegevens gebruiken voor overtuigende phishingmails, bijvoorbeeld met je personagenaam erin. Fenris zegt dat zijn eigen mails over dit lek geen inloglinks bevatten en niet om gegevens vragen.\n\nLees ook wat je in het algemeen doet [na een datalek](/artikel/datalek-wat-nu/) en hoe je [phishing herkent](/artikel/wat-is-phishing/).",
+  "actions": [
+    "Zet tweestapsverificatie aan op je EVE-account, als je dat nog niet hebt gedaan.",
+    "Klik niet op inloglinks in mails over EVE Online; log zelf in via de officiële site of launcher.",
+    "Gebruik je het wachtwoord van je EVE-account ook elders? Verander het daar voor de zekerheid.",
+    "Wees extra alert op berichten die je personagenaam of echte naam noemen en om gegevens of betaling vragen."
+  ],
+  "faq": [
+    {
+      "q": "Is mijn EVE Online-wachtwoord gestolen?",
+      "a": "Volgens Fenris Creations niet. Ook betaalgegevens zijn niet buitgemaakt. Het gaat om e-mailadressen, gebruikersnamen, personagenamen en bij oudere accounts ook naam en geboortedatum."
+    },
+    {
+      "q": "Kan iemand nu mijn account overnemen?",
+      "a": "Fenris heeft daar geen aanwijzingen voor. Met tweestapsverificatie maak je overname extra lastig, ook als iemand je e-mailadres kent."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "EVE Online",
+    "Fenris Creations",
+    "datalek",
+    "game",
+    "phishing",
+    "gamers"
+  ],
+  "image_query": "space video game",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
+    },
+    {
+      "name": "MMOHuts",
+      "title": "EVE Online account data exposed in security incident",
+      "url": "https://mmohuts.com/news/eve-online-account-data-exposed-in-security-incident"
+    }
+  ],
+  "published": "2026-12-12T18:24:54+00:00",
+  "model": "redactie"
+}
