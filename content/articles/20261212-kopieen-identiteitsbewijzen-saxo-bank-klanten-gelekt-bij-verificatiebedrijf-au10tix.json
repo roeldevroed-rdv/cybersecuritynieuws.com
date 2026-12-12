@@ -1,0 +1,76 @@
+{
+  "id": "20261212-kopieen-identiteitsbewijzen-saxo-bank-klanten-gelekt-bij-verificatiebedrijf-au10tix",
+  "slug": "kopieen-identiteitsbewijzen-saxo-bank-klanten-gelekt-bij-verificatiebedrijf-au10tix",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Kopieën van identiteitsbewijzen van Saxo Bank-klanten gelekt bij verificatiebedrijf AU10TIX",
+  "tldr": "Bij AU10TIX, het bedrijf dat identiteitscontroles uitvoert voor beleggingsbank Saxo, konden onbevoegden kopieën en foto's van paspoorten en identiteitskaarten van een beperkt aantal klanten inzien en downloaden. Saxo waarschuwt voor phishing en identiteitsfraude.",
+  "meta_description": "Kopieën van paspoorten en identiteitskaarten van Saxo Bank-klanten zijn gelekt bij verificatiebedrijf AU10TIX. Saxo waarschuwt voor phishing en ID-fraude.",
+  "body": "Kopieën en foto's van paspoorten en identiteitskaarten van een 'beperkt aantal' klanten van beleggingsbank Saxo zijn in verkeerde handen gekomen. Het lek zat bij AU10TIX, het bedrijf dat voor Saxo controleert of nieuwe en bestaande klanten zijn wie ze zeggen te zijn. Dat meldden [Tweakers](https://tweakers.net/nieuws/255566/id-bedrijf-lekt-identiteitsbewijzen-van-klanten-van-saxo-bank.html) en het ANP, onder meer via [Nieuws.nl](https://nieuws.nl/economie/saxo-bank-waarschuwt-voor-phishing-na-datalek-bij-externe-partij).\n\n## Wat is er gebeurd?\n\nUit onderzoek van AU10TIX blijkt volgens Saxo dat onbevoegden documenten en foto's konden bekijken en downloaden die klanten hadden aangeleverd voor een identiteitscontrole. Daaronder vallen ook klanten die onlangs zo'n controle bij de bank hebben afgerond. De kwetsbaarheid is volgens Saxo inmiddels verholpen. Hoeveel klanten precies zijn getroffen en hoe lang de gegevens open stonden, is niet bekendgemaakt.\n\nSaxo Bank is een Deense bank voor beleggers, met ook veel klanten in Nederland en België. Het lek zat niet in de systemen van de bank zelf, maar bij een externe leverancier. Dat zien we vaker: deze week nog lekten [gegevens van Ryanair-passagiers via betaaldienst APEXX](/artikel/datalek-bij-betaaldienst-apexx-raakt-500000-passagiers-van-ryanair/).\n\n## Waarom is een gelekt identiteitsbewijs zo gevoelig?\n\nMet een kopie van je paspoort of identiteitskaart kunnen criminelen zich voor jou uitgeven. Ze kunnen bijvoorbeeld proberen een rekening, abonnement of lening op jouw naam af te sluiten. Op een Nederlands identiteitsbewijs staat ook je burgerservicenummer. Daarnaast maken gelekte gegevens phishing geloofwaardiger: een nepbericht 'van Saxo' met je echte naam en geboortedatum valt minder snel op.\n\nSaxo waarschuwt klanten daarom extra alert te zijn op nepberichten. Lees ook onze gids [Datalek, wat nu?](/artikel/datalek-wat-nu/) en controleer of je [wachtwoord of e-mailadres gelekt](/artikel/wachtwoord-gelekt-checken/) is.",
+  "actions": [
+    "Ben je klant bij Saxo? Wees extra alert op mails, sms'jes en telefoontjes die zogenaamd van Saxo komen en klik niet op links erin.",
+    "Log alleen in via de app of door zelf het adres van Saxo in te typen, en zet tweestapsverificatie aan.",
+    "Zie je onbekende rekeningen, abonnementen of leningen op je naam? Meld identiteitsfraude bij het Centraal Meldpunt Identiteitsfraude en doe aangifte bij de politie.",
+    "Geef bij een nieuwe identiteitscontrole bij voorkeur een afgeschermde kopie, met de KopieID-app van de Rijksoverheid, als de dienst dat toestaat."
+  ],
+  "faq": [
+    {
+      "q": "Is mijn geld bij Saxo in gevaar?",
+      "a": "Volgens de berichtgeving zijn alleen kopieën en foto's van identiteitsbewijzen gelekt, bij een externe leverancier. Er is niets bekend over toegang tot rekeningen. Blijf wel alert op phishing, want daarmee proberen criminelen alsnog bij je account te komen."
+    },
+    {
+      "q": "Hoe weet ik of ik getroffen ben?",
+      "a": "Saxo heeft niet bekendgemaakt hoeveel klanten zijn getroffen. Klanten die onlangs een identiteitscontrole deden, lopen de meeste kans. Neem bij twijfel zelf contact op met Saxo via de officiële website of app."
+    },
+    {
+      "q": "Wat is AU10TIX?",
+      "a": "AU10TIX is een bedrijf dat voor banken en andere online diensten controleert of een identiteitsbewijs echt is en bij de klant hoort. Het lek zat in de systemen van AU10TIX, niet bij Saxo zelf."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "België",
+      "Europa"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Saxo Bank",
+    "AU10TIX",
+    "datalek",
+    "identiteitsbewijs",
+    "paspoort",
+    "identiteitsfraude",
+    "phishing"
+  ],
+  "image_query": "passport identity document",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Tweakers",
+      "title": "ID-bedrijf lekt identiteitsbewijzen van klanten van Saxo Bank",
+      "url": "https://tweakers.net/nieuws/255566/id-bedrijf-lekt-identiteitsbewijzen-van-klanten-van-saxo-bank.html"
+    },
+    {
+      "name": "Nieuws.nl (ANP)",
+      "title": "Saxo Bank waarschuwt voor phishing na datalek bij externe partij",
+      "url": "https://nieuws.nl/economie/saxo-bank-waarschuwt-voor-phishing-na-datalek-bij-externe-partij"
+    }
+  ],
+  "published": "2026-12-12T12:24:54+00:00",
+  "model": "redactie"
+}
