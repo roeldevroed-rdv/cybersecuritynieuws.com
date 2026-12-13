@@ -1,0 +1,76 @@
+{
+  "id": "20261213-hackers-dringen-binnen-bij-drie-franse-ministeries",
+  "slug": "hackers-dringen-binnen-bij-drie-franse-ministeries",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Hackers dringen binnen bij drie Franse ministeries, onder meer via Microsoft-lek",
+  "tldr": "Hackers zijn binnen een week binnengedrongen bij de Franse ministeries van Economie en Financiën, Arbeid en Volksgezondheid. Bij het ministerie van Economie misbruikten ze een recent kritiek lek in software van Microsoft. Of er gegevens zijn gestolen, is nog niet bekend.",
+  "meta_description": "Hackers drongen binnen bij drie Franse ministeries: Economie (via een Microsoft-lek), Arbeid en Volksgezondheid. Of er gegevens zijn gestolen is onbekend.",
+  "body": "Hackers zijn binnen een week binnengedrongen bij drie Franse ministeries: Economie en Financiën, Arbeid en Volksgezondheid, meldden [Tweakers](https://tweakers.net/nieuws/255576/hackers-dringen-binnen-bij-drie-franse-ministeries.html) en [L'Informatique](https://www.linformatique.org/ministeres-sante-travail-economie-cyberattaques-anssi/). Bij het ministerie van Economie kwamen ze binnen via een recent kritiek lek in software van Microsoft. Of er gegevens zijn gestolen, is nog niet bekend.\n\n## Wat is er gebeurd?\n\nOp zondag 6 december ontdekten de ministeries van Arbeid en Volksgezondheid een aanval op een gedeeld hostingplatform waarop enkele van hun applicaties draaien. Er werd een crisisteam ingesteld, met hulp van het Franse nationale cybersecuritybureau ANSSI.\n\nIn de nacht van 9 op 10 december drongen aanvallers binnen bij de IT-omgeving van de Direction générale du Trésor, onderdeel van het ministerie van Economie en Financiën, meldde [Europe 1](https://www.europe1.fr/faits-divers/le-ministere-de-leconomie-victime-dune-nouvelle-cyberattaque-visant-la-direction-generale-du-tresor-1256795). Volgens het ministerie misbruikten ze een recent kritiek lek in een Microsoft-product. Welk product of lek het is, heeft het ministerie niet gezegd. De aanval kon zich volgens het ministerie niet verspreiden naar de rest van het ministerie; enkele diensten zijn uit voorzorg offline gehaald.\n\n## Waarom is dit ook voor Nederland en België relevant?\n\nDe aanval op het ministerie van Economie valt in een week waarin meerdere kritieke Microsoft-lekken actief worden misbruikt, zoals het [NemesIIS-lek in IIS-webservers](/artikel/nemesiis-lek-3200-servers-gehackt-ncsc-ga-uit-van-inbraak/) en een [nieuwe IIS-zero-day](/artikel/microsoft-brengt-noodpatch-uit-voor-nieuwe-iis-zero-day-die-al-wordt-misbruikt/). Of de Franse aanvallers een van die lekken gebruikten, is niet bevestigd. Het laat wel zien dat aanvallers snel toeslaan nadat een lek bekend wordt, ook bij overheden. Organisaties die Microsoft-servers aan internet hebben hangen, moeten de updates van deze maand dus zo snel mogelijk installeren en controleren of er al is ingebroken.",
+  "actions": [
+    "Installeer de Microsoft-updates van december, inclusief de noodpatches voor IIS en ASP.NET, op alle servers die aan internet hangen.",
+    "Controleer IIS-servers op sporen van een inbraak, zoals onbekende webshells of nieuwe beheeraccounts.",
+    "Beperk welke beheer- en webapplicaties direct vanaf internet bereikbaar zijn."
+  ],
+  "faq": [
+    {
+      "q": "Welk Microsoft-lek is misbruikt bij het Franse ministerie van Economie?",
+      "a": "Dat heeft het ministerie niet bekendgemaakt. Het spreekt alleen van een recent kritiek lek in een Microsoft-product."
+    },
+    {
+      "q": "Zijn er gegevens gestolen bij de Franse ministeries?",
+      "a": "Dat is nog niet bekend. Het onderzoek loopt, met hulp van het Franse cybersecuritybureau ANSSI."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Europa"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": [
+      "Microsoft"
+    ]
+  },
+  "keywords": [
+    "Frankrijk",
+    "ministerie",
+    "cyberaanval",
+    "Microsoft",
+    "overheid",
+    "ANSSI"
+  ],
+  "image_query": "government building france",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Tweakers",
+      "title": "Hackers dringen binnen bij drie Franse ministeries",
+      "url": "https://tweakers.net/nieuws/255576/hackers-dringen-binnen-bij-drie-franse-ministeries.html"
+    },
+    {
+      "name": "L'Informatique",
+      "title": "Trois ministères français visés par des cyberattaques en une semaine",
+      "url": "https://www.linformatique.org/ministeres-sante-travail-economie-cyberattaques-anssi/"
+    },
+    {
+      "name": "Europe 1",
+      "title": "Le ministère de l'Économie victime d'une nouvelle cyberattaque visant la direction générale du Trésor",
+      "url": "https://www.europe1.fr/faits-divers/le-ministere-de-leconomie-victime-dune-nouvelle-cyberattaque-visant-la-direction-generale-du-tresor-1256795"
+    }
+  ],
+  "published": "2026-12-13T14:24:30+00:00",
+  "model": "redactie"
+}
