@@ -1,0 +1,73 @@
+{
+  "id": "20261213-cyberaanval-op-pensioenbeheerder-principal-houdt-miljoenen-amerikanen-buiten-hun-account",
+  "slug": "cyberaanval-op-pensioenbeheerder-principal-houdt-miljoenen-amerikanen-buiten-hun-account",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Cyberaanval op pensioenbeheerder Principal houdt miljoenen Amerikanen al ruim een week buiten hun account",
+  "tldr": "Het Amerikaanse financiële concern Principal heeft na verdachte activiteit al zijn klantsystemen offline gehaald. Al ruim een week kunnen miljoenen deelnemers aan pensioenregelingen niet inloggen of geld opnemen. Volgens Principal zijn er tot nu toe geen klantgegevens getroffen; wanneer alles weer werkt, is onbekend.",
+  "meta_description": "Principal haalde na een cyberaanval al zijn klantsystemen offline. Miljoenen Amerikanen kunnen al ruim een week niet bij hun pensioenaccount.",
+  "body": "Het Amerikaanse financiële concern Principal heeft na een cyberaanval al ruim een week zijn website, app en klantenservice offline. Miljoenen Amerikanen die via hun werkgever bij Principal sparen voor hun pensioen, kunnen daardoor niet inloggen, geld opnemen of hun beleggingen beheren, meldden [The Record](https://therecord.media/principal-investments-cyberattack-disruption-for-customers) en [BleepingComputer](https://bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline).\n\n## Wat is er gebeurd?\n\nPrincipal ontdekte op 2 december verdachte activiteit en haalde daarna uit voorzorg zijn klantsystemen offline. Op 4 december meldde het bedrijf een storing, zonder te zeggen dat het om een aanval ging. Twee dagen later bevestigde Principal tegenover BleepingComputer dat het om een beveiligingsincident ging.\n\nHet bedrijf heeft niet gezegd wat voor aanval het is of hoe de aanvallers binnenkwamen. Volgens Principal blijkt uit het onderzoek tot nu toe niet dat klantgegevens of rekeningen zijn getroffen. Een datum waarop alles weer werkt, is er nog niet.\n\n## Hoe groot zijn de gevolgen?\n\nVolgens vakblad [Insurance Business](https://www.insurancebusinessmag.com/us/news/benefits/401k-cyberattack-locks-millions-out-of-principal-financial-accounts-600838.aspx) kunnen meer dan zeven miljoen deelnemers aan pensioenregelingen (401(k)) niet bij hun account. Deelnemers hebben inmiddels een collectieve rechtszaak aangespannen, en het aandeel Principal daalde fors.\n\nVoor Nederlanders en Belgen heeft de storing geen directe gevolgen. Het laat wel zien hoe hard een aanval aankomt als een bedrijf al zijn systemen moet uitschakelen: klanten kunnen dan dagenlang niet bij hun eigen geld. Daarom is het belangrijk dat organisaties vooraf oefenen hoe ze na een aanval weer opstarten, en dat ze kunnen aantonen dat hun back-ups werken.\n\nVerwacht na zo'n storing ook phishing: oplichters sturen dan berichten dat je je account moet 'herstellen' of 'opnieuw verifiëren'. Lees hoe je [phishing herkent](/artikel/wat-is-phishing/).",
+  "actions": [
+    "Ben je klant bij Principal? Gebruik alleen officiële kanalen van Principal en klik niet op links in mails of sms'jes over 'accountherstel'.",
+    "Organisaties: oefen een scenario waarin alle klantsystemen dagen offline zijn en leg vast hoe je klanten dan informeert.",
+    "Controleer of je back-ups en herstelprocedures echt werken, niet alleen of ze bestaan."
+  ],
+  "faq": [
+    {
+      "q": "Zijn er gegevens gestolen bij Principal?",
+      "a": "Volgens Principal blijkt dat tot nu toe niet uit het onderzoek. Het bedrijf heeft nog niet gezegd wat voor aanval het was."
+    },
+    {
+      "q": "Heeft de aanval op Principal gevolgen voor Nederland of België?",
+      "a": "Niet direct. Het gaat vooral om Amerikaanse deelnemers aan pensioenregelingen via hun werkgever."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Principal",
+    "cyberaanval",
+    "pensioen",
+    "401k",
+    "storing",
+    "financiële sector"
+  ],
+  "image_query": "finance office computer",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Record",
+      "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+      "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers"
+    },
+    {
+      "name": "BleepingComputer",
+      "title": "Principal Financial Group cyberattack forces systems offline",
+      "url": "https://bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline"
+    },
+    {
+      "name": "Insurance Business",
+      "title": "401(k) cyberattack locks millions out of Principal Financial accounts",
+      "url": "https://www.insurancebusinessmag.com/us/news/benefits/401k-cyberattack-locks-millions-out-of-principal-financial-accounts-600838.aspx"
+    }
+  ],
+  "published": "2026-12-13T06:25:30+00:00",
+  "model": "redactie"
+}

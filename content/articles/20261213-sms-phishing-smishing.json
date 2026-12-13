@@ -1,0 +1,113 @@
+{
+  "id": "20261213-sms-phishing-smishing",
+  "slug": "sms-phishing-smishing",
+  "type": "gids",
+  "topic_id": null,
+  "title": "Nep-sms over een pakketje, boete of de Belastingdienst? Zo herken je smishing",
+  "tldr": "Smishing is phishing via sms: een nepbericht over een pakketje, een verkeersboete of een belastingschuld met een link om te betalen of in te loggen. PostNL, het CJIB en de Belastingdienst sturen nooit een sms met een betaallink. Klik niet, controleer zelf via de officiële app of site en meld het bericht bij de Fraudehelpdesk of in België bij Safeonweb.",
+  "meta_description": "Nep-sms over een pakketje, boete of de Belastingdienst? Zo herken je smishing, dit doe je als je al hebt geklikt en hier meld je het in Nederland en België.",
+  "body": "Smishing is phishing via sms. Je krijgt een bericht over een pakketje dat niet bezorgd kan worden, een openstaande verkeersboete of een belastingschuld, met een link om snel te betalen of in te loggen. Die link leidt naar een nepsite die je bankgegevens of inloggegevens steelt. **PostNL, het CJIB en de Belastingdienst sturen nooit een sms met een betaallink.** Klik dus niet, maar controleer het zelf via de officiële app of website.\n\n## Wat is smishing precies?\n\nHet woord is een samentrekking van sms en phishing. Het werkt hetzelfde als een [nepmail](/artikel/nepmail-bank-herkennen/): oplichters doen zich voor als een bekend bedrijf of een overheidsdienst, zorgen voor haast en sturen je naar een nagemaakte website. Via sms werkt het extra goed, omdat je op je telefoon minder goed ziet waar een link naartoe gaat en omdat mensen sms'jes sneller vertrouwen dan mails.\n\nSoms wil de oplichter geen gegevens maar laat hij je een app installeren. Zo kregen duizenden Nederlanders malware op hun Android-telefoon na een valse sms over een pakketje, meldde de [NOS](https://nos.nl/l/2382399).\n\n## Welke nep-sms'jes komen het meest voor?\n\n1. **Pakketje.** \"Uw pakket kan niet worden bezorgd, betaal 1,95 euro verzendkosten.\" PostNL zegt op zijn [phishingpagina](https://www.postnl.nl/phishing-internetfraude-herkennen/herkennen/) dat het nooit vraagt om te betalen via een betaallink in een mail of sms. Controleer een zending altijd zelf via track & trace in de app.\n2. **Verkeersboete.** \"U heeft een openstaande boete, betaal binnen 24 uur om verhoging te voorkomen.\" Het CJIB stuurt over boetes nooit een mail, sms of WhatsApp-bericht, maar altijd een brief, meldde de [NOS](https://nos.nl/l/2607755). Twijfel je? Log met DigiD in op de site van het CJIB.\n3. **Belastingdienst.** \"U heeft een belastingschuld, betaal direct om beslag te voorkomen.\" De [Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/nl/contact/content/verdacht-sms-bericht-melden) stuurt nooit sms'jes of mails over een openstaande schuld. Op [belastingdienst.nl](https://www.belastingdienst.nl/wps/wcm/connect/nl/contact/content/voorbeelden-van-valse-whatsapp-berichten-sms-berichten-mails-en-brieven) staan voorbeelden van actuele nepberichten.\n4. **Bank.** \"Uw pas verloopt\" of \"er is ingelogd op een nieuw apparaat\". Vaak volgt daarna een telefoontje van een nepbankmedewerker.\n5. **Familielid met een nieuw nummer.** Dat gebeurt vooral via WhatsApp, lees daarover onze gids over [WhatsApp-fraude](/artikel/whatsapp-fraude-hoi-mam/).\n\nIn België gaat het vaak om dezelfde trucs, maar dan in naam van bpost, de FOD Financiën of je bank.\n\n## Waarom trappen zoveel mensen erin?\n\nSmishing werkt omdat de berichten precies inspelen op wat je die dag verwacht. Rond feestdagen en grote uitverkopen bestellen veel mensen online, dus een sms over een pakketje valt dan niet op. Een bericht over een boete of belastingschuld zorgt voor schrik, en wie schrikt, denkt minder goed na. Daarnaast gebruiken oplichters steeds vaker gegevens uit datalekken, zoals je naam, adres of de bank waar je klant bent. Daardoor lijkt het bericht persoonlijk en betrouwbaar. Het CJIB onderzocht bijvoorbeeld of een golf nepberichten samenhing met het datalek bij Odido. Trap je erin, schaam je dan niet: het overkomt ook mensen die heel voorzichtig zijn. Meld het juist, zodat anderen gewaarschuwd worden.\n\n## Hoe herken je een nep-sms?\n\n- **Er staat een link in om te betalen of in te loggen.** Dat is het belangrijkste signaal. Echte bedrijven en overheidsdiensten sturen je naar hun app of laten je zelf naar hun site gaan.\n- **Er is haast.** \"Binnen 24 uur\", \"anders wordt uw pakket teruggestuurd\" of \"anders volgt beslag\".\n- **Het gaat om een klein bedrag.** 1,95 euro lijkt onschuldig, maar de oplichter wil je bankgegevens, niet die paar euro.\n- **Het webadres klopt net niet.** Bijvoorbeeld postnl-bezorging.com of een kort, onleesbaar linkje. Echte PostNL-sites eindigen op postnl.nl, maar oplichters kunnen ook een afzendernaam vervalsen.\n- **Het bericht komt uit het niets.** Je verwacht geen pakketje of je hebt geen boete gehad.\n\nEen sms die in hetzelfde gesprek staat als eerdere echte berichten van een bedrijf, kan nog steeds nep zijn. Oplichters kunnen de afzendernaam namaken.\n\n## Wat doe je met een nep-sms?\n\n1. **Klik niet op de link** en reageer niet, ook niet met STOP.\n2. **Controleer het zelf** via de officiële app of door de website zelf in te typen.\n3. **Meld het bericht.** In Nederland kan dat bij de [Fraudehelpdesk](https://www.fraudehelpdesk.nl/), en nepberichten over PostNL kun je doorsturen naar phishing@postnl.nl. In België maak je een screenshot en mail je die naar verdacht@safeonweb.be. Volgens [Safeonweb](https://ccb.belgium.be/de/node/383) worden de gevaarlijke links daarna geblokkeerd, zodat minder mensen erin trappen.\n4. **Verwijder het bericht** en blokkeer het nummer.\n\n## Wat als je al hebt geklikt of betaald?\n\nKlikken alleen is meestal nog niet erg. Heb je daarna gegevens ingevuld of betaald, handel dan snel:\n\n1. **Bel direct je bank** via het nummer op je bankpas of in de app, en laat je pas of rekening blokkeren als je bankgegevens hebt ingevuld.\n2. **Wijzig je wachtwoord** als je ergens hebt ingelogd, en zet [tweestapsverificatie](/artikel/tweestapsverificatie/) aan.\n3. **Heb je een app geïnstalleerd?** Zet je telefoon in vliegtuigmodus, verwijder de app en neem contact op met je bank. Twijfel je, zet de telefoon dan terug naar fabrieksinstellingen.\n4. **Doe aangifte** bij de [politie](https://www.politie.nl/aangifte-of-melding-doen) of bel 0900-8844, en meld het bij de Fraudehelpdesk. In België doe je aangifte bij de politie.\n5. **Let op vervolgfraude.** Oplichters bellen soms daarna als 'bankmedewerker' om je te 'helpen'. Een echte bank vraagt nooit om geld over te maken naar een 'veilige rekening'.\n\nControleer na afloop ook of je e-mailadres in een datalek zit, met onze gids [Is mijn wachtwoord gelekt?](/artikel/wachtwoord-gelekt-checken/).\n\n## Hoe voorkom je smishing?\n\n- Spreek met jezelf af dat je **nooit betaalt via een link in een sms**, wie het ook stuurt.\n- Zet op je telefoon het filter voor onbekende afzenders aan, zodat sms'jes van onbekende nummers apart komen te staan.\n- Bekijk de status van pakketjes, boetes en belastingen alleen in de officiële apps of via DigiD of itsme.\n- Vertel het ook aan je ouders of grootouders. Zij worden vaak juist met deze berichten benaderd.",
+  "actions": [
+    "Klik nooit op een betaallink in een sms over een pakketje, boete of belastingschuld.",
+    "Controleer het zelf via de officiële app of door de website zelf in te typen.",
+    "Meld nep-sms'jes bij de Fraudehelpdesk (Nederland) of stuur een screenshot naar verdacht@safeonweb.be (België).",
+    "Heb je gegevens ingevuld of betaald? Bel direct je bank en doe aangifte bij de politie."
+  ],
+  "faq": [
+    {
+      "q": "Stuurt PostNL sms'jes om verzendkosten te betalen?",
+      "a": "PostNL vraagt nooit om te betalen via een betaallink in een mail of sms. Controleer je zending altijd zelf via track & trace in de PostNL-app of op postnl.nl."
+    },
+    {
+      "q": "Stuurt het CJIB een sms over een verkeersboete?",
+      "a": "Nee. Het CJIB stuurt geen mail, sms of WhatsApp-bericht over boetes, maar altijd een brief. Twijfel je, log dan met DigiD in op de website van het CJIB."
+    },
+    {
+      "q": "Is het erg als ik alleen op de link heb geklikt?",
+      "a": "Meestal niet, zolang je niets hebt ingevuld, betaald of geïnstalleerd. Sluit de pagina en verwijder het bericht. Heb je wel gegevens ingevuld, bel dan direct je bank."
+    },
+    {
+      "q": "Waar meld ik een nep-sms in België?",
+      "a": "Maak een screenshot van de sms en mail die naar verdacht@safeonweb.be. Safeonweb laat de gevaarlijke links dan blokkeren."
+    },
+    {
+      "q": "Moet ik STOP terugsturen naar een verdacht nummer?",
+      "a": "Nee. Daarmee laat je weten dat je nummer actief is. Reageer niet, blokkeer het nummer en verwijder het bericht."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": [
+      "Android",
+      "Apple"
+    ]
+  },
+  "keywords": [
+    "nep sms pakketje",
+    "smishing",
+    "sms phishing",
+    "nep sms belastingdienst",
+    "nep sms boete cjib",
+    "verdachte sms melden"
+  ],
+  "image_query": "smartphone text message",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "PostNL",
+      "title": "Phishing herkennen",
+      "url": "https://www.postnl.nl/phishing-internetfraude-herkennen/herkennen/"
+    },
+    {
+      "name": "NOS",
+      "title": "Nepmails van CJIB in omloop",
+      "url": "https://nos.nl/l/2607755"
+    },
+    {
+      "name": "NOS",
+      "title": "Duizenden Nederlanders hebben malware op hun mobiel na valse sms over pakketje",
+      "url": "https://nos.nl/l/2382399"
+    },
+    {
+      "name": "Belastingdienst",
+      "title": "Hoe kan ik een verdacht sms-bericht melden?",
+      "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/contact/content/verdacht-sms-bericht-melden"
+    },
+    {
+      "name": "Belastingdienst",
+      "title": "Voorbeelden van valse sms-berichten, mails, WhatsApp-berichten en brieven",
+      "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/contact/content/voorbeelden-van-valse-whatsapp-berichten-sms-berichten-mails-en-brieven"
+    },
+    {
+      "name": "Centrum voor Cybersecurity België",
+      "title": "Phishingberichten doorsturen naar Safeonweb",
+      "url": "https://ccb.belgium.be/de/node/383"
+    },
+    {
+      "name": "Fraudehelpdesk",
+      "title": "Fraudehelpdesk",
+      "url": "https://www.fraudehelpdesk.nl/"
+    },
+    {
+      "name": "Politie",
+      "title": "Aangifte of melding doen",
+      "url": "https://www.politie.nl/aangifte-of-melding-doen"
+    }
+  ],
+  "published": "2026-12-13T06:25:30+00:00",
+  "model": "redactie"
+}
