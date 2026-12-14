@@ -1,0 +1,104 @@
+{
+  "id": "20261214-wifi-router-beveiligen",
+  "slug": "wifi-router-beveiligen",
+  "type": "gids",
+  "topic_id": null,
+  "title": "Wifi-router beveiligen: zo doe je het in 5 stappen",
+  "tldr": "Je wifi-router beveilig je in vijf stappen: verander het beheerwachtwoord, kies een sterk wifi-wachtwoord met WPA3 of WPA2, houd de firmware up-to-date, zet WPS en beheer op afstand uit en gebruik een gastnetwerk voor bezoek en slimme apparaten. Dat kost een kwartier en voorkomt dat buren of aanvallers meekijken of je netwerk misbruiken.",
+  "meta_description": "Wifi-router beveiligen in 5 stappen: beheerwachtwoord wijzigen, WPA3 of WPA2, firmware updaten, WPS uit en een gastnetwerk. Zo maak je je thuisnetwerk veilig.",
+  "body": "Je wifi-router beveilig je in vijf stappen: **verander het beheerwachtwoord, kies een sterk wifi-wachtwoord met WPA3 of WPA2, houd de firmware up-to-date, zet WPS en beheer op afstand uit, en zet een gastnetwerk op** voor bezoek en slimme apparaten. Dat kost ongeveer een kwartier. Volgens de [Consumentenbond](https://www.consumentenbond.nl/veilig-internetten/beveilig-je-wifi) zijn routers standaard niet altijd goed beveiligd, dus ook een nieuwe router verdient deze controle.\n\n## Waarom moet je je router beveiligen?\n\nAlles wat je thuis online doet, gaat via je router: bankieren, mailen, je slimme deurbel en de laptop van je kinderen. Een slecht beveiligde router geeft buren of aanvallers toegang tot je netwerk. Ze kunnen dan meekijken met onversleuteld verkeer, je internetverbinding misbruiken voor illegale zaken, of je router inzetten in een botnet dat andere websites aanvalt. Aanvallers zoeken daar geautomatiseerd naar: ze scannen het hele internet op routers met bekende lekken of standaardwachtwoorden, dus ook jouw router komt vroeg of laat langs. Routers met oude firmware zijn een geliefd doelwit; zo werden onlangs nog [routers van GL.iNet op afstand overgenomen](/artikel/gl-inet-routers-gehackt-via-goodcloud-bedrijf-gaf-zelf-ook-reverse-shells-toe/).\n\n## Hoe kom je in de instellingen van je router?\n\nOpen een browser op een apparaat dat met je wifi verbonden is en typ het adres van de router in. Dat staat meestal op een sticker op de router of in de handleiding, vaak iets als 192.168.1.1 of 192.168.178.1. Heb je een router van je provider, zoals Ziggo, KPN of Odido, dan kun je veel instellingen ook in de app of op de website van je provider aanpassen. [Ziggo](https://www.ziggo.nl/klantenservice/internet-wifi/veiligheid/beveilig-je-wifi-netwerk) legt bijvoorbeeld op zijn site uit hoe je het wifi-wachtwoord van zijn modem wijzigt.\n\n## Welke 5 stappen moet je zetten?\n\n1. **Verander het beheerwachtwoord.** Dat is het wachtwoord waarmee je in de instellingen komt, en het is iets anders dan je wifi-wachtwoord, legt [iCulture](https://www.iculture.nl/tips/router-beveiligen/) uit. Staat er nog een standaardwachtwoord op, zoals 'admin', verander het dan direct in een lang, uniek wachtwoord. [Test-Aankoop](https://www.test-aankoop.be/hightech/internet/dossier/thuisnetwerk-beschermen) raadt aan dit ook te doen als de router er niet om vraagt. Bewaar het in een [wachtwoordmanager](/artikel/wachtwoordmanager/).\n2. **Kies een sterk wifi-wachtwoord en de juiste beveiliging.** Gebruik minstens 12 tekens, bij voorkeur een zin van een paar woorden. Kies als beveiliging WPA3; volgens [id.nl](https://id.nl/huis-en-entertainment/computer-en-gaming/netwerk/zo-schroef-je-je-netwerkbeveiliging-op) is WPA3-Personal de beste optie. Werken oudere apparaten daar niet mee, kies dan de gemengde stand WPA2/WPA3 of WPA2. Zet nooit WEP of een open netwerk aan.\n3. **Houd de firmware up-to-date.** Nieuwe firmware dicht vaak beveiligingslekken. Zet automatische updates aan als je router dat kan, of kijk elke paar maanden in het beheermenu of er een update is. Bij een router van je provider doet de provider de updates meestal op afstand.\n4. **Zet WPS en beheer op afstand uit.** WPS laat apparaten verbinden met een druk op de knop of een pincode, maar is een bekende zwakke plek. Beheer op afstand (remote management) maakt de instellingen van je router vanaf internet bereikbaar. Heb je dat niet nodig, zet het dan uit. Doe hetzelfde met UPnP als je het niet gebruikt.\n5. **Zet een gastnetwerk op.** Laat bezoek verbinden met een apart gastnetwerk, zodat ze niet bij je eigen computers en bestanden kunnen. Zet daar ook slimme apparaten op, zoals een slimme lamp of stekker: worden die gehackt, dan zit de aanvaller niet meteen in het netwerk van je laptop.\n\n## Helpt het om je wifi-naam te verbergen?\n\nNauwelijks. Het verbergen van je netwerknaam (SSID) is volgens iCulture een mythe die je niet veiliger maakt: wie gericht zoekt, vindt het netwerk toch. Een sterk wachtwoord met WPA3 of WPA2 helpt wel. Kies wel een netwerknaam zonder je achternaam of adres, zodat niet iedereen in de straat ziet van wie het netwerk is.\n\n## Moet je een oude router vervangen?\n\nKrijgt je router al jaren geen updates meer, of ondersteunt hij alleen WEP of WPA, dan is het tijd voor een nieuwe. Heb je een router van je provider, vraag dan of die een nieuwer model kan sturen. Koop je zelf een router, let dan op WPA3-ondersteuning en automatische updates. Sinds 1 augustus 2025 moeten nieuwe draadloze apparaten die in de EU worden verkocht, waaronder wifi-routers, aan strengere cybersecurity-eisen voldoen, zoals sterke authenticatie, meldt [ITPro](https://www.itpro.com/business/policy-legislation/361407/eu-wireless-devices-cyber-security-law). Een router van na die datum heeft daardoor doorgaans betere standaardinstellingen.\n\n## Hoe zie je of iemand anders je wifi gebruikt?\n\nIn het beheermenu van je router staat een lijst met verbonden apparaten. Zie je apparaten die je niet herkent, verander dan je wifi-wachtwoord. Alle apparaten moeten daarna opnieuw verbinden, en een indringer wordt zo buitengesloten. Merk je daarnaast vreemde dingen op je computer of telefoon, zoals onbekende apps of trage prestaties, laat die dan ook nakijken.\n\nVermoed je dat je router zelf is gehackt, bijvoorbeeld omdat instellingen zijn veranderd zonder dat jij dat deed, je ineens op vreemde websites uitkomt of het beheerwachtwoord niet meer werkt? Pak het dan grondig aan:\n\n1. **Zet de router terug naar fabrieksinstellingen.** Meestal houd je daarvoor met een paperclip een klein resetknopje ongeveer tien seconden ingedrukt. Bij een router van je provider kan de klantenservice dit ook op afstand doen.\n2. **Installeer direct de nieuwste firmware** voordat je de router weer gewoon gebruikt.\n3. **Loop de vijf stappen hierboven opnieuw door** en kies nieuwe wachtwoorden, die je nergens anders gebruikt.\n4. **Verander ook de wachtwoorden van je belangrijkste accounts**, zoals je mail en bank, vanaf een apparaat waarvan je zeker weet dat het schoon is.\n\nEen router van je provider die niet meer goed werkt, kun je ook laten vervangen. Vraag daar gerust naar: providers sturen vaak kosteloos een nieuw exemplaar.\n\nWil je je thuis nog beter beschermen? Zet ook [tweestapsverificatie](/artikel/tweestapsverificatie/) aan op je belangrijkste accounts en controleer of je [wachtwoorden gelekt](/artikel/wachtwoord-gelekt-checken/) zijn.",
+  "actions": [
+    "Log in op je router en verander het standaard beheerwachtwoord in een lang, uniek wachtwoord.",
+    "Kies WPA3 (of WPA2/WPA3) met een wifi-wachtwoord van minstens 12 tekens.",
+    "Zet automatische firmware-updates aan of controleer elke paar maanden op updates.",
+    "Zet WPS, beheer op afstand en ongebruikte UPnP uit.",
+    "Maak een gastnetwerk voor bezoek en slimme apparaten."
+  ],
+  "faq": [
+    {
+      "q": "Wat is het verschil tussen het beheerwachtwoord en het wifi-wachtwoord?",
+      "a": "Met het wifi-wachtwoord verbind je met je netwerk. Met het beheerwachtwoord kom je in de instellingen van de router. Verander allebei in een lang, uniek wachtwoord."
+    },
+    {
+      "q": "Moet ik WPA2 of WPA3 kiezen?",
+      "a": "WPA3 is het veiligst. Werken oudere apparaten daar niet mee, kies dan de gemengde stand WPA2/WPA3 of WPA2. Gebruik nooit WEP of een open netwerk."
+    },
+    {
+      "q": "Is het verbergen van mijn wifi-naam veilig?",
+      "a": "Het maakt je netwerk nauwelijks veiliger, want wie gericht zoekt vindt het toch. Een sterk wachtwoord met WPA3 of WPA2 helpt wel."
+    },
+    {
+      "q": "Hoe vaak moet ik mijn router updaten?",
+      "a": "Zet automatische updates aan als dat kan. Anders controleer je elke paar maanden in het beheermenu of er nieuwe firmware is. Bij een router van je provider doet de provider dit meestal zelf."
+    },
+    {
+      "q": "Hoe zie ik of de buren op mijn wifi zitten?",
+      "a": "Bekijk de lijst met verbonden apparaten in het beheermenu van je router. Zie je onbekende apparaten, verander dan je wifi-wachtwoord."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": [
+      "Firewalls & VPN"
+    ]
+  },
+  "keywords": [
+    "wifi router beveiligen",
+    "router beveiligen",
+    "wifi wachtwoord",
+    "WPA3",
+    "router firmware updaten",
+    "gastnetwerk"
+  ],
+  "image_query": "wifi router home",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Consumentenbond",
+      "title": "Beveilig je wifi",
+      "url": "https://www.consumentenbond.nl/veilig-internetten/beveilig-je-wifi"
+    },
+    {
+      "name": "Test-Aankoop",
+      "title": "Onze tips voor een veiliger thuisnetwerk",
+      "url": "https://www.test-aankoop.be/hightech/internet/dossier/thuisnetwerk-beschermen"
+    },
+    {
+      "name": "id.nl",
+      "title": "Zo schroef je je netwerkbeveiliging op",
+      "url": "https://id.nl/huis-en-entertainment/computer-en-gaming/netwerk/zo-schroef-je-je-netwerkbeveiliging-op"
+    },
+    {
+      "name": "iCulture",
+      "title": "Router beveiligen",
+      "url": "https://www.iculture.nl/tips/router-beveiligen/"
+    },
+    {
+      "name": "Ziggo",
+      "title": "Beveilig je wifi-netwerk",
+      "url": "https://www.ziggo.nl/klantenservice/internet-wifi/veiligheid/beveilig-je-wifi-netwerk"
+    },
+    {
+      "name": "ITPro",
+      "title": "Manufacturers forced to improve cyber security of wireless devices under new EU rule",
+      "url": "https://www.itpro.com/business/policy-legislation/361407/eu-wireless-devices-cyber-security-law"
+    }
+  ],
+  "published": "2026-12-14T06:24:49+00:00",
+  "model": "redactie"
+}
