@@ -49,7 +49,15 @@
     "datalek zorg"
   ],
   "image_query": "hospital corridor",
-  "image": null,
+  "image": {
+    "id": 1748153,
+    "file": "datalek-sein-groter-hackers-stalen-ook-medische-gegevens-van-patienten.jpg",
+    "alt": "Datalek SEIN groter: hackers stalen ook medische gegevens van patiënten",
+    "credit": "fradellafra",
+    "credit_url": "https://pixabay.com/users/fradellafra-2541818/",
+    "page_url": "https://pixabay.com/photos/lost-place-horror-abandoned-building-1748153/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
