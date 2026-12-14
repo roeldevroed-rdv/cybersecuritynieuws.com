@@ -1,0 +1,70 @@
+{
+  "id": "20261214-cryptobeleggingsfraude-op-cyprus-opgerold-2600-slachtoffers-in-europa",
+  "slug": "cryptobeleggingsfraude-op-cyprus-opgerold-2600-slachtoffers-in-europa",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Netwerk achter nep-cryptobeleggingen opgerold op Cyprus: 2600 slachtoffers in Europa",
+  "tldr": "Europese opsporingsdiensten hebben op Cyprus een netwerk opgerold dat mensen oplichtte met nepplatforms voor cryptobeleggingen. In Europa zijn zeker 2600 slachtoffers, met een geschatte schade van 48 miljoen euro. Of er Nederlandse slachtoffers zijn, is nog niet bekend.",
+  "meta_description": "Op Cyprus is een netwerk opgerold dat met nep-cryptoplatforms 2600 Europeanen oplichtte voor 48 miljoen euro. Zo herken je beleggingsfraude met crypto.",
+  "body": "Op Cyprus is begin december een internationaal netwerk opgerold dat mensen oplichtte met nepbeleggingen in cryptomunten. In Europa zijn zeker 2600 slachtoffers gemaakt, samen goed voor een geschatte schade van 48 miljoen euro. Dat meldt het Openbaar Ministerie in de Franse stad Troyes, schrijft de [NOS](https://nos.nl/l/2643871) op basis van persbureau AFP.\n\n## Hoe werkte de oplichting?\n\nDe slachtoffers dachten via online beleggingsplatforms in cryptomunten te investeren. In werkelijkheid waren die platforms nep. Het ingelegde geld liep via Poolse dekmantelbedrijven naar de oplichters. De bestuurders van die bedrijven kwamen volgens het Franse OM vooral uit Cyprus. Alleen al in Frankrijk zijn 600 slachtoffers bekend, die samen zo'n 11 miljoen euro kwijt zijn. Of er ook Nederlandse of Belgische slachtoffers zijn, is nog niet duidelijk.\n\n## Wat hebben de autoriteiten gedaan?\n\nHet Franse onderzoek begon in de zomer van 2025, na tien vergelijkbare aangiften. Tussen 3 en 8 december doorzochten de Cypriotische autoriteiten samen met Eurojust en Europol woningen en een bedrijfspand in Nicosia en Limassol. Daarbij werd beslag gelegd op luxegoederen en banktegoeden ter waarde van 5,6 tot 6,8 miljoen euro. Vijftien mensen zijn verhoord; er is nog niemand aangehouden.\n\n## Hoe herken je nep-cryptobeleggingen?\n\nDit soort fraude begint vaak met een advertentie op sociale media, een nepnieuwsbericht met een bekende Nederlander of een 'adviseur' die je belt of appt. Je ziet in een mooie omgeving je inleg snel groeien, maar opnemen lukt niet of kost steeds nieuwe 'kosten'. Ook gehackte accounts van bekenden worden gebruikt om zulke tips te verspreiden, zoals we eerder schreven over [gehackte WhatsApp- en Instagram-accounts](/artikel/fraudehelpdesk-waarschuwt-gehackte-whatsapp-en-instagram-accounts-misbruikt-voor-betaalverzoeken/). Lees ook hoe criminelen [crypto van Bitvavo-klanten](/artikel/om-eist-tot-negen-jaar-cel-voor-diefstal-van-5-miljoen-aan-crypto-van-bitvavo-klanten/) wisten te stelen.",
+  "actions": [
+    "Beleg alleen via partijen met een vergunning; controleer in Nederland het register van de AFM en in België de lijst van de FSMA.",
+    "Wantrouw beloftes van hoge, snelle rendementen en 'adviseurs' die zelf contact met je opnemen.",
+    "Installeer nooit software op verzoek van zo'n adviseur, zoals AnyDesk of TeamViewer.",
+    "Ben je opgelicht? Neem direct contact op met je bank, doe aangifte bij de politie en meld het bij de Fraudehelpdesk."
+  ],
+  "faq": [
+    {
+      "q": "Zijn er Nederlandse slachtoffers?",
+      "a": "Dat is nog niet bekend. Het Franse OM noemt zeker 2600 slachtoffers in Europa, onder wie 600 in Frankrijk."
+    },
+    {
+      "q": "Krijgen slachtoffers hun geld terug?",
+      "a": "Er is beslag gelegd op 5,6 tot 6,8 miljoen euro aan goederen en banktegoeden. Dat is veel minder dan de geschatte schade van 48 miljoen euro, en of en hoe slachtoffers iets terugkrijgen, is nog niet bekend."
+    },
+    {
+      "q": "Hoe controleer ik of een beleggingsplatform betrouwbaar is?",
+      "a": "Kijk of de partij een vergunning heeft in het register van de AFM (Nederland) of de FSMA (België), en zoek de naam op in combinatie met woorden als 'oplichting' of 'waarschuwing'."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "Europa"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": [
+      "Crypto"
+    ]
+  },
+  "keywords": [
+    "cryptofraude",
+    "beleggingsfraude",
+    "Cyprus",
+    "Europol",
+    "Eurojust",
+    "oplichting"
+  ],
+  "image_query": "cryptocurrency coins",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NOS",
+      "title": "Cryptofraudenetwerk op Cyprus opgerold, 2600 slachtoffers in Europa",
+      "url": "https://nos.nl/l/2643871"
+    }
+  ],
+  "published": "2026-12-14T22:25:18+00:00",
+  "model": "redactie"
+}
