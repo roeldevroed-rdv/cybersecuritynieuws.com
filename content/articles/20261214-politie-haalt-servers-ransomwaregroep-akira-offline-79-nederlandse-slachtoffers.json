@@ -49,7 +49,15 @@
     "Operation Dystopia"
   ],
   "image_query": "server room data center",
-  "image": null,
+  "image": {
+    "id": 1572617,
+    "file": "politie-haalt-servers-ransomwaregroep-akira-offline-79-nederlandse-slachtoffers.jpg",
+    "alt": "Politie haalt servers van ransomwaregroep Akira offline, ook in Nederlandse datacenters",
+    "credit": "Martinelle",
+    "credit_url": "https://pixabay.com/users/Martinelle-495565/",
+    "page_url": "https://pixabay.com/photos/network-cable-ethernet-1572617/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
