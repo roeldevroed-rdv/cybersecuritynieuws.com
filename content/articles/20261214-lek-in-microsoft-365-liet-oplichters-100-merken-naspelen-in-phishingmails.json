@@ -1,0 +1,76 @@
+{
+  "id": "20261214-lek-in-microsoft-365-liet-oplichters-100-merken-naspelen-in-phishingmails",
+  "slug": "lek-in-microsoft-365-liet-oplichters-100-merken-naspelen-in-phishingmails",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Lek in Microsoft 365 liet oplichters ruim 100 merken naspelen in 'echte' phishingmails",
+  "tldr": "Oplichters misbruikten sinds oktober een zwakte in Microsoft 365 om phishingmails te versturen die de controles op echtheid gewoon doorstonden. Ze deden zich voor als ruim honderd bekende merken, waaronder GitHub, Cisco, Hilton en UBS. Microsoft heeft het probleem op 6 december gedicht.",
+  "meta_description": "Via een zwakte in Microsoft 365 (SoftSeal) verstuurden oplichters phishingmails namens 100+ merken die echtheidscontroles doorstonden. Microsoft heeft het gedicht.",
+  "body": "Oplichters hebben sinds oktober een zwakte in Microsoft 365 misbruikt om phishingmails te versturen namens ruim honderd bekende merken. Die mails kwamen door de controles die mailprogramma's gebruiken om nepafzenders te herkennen, en belandden dus gewoon in de inbox. Dat meldt beveiligingsbedrijf Guardio, dat de campagne ontdekte en hem SoftSeal noemde. Microsoft heeft het probleem op 6 december met een aparte update gedicht, schrijft [BleepingComputer](https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/).\n\n## Hoe werkte de truc?\n\nDe aanvallers openden volgens Guardio een gratis Microsoft 365-account en koppelden daar hun eigen mailserver aan. De systemen van Microsoft zetten vervolgens een digitaal 'stempel' (ARC) op de vervalste berichten en verstuurden ze via gedeelde Microsoft-servers. Ontvangende diensten, zoals Gmail, zagen daardoor een bericht dat de echtheidscontrole had doorstaan, terwijl het afzenderadres van een merk als GitHub, Cisco, Accenture, Hilton, American Airlines of UBS kwam. In totaal telde Guardio 101 nagebootste merken, meldt [The Hacker News](https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html).\n\n## Hoe groot was de campagne?\n\nGuardio zag zelf ongeveer 50.000 van deze mails bij zijn eigen klanten. Op basis daarvan schat het bedrijf dat er in totaal zo'n 10 miljoen of meer zijn verstuurd. Dat is een schatting, geen gemeten aantal. Guardio meldde het probleem op 9 november bij Microsoft. Na de update van 6 december stopte de activiteit en zijn de accounts van de aanvallers volgens Guardio offline gehaald.\n\n## Wat betekent dit voor jou?\n\nGebruikers en beheerders hoeven zelf niets te installeren: de oplossing zit aan de kant van Microsoft. De les is wel dat een afzenderadres en een 'geverifieerd'-label geen garantie zijn. Een mail kan technisch alle controles doorstaan en toch nep zijn. Kijk daarom vooral naar wat een mail van je vraagt: inloggen via een link, betalen of gegevens doorgeven. In onze gids [Wat is phishing?](/artikel/wat-is-phishing/) lees je hoe je zulke mails herkent, en in [Nepmail van je bank herkennen](/artikel/nepmail-bank-herkennen/) welke signalen bij bankmails tellen.",
+  "actions": [
+    "Klik niet op inloglinks in onverwachte mails, ook niet als de afzender betrouwbaar lijkt; ga zelf naar de website of app.",
+    "Zet tweestapsverificatie aan op je belangrijke accounts, zodat een gestolen wachtwoord alleen niet genoeg is.",
+    "Beheerders: controleer in de berichtlogs of er sinds oktober verdachte mails namens bekende merken zijn doorgekomen en waarschuw gebruikers.",
+    "Meld twijfelachtige mails bij je IT-afdeling of stuur ze door naar de organisatie die wordt nagebootst."
+  ],
+  "faq": [
+    {
+      "q": "Moet ik zelf iets updaten?",
+      "a": "Nee. Microsoft heeft het probleem op 6 december aan de eigen kant opgelost. Gebruikers en beheerders hoeven geen update te installeren."
+    },
+    {
+      "q": "Waarom kwamen deze mails niet in de spam terecht?",
+      "a": "Doordat ze via servers van Microsoft werden verstuurd en een echtheidsstempel kregen, zagen ontvangende maildiensten ze als betrouwbaar. Daardoor kwamen ze door de normale filters."
+    },
+    {
+      "q": "Welke merken werden nagebootst?",
+      "a": "Volgens Guardio 101 merken, onder meer GitHub, Cisco, Accenture, Hilton, American Airlines en UBS."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft",
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Microsoft 365",
+    "SoftSeal",
+    "phishing",
+    "spoofing",
+    "Guardio",
+    "ARC",
+    "e-mail"
+  ],
+  "image_query": "email inbox laptop",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
+    },
+    {
+      "name": "The Hacker News",
+      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands",
+      "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
+    }
+  ],
+  "published": "2026-12-14T19:19:21+00:00",
+  "model": "redactie"
+}
