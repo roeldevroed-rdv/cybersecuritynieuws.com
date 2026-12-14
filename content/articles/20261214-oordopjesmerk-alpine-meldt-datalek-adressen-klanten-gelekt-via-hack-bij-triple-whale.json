@@ -52,7 +52,15 @@
     "phishing"
   ],
   "image_query": "online shopping package",
-  "image": null,
+  "image": {
+    "id": 4532460,
+    "file": "oordopjesmerk-alpine-meldt-datalek-adressen-klanten-gelekt-via-hack-bij-triple-whale.jpg",
+    "alt": "Oordopjesmerk Alpine meldt datalek: adressen van klanten gelekt via hack bij Triple Whale",
+    "credit": "Preis_King",
+    "credit_url": "https://pixabay.com/users/Preis_King-13794513/",
+    "page_url": "https://pixabay.com/photos/online-shopping-amazon-shop-4532460/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
