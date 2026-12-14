@@ -51,7 +51,15 @@
     "oplichting"
   ],
   "image_query": "cryptocurrency coins",
-  "image": null,
+  "image": {
+    "id": 2008262,
+    "file": "cryptobeleggingsfraude-op-cyprus-opgerold-2600-slachtoffers-in-europa.jpg",
+    "alt": "Netwerk achter nep-cryptobeleggingen opgerold op Cyprus: 2600 slachtoffers in Europa",
+    "credit": "MichaelWuensch",
+    "credit_url": "https://pixabay.com/users/MichaelWuensch-4163668/",
+    "page_url": "https://pixabay.com/photos/bitcoin-money-decentralized-virtual-2008262/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
