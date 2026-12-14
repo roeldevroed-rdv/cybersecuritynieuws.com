@@ -1,0 +1,71 @@
+{
+  "id": "20261214-oordopjesmerk-alpine-meldt-datalek-adressen-klanten-gelekt-via-hack-bij-triple-whale",
+  "slug": "oordopjesmerk-alpine-meldt-datalek-adressen-klanten-gelekt-via-hack-bij-triple-whale",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Oordopjesmerk Alpine meldt datalek: adressen van klanten gelekt via hack bij Triple Whale",
+  "tldr": "Het Nederlandse oordopjesmerk Alpine waarschuwt klanten dat hun adresgegevens zijn uitgelekt. Dat gebeurde via een hack bij Triple Whale, een analysebedrijf dat toegang had tot het klantenbestand van de webshop. Betaalgegevens en wachtwoorden zijn volgens Triple Whale niet geraakt.",
+  "meta_description": "Alpine meldt dat adressen van klanten zijn gelekt via een hack bij analysebedrijf Triple Whale. Wat is er buitgemaakt en waar moet je nu op letten?",
+  "body": "Het Nederlandse merk Alpine, bekend van oordopjes en gehoorbescherming, laat klanten weten dat hun adresgegevens zijn uitgelekt. Het lek zat niet bij Alpine zelf, maar bij Triple Whale: een bedrijf dat webwinkels helpt het gedrag van bezoekers en kopers te analyseren. Alpine had Triple Whale daarvoor toegang gegeven tot het klantenbestand van de webshop, meldt [Tweakers](https://tweakers.net/nieuws/255630/oordoppenmerk-alpine-stelt-klanten-op-de-hoogte-van-lekken-fysieke-adressen.html).\n\n## Wat is er bij Triple Whale gebeurd?\n\nTriple Whale werd eind oktober gehackt. Volgens het bedrijf zelf kon de aanvaller bij een deel van de aangesloten webwinkels gegevens van hun klanten inzien: namen, e-mailadressen, telefoonnummers, woonadressen, aankoopbedragen en bestelgegevens. Betaalgegevens, wachtwoorden en IP-adressen zijn volgens Triple Whale niet geraakt. Hoeveel Alpine-klanten precies zijn getroffen en welke gegevens per klant zijn ingezien, is nog niet bekend.\n\nDe aanvaller kwam daarnaast in een deel van het klantsysteem van Triple Whale zelf. Daardoor kunnen ook e-mailadressen van medewerkers van tienduizenden aangesloten webwinkels zijn buitgemaakt. Sommige van hen kregen al phishingmails.\n\n## Waarom is dit een probleem?\n\nMet een naam, adres en bestelgeschiedenis kunnen oplichters heel geloofwaardige berichten maken. Denk aan een mail of sms over een 'mislukte levering' van je bestelling, of een 'terugbetaling' waarvoor je je bankgegevens moet invullen. Omdat de gegevens echt kloppen, trappen mensen daar sneller in.\n\nHet laat ook zien hoe een datalek via een leverancier werkt: je bestelt bij een merk, maar je gegevens staan ook bij bedrijven waar je nooit van hebt gehoord. Zie ook onze gids [Datalek: wat nu?](/artikel/datalek-wat-nu/) en [Is mijn wachtwoord of e-mailadres gelekt?](/artikel/wachtwoord-gelekt-checken/).",
+  "actions": [
+    "Wees extra alert op mails, sms'jes en brieven over een bestelling, levering of terugbetaling die je niet verwacht.",
+    "Klik niet op links in zulke berichten; log zelf in via de website van de winkel als je iets wilt controleren.",
+    "Geef nooit bankgegevens, inlogcodes of een kopie van je ID door naar aanleiding van zo'n bericht.",
+    "Webwinkeliers die Triple Whale gebruiken: controleer of je een melding hebt gekregen en wees alert op phishing; Triple Whale zegt alleen te mailen vanaf een @triplewhale.com-adres."
+  ],
+  "faq": [
+    {
+      "q": "Zijn mijn betaalgegevens gelekt?",
+      "a": "Volgens Triple Whale niet. Betaalgegevens, wachtwoorden en IP-adressen zaten niet bij de ingeziene gegevens."
+    },
+    {
+      "q": "Hoe weet ik of ik getroffen ben?",
+      "a": "Alpine informeert getroffen klanten zelf. Heb je bij Alpine besteld en twijfel je, neem dan contact op via de klantenservice op de officiële website."
+    },
+    {
+      "q": "Moet ik mijn wachtwoord veranderen?",
+      "a": "Wachtwoorden zijn volgens Triple Whale niet gelekt. Het is wel verstandig om voor elke webwinkel een uniek wachtwoord te gebruiken."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [
+      "Retail"
+    ],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Alpine",
+    "Triple Whale",
+    "datalek",
+    "webwinkel",
+    "adressen",
+    "phishing"
+  ],
+  "image_query": "online shopping package",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Tweakers",
+      "title": "Oordoppenmerk Alpine stelt klanten op de hoogte van lekken fysieke adressen",
+      "url": "https://tweakers.net/nieuws/255630/oordoppenmerk-alpine-stelt-klanten-op-de-hoogte-van-lekken-fysieke-adressen.html"
+    }
+  ],
+  "published": "2026-12-14T20:24:50+00:00",
+  "model": "redactie"
+}
