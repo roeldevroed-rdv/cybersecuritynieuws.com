@@ -1,0 +1,71 @@
+{
+  "id": "20261214-wordpress-plug-in-popup-maker-misbruikt-om-websites-over-te-nemen-update-naar-1-25-0",
+  "slug": "wordpress-plug-in-popup-maker-misbruikt-om-websites-over-te-nemen-update-naar-1-25-0",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "WordPress-plug-in Popup Maker misbruikt om websites over te nemen: update naar 1.25.0",
+  "tldr": "Aanvallers misbruiken de meldingenfeed van Popup Maker, een WordPress-plug-in op meer dan 780.000 websites, om bij ingelogde beheerders kwaadaardige code uit te voeren en verborgen beheerdersaccounts aan te maken. Kwetsbaar zijn versies 1.17.1 tot en met 1.24.0. Update naar 1.25.0 via het controlepaneel van je hoster, niet via wp-admin.",
+  "meta_description": "Popup Maker voor WordPress wordt misbruikt om sites over te nemen. Update naar 1.25.0 buiten wp-admin om en controleer op verborgen beheerders.",
+  "body": "Aanvallers misbruiken de WordPress-plug-in Popup Maker om websites over te nemen. Via de meldingenfeed van de plug-in voeren ze kwaadaardige code uit in de browser van beheerders die zijn ingelogd, en installeren ze een plug-in die verborgen beheerdersaccounts aanmaakt, meldt [Security.NL](https://www.security.nl/posting/965672/WordPress-sites+getroffen+door+supplychain-aanval+via+Popup+Maker) op basis van beveiligingsbedrijf Wordfence. Kwetsbaar zijn Popup Maker Core-versies 1.17.1 tot en met 1.24.0. Versie 1.25.0 dicht het probleem.\n\n## Hoe werkt de aanval?\n\nPopup Maker is een plug-in om pop-ups en overlays op een website te maken. Volgens de makers draait hij op meer dan 780.000 websites. De plug-in heeft een feed waarmee de ontwikkelaars berichten tonen in het beheerdashboard van WordPress. Die feed is door aanvallers gebruikt om JavaScript te laten uitvoeren zodra een beheerder wp-admin opent.\n\nDat script probeert een beveiligingstoken voor het uploaden van plug-ins te stelen en installeert daarmee een kwaadaardige plug-in. Die maakt verborgen beheerdersaccounts aan, laat aanvallers zonder wachtwoord inloggen en kan PHP-code uitvoeren. Daarmee is de website volledig in handen van de aanvallers. Wordfence zag de eerste aanvallen op 13 december; sinds wanneer de kwaadaardige berichten worden verstuurd, is niet bekend.\n\nHet lijkt sterk op de aanval op [plug-ins van ExtendThemes](/artikel/wordpress-sites-gehackt-via-besmette-meldingen-in-plug-ins-van-extendthemes/) eerder deze maand, waarbij aanvallers ook via een meldingenfeed binnenkwamen.\n\n## Wat moet je als beheerder nu doen?\n\nHet belangrijkste advies is tegenintuïtief: open wp-admin niet om te updaten. Juist door in te loggen in het dashboard wordt de kwaadaardige code uitgevoerd. Sluit ook tabbladen met wp-admin die al openstaan. Werk de plug-in bij naar 1.25.0 via het controlepaneel van je hostingprovider, bijvoorbeeld via een bestandsbeheerder of een functie voor het bijwerken van plug-ins.\n\nEen update verwijdert geen accounts of bestanden die de aanvallers al hebben aangemaakt. Controleer daarom na het updaten of je site is gehackt: kijk naar onbekende beheerders (ook direct in de database, omdat accounts verborgen kunnen zijn) en naar onbekende plug-ins in wp-content/plugins en wp-content/mu-plugins. Verwijder daarnaast de gecachte berichten van Popup Maker, zoals Wordfence adviseert.\n\nGebruik je een beheerder of webbureau voor je website? Vraag dan na of zij dit al hebben opgepakt. Twijfel je of je site is getroffen, schakel dan hulp in; een website die eenmaal is overgenomen, kan bezoekers besmetten of phishingpagina's tonen.",
+  "actions": [
+    "Open wp-admin niet en sluit open wp-admin-tabbladen zolang Popup Maker nog niet is bijgewerkt.",
+    "Werk Popup Maker bij naar versie 1.25.0 via het controlepaneel van je hostingprovider.",
+    "Verwijder de gecachte meldingen van Popup Maker na de update.",
+    "Controleer op onbekende (ook verborgen) beheerders, ook direct in de database.",
+    "Kijk in wp-content/plugins en wp-content/mu-plugins naar onbekende plug-ins en laat bij twijfel de site scannen."
+  ],
+  "faq": [
+    {
+      "q": "Welke versies van Popup Maker zijn kwetsbaar?",
+      "a": "Popup Maker Core-versies 1.17.1 tot en met 1.24.0. Versie 1.25.0 lost het probleem op."
+    },
+    {
+      "q": "Waarom moet ik niet via wp-admin updaten?",
+      "a": "De kwaadaardige code wordt uitgevoerd zodra een ingelogde beheerder het dashboard opent. Update daarom via het controlepaneel van je hoster."
+    },
+    {
+      "q": "Is mijn site veilig na de update?",
+      "a": "Niet per se. De update verwijdert geen accounts of bestanden die aanvallers al hebben geplaatst. Controleer je site op onbekende beheerders en plug-ins."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "MKB",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Open source"
+    ]
+  },
+  "keywords": [
+    "Popup Maker",
+    "WordPress plug-in",
+    "supplychain-aanval",
+    "wordpress gehackt",
+    "verborgen beheerder"
+  ],
+  "image_query": "website code laptop",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "WordPress-sites getroffen door supplychain-aanval via Popup Maker",
+      "url": "https://www.security.nl/posting/965672/WordPress-sites+getroffen+door+supplychain-aanval+via+Popup+Maker"
+    }
+  ],
+  "published": "2026-12-14T10:25:24+00:00",
+  "model": "redactie",
+  "linkedin_tekst": "Beheert jouw organisatie een WordPress-site met de plug-in Popup Maker? Aanvallers misbruiken de meldingenfeed van die plug-in om bij ingelogde beheerders kwaadaardige code uit te voeren en verborgen beheerdersaccounts aan te maken. Kwetsbaar zijn versies 1.17.1 tot en met 1.24.0; update naar 1.25.0 via het controlepaneel van je hoster, niet via wp-admin. Alle details:",
+  "linkedin": true
+}
