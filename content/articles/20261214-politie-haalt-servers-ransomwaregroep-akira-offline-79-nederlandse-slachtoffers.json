@@ -1,0 +1,78 @@
+{
+  "id": "20261214-politie-haalt-servers-ransomwaregroep-akira-offline-79-nederlandse-slachtoffers",
+  "slug": "politie-haalt-servers-ransomwaregroep-akira-offline-79-nederlandse-slachtoffers",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Politie haalt servers van ransomwaregroep Akira offline, ook in Nederlandse datacenters",
+  "tldr": "De Nederlandse politie heeft samen met diensten uit twaalf andere landen een zware klap uitgedeeld aan ransomwaregroep Akira. Ruim driehonderd servers zijn in beslag genomen, onder meer bij zes datacenters in Nederland, en ruim drie miljoen euro aan geld en cryptovaluta. Akira maakte wereldwijd meer dan twaalfduizend slachtoffers, van wie 79 bekend in Nederland.",
+  "meta_description": "Politie en Europol halen ruim 300 servers van ransomwaregroep Akira offline, ook in Nederland. Akira maakte 12.000 slachtoffers, 79 bekend in Nederland.",
+  "body": "De Nederlandse politie heeft samen met politie- en opsporingsdiensten uit twaalf andere landen een internationale operatie uitgevoerd tegen ransomwaregroep Akira. Daarbij zijn ruim driehonderd servers in beslag genomen, is ruim drie miljoen euro aan cryptovaluta en gewoon geld in beslag genomen en zijn meer dan zestienhonderd slachtoffers ingelicht, maakte de [politie](https://www.politie.nl/nieuws/2026/december/14/08-internationale-politieactie-treft-ransomwaregroepering-akira-hard.html) vandaag bekend. Het onderzoek duurde drie jaar.\n\n## Wat is er precies gebeurd?\n\nDe actie was ook gericht op hostingprovider m00nservice, die volgens de politie Nederlandse digitale infrastructuur gebruikt en diensten leverde aan Akira. Bij zes datacenterlocaties in Nederland vonden doorzoekingen plaats; daarbij zijn twaalf servers in beslag genomen, meldt [Security.NL](https://www.security.nl/posting/965807/Politie+voert+operatie+uit+tegen+ransomwaregroep+Akira%2C+haalt+servers+offline). In Roemenië is één verdachte aangehouden die hosting zou hebben geleverd aan Akira en andere criminele groepen. Volgens [CyberScoop](https://cyberscoop.com/akira-ransomware-gangs-infrastructure-seized-in-12-country-crackdown/) werd de operatie gecoördineerd door Europol en Eurojust.\n\nAan de operatie deden naast Nederland diensten mee uit onder meer Duitsland, Frankrijk, het Verenigd Koninkrijk, de Verenigde Staten, Japan en Singapore. De data op de in beslag genomen servers wordt nu onderzocht.\n\n## Hoe groot is Akira?\n\nAkira is sinds maart 2023 actief en behoort tot de grootste ransomwaregroepen. Volgens de politie maakte de groep wereldwijd meer dan twaalfduizend slachtoffers; in Nederland zijn er 79 bekend. De groep zou honderden miljoenen aan losgeld hebben ontvangen, en de totale schade voor bedrijven, klanten en ketenpartners loopt volgens politie en Europol in de miljarden.\n\nHet werkelijke aantal slachtoffers ligt waarschijnlijk hoger. Volgens de politie doet minder dan twintig procent van de ransomwareslachtoffers aangifte, en bij aangiftes wordt meestal niet vermeld of er losgeld is betaald.\n\n## Wat betekent dit voor bedrijven?\n\nEen operatie als deze verstoort een groep flink, maar ransomwarebendes duiken vaak later onder een nieuwe naam weer op. De basismaatregelen blijven dus nodig: offline back-ups die je regelmatig test, tweestapsverificatie op alle toegang van buitenaf (zoals VPN, waar Akira vaak binnenkwam) en snel updaten. Ben je slachtoffer geweest van ransomware? Doe aangifte: dat helpt de politie bij onderzoeken als dit. Meer uitleg vind je in onze gids [wat is ransomware](/artikel/wat-is-ransomware/).",
+  "actions": [
+    "Ben je slachtoffer geweest van Akira of andere ransomware? Doe alsnog aangifte bij de politie.",
+    "Zorg voor offline back-ups en test regelmatig of je ze kunt terugzetten.",
+    "Zet tweestapsverificatie aan op VPN en andere toegang van buitenaf.",
+    "Installeer beveiligingsupdates voor VPN's en firewalls zo snel mogelijk."
+  ],
+  "faq": [
+    {
+      "q": "Is Akira nu definitief verdwenen?",
+      "a": "Dat is niet zeker. De operatie verstoort de groep flink, maar ransomwarebendes duiken vaak later onder een andere naam weer op."
+    },
+    {
+      "q": "Hoeveel Nederlandse slachtoffers heeft Akira gemaakt?",
+      "a": "De politie is bekend met 79 slachtoffers in Nederland. Omdat veel slachtoffers geen aangifte doen, ligt het werkelijke aantal waarschijnlijk hoger."
+    },
+    {
+      "q": "Waarom is aangifte doen belangrijk?",
+      "a": "Aangiftes helpen de politie om een beeld te krijgen van ransomwaregroepen en om operaties zoals deze voor te bereiden. Volgens de politie doet minder dan twintig procent van de slachtoffers aangifte."
+    }
+  ],
+  "category": "ransomware",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "Europa"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "Akira ransomware",
+    "politie operatie",
+    "Europol",
+    "m00nservice",
+    "ransomware Nederland",
+    "Operation Dystopia"
+  ],
+  "image_query": "server room data center",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Politie",
+      "title": "Internationale politieactie treft ransomwaregroepering Akira hard",
+      "url": "https://www.politie.nl/nieuws/2026/december/14/08-internationale-politieactie-treft-ransomwaregroepering-akira-hard.html"
+    },
+    {
+      "name": "Security.NL",
+      "title": "Politie voert operatie uit tegen ransomwaregroep Akira, haalt servers offline",
+      "url": "https://www.security.nl/posting/965807/Politie+voert+operatie+uit+tegen+ransomwaregroep+Akira%2C+haalt+servers+offline"
+    },
+    {
+      "name": "CyberScoop",
+      "title": "Akira ransomware gang's infrastructure seized in 12-country crackdown",
+      "url": "https://cyberscoop.com/akira-ransomware-gangs-infrastructure-seized-in-12-country-crackdown/"
+    }
+  ],
+  "published": "2026-12-14T16:25:06+00:00",
+  "model": "redactie"
+}
