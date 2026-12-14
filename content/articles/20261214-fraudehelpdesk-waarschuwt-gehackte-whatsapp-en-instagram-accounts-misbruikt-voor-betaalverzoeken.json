@@ -1,0 +1,77 @@
+{
+  "id": "20261214-fraudehelpdesk-waarschuwt-gehackte-whatsapp-en-instagram-accounts-misbruikt-voor-betaalverzoeken",
+  "slug": "fraudehelpdesk-waarschuwt-gehackte-whatsapp-en-instagram-accounts-misbruikt-voor-betaalverzoeken",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Fraudehelpdesk waarschuwt: gehackte WhatsApp- en Instagram-accounts misbruikt voor betaalverzoeken",
+  "tldr": "De Fraudehelpdesk krijgt meerdere meldingen van mensen van wie het WhatsApp- of Instagram-account is gehackt en misbruikt voor fraude. Via WhatsApp gaan betaalverzoeken naar contacten en onbekenden, soms zonder dat het slachtoffer de berichten zelf ziet. Hoe de accounts worden overgenomen is nog onbekend; alle melders gebruiken een iPhone.",
+  "meta_description": "Fraudehelpdesk waarschuwt voor gehackte WhatsApp- en Instagram-accounts die betaalverzoeken versturen. Zo controleer je je account en beveilig je je voicemail.",
+  "body": "De Fraudehelpdesk heeft meerdere meldingen gekregen van mensen van wie het WhatsApp- of Instagram-account is gehackt en vervolgens is misbruikt voor fraude, meldt [Security.NL](https://www.security.nl/posting/965704/Fraudehelpdesk+waarschuwt+voor+misbruik+van+gehackte+WhatsApp-accounts). Via gehackte WhatsApp-accounts versturen oplichters betaalverzoeken naar contacten en naar onbekenden. Hoe de accounts worden overgenomen, is nog niet bekend. Wel opvallend: alle meldingen kwamen van iPhone-gebruikers.\n\n## Wat gebeurt er met een gehackt account?\n\nBij WhatsApp sturen de oplichters vanaf het account van het slachtoffer betaalverzoeken. Volgens de Fraudehelpdesk zien de slachtoffers die berichten zelf niet altijd in hun app. In sommige gevallen zijn ze wel zichtbaar via WhatsApp Web. Daardoor merken mensen vaak pas laat dat er iets mis is, bijvoorbeeld als een bekende vraagt waarom ze geld moeten overmaken.\n\nGehackte Instagram-accounts worden gebruikt voor berichten die zogenaamd van de bekende YouTuber MrBeast komen. Daarin staat dat je gratis geld kunt claimen. In werkelijkheid leidt de link naar een frauduleuze gokwebsite.\n\n## Hoe bescherm je je account?\n\nDe Fraudehelpdesk adviseert om je telefoon bij te werken met de nieuwste beveiligingsupdates en je voicemail te beveiligen met een pincode. Dat laatste is belangrijk: oplichters laten de verificatiecode van WhatsApp soms inspreken op je voicemail en luisteren die daarna af als je voicemail geen pincode heeft. Zet daarnaast de verificatie in twee stappen van WhatsApp aan, met een eigen pincode.\n\nControleer ook welke apparaten aan je account gekoppeld zijn. In WhatsApp doe je dat via Instellingen en Gekoppelde apparaten; staat daar een computer of browser die je niet kent, log die dan uit. Hoe je een overgenomen account terugkrijgt, lees je in onze gidsen over [WhatsApp-fraude](/artikel/whatsapp-fraude-hoi-mam/) en over [een gehackt Instagram- of Facebook-account terugkrijgen](/artikel/instagram-facebook-account-gehackt/).\n\nKrijg je van een bekende een betaalverzoek dat je niet verwacht? Bel diegene dan eerst op een nummer dat je al kende, voordat je iets betaalt.",
+  "actions": [
+    "Werk je telefoon bij met de nieuwste beveiligingsupdates.",
+    "Beveilig je voicemail met een pincode, zodat oplichters geen verificatiecodes kunnen afluisteren.",
+    "Zet in WhatsApp de verificatie in twee stappen aan.",
+    "Controleer in WhatsApp onder Gekoppelde apparaten of er onbekende computers of browsers zijn en log die uit.",
+    "Betaal nooit een onverwacht betaalverzoek van een bekende zonder eerst te bellen op een bekend nummer."
+  ],
+  "faq": [
+    {
+      "q": "Hoe zie ik of mijn WhatsApp-account is gehackt?",
+      "a": "Kijk onder Instellingen en Gekoppelde apparaten of er onbekende computers of browsers zijn gekoppeld. Let ook op contacten die vragen naar berichten of betaalverzoeken die je niet zelf hebt verstuurd."
+    },
+    {
+      "q": "Waarom moet ik mijn voicemail beveiligen?",
+      "a": "Oplichters kunnen de verificatiecode van WhatsApp laten inspreken op je voicemail. Zonder pincode op je voicemail kunnen ze die code afluisteren en je account overnemen."
+    },
+    {
+      "q": "Is het bericht over gratis geld van MrBeast echt?",
+      "a": "Nee. Volgens de Fraudehelpdesk leidt zo'n bericht naar een frauduleuze gokwebsite. Klik niet op de link en waarschuw de afzender via een andere weg."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": [
+      "Apple"
+    ]
+  },
+  "keywords": [
+    "WhatsApp gehackt",
+    "Instagram gehackt",
+    "Fraudehelpdesk",
+    "betaalverzoek WhatsApp",
+    "voicemail pincode",
+    "WhatsApp Web"
+  ],
+  "image_query": "smartphone chat app",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Fraudehelpdesk waarschuwt voor misbruik van gehackte WhatsApp-accounts",
+      "url": "https://www.security.nl/posting/965704/Fraudehelpdesk+waarschuwt+voor+misbruik+van+gehackte+WhatsApp-accounts"
+    },
+    {
+      "name": "Fraudehelpdesk",
+      "title": "Fraudehelpdesk",
+      "url": "https://www.fraudehelpdesk.nl/"
+    }
+  ],
+  "published": "2026-12-14T12:25:14+00:00",
+  "model": "redactie",
+  "ig_title": "WhatsApp en Instagram gehackt",
+  "ig_highlight": "Check je account",
+  "instagram": true
+}
