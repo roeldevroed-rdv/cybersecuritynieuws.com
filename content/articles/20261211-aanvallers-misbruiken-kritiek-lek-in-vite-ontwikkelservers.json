@@ -62,7 +62,10 @@
     "CVE-2026-140097"
   ],
   "kev": [
-    "CVE-2026-140097 (Vite Vite, toegevoegd 2026-12-11)"
+    {
+      "cve": "CVE-2026-140097",
+      "product": "Vite"
+    }
   ],
   "sources": [
     {

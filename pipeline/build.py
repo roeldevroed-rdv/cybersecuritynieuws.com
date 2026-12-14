@@ -176,7 +176,7 @@ def active_ads(config: dict) -> dict[str, list[dict]]:
 
 
 def product_matches(a: dict, terms: list[str]) -> bool:
-    text = " ".join([a["title"], a["tldr"], " ".join(a.get("keywords", [])), " ".join(k.get("product", "") for k in a.get("kev", []))]).lower()
+    text = " ".join([a["title"], a["tldr"], " ".join(a.get("keywords", [])), " ".join(k.get("product", "") for k in a.get("kev", []) if isinstance(k, dict))]).lower()
     return any(t in text for t in terms)
 
 
