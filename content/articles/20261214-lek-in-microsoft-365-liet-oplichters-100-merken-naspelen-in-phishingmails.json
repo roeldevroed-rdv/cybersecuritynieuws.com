@@ -52,7 +52,15 @@
     "e-mail"
   ],
   "image_query": "email inbox laptop",
-  "image": null,
+  "image": {
+    "id": 3689236,
+    "file": "lek-in-microsoft-365-liet-oplichters-100-merken-naspelen-in-phishingmails.jpg",
+    "alt": "Lek in Microsoft 365 liet oplichters ruim 100 merken naspelen in 'echte' phishingmails",
+    "credit": "geralt",
+    "credit_url": "https://pixabay.com/users/geralt-9301/",
+    "page_url": "https://pixabay.com/photos/keyboard-hands-write-input-e-mail-3689236/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,
