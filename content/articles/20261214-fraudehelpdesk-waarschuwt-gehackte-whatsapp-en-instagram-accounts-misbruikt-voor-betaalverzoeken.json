@@ -50,7 +50,15 @@
     "WhatsApp Web"
   ],
   "image_query": "smartphone chat app",
-  "image": null,
+  "image": {
+    "id": 5064084,
+    "file": "fraudehelpdesk-waarschuwt-gehackte-whatsapp-en-instagram-accounts-misbruikt-voor-betaalverzoeken.jpg",
+    "alt": "Fraudehelpdesk waarschuwt: gehackte WhatsApp- en Instagram-accounts misbruikt voor betaalverzoeken",
+    "credit": "antonbe",
+    "credit_url": "https://pixabay.com/users/antonbe-633106/",
+    "page_url": "https://pixabay.com/photos/smartphone-whatsapp-app-phone-5064084/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
