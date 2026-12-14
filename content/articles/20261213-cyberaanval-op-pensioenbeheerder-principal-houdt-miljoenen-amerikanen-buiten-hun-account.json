@@ -44,7 +44,15 @@
     "financiële sector"
   ],
   "image_query": "finance office computer",
-  "image": null,
+  "image": {
+    "id": 615384,
+    "file": "cyberaanval-op-pensioenbeheerder-principal-houdt-miljoenen-amerikanen-buiten-hun-account.jpg",
+    "alt": "Cyberaanval op pensioenbeheerder Principal houdt miljoenen Amerikanen al ruim een week buiten hun account",
+    "credit": "Firmbee",
+    "credit_url": "https://pixabay.com/users/Firmbee-663163/",
+    "page_url": "https://pixabay.com/photos/bookkeeping-accounting-taxes-615384/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

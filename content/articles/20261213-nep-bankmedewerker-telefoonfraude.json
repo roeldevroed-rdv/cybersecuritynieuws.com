@@ -59,7 +59,15 @@
     "telefoonfraude"
   ],
   "image_query": "phone call smartphone",
-  "image": null,
+  "image": {
+    "id": 6977553,
+    "file": "nep-bankmedewerker-telefoonfraude.jpg",
+    "alt": "Gebeld door je bank? Zo herken je een nepbankmedewerker (bankhelpdeskfraude)",
+    "credit": "Sunriseforever",
+    "credit_url": "https://pixabay.com/users/Sunriseforever-6314823/",
+    "page_url": "https://pixabay.com/photos/smartphone-iphone-whatsapp-hand-6977553/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,

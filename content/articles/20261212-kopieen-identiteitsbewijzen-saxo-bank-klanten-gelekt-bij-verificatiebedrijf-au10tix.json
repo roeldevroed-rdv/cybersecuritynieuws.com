@@ -52,7 +52,15 @@
     "phishing"
   ],
   "image_query": "passport identity document",
-  "image": null,
+  "image": {
+    "id": 2733068,
+    "file": "kopieen-identiteitsbewijzen-saxo-bank-klanten-gelekt-bij-verificatiebedrijf-au10tix.jpg",
+    "alt": "Kopieën van identiteitsbewijzen van Saxo Bank-klanten gelekt bij verificatiebedrijf AU10TIX",
+    "credit": "ClickerHappy",
+    "credit_url": "https://pixabay.com/users/ClickerHappy-324082/",
+    "page_url": "https://pixabay.com/photos/passport-luggage-trolley-travel-2733068/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

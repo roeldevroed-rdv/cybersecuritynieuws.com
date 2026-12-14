@@ -47,7 +47,15 @@
     "ANSSI"
   ],
   "image_query": "government building france",
-  "image": null,
+  "image": {
+    "id": 112439,
+    "file": "hackers-dringen-binnen-bij-drie-franse-ministeries.jpg",
+    "alt": "Hackers dringen binnen bij drie Franse ministeries, onder meer via Microsoft-lek",
+    "credit": "12019",
+    "credit_url": "https://pixabay.com/users/12019-12019/",
+    "page_url": "https://pixabay.com/photos/paris-france-palais-du-luxembourgh-112439/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

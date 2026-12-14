@@ -61,7 +61,15 @@
     "datalek check"
   ],
   "image_query": "password security laptop",
-  "image": null,
+  "image": {
+    "id": 510731,
+    "file": "wachtwoord-gelekt-checken.jpg",
+    "alt": "Is mijn wachtwoord of e-mailadres gelekt? Zo check je het",
+    "credit": "succo",
+    "credit_url": "https://pixabay.com/users/succo-96729/",
+    "page_url": "https://pixabay.com/photos/privacy-policy-keyboard-security-510731/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,

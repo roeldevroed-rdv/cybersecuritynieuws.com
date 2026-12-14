@@ -43,7 +43,15 @@
     "gamers"
   ],
   "image_query": "space video game",
-  "image": null,
+  "image": {
+    "id": 6805457,
+    "file": "datalek-eve-online-koppelt-spelpersonages-aan-echte-namen-en-e-mailadressen.jpg",
+    "alt": "Datalek bij EVE Online koppelt spelpersonages aan echte namen en e-mailadressen",
+    "credit": "Katya_Ershova",
+    "credit_url": "https://pixabay.com/users/Katya_Ershova-21042769/",
+    "page_url": "https://pixabay.com/photos/gamer-internet-joystick-player-6805457/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

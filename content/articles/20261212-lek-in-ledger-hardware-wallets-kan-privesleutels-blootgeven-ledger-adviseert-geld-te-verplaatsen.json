@@ -48,7 +48,15 @@
     "kwetsbaarheid"
   ],
   "image_query": "bitcoin cryptocurrency hardware",
-  "image": null,
+  "image": {
+    "id": 2852024,
+    "file": "lek-in-ledger-hardware-wallets-kan-privesleutels-blootgeven-ledger-adviseert-geld-te-verplaatsen.jpg",
+    "alt": "Lek in Ledger-hardwarewallets kan privésleutels blootgeven: Ledger adviseert geld te verplaatsen",
+    "credit": "rebcenter-moscow",
+    "credit_url": "https://pixabay.com/users/rebcenter-moscow-6351207/",
+    "page_url": "https://pixabay.com/photos/farm-mining-the-ethereum-market-2852024/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

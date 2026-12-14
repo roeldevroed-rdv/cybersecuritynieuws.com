@@ -59,7 +59,15 @@
     "verdachte sms melden"
   ],
   "image_query": "smartphone text message",
-  "image": null,
+  "image": {
+    "id": 1281632,
+    "file": "sms-phishing-smishing.jpg",
+    "alt": "Nep-sms over een pakketje, boete of de Belastingdienst? Zo herken je smishing",
+    "credit": "Pexels",
+    "credit_url": "https://pixabay.com/users/Pexels-2286921/",
+    "page_url": "https://pixabay.com/photos/smartphone-technology-mobile-phone-1281632/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,

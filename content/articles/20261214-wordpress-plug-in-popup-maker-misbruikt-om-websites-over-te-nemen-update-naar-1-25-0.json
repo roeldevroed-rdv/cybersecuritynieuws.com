@@ -50,7 +50,15 @@
     "verborgen beheerder"
   ],
   "image_query": "website code laptop",
-  "image": null,
+  "image": {
+    "id": 1009134,
+    "file": "wordpress-plug-in-popup-maker-misbruikt-om-websites-over-te-nemen-update-naar-1-25-0.jpg",
+    "alt": "WordPress-plug-in Popup Maker misbruikt om websites over te nemen: update naar 1.25.0",
+    "credit": "publicarray",
+    "credit_url": "https://pixabay.com/users/publicarray-1569317/",
+    "page_url": "https://pixabay.com/photos/programming-html-code-coding-1009134/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,

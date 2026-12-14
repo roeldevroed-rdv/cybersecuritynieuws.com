@@ -60,7 +60,15 @@
     "gastnetwerk"
   ],
   "image_query": "wifi router home",
-  "image": null,
+  "image": {
+    "id": 2202273,
+    "file": "wifi-router-beveiligen.jpg",
+    "alt": "Wifi-router beveiligen: zo doe je het in 5 stappen",
+    "credit": "WikimediaImages",
+    "credit_url": "https://pixabay.com/users/WikimediaImages-1185597/",
+    "page_url": "https://pixabay.com/photos/netgear-nighthawk-ac1900-wifi-2202273/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,

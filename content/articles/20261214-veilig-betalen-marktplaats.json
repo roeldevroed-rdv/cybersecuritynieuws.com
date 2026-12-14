@@ -59,7 +59,15 @@
     "opgelicht marktplaats wat nu"
   ],
   "image_query": "online shopping payment smartphone",
-  "image": null,
+  "image": {
+    "id": 4849055,
+    "file": "veilig-betalen-marktplaats.jpg",
+    "alt": "Veilig betalen via Marktplaats en 2dehands: zo voorkom je oplichting",
+    "credit": "Mohamed_hassan",
+    "credit_url": "https://pixabay.com/users/Mohamed_hassan-5229782/",
+    "page_url": "https://pixabay.com/photos/ecommerce-shopping-cart-buying-4849055/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,

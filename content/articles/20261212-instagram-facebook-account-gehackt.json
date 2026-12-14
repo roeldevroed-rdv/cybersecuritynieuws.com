@@ -57,7 +57,15 @@
     "instagram.com/hacked"
   ],
   "image_query": "smartphone social media",
-  "image": null,
+  "image": {
+    "id": 1795578,
+    "file": "instagram-facebook-account-gehackt.jpg",
+    "alt": "Instagram- of Facebook-account gehackt? Zo krijg je het terug",
+    "credit": "AS_Photography",
+    "credit_url": "https://pixabay.com/users/AS_Photography-1546875/",
+    "page_url": "https://pixabay.com/photos/social-media-facebook-twitter-1795578/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
