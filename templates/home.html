@@ -135,7 +135,7 @@
   </section>
   {% endif %}
 
-  {% set ivs = interviews|reject('sameas', hero)|list %}
+  {% set ivs = interviews|list %}
   {% if ivs %}
   <section class="home-extra" aria-labelledby="iv-h">
     <div class="section-head">
