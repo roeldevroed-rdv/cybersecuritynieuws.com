@@ -1,0 +1,82 @@
+{
+  "id": "20261215-xxl-nutrition-getroffen-door-datalek-bij-reviewplatform-yotpo",
+  "slug": "xxl-nutrition-getroffen-door-datalek-bij-reviewplatform-yotpo",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "XXL Nutrition getroffen door datalek bij reviewplatform Yotpo: namen, mailadressen en telefoonnummers buitgemaakt",
+  "tldr": "Sportvoedingsmerk XXL Nutrition mailt klanten dat hun naam, e-mailadres en telefoonnummer zijn buitgemaakt bij een datalek bij Yotpo, het externe platform voor productreviews. Adressen, wachtwoorden en betaalgegevens zijn volgens XXL Nutrition niet gestolen. Het lek bij Yotpo raakt ook andere webwinkels, zoals Marie-Stella-Maris.",
+  "meta_description": "XXL Nutrition meldt klanten een datalek bij reviewplatform Yotpo: naam, e-mail en telefoonnummer buitgemaakt. Zo herken je phishing die nu volgt.",
+  "body": "Sportvoedingsmerk XXL Nutrition stuurt klanten een e-mail over een datalek bij Yotpo, het externe bedrijf dat voor XXL Nutrition productreviews verzamelt en beheert. Bij het incident zijn volgens XXL Nutrition de naam, het e-mailadres en het telefoonnummer van klanten buitgemaakt. Adressen, bestelgegevens, wachtwoorden en betaalgegevens zoals bankrekening- en creditcardnummers zijn niet buitgemaakt, schrijft het bedrijf.\n\n## Wat is er gebeurd bij Yotpo?\n\nYotpo levert software voor reviews en klantenloyaliteit aan webwinkels. Een onbevoegde kreeg toegang tot interne systemen van Yotpo, waarbij persoonsgegevens van klanten van meerdere webwinkels zijn ingezien. Yotpo heeft die toegang volgens XXL Nutrition geblokkeerd en extra beveiligingsmaatregelen genomen; externe specialisten onderzoeken het incident. Yotpo zelf bevestigt het incident in een [beveiligingsmelding](https://www.yotpo.com/blog/notice-of-security-incident.md) en mailt winkels waarvan het denkt dat ze getroffen zijn.\n\nXXL Nutrition is niet de enige: eerder meldde lifestylemerk Marie-Stella-Maris dat klantgegevens via hetzelfde lek zijn buitgemaakt, meldt [Opgelicht?!](https://opgelicht.avrotros.nl/nieuws/datalek-bij-leverancier-marie-stella-maris-klantgegevens-buitgemaakt-20703). Volgens [RetailDetail](https://www.retaildetail.nl/news/algemeen/datalek-bij-marketingbedrijf-treft-marie-stella-maris-barnes-noble-en-meer-retailers/) gaat het om meerdere Europese en Amerikaanse retailers; welke gegevens lekten verschilt per winkel. XXL Nutrition heeft het datalek gemeld bij de Autoriteit Persoonsgegevens.\n\n## Waarom is dit gevaarlijk als er geen wachtwoorden zijn gelekt?\n\nMet een naam, e-mailadres en telefoonnummer kunnen oplichters heel geloofwaardige phishing sturen. Ze weten dat je klant bent bij XXL Nutrition en kunnen je dus mailen, sms'en of via WhatsApp benaderen over een 'probleem met je bestelling', een 'beveiligingscontrole' of een 'vergoeding voor het datalek'. XXL Nutrition waarschuwt daar zelf ook voor. Het lek past in een reeks incidenten waarbij niet de winkel zelf, maar een leverancier wordt gehackt, zoals eerder bij [Tommy](/artikel/hack-bij-tommy-booking-gegevens-van-81000-kampeerders-buitgemaakt/).\n\nLees in onze gids [Datalek: wat nu?](/artikel/datalek-wat-nu/) wat je kunt doen als jouw gegevens zijn gelekt, en in [Phishing via sms](/artikel/sms-phishing-smishing/) hoe je nepberichten herkent.",
+  "actions": [
+    "Wees de komende tijd extra alert op mails, sms'jes en WhatsApp-berichten die van XXL Nutrition (of andere webwinkels) lijken te komen.",
+    "Klik niet op links en open geen bijlagen in onverwachte berichten; ga zelf naar de website of app van de winkel.",
+    "Geef nooit je wachtwoord, betaalgegevens of verificatiecodes door naar aanleiding van een bericht.",
+    "Twijfel je over een bericht? Neem zelf contact op met de klantenservice via de officiële website."
+  ],
+  "faq": [
+    {
+      "q": "Welke gegevens van XXL Nutrition-klanten zijn gelekt?",
+      "a": "Volgens XXL Nutrition gaat het om naam, e-mailadres en telefoonnummer. Adres, bestelgegevens, wachtwoord en betaalgegevens zijn niet buitgemaakt."
+    },
+    {
+      "q": "Moet ik mijn wachtwoord veranderen?",
+      "a": "Volgens XXL Nutrition zijn wachtwoorden niet gelekt, dus dat is niet nodig. Gebruik je hetzelfde wachtwoord op meerdere sites, dan is het wel verstandig om overal een uniek wachtwoord te gebruiken."
+    },
+    {
+      "q": "Wat is Yotpo?",
+      "a": "Yotpo is een bedrijf dat software levert voor productreviews en klantenloyaliteit aan webwinkels. Bij een inbraak in de systemen van Yotpo zijn gegevens van klanten van meerdere winkels ingezien."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Retail"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "XXL Nutrition",
+    "Yotpo",
+    "datalek",
+    "Marie-Stella-Maris",
+    "phishing"
+  ],
+  "image_query": "protein powder supplements",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "XXL Nutrition",
+      "title": "E-mail aan klanten: Belangrijke informatie over een datalek bij onze externe leverancier Yotpo",
+      "url": "https://xxlnutrition.com/nl/contact"
+    },
+    {
+      "name": "Yotpo",
+      "title": "Notice of security incident",
+      "url": "https://www.yotpo.com/blog/notice-of-security-incident.md"
+    },
+    {
+      "name": "Opgelicht?!",
+      "title": "Datalek bij leverancier Marie-Stella-Maris: klantgegevens buitgemaakt",
+      "url": "https://opgelicht.avrotros.nl/nieuws/datalek-bij-leverancier-marie-stella-maris-klantgegevens-buitgemaakt-20703"
+    },
+    {
+      "name": "RetailDetail",
+      "title": "Datalek bij marketingbedrijf treft Marie-Stella-Maris, Barnes & Noble en meer retailers",
+      "url": "https://www.retaildetail.nl/news/algemeen/datalek-bij-marketingbedrijf-treft-marie-stella-maris-barnes-noble-en-meer-retailers/"
+    }
+  ],
+  "published": "2026-12-15T17:43:17+00:00",
+  "model": "redactie"
+}
