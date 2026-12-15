@@ -48,7 +48,15 @@
     "phishing"
   ],
   "image_query": "protein powder supplements",
-  "image": null,
+  "image": {
+    "id": 1829077,
+    "file": "xxl-nutrition-getroffen-door-datalek-bij-reviewplatform-yotpo.jpg",
+    "alt": "XXL Nutrition getroffen door datalek bij reviewplatform Yotpo: namen, mailadressen en telefoonnummers buitgemaakt",
+    "credit": "Nouchkac",
+    "credit_url": "https://pixabay.com/users/Nouchkac-1886570/",
+    "page_url": "https://pixabay.com/photos/spirulina-seaweed-vegetable-proteins-1829077/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
