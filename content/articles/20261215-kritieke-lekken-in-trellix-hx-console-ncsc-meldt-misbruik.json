@@ -48,7 +48,15 @@
     "NCSC"
   ],
   "image_query": "server security",
-  "image": null,
+  "image": {
+    "id": 1626665,
+    "file": "kritieke-lekken-in-trellix-hx-console-ncsc-meldt-misbruik.jpg",
+    "alt": "Kritieke lekken in Trellix HX Console: NCSC meldt misbruik, update naar nieuwste versie",
+    "credit": "ugoxuqu",
+    "credit_url": "https://pixabay.com/users/ugoxuqu-2938013/",
+    "page_url": "https://pixabay.com/photos/networking-data-center-1626665/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,

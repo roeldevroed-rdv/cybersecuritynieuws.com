@@ -46,7 +46,15 @@
     "Volkskrant"
   ],
   "image_query": "military computer network",
-  "image": null,
+  "image": {
+    "id": 4256272,
+    "file": "volkskrant-nederlandse-militaire-hackers-saboteren-russische-systemen-voor-oekraine.jpg",
+    "alt": "Volkskrant: Nederlandse militaire hackers saboteren Russische systemen om Oekraïne te helpen",
+    "credit": "kiquebg",
+    "credit_url": "https://pixabay.com/users/kiquebg-5133331/",
+    "page_url": "https://pixabay.com/photos/technology-hands-agreement-okay-4256272/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
