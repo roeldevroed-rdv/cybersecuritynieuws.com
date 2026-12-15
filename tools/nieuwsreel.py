@@ -677,6 +677,7 @@ def logos_frames(spec: dict, secs: float, ats: list[float]):
         yield img.tobytes()
 
 
+HAAK_Y = 700  # hoogte van de haak-tekst (lager/hoger zetten als hij over een gezicht valt)
 SLOT = "Lees het hele artikel op"  # afsluiter-tekst; aan te passen met --slot
 
 
@@ -803,7 +804,7 @@ def build(video: Path, slug: str, script: str, out: Path, social: bool = False, 
             haak_png(haak, tmp / "haak.png")
             inputs += ["-i", str(tmp / "haak.png")]
             hi = len([x for x in inputs if x == "-i"]) - 1
-            filt.append(f"[{last}][{hi}:v]overlay=0:700:enable='between(t,0,2.8)'[hk]")
+            filt.append(f"[{last}][{hi}:v]overlay=0:{HAAK_Y}:enable='between(t,0,2.8)'[hk]")
             last = "hk"
         amap = "0:a"
         if social:  # geluidseffecten onder de stem
