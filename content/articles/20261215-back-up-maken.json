@@ -64,7 +64,15 @@
     "ransomware"
   ],
   "image_query": "external hard drive backup",
-  "image": null,
+  "image": {
+    "id": 5161898,
+    "file": "back-up-maken.jpg",
+    "alt": "Back-up maken: zo raak je je foto's en bestanden nooit kwijt",
+    "credit": "tonywuphotography",
+    "credit_url": "https://pixabay.com/users/tonywuphotography-16071048/",
+    "page_url": "https://pixabay.com/photos/hard-drive-open-industry-capacity-5161898/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
