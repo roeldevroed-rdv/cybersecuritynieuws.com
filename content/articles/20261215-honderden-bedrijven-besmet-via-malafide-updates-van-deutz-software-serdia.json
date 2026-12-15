@@ -1,0 +1,69 @@
+{
+  "id": "20261215-honderden-bedrijven-besmet-via-malafide-updates-van-deutz-software-serdia",
+  "slug": "honderden-bedrijven-besmet-via-malafide-updates-van-deutz-software-serdia",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Honderden bedrijven besmet via malafide updates van Deutz-diagnosesoftware SerDia",
+  "tldr": "Aanvallers hackten de updateomgeving van SerDia, diagnosesoftware van motorfabrikant Deutz, en verspreidden zo malware die inloggegevens steelt. Volgens Microsoft zijn ruim duizend systemen bij honderden bedrijven wereldwijd getroffen. Organisaties moeten besmette systemen isoleren en vanaf een schoon systeem wachtwoorden en sleutels vervangen.",
+  "meta_description": "Via besmette updates van SerDia, diagnosesoftware van Deutz, raakten ruim duizend systemen bij honderden bedrijven besmet met malware die inloggegevens steelt.",
+  "body": "Aanvallers hebben via de updatefunctie van SerDia malware verspreid naar honderden organisaties wereldwijd. SerDia is diagnosesoftware van motorfabrikant Deutz, die technici gebruiken om Deutz-motoren te onderzoeken en te onderhouden. Volgens Microsoft zijn meer dan duizend systemen bij honderden bedrijven getroffen, meldt [Security.NL](https://www.security.nl/posting/965922/Honderden+organisaties+via+malafide+SerDia-updates+besmet+met+malware).\n\n## Hoe ging de aanval?\n\nDe aanvallers drongen binnen in de omgeving waarvandaan updates naar SerDia-gebruikers worden verstuurd. Daarna verspreidden ze meerdere besmette updates. Wie de update installeerde, kreeg malware op zijn systeem die is gemaakt om zoveel mogelijk inloggegevens te stelen. Deutz-motoren zitten onder meer in bouw-, landbouw- en mijnbouwmachines, bedrijfsvoertuigen en spoorwegmaterieel, dus de getroffen bedrijven zitten vooral in die sectoren.\n\n## Wat steelt de malware?\n\nDe lijst is lang. Volgens Microsoft gaat het om in de browser opgeslagen wachtwoorden en sessiecookies, de Windows-wachtwoordkluis (Credential Manager en DPAPI), SSH-sleutels, AWS- en Git-inloggegevens, en gegevens van Kubernetes, Docker en npm. Daarnaast zoekt de malware naar opgeslagen verbindingen in beheertools zoals PuTTY, WinSCP, FileZilla, RDP, AnyDesk en TeamViewer, en in vpn-software zoals GlobalProtect, AnyConnect, FortiClient en OpenVPN. Ook mailprogramma's (Outlook, Thunderbird), de PowerShell-geschiedenis en licentiebestanden van SerDia en Sontheim zijn doelwit.\n\nMet zulke gegevens kunnen aanvallers later via vpn of beheertools het bedrijfsnetwerk binnenkomen, ook als de malware zelf al is verwijderd.\n\n## Waarom gebeurt dit vaker?\n\nDit is opnieuw een supply-chainaanval: de software zelf is betrouwbaar, maar de updates zijn besmet. Eerder deze week overkwam e-mailclient [Mailbird](/artikel/mailbird-gehackt-installer-met-malware-besmet-windows-opnieuw-installeren/) hetzelfde. Voor bedrijven is de les dat werkplekken van technici met speciale software net zo goed beveiligd en gemonitord moeten worden als kantoorcomputers. Zie ook onze gids [Je computer gehackt?](/artikel/telefoon-computer-gehackt/).",
+  "actions": [
+    "Gebruikt je organisatie SerDia? Isoleer systemen waarop recent updates zijn geïnstalleerd en laat ze onderzoeken.",
+    "Vervang vanaf een schoon systeem alle wachtwoorden, sessies, SSH-sleutels, cloud- en vpn-inloggegevens die op die systemen stonden.",
+    "Controleer vpn- en beheerverbindingen (RDP, AnyDesk, TeamViewer) op ongebruikelijke aanmeldingen.",
+    "Houd werkplekken met speciale diagnose- of onderhoudssoftware op in je monitoring en patchbeleid."
+  ],
+  "faq": [
+    {
+      "q": "Wie gebruikt SerDia?",
+      "a": "Technici die Deutz-motoren onderhouden, bijvoorbeeld in bouw-, landbouw- en mijnbouwmachines, bedrijfsvoertuigen en spoorwegmaterieel."
+    },
+    {
+      "q": "Is het verwijderen van de malware genoeg?",
+      "a": "Nee. De malware stal inloggegevens; die moeten vanaf een schoon systeem worden vervangen, anders kunnen aanvallers later alsnog binnenkomen."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [
+      "Industrie & OT"
+    ],
+    "technologie": [
+      "Microsoft",
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "SerDia",
+    "Deutz",
+    "supply-chainaanval",
+    "infostealer",
+    "malware",
+    "Microsoft"
+  ],
+  "image_query": "construction machinery engine",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Honderden organisaties via malafide SerDia-updates besmet met malware",
+      "url": "https://www.security.nl/posting/965922/Honderden+organisaties+via+malafide+SerDia-updates+besmet+met+malware"
+    }
+  ],
+  "published": "2026-12-15T12:28:07+00:00",
+  "model": "redactie"
+}

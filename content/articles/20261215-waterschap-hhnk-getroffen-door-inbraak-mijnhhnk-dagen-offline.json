@@ -1,0 +1,68 @@
+{
+  "id": "20261215-waterschap-hhnk-getroffen-door-inbraak-mijnhhnk-dagen-offline",
+  "slug": "waterschap-hhnk-getroffen-door-inbraak-mijnhhnk-dagen-offline",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Hoogheemraadschap Hollands Noorderkwartier getroffen door inbraak: MijnHHNK dagen offline",
+  "tldr": "Het Hoogheemraadschap Hollands Noorderkwartier (HHNK) is op 10 december slachtoffer geworden van een inbraak in zijn digitale systemen. Uit voorzorg ging de omgeving MijnHHNK, waar inwoners hun waterschapsbelasting regelen, een aantal dagen offline. Volgens HHNK zijn er geen aanwijzingen dat persoonsgegevens zijn buitgemaakt.",
+  "meta_description": "Waterschap HHNK meldt een inbraak in zijn systemen op 10 december; MijnHHNK was dagen offline. Wat weten we en waar moeten inwoners op letten?",
+  "body": "Het Hoogheemraadschap Hollands Noorderkwartier (HHNK) is getroffen door een beveiligingsincident. \"Op 10 december is ingebroken in de digitale systemen van HHNK\", schrijft het waterschap in een verklaring. Uit voorzorg zijn maatregelen genomen, waardoor de omgeving MijnHHNK een aantal dagen niet beschikbaar was, meldt [Security.NL](https://www.security.nl/posting/965917/Waterschap+HHNK+getroffen+door+beveiligingsincident%3A+%27Inbraak+op+systemen%27).\n\n## Wat is er bekend?\n\nVia MijnHHNK regelen inwoners en bedrijven in Noord-Holland boven het Noordzeekanaal hun waterschapsbelasting online: bezwaar maken tegen een aanslag, kwijtschelding aanvragen of een betalingsregeling treffen. HHNK zegt op dit moment geen aanwijzingen te hebben dat er persoonsgegevens zijn buitgemaakt. Het waterschap onderzoekt nog wat er precies is gebeurd en wat de gevolgen zijn. Hoe de aanvallers binnenkwamen en of het om ransomware gaat, is niet bekendgemaakt.\n\nHHNK kwam de afgelopen jaren al eerder in het nieuws vanwege datalekken.\n\n## Waarom zijn waterschappen een doelwit?\n\nWaterschappen zorgen voor dijken, gemalen, waterpeil en zuivering van afvalwater. Dat maakt ze onderdeel van de vitale infrastructuur van Nederland. Daarnaast heffen ze belasting en beheren ze dus ook gegevens van honderdduizenden inwoners en bedrijven. Dat combineert twee dingen waar aanvallers in geïnteresseerd zijn: verstoring en gegevens. Of de waterhuishouding zelf door deze inbraak is geraakt, heeft HHNK niet gemeld; het waterschap noemt alleen de online belastingomgeving als zichtbaar gevolg.\n\n## Waar moeten inwoners op letten?\n\nOok als er geen gegevens zijn gestolen, maken oplichters graag misbruik van zo'n incident. Verwacht berichten die zich voordoen als HHNK of 'de belastingdienst van het waterschap', bijvoorbeeld over een openstaande aanslag, een terugbetaling of het opnieuw inloggen na de storing. Betaal en log alleen in via de officiële website die je zelf intypt. Lees in onze gids [Phishing via sms](/artikel/sms-phishing-smishing/) hoe je nepberichten over boetes en belastingen herkent, en in [Datalek: wat nu?](/artikel/datalek-wat-nu/) wat je doet als later blijkt dat er wel gegevens zijn gelekt.",
+  "actions": [
+    "Klik niet op links in mails of sms'jes over je waterschapsbelasting; ga zelf naar de officiële website van HHNK.",
+    "Wees alert op berichten over openstaande aanslagen, terugbetalingen of 'opnieuw inloggen' na de storing.",
+    "Volg de berichtgeving van HHNK zelf voor updates over het onderzoek.",
+    "Overheidsorganisaties: controleer of jullie draaiboek voor incidenten ook de communicatie met inwoners regelt."
+  ],
+  "faq": [
+    {
+      "q": "Zijn mijn gegevens bij HHNK gestolen?",
+      "a": "Volgens HHNK zijn er op dit moment geen aanwijzingen dat persoonsgegevens zijn buitgemaakt. Het onderzoek loopt nog."
+    },
+    {
+      "q": "Werkt MijnHHNK weer?",
+      "a": "MijnHHNK was een aantal dagen niet beschikbaar door de voorzorgsmaatregelen. Kijk op de website van HHNK voor de actuele status."
+    },
+    {
+      "q": "Is het ransomware?",
+      "a": "Dat heeft HHNK niet bekendgemaakt. Het waterschap spreekt van een inbraak in de digitale systemen."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "HHNK",
+    "Hoogheemraadschap Hollands Noorderkwartier",
+    "waterschap",
+    "cyberaanval",
+    "MijnHHNK"
+  ],
+  "image_query": "dike water netherlands",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Waterschap HHNK getroffen door beveiligingsincident: 'Inbraak op systemen'",
+      "url": "https://www.security.nl/posting/965917/Waterschap+HHNK+getroffen+door+beveiligingsincident%3A+%27Inbraak+op+systemen%27"
+    }
+  ],
+  "published": "2026-12-15T12:28:07+00:00",
+  "model": "redactie"
+}
