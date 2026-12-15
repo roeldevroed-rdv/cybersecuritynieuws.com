@@ -45,7 +45,15 @@
     "kwetsbaarheid"
   ],
   "image_query": "computer files folder",
-  "image": null,
+  "image": {
+    "id": 7382941,
+    "file": "winrar-7-30-dicht-tien-beveiligingsproblemen-handmatig-updaten.jpg",
+    "alt": "WinRAR 7.30 dicht tien beveiligingsproblemen: handmatig updaten nodig",
+    "credit": "RosZie",
+    "credit_url": "https://pixabay.com/users/RosZie-6000120/",
+    "page_url": "https://pixabay.com/photos/folder-file-laptop-digital-analog-7382941/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": true,

@@ -47,7 +47,15 @@
     "CUPS"
   ],
   "image_query": "iphone macbook",
-  "image": null,
+  "image": {
+    "id": 2567571,
+    "file": "apple-dicht-honderden-lekken-in-iphone-en-mac-update-naar-ios-27-3.jpg",
+    "alt": "Apple dicht honderden lekken in iPhone en Mac: update naar iOS 27.3 en macOS 26.7.4",
+    "credit": "StockSnap",
+    "credit_url": "https://pixabay.com/users/StockSnap-894430/",
+    "page_url": "https://pixabay.com/photos/mobile-phone-iphone-apple-2567571/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,
