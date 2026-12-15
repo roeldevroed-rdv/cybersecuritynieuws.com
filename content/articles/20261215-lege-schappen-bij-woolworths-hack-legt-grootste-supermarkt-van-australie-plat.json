@@ -1,0 +1,79 @@
+{
+  "id": "20261215-lege-schappen-bij-woolworths-hack-legt-grootste-supermarkt-van-australie-plat",
+  "slug": "lege-schappen-bij-woolworths-hack-legt-grootste-supermarkt-van-australie-plat",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Lege schappen bij Woolworths: hack legt grootste supermarkt van Australië al een week plat",
+  "tldr": "De Australische supermarktketen Woolworths is na een tweede inbraak door hackers nog altijd niet hersteld. Online bestellen ligt al sinds 8 december stil, spaarkaarten werken niet en in meerdere regio's raken de schappen leeg. In de eerste zes dagen liep het bedrijf ongeveer 180 miljoen Australische dollar aan omzet mis, zo'n 108 miljoen euro.",
+  "meta_description": "Hack bij Woolworths: online bestellen ligt al een week stil, schappen raken leeg en de omzetschade loopt op tot 180 miljoen Australische dollar. Lees wat er speelt.",
+  "body": "De Australische supermarktketen **Woolworths** zit midden in de drukste weken van het jaar zonder webwinkel. Na een **tweede inbraak door hackers** haalde het bedrijf op 8 december vrijwel al zijn digitale systemen offline, en een week later is er nog geen zicht op herstel, meldt de [NOS](https://nos.nl/l/2643998). In de eerste zes dagen liep Woolworths volgens een beursmelding ongeveer **180 miljoen Australische dollar** (zo'n 108 miljoen euro) aan omzet mis, schrijft [BleepingComputer](https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/).\n\n## Hoe is het zo ver gekomen?\n\nOp 4 december maakte Woolworths bekend dat hackers een klantendatabase hadden buitgemaakt met gegevens van ruim 14 miljoen Australiërs, zoals naam, adres, geboortedatum en spaarkaartnummer. Daarover [schreven we eerder](/artikel/woolworths-datalek-gegevens-van-tot-14-miljoen-australiers-buitgemaakt/). Kort daarna werden die gegevens op een Russisch hackersforum aangeboden. Op 8 december ontdekte het bedrijf dat aanvallers **opnieuw** in een systeem waren binnengedrongen. Woolworths trok daarop de stekker uit bijna alles wat digitaal is: de websites, online bestellen en het spaarprogramma.\n\n## Wat merken klanten ervan?\n\nOnline boodschappen bestellen kan nog steeds niet en een datum voor herstel is er niet. Volgens [SBS News](https://www.sbs.com.au/news/article/woolworths-cyberattack-180-million-lost-sales-online-shutdown/11fs4yysg) raken de schappen leeg in onder meer het zuidoosten van Queensland, Adelaide en Melbourne, en ook winkels in Nieuw-Zeeland hebben last van de storing. Distributiecentra moeten voorraden deels met de hand verwerken en de aanvoer van verse producten is verstoord. De Australische en Nieuw-Zeelandse overheden staan in crisisstand, omdat Woolworths in afgelegen gebieden vaak de enige supermarkt is.\n\n## Wie zit erachter?\n\nDat is niet bekend. Een crimineel met de naam KrimCo claimt de aanval op een Russisch forum, maar Woolworths heeft dat niet bevestigd. Voor zover bekend is er **geen losgeld geëist**. Omdat de aanvallers doorgingen nadat de klantgegevens al waren gestolen, houden deskundigen in Australische media volgens de NOS rekening met sabotage door een buitenlandse staat. Het bedrijf heeft zijn verzekeraars ingelicht.\n\n## Wat kunnen bedrijven hiervan leren?\n\nDe situatie doet denken aan de hack bij Ahold Delhaize dit najaar: één aanval kan een hele keten wekenlang ontwrichten, ook in de fysieke winkels. Een goed geoefend herstelplan, gescheiden en geteste back-ups en de mogelijkheid om kernprocessen tijdelijk zonder IT te draaien maken het verschil. Lees in [Back-up maken](/artikel/back-up-maken/) waarom alleen een back-up niet genoeg is als je hem nooit test, en in [Datalek: wat nu?](/artikel/datalek-wat-nu/) wat je doet als jouw gegevens gelekt zijn.",
+  "actions": [
+    "Controleer of je organisatie kernprocessen (bestellen, betalen, leveren) een paar dagen zonder IT kan uitvoeren, en leg die werkwijze vast.",
+    "Test regelmatig of je back-ups echt terug te zetten zijn, en bewaar ten minste één kopie los van het netwerk.",
+    "Oefen een cyberincident met directie en leveranciers, inclusief wie besluit om systemen offline te halen.",
+    "Ben je klant bij een gehackt bedrijf? Wees extra alert op berichten die naar de hack verwijzen en klik niet op links om 'je account te controleren'."
+  ],
+  "faq": [
+    {
+      "q": "Waarom heeft Woolworths lege schappen door een hack?",
+      "a": "Na een tweede inbraak haalde Woolworths vrijwel al zijn digitale systemen offline. Daardoor moeten distributiecentra voorraden deels handmatig verwerken en is de aanvoer, vooral van verse producten, ernstig verstoord."
+    },
+    {
+      "q": "Hoeveel kost de hack Woolworths?",
+      "a": "In de eerste zes dagen liep Woolworths volgens een beursmelding ongeveer 180 miljoen Australische dollar aan omzet mis, zo'n 108 miljoen euro. Het bedrijf verwacht dat de schade oploopt zolang online winkelen niet werkt."
+    },
+    {
+      "q": "Is er losgeld geëist?",
+      "a": "Voor zover bekend niet. Wie achter de aanval zit is onduidelijk; een crimineel claimt de aanval op een Russisch forum, maar dat is niet bevestigd."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Retail"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Woolworths",
+    "cyberaanval",
+    "supermarkt",
+    "Australië",
+    "lege schappen",
+    "omzetverlies"
+  ],
+  "image_query": "empty supermarket shelves",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NOS",
+      "title": "Lege schappen en geen bezorging: hack bij de grootste supermarkt van Australië",
+      "url": "https://nos.nl/l/2643998"
+    },
+    {
+      "name": "BleepingComputer",
+      "title": "Woolworths reports $180 million sales loss after cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
+    },
+    {
+      "name": "SBS News",
+      "title": "Down $180 million in six days: No end in sight for Woolworths' cyber attack disruption",
+      "url": "https://www.sbs.com.au/news/article/woolworths-cyberattack-180-million-lost-sales-online-shutdown/11fs4yysg"
+    }
+  ],
+  "published": "2026-12-15T14:25:23+00:00",
+  "model": "redactie"
+}

@@ -1,0 +1,88 @@
+{
+  "id": "20261215-eu-sanctioneert-iraanse-hackers-om-sabotage-koelsystemen-700-franse-supermarkten",
+  "slug": "eu-sanctioneert-iraanse-hackers-om-sabotage-koelsystemen-700-franse-supermarkten",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "EU sanctioneert Iraanse hackers om sabotage van koelsystemen in 700 Franse supermarkten",
+  "tldr": "De Europese Unie heeft sancties opgelegd aan een cybereenheid van de Iraanse Revolutionaire Garde en drie personen. Zij worden verantwoordelijk gehouden voor een aanval in oktober op de koelsystemen van zevenhonderd Franse supermarkten, die leidde tot minstens vijftien branden en grote hoeveelheden weggegooid voedsel. De aanvallers misbruikten koelsystemen die open aan internet hingen en bekende, niet-gedichte lekken bevatten.",
+  "meta_description": "EU legt sancties op aan Iraanse cybereenheid na sabotage van koelsystemen in 700 Franse supermarkten: vijftien branden, voedsel weggegooid. Lees wat je moet doen.",
+  "body": "De Raad van de Europese Unie heeft sancties opgelegd aan **Shahid Kaveh**, een cybereenheid van de Iraanse Revolutionaire Garde (IRGC), en aan **drie personen** die bij die eenheid betrokken zouden zijn. De EU houdt hen verantwoordelijk voor een cyberaanval in oktober op de **koelsystemen van zevenhonderd Franse supermarkten**, melden [Security.NL](https://www.security.nl/posting/965969/EU%3A+koelsystemen+700+Franse+supermarkten+aangevallen%2C+15+keer+brand) en [The Record](https://therecord.media/iran-cyberattacks-france-eu).\n\n## Wat is er precies gebeurd?\n\nDe aanvallers wisten de **temperatuur aan te passen** van koelsystemen die voor iedereen via internet bereikbaar waren. Volgens de Raad bevatten die systemen bovendien bekende kwetsbaarheden waarvoor al beveiligingsupdates beschikbaar waren, maar die niet waren geïnstalleerd. De gevolgen waren fors: supermarkten moesten grote hoeveelheden voedsel weggooien en er ontstonden **minstens vijftien branden**. Volgens de EU viel de eenheid in Frankrijk ook kleine waterkrachtcentrales aan.\n\nFrankrijk wees de groep al eerder aan als dader. In een technisch rapport van 9 november koppelde het land de aanvallen op de koelregelaars aan deze eenheid, en de Franse minister van Buitenlandse Zaken bevestigde dat in november tijdens een G7-overleg, meldt [Infosecurity Magazine](https://infosecurity-magazine.com/news/eu-sanctions-iranian-fridge).\n\n## Wat houden de sancties in?\n\nDe drie personen krijgen een **inreisverbod** voor de EU, hun eventuele tegoeden worden **bevroren** en Europese burgers en bedrijven mogen geen zaken met hen of met de eenheid doen. Daarmee staan er volgens The Record nu 30 personen en 13 organisaties op de Europese sanctielijst voor cyberaanvallen. De praktische impact is beperkt: de betrokkenen zitten in Iran en hebben waarschijnlijk weinig bezittingen in Europa. De sancties zijn vooral een politiek signaal.\n\n## Waarom is dit ook voor Nederlandse bedrijven belangrijk?\n\nDe aanval laat zien hoe kwetsbaar **apparaten in gebouwen en winkels** zijn: koelsystemen, klimaatbeheersing, toegangssystemen en andere regelapparatuur die vaak voor onderhoud op afstand aan internet wordt gehangen. Zulke systemen worden zelden bijgewerkt en hebben soms nog het standaardwachtwoord. Na de aanvallen riepen beveiligingsexperts en cyberagentschappen supermarkten op om hun koelsystemen niet meer open aan internet te laten hangen. Dat advies geldt net zo goed voor Nederlandse en Belgische winkels, horeca, zorginstellingen en kantoren.\n\nVoor thuis geldt hetzelfde principe: apparaten die je via internet bedient, zoals een router of slimme thermostaat, moeten bijgewerkt zijn en een sterk wachtwoord hebben. Lees in [Wifi-router beveiligen in 5 stappen](/artikel/wifi-router-beveiligen/) hoe je dat aanpakt.",
+  "actions": [
+    "Inventariseer welke gebouw- en installatiesystemen (koeling, klimaat, toegang) via internet bereikbaar zijn; vraag het zo nodig na bij je installateur.",
+    "Haal beheerinterfaces van internet af en geef onderhoudspartijen alleen toegang via een beveiligde verbinding (vpn) met tweestapsverificatie.",
+    "Installeer beschikbare updates voor deze systemen en vervang standaardwachtwoorden.",
+    "Spreek met je installateur af wie verantwoordelijk is voor updates en monitoring van de apparatuur."
+  ],
+  "faq": [
+    {
+      "q": "Wie zat er achter de aanval op de Franse supermarkten?",
+      "a": "Volgens Frankrijk en de EU zat Shahid Kaveh achter de aanval, een cybereenheid van de Iraanse Revolutionaire Garde. De EU heeft die eenheid en drie personen op de sanctielijst gezet."
+    },
+    {
+      "q": "Hoe konden de hackers bij de koelsystemen komen?",
+      "a": "De koelsystemen waren voor iedereen via internet bereikbaar en bevatten bekende lekken waarvoor updates beschikbaar waren maar niet waren geïnstalleerd. Daardoor konden de aanvallers de temperatuur aanpassen."
+    },
+    {
+      "q": "Zijn ook Nederlandse supermarkten getroffen?",
+      "a": "De EU noemt alleen Frankrijk. Sommige media melden vergelijkbare aanvallen in andere Europese landen, maar dat is niet officieel bevestigd. Nederland wordt in de berichtgeving niet genoemd."
+    }
+  ],
+  "category": "overheid",
+  "labels": {
+    "regio": [
+      "Europa"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [
+      "Retail",
+      "Industrie & OT"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Iran",
+    "IRGC",
+    "Shahid Kaveh",
+    "EU-sancties",
+    "koelsystemen",
+    "supermarkten",
+    "Frankrijk",
+    "OT-beveiliging"
+  ],
+  "image_query": "supermarket refrigerator",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "EU: koelsystemen 700 Franse supermarkten aangevallen, 15 keer brand",
+      "url": "https://www.security.nl/posting/965969/EU%3A+koelsystemen+700+Franse+supermarkten+aangevallen%2C+15+keer+brand?channel=rss"
+    },
+    {
+      "name": "The Record",
+      "title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
+      "url": "https://therecord.media/iran-cyberattacks-france-eu"
+    },
+    {
+      "name": "Infosecurity Magazine",
+      "title": "EU Sanctions Iranian Hacking Group Over Fridge Cyber-Attacks",
+      "url": "https://infosecurity-magazine.com/news/eu-sanctions-iranian-fridge"
+    },
+    {
+      "name": "SecurityWeek",
+      "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
+      "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/"
+    }
+  ],
+  "published": "2026-12-15T14:25:23+00:00",
+  "model": "redactie"
+}
