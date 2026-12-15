@@ -61,7 +61,15 @@
     "signalen hack"
   ],
   "image_query": "laptop smartphone desk",
-  "image": null,
+  "image": {
+    "id": 3213924,
+    "file": "telefoon-computer-gehackt.jpg",
+    "alt": "Je computer of telefoon gehackt? Signalen en wat je doet",
+    "credit": "Mohamed_hassan",
+    "credit_url": "https://pixabay.com/users/Mohamed_hassan-5229782/",
+    "page_url": "https://pixabay.com/photos/teamwork-cooperation-brainstorming-3213924/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
