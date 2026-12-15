@@ -1,0 +1,93 @@
+{
+  "id": "20261215-back-up-maken",
+  "slug": "back-up-maken",
+  "type": "gids",
+  "topic_id": null,
+  "title": "Back-up maken: zo raak je je foto's en bestanden nooit kwijt",
+  "tldr": "Een goede back-up volgt de 3-2-1-regel: drie kopieën van je bestanden, op twee verschillende soorten opslag, waarvan één buiten je huis. Zet op je telefoon de automatische back-up naar de cloud aan, maak van je computer een back-up naar een externe schijf en koppel die schijf daarna weer los, zodat ransomware er niet bij kan.",
+  "meta_description": "Back-up maken van je foto's en bestanden? Zo pas je de 3-2-1-regel toe op je telefoon en computer, en bescherm je je back-up tegen ransomware.",
+  "body": "Een goede back-up volgt de 3-2-1-regel: houd drie kopieën van je bestanden, op twee verschillende soorten opslag, waarvan één buiten je huis. Zet op je telefoon de automatische back-up naar de cloud aan, maak van je computer regelmatig een back-up naar een externe schijf en koppel die schijf daarna los. Zo ben je beschermd tegen een kapotte schijf, diefstal, brand én ransomware.\n\nVeel mensen merken pas dat ze geen back-up hebben als het te laat is: de telefoon valt in het water, de laptop wordt gestolen of een virus versleutelt al je bestanden. Hieronder lees je hoe je dat voorkomt, ook als je geen technische kennis hebt.\n\n## Wat is de 3-2-1-regel voor back-ups?\n\nDe 3-2-1-regel is de bekendste vuistregel voor back-ups:\n\n- **3 kopieën** van je bestanden: het origineel plus twee back-ups.\n- **2 verschillende soorten opslag**, bijvoorbeeld je computer en een externe harde schijf, of je telefoon en de cloud.\n- **1 kopie buiten je huis**, bijvoorbeeld in de cloud of een schijf bij familie. Zo ben je niet alles kwijt bij brand, inbraak of waterschade.\n\nTegen ransomware is dat niet altijd genoeg. Gijzelsoftware versleutelt namelijk ook bestanden op schijven en netwerkopslag die op dat moment aan je computer gekoppeld zijn. Daarom wordt vaak een uitbreiding aangeraden: houd **één kopie die niet verbonden is** (offline of niet te wijzigen) en **test of je de back-up echt kunt terugzetten**. Lees meer in onze gids [Wat is ransomware?](/artikel/wat-is-ransomware/).\n\n## Van welke bestanden moet je een back-up maken?\n\nJe hoeft niet alles te bewaren. Programma's en apps kun je altijd opnieuw installeren. Richt je op wat onvervangbaar is:\n\n- **Foto's en video's**: vakanties, kinderen, familie. Dit is voor de meeste mensen het belangrijkst.\n- **Persoonlijke documenten**: belastingaangiftes, contracten, cv, scans van belangrijke papieren.\n- **Werkbestanden**, als je zzp'er of ondernemer bent: offertes, facturen en klantgegevens. Voor ondernemers is een back-up vaak ook nodig om aan de bewaarplicht te voldoen.\n- **Contacten en berichten** op je telefoon. Die gaan bij de iCloud-reservekopie en de back-up van Google mee.\n- **Wachtwoorden**: gebruik je een [wachtwoordmanager](/artikel/wachtwoordmanager/), controleer dan of je kluis ook te herstellen is als je je toestel kwijtraakt.\n\nRuim meteen ook op: dubbele foto's en mislukte video's verwijderen scheelt opslagruimte en dus geld voor de cloud.\n\n## Hoe maak je een back-up van je telefoon?\n\nDe makkelijkste manier is een automatische back-up naar de cloud. Je hoeft er dan zelf niet meer aan te denken.\n\n**iPhone**\n1. Open Instellingen en tik op je naam.\n2. Ga naar iCloud en zet iCloud-reservekopie aan.\n3. Je iPhone maakt nu dagelijks automatisch een reservekopie zodra hij aan de lader hangt en verbonden is met wifi.\n\nApple geeft 5 GB gratis iCloud-opslag. Voor veel foto's is dat te weinig, dan heb je een betaald abonnement nodig of een tweede dienst voor je foto's.\n\n**Android**\n1. Installeer of open de app Google Foto's.\n2. Tik op je profielfoto, open de instellingen en zet Back-up aan.\n3. Controleer na een dag of je nieuwste foto's echt zijn geüpload.\n\nGoogle geeft 15 GB gratis opslag, gedeeld met Gmail en Google Drive. De menunamen kunnen per telefoonmerk iets verschillen.\n\n## Hoe maak je een back-up van je computer?\n\nVoor je computer werkt een combinatie van een externe schijf en de cloud het best.\n\n1. **Koop een externe harde schijf of SSD** die minstens zo groot is als de gegevens die je wilt bewaren.\n2. **Gebruik de ingebouwde back-upfunctie.** Op een Mac is dat Time Machine. Op Windows kun je met de ingebouwde back-upfuncties je mappen naar een externe schijf of naar OneDrive (5 GB gratis) laten kopiëren.\n3. **Maak de back-up op een vast moment**, bijvoorbeeld elke eerste zondag van de maand, of vaker als je veel nieuwe bestanden maakt.\n4. **Koppel de schijf daarna los** en bewaar hem op een andere plek dan je computer. Een schijf die altijd aangesloten blijft, kan bij een ransomware-aanval mee worden versleuteld.\n5. **Zet daarnaast je belangrijkste mappen in de cloud**, zoals Documenten en Afbeeldingen. Dat is je kopie buiten de deur.\n\n## Is de cloud genoeg als back-up?\n\nNiet helemaal. Clouddiensten als iCloud, Google Drive en OneDrive zijn handig, maar ze **synchroniseren** vaak: verwijder je een bestand op je computer, of wordt het versleuteld door ransomware, dan kan die wijziging ook in de cloud terechtkomen. Veel diensten bewaren verwijderde bestanden en oudere versies wel een tijd, maar dat is beperkt.\n\nBovendien kun je je cloudaccount kwijtraken als het wordt gehackt. Beveilig je cloudaccount daarom met een sterk, uniek wachtwoord en [tweestapsverificatie](/artikel/tweestapsverificatie/), en houd daarnaast een losse kopie op een externe schijf.\n\n## Hoe controleer je of je back-up werkt?\n\nEen back-up die je niet kunt terugzetten, is geen back-up. Test het daarom af en toe:\n\n1. Kies een paar willekeurige foto's of documenten.\n2. Zet ze vanaf de back-up terug naar een andere map.\n3. Open ze en controleer of ze compleet en leesbaar zijn.\n4. Kijk in de app of het programma wanneer de laatste back-up is gemaakt. Is dat weken geleden, dan loopt er iets mis.\n\n## Wat doe je als je bestanden toch kwijt zijn?\n\n- **Is je computer of telefoon gehackt?** Volg dan eerst de stappen in onze gids [Je computer of telefoon gehackt?](/artikel/telefoon-computer-gehackt/) voordat je een back-up terugzet. Anders zet je mogelijk een besmet apparaat weer aan het werk.\n- **Ransomware?** Betaal geen losgeld en zet je bestanden terug vanaf een kopie die niet verbonden was. Doe aangifte bij de politie.\n- **Per ongeluk verwijderd?** Kijk in de prullenbak van je computer en van je clouddienst. Daar blijven bestanden meestal nog een tijd staan.\n- **Kapotte schijf zonder back-up?** Een gespecialiseerd herstelbedrijf kan soms nog gegevens redden, maar dat is duur en niet altijd mogelijk. Een back-up is veel goedkoper.",
+  "actions": [
+    "Zet vandaag de automatische cloudback-up op je telefoon aan (iCloud-reservekopie of Google Foto's).",
+    "Maak een back-up van je computer naar een externe schijf en koppel die daarna los.",
+    "Houd één kopie buiten je huis, bijvoorbeeld in de cloud of bij familie.",
+    "Beveilig je cloudaccount met een uniek wachtwoord en tweestapsverificatie.",
+    "Test een paar keer per jaar of je bestanden echt terug kunt zetten."
+  ],
+  "faq": [
+    {
+      "q": "Hoe vaak moet ik een back-up maken?",
+      "a": "Op je telefoon zet je de automatische dagelijkse back-up aan. Voor je computer is één keer per maand naar een externe schijf een goed minimum; vaker als je veel nieuwe bestanden maakt."
+    },
+    {
+      "q": "Is iCloud of Google Foto's genoeg als back-up?",
+      "a": "Het is een goede eerste stap, maar geen volledige back-up. Clouddiensten synchroniseren vaak wijzigingen, en je account kan worden gehackt. Houd daarom ook een losse kopie op een externe schijf."
+    },
+    {
+      "q": "Hoeveel gratis opslag krijg ik in de cloud?",
+      "a": "Apple geeft 5 GB gratis iCloud-opslag, Google 15 GB (gedeeld met Gmail en Drive) en Microsoft 5 GB OneDrive. Voor veel foto's heb je meestal een betaald abonnement nodig."
+    },
+    {
+      "q": "Beschermt een back-up tegen ransomware?",
+      "a": "Alleen als minstens één kopie niet verbonden is met je computer of netwerk. Ransomware kan ook aangesloten schijven en netwerkopslag versleutelen."
+    },
+    {
+      "q": "Wat is beter: een externe harde schijf of een SSD?",
+      "a": "Beide werken. Een SSD is sneller en schokbestendiger, een harde schijf is goedkoper per gigabyte. Belangrijker is dat je de back-up regelmatig maakt en de schijf daarna loskoppelt."
+    }
+  ],
+  "category": "ransomware",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": [
+      "Apple",
+      "Android",
+      "Microsoft",
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "back-up maken",
+    "3-2-1-regel",
+    "foto's bewaren",
+    "iCloud-reservekopie",
+    "Google Foto's",
+    "Time Machine",
+    "ransomware"
+  ],
+  "image_query": "external hard drive backup",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "ID.nl",
+      "title": "Back-ups maken volgens het 3-2-1-principe met gratis tools",
+      "url": "https://id.nl/huis-en-entertainment/computer-en-gaming/opslag/back-ups-maken-volgens-het-3-2-1-principe-met-gratis-tools"
+    },
+    {
+      "name": "Computable",
+      "title": "Back-up en ransomware",
+      "url": "https://www.computable.nl/?p=345521"
+    },
+    {
+      "name": "Test Aankoop",
+      "title": "Hoe maak je een back-up op je computer, smartphone of tablet?",
+      "url": "https://www.test-aankoop.be/hightech/laptops/dossier/een-back-up-maken"
+    }
+  ],
+  "published": "2026-12-15T08:25:10+00:00",
+  "model": "redactie"
+}
