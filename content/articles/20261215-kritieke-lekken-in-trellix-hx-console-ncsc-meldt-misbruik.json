@@ -1,0 +1,81 @@
+{
+  "id": "20261215-kritieke-lekken-in-trellix-hx-console-ncsc-meldt-misbruik",
+  "slug": "kritieke-lekken-in-trellix-hx-console-ncsc-meldt-misbruik",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Kritieke lekken in Trellix HX Console: NCSC meldt misbruik, update naar nieuwste versie",
+  "tldr": "Trellix heeft drie ernstige kwetsbaarheden verholpen in HX Console, de beheeromgeving van zijn endpointbeveiliging. Via de lekken kan een aanvaller zonder in te loggen code uitvoeren op de server of bestanden uploaden. Het Nederlandse NCSC meldt dat de lekken zijn misbruikt; andere bronnen hebben dat nog niet bevestigd.",
+  "meta_description": "Trellix dicht drie kritieke lekken in HX Console, waaronder een SSRF met CVSS 10. Het NCSC meldt misbruik. Lees welke versies kwetsbaar zijn en wat je moet doen.",
+  "body": "Securitybedrijf **Trellix** heeft drie ernstige kwetsbaarheden verholpen in **HX Console**, de centrale beheeromgeving van Trellix Endpoint Security (voorheen FireEye HX). De lekken zitten in versie **10.0.5 en ouder** en zijn te misbruiken **zonder in te loggen**, meldt het [NCSC](https://advisories.ncsc.nl/advisory?id=NCSC-2026-0568). Volgens het NCSC is uit betrouwbare bronnen bekend dat de kwetsbaarheden zijn misbruikt.\n\n## Om welke lekken gaat het?\n\nHet ernstigste lek is **CVE-2026-13403**, een server-side request forgery (SSRF) in een onderdeel dat pdf-bestanden maakt. Door een speciaal opgemaakte parameter mee te sturen kan een aanvaller volgens Trellix willekeurige opdrachten op de server uitvoeren. Het lek krijgt de maximale ernstscore van 10, meldt [SecurityOnline](https://securityonline.info/cve-watchtower/cve-2026-13403/).\n\nDaarnaast zijn er twee andere lekken gedicht:\n\n- **CVE-2026-107105**: een aanvaller kan de autorisatiecontrole omzeilen en bestanden uploaden naar de map waar de console beveiligingsupdates neerzet, volgens het [CVE-register](https://www.cve.org/CVERecord?id=CVE-2026-107105) (score 9,2).\n- **CVE-2026-107101**: een fout in de verwerking van de host-header waarmee een aanvaller de inlogcontrole kan omzeilen en beschermde informatie kan inzien.\n\n## Worden de lekken al misbruikt?\n\nHier lopen de bronnen uiteen. Het NCSC schrijft dat de kwetsbaarheden zijn misbruikt, maar meldt niet door wie of hoe vaak. Andere trackers melden nog geen bevestigd misbruik, en het lek staat (nog) niet op de lijst van actief misbruikte kwetsbaarheden van het Amerikaanse CISA. Wel is er volgens verschillende bronnen al aanvalscode in omloop. Ga er daarom van uit dat een kwetsbare console die vanaf internet bereikbaar is, een serieus doelwit is.\n\n## Waarom is dit zo gevaarlijk?\n\nEen beheerconsole van endpointbeveiliging heeft per definitie veel macht over alle aangesloten computers. Wie de console overneemt, kan in het ergste geval beveiliging uitschakelen of eigen software naar werkplekken sturen. Het NCSC adviseert de beheerinterface daarom af te schermen op een apart beheernetwerk. Eerder deze maand zagen we bij [NemesIIS](/artikel/nemesiis-lek-3200-servers-gehackt-ncsc-ga-uit-van-inbraak/) hoe snel aanvallers een kritiek lek in een veelgebruikte serveromgeving oppakken.",
+  "actions": [
+    "Controleer of je Trellix HX Console gebruikt en welke versie draait; 10.0.5 en ouder is kwetsbaar.",
+    "Installeer de update van Trellix (zie supportartikel 000015975) zo snel mogelijk.",
+    "Zorg dat de beheerinterface niet vanaf internet bereikbaar is, maar alleen via een apart beheernetwerk of vpn.",
+    "Controleer logbestanden en de updatemap op onbekende bestanden of verdachte verzoeken aan het pdf-onderdeel."
+  ],
+  "faq": [
+    {
+      "q": "Welke versies van Trellix HX Console zijn kwetsbaar?",
+      "a": "Versie 10.0.5 en ouder. Trellix heeft een update uitgebracht die de drie lekken verhelpt."
+    },
+    {
+      "q": "Worden de Trellix-lekken actief misbruikt?",
+      "a": "Het NCSC meldt dat de lekken zijn misbruikt. Andere bronnen hebben dat nog niet bevestigd en het lek staat nog niet op de CISA-lijst van misbruikte kwetsbaarheden. Er is wel aanvalscode in omloop."
+    },
+    {
+      "q": "Moet ik als thuisgebruiker iets doen?",
+      "a": "Nee. HX Console is beheersoftware voor organisaties. Alleen IT-beheerders die Trellix Endpoint Security beheren, moeten actie ondernemen."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "Trellix",
+    "HX Console",
+    "CVE-2026-13403",
+    "SSRF",
+    "endpointbeveiliging",
+    "NCSC"
+  ],
+  "image_query": "server security",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-107101",
+    "CVE-2026-107105",
+    "CVE-2026-13403"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NCSC",
+      "title": "NCSC-2026-0568 Kwetsbaarheden verholpen in Trellix HX Console",
+      "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0568"
+    },
+    {
+      "name": "SecurityOnline",
+      "title": "CVE-2026-13403: Trellix HX Console SSRF (CVSS 10.0)",
+      "url": "https://securityonline.info/cve-watchtower/cve-2026-13403/"
+    },
+    {
+      "name": "CVE.org",
+      "title": "CVE-2026-107105",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-107105"
+    }
+  ],
+  "published": "2026-12-15T16:24:54+00:00",
+  "model": "redactie"
+}

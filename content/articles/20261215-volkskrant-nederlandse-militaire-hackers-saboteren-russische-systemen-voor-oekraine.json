@@ -1,0 +1,65 @@
+{
+  "id": "20261215-volkskrant-nederlandse-militaire-hackers-saboteren-russische-systemen-voor-oekraine",
+  "slug": "volkskrant-nederlandse-militaire-hackers-saboteren-russische-systemen-voor-oekraine",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Volkskrant: Nederlandse militaire hackers saboteren Russische systemen om Oekraïne te helpen",
+  "tldr": "Hackers van de MIVD en het Defensie Cyber Commando voeren volgens de Volkskrant actief digitale sabotageacties uit tegen Rusland. Nederland werkt daarvoor samen met minstens zes andere Noord-Europese landen in een netwerk met de codenaam Legoland. Defensie probeerde publicatie tegen te houden, maar sloot een compromis met de krant.",
+  "meta_description": "Volgens de Volkskrant voeren MIVD en Defensie Cyber Commando digitale sabotage uit tegen Rusland, samen met zes landen in het netwerk Legoland. Lees wat bekend is.",
+  "body": "Nederlandse hackers van de **Militaire Inlichtingen- en Veiligheidsdienst (MIVD)** en het **Defensie Cyber Commando (DCC)** voeren actief digitale sabotageacties uit om Oekraïne te helpen in de oorlog tegen Rusland. Dat schrijft de Volkskrant op basis van eigen onderzoek, meldt de [NOS](https://nos.nl/artikel/2644036-volkskrant-nederland-voert-met-andere-landen-online-sabotageacties-uit-tegen-rusland). Nederland doet dat samen met minstens zes andere Noord-Europese landen, onder wie het Verenigd Koninkrijk en Duitsland.\n\n## Wat is het Legoland-netwerk?\n\nDe samenwerkende diensten hebben hun netwerk de codenaam **Legoland** gegeven. Volgens de krant richten de operaties zich op \"infrastructurele systemen die Rusland inzet tegen Oekraïne\". Als Oekraïne ergens aan het front in de problemen komt, kan het dat aan het netwerk laten weten, waarna de diensten zoeken naar manieren om de Russische inzet digitaal te verstoren. Wat de acties precies inhouden, schrijft de Volkskrant niet.\n\nDe samenwerking heeft ook een juridische kant: elk land heeft andere wettelijke mogelijkheden. Zo mag de Duitse inlichtingendienst BND volgens de krant nog geen operaties uitvoeren die in Nederland wel zijn toegestaan. Door samen te werken kunnen de diensten van elkaars mogelijkheden gebruikmaken.\n\n## Hoe reageert Defensie?\n\nHet ministerie van Defensie probeerde publicatie via een kort geding tegen te houden, omdat het artikel volgens Defensie een risico vormde voor de nationale veiligheid. Tijdens de zitting sloten Defensie en de Volkskrant een compromis. Volgens een gezamenlijke verklaring zijn de risico's daarmee \"voldoende weggenomen, zonder de waarheid geweld aan te doen\". Verder wil het ministerie geen vragen over de inhoud beantwoorden.\n\n## Wat betekent dit voor Nederland?\n\nAls het klopt, gaat de Nederlandse steun aan Oekraïne in het digitale domein verder dan tot nu toe bekend was. Het laat ook zien dat cyberoperaties een vast onderdeel van moderne conflicten zijn geworden. De MIVD waarschuwde eerder al dat Rusland zijn hybride aanvallen op Europa opvoert, inclusief pogingen tot digitale sabotage in Nederland. Organisaties in vitale sectoren doen er goed aan hun weerbaarheid daarop af te stemmen. Ook bij de [sabotage van koelsystemen in Franse supermarkten](/artikel/eu-sanctioneert-iraanse-hackers-om-sabotage-koelsystemen-700-franse-supermarkten/) bleek hoe statelijke hackers burgerdoelen raken.",
+  "actions": [
+    "Werk je in een vitale sector? Houd rekening met een verhoogde dreiging van statelijke actoren en volg de adviezen van het NCSC.",
+    "Controleer of systemen die aan internet hangen, zoals beheerinterfaces en industriële apparatuur, zijn bijgewerkt en afgeschermd.",
+    "Oefen een scenario waarin belangrijke systemen dagenlang uitvallen door sabotage."
+  ],
+  "faq": [
+    {
+      "q": "Wat is Legoland?",
+      "a": "Legoland is volgens de Volkskrant de codenaam van een samenwerkingsverband tussen inlichtingendiensten van Nederland en minstens zes andere Noord-Europese landen, dat digitale sabotageacties uitvoert om Oekraïne te helpen."
+    },
+    {
+      "q": "Bevestigt Defensie de sabotageacties?",
+      "a": "Nee. Defensie probeerde publicatie tegen te houden en sloot een compromis met de krant, maar beantwoordt geen vragen over de inhoud van het artikel."
+    }
+  ],
+  "category": "overheid",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "Europa"
+    ],
+    "doelgroep": [
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "MIVD",
+    "Defensie Cyber Commando",
+    "Legoland",
+    "Rusland",
+    "Oekraïne",
+    "cybersabotage",
+    "Volkskrant"
+  ],
+  "image_query": "military computer network",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NOS",
+      "title": "Volkskrant: Nederland voert met andere landen online sabotageacties uit tegen Rusland",
+      "url": "https://nos.nl/artikel/2644036-volkskrant-nederland-voert-met-andere-landen-online-sabotageacties-uit-tegen-rusland"
+    }
+  ],
+  "published": "2026-12-15T16:24:54+00:00",
+  "model": "redactie"
+}
