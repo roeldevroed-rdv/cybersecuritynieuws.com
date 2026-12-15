@@ -1,0 +1,53 @@
+{
+ "id": "20261215-fleur-van-leusden-het-voelt-als-een-hele-pure-vorm-van-security",
+ "slug": "fleur-van-leusden-het-voelt-als-een-hele-pure-vorm-van-security",
+ "type": "interview",
+ "topic_id": null,
+ "title": "Fleur van Leusden, CISO bij de overheid: \"Het voelt als een hele pure vorm van security\"",
+ "tldr": "Fleur van Leusden is CISO bij de overheid, columnist en maakt de podcast CISO praat. Ze begon als criminoloog en internetspecialist bij de recherche in Amsterdam. Een gesprek over werken voor de maatschappij in plaats van voor winst, de onderschatte dreiging van kennisverlies, waarom kennis over security voor iedereen toegankelijk moet zijn en wat je thuis morgen al kunt doen.",
+ "meta_description": "Interview met Fleur van Leusden, CISO bij de overheid en maker van de podcast CISO praat, over kennisverlies, AI, MFA en security als zaak van de business.",
+ "geinterviewde": {
+  "naam": "Fleur van Leusden",
+  "functie": "CISO bij de overheid, podcaster (CISO praat) en columnist",
+  "foto": "/static/img/interviews/fleur-van-leusden.jpg",
+  "beeld": "/static/img/interviews/fleur-van-leusden-cover.jpg"
+ },
+ "body": "### Hoe ben je in de informatiebeveiliging terechtgekomen, en wat maakt het werk als CISO bij de overheid voor jou bijzonder?\n\nIk heb altijd al interesse gehad in computers en technologie. Van opleiding ben ik criminoloog. Na mijn studie kwam ik als internetspecialist bij de recherche in Amsterdam terecht. Daar kwamen mijn studie en mijn interesse in computers samen, en van daaruit ben ik doorgegroeid naar CISO.\n\nHet werk als CISO bij de overheid is bijzonder, omdat je niet werkt voor winst of aandeelhouders, maar voor de maatschappij. Dat motiveert mij meer dan wat ook: het voelt als een hele pure vorm van security.\n\n### Wat is het grootste verschil tussen informatiebeveiliging bij de overheid en in het bedrijfsleven?\n\nBij de overheid gelden andere wet- en regelgeving, en besluitvorming en budgettering werken er anders. Het grootste verschil zit volgens mij in de snelheid en in stakeholdermanagement. Om bij de overheid iets te veranderen heb je veel geduld nodig, en je moet veel tijd en energie steken in de relaties met interne belanghebbenden. Iedereen gaat namelijk over zijn eigen eilandje.\n\n### Welke dreiging wordt volgens jou onderschat, door organisaties of door gewone mensen?\n\nDe dreiging van kennisverlies. Medewerkers die zelf nog kunnen programmeren of netwerkbeheer kunnen doen, zijn ongelooflijk waardevol. Juist die vaardigheden heb je in een crisis echt nodig.\n\n### Je maakt de podcast CISO praat en schrijft columns. Waarom vind je het belangrijk om het vak naar buiten te brengen?\n\nEr is veel informatie over security te vinden, en dat is heel goed. Maar een deel van die informatie is gekleurd, bijvoorbeeld doordat mensen of organisaties commerciële belangen hebben. Daarnaast is een deel slecht bereikbaar voor het grote publiek, door betaalmuren, dure abonnementen of andere constructies. Dat vind ik schadelijk, want zo krijgt niet iedereen toegang tot kennis en informatie. Met mijn podcast probeer ik kennis en informatie voor iedereen toegankelijk te maken, zonder verdienmodel of betaling.\n\n### Veel mensen denken dat cybersecurity alleen iets voor IT'ers is. Wat zou je hen willen meegeven?\n\nIs jouw primaire proces afhankelijk van IT? Kun je zonder security en IT nog doen wat je wilt of moet doen? Zo niet, dan is het een probleem van de business, en zeker niet alleen van IT.\n\n### Wat moet een CISO volgens jou vooral níet doen?\n\nInformatie achterhouden om een leidinggevende te beschermen, of niet willen toegeven dat je iets niet weet. Beide zijn schadelijk, voor de organisatie én voor jezelf.\n\n### Hoe kijk je naar AI: meer een kans of meer een risico voor informatiebeveiliging?\n\nBeide. Het zijn middelen waarmee je in de juiste handen dingen kunt verbeteren, en in de verkeerde handen juist dingen kapot kunt maken.\n\n### Wat zijn drie dingen die iedereen thuis morgen kan doen om veiliger online te zijn?\n\n1. Schakel zo veel mogelijk MFA in.\n2. Gebruik een wachtwoordkluis, of schrijf je wachtwoorden desnoods op in een schriftje (voor thuisgebruikers!).\n3. Luister naar je gevoel. Krijg je een \"hmmm\"-gevoel? Doe dan niets wat je niet meer kunt terugdraaien, maar ga eerst op onderzoek uit.\n\n### Hoe krijg je bestuurders en collega's zover dat ze security serieus nemen?\n\nBeschrijf in scenario's hoe risico's zich kunnen voordoen, met voorbeelden uit hun eigen praktijk.\n\n### Wat heb je van je podcastgasten geleerd dat je zelf niet had verwacht?\n\nIk leer elke aflevering weer zoveel nieuws. De gasten zijn allemaal absolute experts op hun eigen terrein, en ik voel me bevoorrecht dat ik een uurtje van hun tijd mag lenen om van ze te leren. Wat ik niet had verwacht, is hoeveel ik zou leren van SOC-analist Simone van Lent. Zij wist heel precies te beschrijven waar SOC-analisten tegenaan lopen in hun werk met CISO's. En van voormalig Europarlementariër Marietje Schaake, over hoe AI onze democratische waarden ondermijnt en dat we daar veel te weinig tegen doen.",
+ "actions": [],
+ "faq": [],
+ "category": "overheid",
+ "labels": {
+  "regio": [
+   "Nederland"
+  ],
+  "doelgroep": [
+   "Grote organisaties",
+   "Thuisgebruiker"
+  ],
+  "sector": [
+   "Overheid"
+  ],
+  "technologie": []
+ },
+ "keywords": [
+  "Fleur van Leusden",
+  "CISO praat",
+  "CISO overheid",
+  "interview",
+  "kennisverlies",
+  "MFA"
+ ],
+ "severity": "info",
+ "zero_day": false,
+ "patch_available": false,
+ "exploited": false,
+ "cves": [],
+ "kev": [],
+ "sources": [],
+ "published": "2026-12-15T19:00:00+00:00",
+ "model": "redactie",
+ "link_domeinen": [
+  "linkedin.com"
+ ],
+ "uitgelicht_tot": "2026-12-17T07:00:00+00:00"
+}
