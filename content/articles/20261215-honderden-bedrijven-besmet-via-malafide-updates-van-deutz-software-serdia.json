@@ -50,7 +50,15 @@
     "Microsoft"
   ],
   "image_query": "construction machinery engine",
-  "image": null,
+  "image": {
+    "id": 51665,
+    "file": "honderden-bedrijven-besmet-via-malafide-updates-van-deutz-software-serdia.jpg",
+    "alt": "Honderden bedrijven besmet via malafide updates van Deutz-diagnosesoftware SerDia",
+    "credit": "PeterDargatz",
+    "credit_url": "https://pixabay.com/users/PeterDargatz-5783/",
+    "page_url": "https://pixabay.com/photos/excavator-heavy-equipment-51665/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

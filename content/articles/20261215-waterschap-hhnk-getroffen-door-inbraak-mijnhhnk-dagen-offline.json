@@ -49,7 +49,15 @@
     "MijnHHNK"
   ],
   "image_query": "dike water netherlands",
-  "image": null,
+  "image": {
+    "id": 685392,
+    "file": "waterschap-hhnk-getroffen-door-inbraak-mijnhhnk-dagen-offline.jpg",
+    "alt": "Hoogheemraadschap Hollands Noorderkwartier getroffen door inbraak: MijnHHNK dagen offline",
+    "credit": "OnzeCreativitijd",
+    "credit_url": "https://pixabay.com/users/OnzeCreativitijd-594000/",
+    "page_url": "https://pixabay.com/photos/netherlands-sea-village-ocean-685392/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
