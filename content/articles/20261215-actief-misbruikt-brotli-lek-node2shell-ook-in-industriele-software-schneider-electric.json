@@ -1,0 +1,89 @@
+{
+  "id": "20261215-actief-misbruikt-brotli-lek-node2shell-ook-in-industriele-software-schneider-electric",
+  "slug": "actief-misbruikt-brotli-lek-node2shell-ook-in-industriele-software-schneider-electric",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Actief misbruikt Brotli-lek Node2Shell zit ook in industriële software van Schneider Electric",
+  "tldr": "Het kritieke lek CVE-2026-111497 in de Brotli-decompressiebibliotheek van Google, bekend als Node2Shell of HTTP2Shell, zit ook in tientallen producten van Schneider Electric. Dat blijkt uit een nieuw advies van CISA. Het lek wordt sinds eind oktober actief misbruikt en kan aanvallers zonder inloggen code laten uitvoeren.",
+  "meta_description": "Node2Shell (CVE-2026-111497) in Brotli wordt actief misbruikt en zit ook in Schneider Electric-producten. Welke software is kwetsbaar en wat moet je doen?",
+  "body": "Het kritieke lek in de Brotli-decompressiebibliotheek van Google, CVE-2026-111497, raakt ook industriële software. Schneider Electric meldt in een advies dat [CISA heeft overgenomen](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03) dat onder meer EcoStruxure Automation Expert, EcoStruxure Machine Expert, Modicon Device Manager, EcoSUI WebHMI en Plant iT kwetsbaar zijn. Een aanvaller zonder inloggegevens kan via het lek een dienst laten crashen, gegevens uitlezen of mogelijk eigen code uitvoeren.\n\n## Wat is Node2Shell?\n\nBrotli is een veelgebruikte compressiemethode voor webverkeer. Het lek is een schrijffout buiten de grenzen van het geheugen in de decoder van Google, die is ingebouwd in onder meer Node.js, .NET, Python-pakketten en de proxy Envoy, meldde [BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-http2shell-brotli-vulnerability-triggers-emergency-patches/) eind oktober. Het lek circuleert onder meerdere namen: Node2Shell, HTTP2Shell en Broccoli2Shell. CISA zette het op 27 oktober op zijn lijst van actief misbruikte kwetsbaarheden. Voor Node.js zijn de versies 22.23.4, 24.22.1 en 26.12.1 veilig; versies die geen ondersteuning meer krijgen, worden niet meer gerepareerd, schrijft [Datadog Security Labs](https://securitylabs.datadoghq.com/articles/node2shell-cve-2026-111497-nodejs-brotli-decoder/).\n\n## Waarom is dit lastig voor industriële omgevingen?\n\nIn kantoor-IT update je Node.js of .NET en ben je klaar. In industriële software zit de kwetsbare bibliotheek vaak verstopt in een product, en moet je wachten op een update van de leverancier. Schneider Electric geeft per product een oplossing of tijdelijke maatregelen; voor een deel van de producten is nog geen update. Omdat het lek al wordt misbruikt, is het extra belangrijk dat deze systemen niet direct vanaf internet bereikbaar zijn. Het is het tweede grote lek in korte tijd dat via een onderdeel in veel software tegelijk opduikt; lees ook ons bericht over [NemesIIS](/artikel/nemesiis-lek-3200-servers-gehackt-ncsc-ga-uit-van-inbraak/).",
+  "actions": [
+    "Inventariseer waar Brotli wordt gebruikt: Node.js, .NET, Python-pakketten, Envoy en producten van leveranciers zoals Schneider Electric.",
+    "Update Node.js naar 22.23.4, 24.22.1 of 26.12.1 (of nieuwer) en vervang versies die geen ondersteuning meer krijgen.",
+    "Volg voor Schneider Electric-producten het advies per product en installeer beschikbare updates.",
+    "Haal industriële systemen en beheeromgevingen van internet af en zet ze achter een firewall of VPN.",
+    "Controleer logbestanden op crashes of ongewone verzoeken met Brotli-gecomprimeerde data."
+  ],
+  "faq": [
+    {
+      "q": "Wordt Node2Shell actief misbruikt?",
+      "a": "Ja. CISA zette CVE-2026-111497 op 27 oktober 2026 op zijn lijst van actief misbruikte kwetsbaarheden."
+    },
+    {
+      "q": "Welke Node.js-versies zijn veilig?",
+      "a": "Node.js 22.23.4, 24.22.1 en 26.12.1 en nieuwer. Versies die geen ondersteuning meer krijgen, krijgen geen update."
+    },
+    {
+      "q": "Welke Schneider Electric-producten zijn kwetsbaar?",
+      "a": "Onder meer EcoStruxure Automation Expert, EcoStruxure Machine Expert, Modicon Device Manager, EcoSUI WebHMI en Plant iT. De volledige lijst staat in het advies van Schneider Electric en CISA."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Industrie & OT"
+    ],
+    "technologie": [
+      "Open source"
+    ]
+  },
+  "keywords": [
+    "Node2Shell",
+    "HTTP2Shell",
+    "Brotli",
+    "CVE-2026-111497",
+    "Schneider Electric",
+    "Node.js"
+  ],
+  "image_query": "industrial control panel factory",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": true,
+  "cves": [
+    "CVE-2026-111497"
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-111497",
+      "product": "Google Brotli"
+    }
+  ],
+  "sources": [
+    {
+      "name": "CISA",
+      "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03"
+    },
+    {
+      "name": "BleepingComputer",
+      "title": "Critical 'HTTP2Shell' Brotli vulnerability triggers emergency patches",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-http2shell-brotli-vulnerability-triggers-emergency-patches/"
+    },
+    {
+      "name": "Datadog Security Labs",
+      "title": "Node2Shell: Reproducing CVE-2026-111497 in the Node.js Brotli decoder",
+      "url": "https://securitylabs.datadoghq.com/articles/node2shell-cve-2026-111497-nodejs-brotli-decoder/"
+    }
+  ],
+  "published": "2026-12-15T18:24:57+00:00",
+  "model": "redactie"
+}
