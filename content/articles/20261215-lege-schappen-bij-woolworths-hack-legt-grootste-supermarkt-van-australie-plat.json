@@ -50,7 +50,15 @@
     "omzetverlies"
   ],
   "image_query": "empty supermarket shelves",
-  "image": null,
+  "image": {
+    "id": 3154148,
+    "file": "lege-schappen-bij-woolworths-hack-legt-grootste-supermarkt-van-australie-plat.jpg",
+    "alt": "Lege schappen bij Woolworths: hack legt grootste supermarkt van Australië al een week plat",
+    "credit": "Alexas_Fotos",
+    "credit_url": "https://pixabay.com/users/Alexas_Fotos-686414/",
+    "page_url": "https://pixabay.com/photos/shopping-venture-shopping-purchasing-3154148/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

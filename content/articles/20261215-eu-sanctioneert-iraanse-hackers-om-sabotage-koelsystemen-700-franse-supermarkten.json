@@ -54,7 +54,15 @@
     "OT-beveiliging"
   ],
   "image_query": "supermarket refrigerator",
-  "image": null,
+  "image": {
+    "id": 1165437,
+    "file": "eu-sanctioneert-iraanse-hackers-om-sabotage-koelsystemen-700-franse-supermarkten.jpg",
+    "alt": "EU sanctioneert Iraanse hackers om sabotage van koelsystemen in 700 Franse supermarkten",
+    "credit": "Alexas_Fotos",
+    "credit_url": "https://pixabay.com/users/Alexas_Fotos-686414/",
+    "page_url": "https://pixabay.com/photos/shopping-business-retail-trade-1165437/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,
