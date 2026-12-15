@@ -53,7 +53,15 @@
     "Node.js"
   ],
   "image_query": "industrial control panel factory",
-  "image": null,
+  "image": {
+    "id": 344231,
+    "file": "actief-misbruikt-brotli-lek-node2shell-ook-in-industriele-software-schneider-electric.jpg",
+    "alt": "Actief misbruikt Brotli-lek Node2Shell zit ook in industriële software van Schneider Electric",
+    "credit": "Bergadder",
+    "credit_url": "https://pixabay.com/users/Bergadder-20679/",
+    "page_url": "https://pixabay.com/photos/power-plant-conducting-electronic-344231/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,
