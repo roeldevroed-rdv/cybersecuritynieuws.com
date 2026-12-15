@@ -1,0 +1,66 @@
+{
+  "id": "20261215-apple-dicht-honderden-lekken-in-iphone-en-mac-update-naar-ios-27-3",
+  "slug": "apple-dicht-honderden-lekken-in-iphone-en-mac-update-naar-ios-27-3",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Apple dicht honderden lekken in iPhone en Mac: update naar iOS 27.3 en macOS 26.7.4",
+  "tldr": "Apple heeft updates uitgebracht die honderden beveiligingslekken in iPhones, iPads en Macs dichten: 137 in iOS en iPadOS 27.3, 205 in macOS Tahoe 26.7.4 en 211 in macOS Sequoia 15.8.4. Apple meldt geen actief misbruik, maar adviseert de updates zo snel mogelijk te installeren.",
+  "meta_description": "Apple dicht 137 lekken in iOS 27.3 en ruim 200 in macOS Tahoe en Sequoia. Zo update je je iPhone, iPad en Mac en waarom je dat nu moet doen.",
+  "body": "Apple heeft een grote reeks beveiligingsupdates uitgebracht voor iPhone, iPad en Mac. Met iOS en iPadOS 27.3 worden 137 kwetsbaarheden verholpen, met macOS Tahoe 26.7.4 205 en met macOS Sequoia 15.8.4 zelfs 211, meldt [Security.NL](https://www.security.nl/posting/965893/Apple+dicht+groot+aantal+beveiligingslekken+in+Macs+en+iPhones). Apple meldt niet dat een van de lekken al wordt misbruikt.\n\n## Welke lekken zijn het ernstigst?\n\nOp de iPhone en iPad kan een aanvaller via één van de lekken code uitvoeren als het toestel een speciaal gemaakt bestand verwerkt. Via een lek in WebKit, de basis van Safari, kunnen kwaadaardige websites bij 'gevoelige gebruikersinformatie'. Ook een lek in de App Store kan gevoelige gegevens prijsgeven. Welke gegevens dat precies zijn, zegt Apple niet.\n\nOp de Mac lijken de gevaarlijkste lekken in CUPS te zitten, het onderdeel voor printen. Daarmee kan een aanvaller op afstand code uitvoeren. Verder kan een kwaadaardig bestand via Berichten (Messages) JavaScript laten uitvoeren, en kan een aanvaller met fysieke toegang tot een Mac via een lek in mBoot gevoelige gegevens bekijken. In macOS Sequoia is daarnaast een Bluetooth-lek gedicht waarmee iemand in de buurt bestanden kan lezen.\n\n## Hoe update je?\n\n- **iPhone en iPad:** Instellingen > Algemeen > Software-update.\n- **Mac:** Systeeminstellingen > Algemeen > Software-update.\n\nZet automatische updates aan, dan hoef je er niet meer aan te denken. Werkt Google Authenticator niet goed op iOS 27? Lees dan [ons eerdere bericht](/artikel/google-authenticator-update-crasht-op-ios-27-gebruikers-kunnen-niet-inloggen/). Meer over je telefoon veilig houden lees je in [Je computer of telefoon gehackt?](/artikel/telefoon-computer-gehackt/).",
+  "actions": [
+    "Installeer iOS of iPadOS 27.3 op je iPhone en iPad.",
+    "Update je Mac naar macOS Tahoe 26.7.4 of, op een oudere Mac, macOS Sequoia 15.8.4.",
+    "Zet automatische updates aan op al je Apple-apparaten.",
+    "Beheerders: rol de updates via je MDM-oplossing zo snel mogelijk uit, met voorrang voor Macs met printerdeling (CUPS)."
+  ],
+  "faq": [
+    {
+      "q": "Worden deze lekken al misbruikt?",
+      "a": "Apple meldt geen actief misbruik. Omdat er ernstige lekken tussen zitten, is snel updaten toch verstandig."
+    },
+    {
+      "q": "Mijn Mac draait macOS Sequoia. Moet ik naar Tahoe?",
+      "a": "Niet per se. Apple heeft voor Sequoia een eigen update uitgebracht (15.8.4) die de lekken dicht."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Apple"
+    ]
+  },
+  "keywords": [
+    "Apple",
+    "iOS 27.3",
+    "macOS Tahoe",
+    "macOS Sequoia",
+    "beveiligingsupdate",
+    "WebKit",
+    "CUPS"
+  ],
+  "image_query": "iphone macbook",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Apple dicht groot aantal beveiligingslekken in Macs en iPhones",
+      "url": "https://www.security.nl/posting/965893/Apple+dicht+groot+aantal+beveiligingslekken+in+Macs+en+iPhones"
+    }
+  ],
+  "published": "2026-12-15T10:28:02+00:00",
+  "model": "redactie"
+}

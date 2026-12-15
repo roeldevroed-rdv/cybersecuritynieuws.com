@@ -1,0 +1,64 @@
+{
+  "id": "20261215-winrar-7-30-dicht-tien-beveiligingsproblemen-handmatig-updaten",
+  "slug": "winrar-7-30-dicht-tien-beveiligingsproblemen-handmatig-updaten",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "WinRAR 7.30 dicht tien beveiligingsproblemen: handmatig updaten nodig",
+  "tldr": "Er is een nieuwe versie van WinRAR (7.30) met tien beveiligingsfixes, onder meer voor een probleem waardoor de Windows-waarschuwing bij gedownloade bestanden kon wegvallen. WinRAR werkt zichzelf niet automatisch bij, dus gebruikers moeten de update zelf installeren.",
+  "meta_description": "WinRAR 7.30 verhelpt tien beveiligingsproblemen, waaronder een omzeiling van de Mark of the Web-waarschuwing. WinRAR update niet zelf: installeer hem handmatig.",
+  "body": "De makers van WinRAR hebben versie 7.30 uitgebracht, met tien beveiligingsgerelateerde verbeteringen, meldt [Security.NL](https://www.security.nl/posting/965900/WinRAR+verhelpt+meerdere+kwetsbaarheden+met+nieuwste+versie). Omdat WinRAR geen automatische updatefunctie heeft, moet je de nieuwe versie zelf downloaden en installeren.\n\n## Wat is er verholpen?\n\nEén van de problemen zorgde ervoor dat de zogeheten Mark of the Web niet werd doorgegeven aan symbolische en harde links. Mark of the Web is een label dat Windows aan bestanden van internet hangt. Daardoor krijg je een extra waarschuwing als je zo'n bestand opent. Valt dat label weg, dan opent een kwaadaardig bestand zonder die waarschuwing.\n\nDaarnaast zijn onder meer problemen opgelost die konden leiden tot crashes, waarmee informatie in bestandsnamen verborgen kon worden via speciale tekens, en waarmee op Linux bestanden buiten de bedoelde map konden worden weggeschreven.\n\n## Waarom is dit belangrijk?\n\nLekken in WinRAR zijn in het verleden vaak misbruikt, bijvoorbeeld via kwaadaardige archiefbestanden in phishingmails. Het Amerikaanse CISA kent vijf WinRAR-lekken die actief zijn misbruikt. Omdat het programma niet zelf updatet, blijven oude, kwetsbare versies vaak lang in gebruik. Over het herkennen van kwaadaardige bijlagen lees je meer in [Wat is phishing?](/artikel/wat-is-phishing/).\n\n## Hoe update je WinRAR?\n\nOpen WinRAR en kies in het menu Help > Over WinRAR. Daar zie je welk versienummer je gebruikt. Staat er een lager nummer dan 7.30, download dan de nieuwe versie van de officiële website van de maker, rarlab.com. Download WinRAR nooit via een link in een mail of advertentie: oplichters bieden regelmatig nepversies aan met malware erin. Je kunt de nieuwe versie gewoon over de oude heen installeren; je instellingen blijven bewaard.\n\nGebruik je WinRAR eigenlijk nooit? Dan is verwijderen ook een prima optie. Windows kan zelf zip-bestanden openen, en een programma dat niet op je computer staat, kan ook niet worden misbruikt. Voor bedrijven geldt: neem WinRAR op in het patchbeleid, want handmatige updates worden in de praktijk vaak vergeten.",
+  "actions": [
+    "Controleer in WinRAR via Help > Over WinRAR welke versie je hebt.",
+    "Download versie 7.30 van de officiële website van WinRAR (rarlab.com) en installeer die over de oude versie heen.",
+    "Open geen archiefbestanden (.rar, .zip) uit onverwachte mails.",
+    "Beheerders: inventariseer WinRAR-installaties in het netwerk en rol de update centraal uit."
+  ],
+  "faq": [
+    {
+      "q": "Updatet WinRAR zichzelf?",
+      "a": "Nee. WinRAR heeft geen automatische updatefunctie; je moet de nieuwe versie zelf downloaden en installeren."
+    },
+    {
+      "q": "Worden deze nieuwe lekken al misbruikt?",
+      "a": "Daarover is niets bekend. Wel zijn oudere WinRAR-lekken in het verleden actief misbruikt."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft"
+    ]
+  },
+  "keywords": [
+    "WinRAR",
+    "7.30",
+    "Mark of the Web",
+    "update",
+    "kwetsbaarheid"
+  ],
+  "image_query": "computer files folder",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "WinRAR verhelpt meerdere kwetsbaarheden met nieuwste versie",
+      "url": "https://www.security.nl/posting/965900/WinRAR+verhelpt+meerdere+kwetsbaarheden+met+nieuwste+versie"
+    }
+  ],
+  "published": "2026-12-15T10:28:02+00:00",
+  "model": "redactie"
+}
