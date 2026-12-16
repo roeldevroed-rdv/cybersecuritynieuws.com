@@ -773,7 +773,7 @@ def build(video: Path, slug: str, script: str, out: Path, social: bool = False, 
                     ats.append(max(0.0, u0 + frac * (u1 - u0) - trim - b0 - 0.05))
                 pops.extend(b0 + x for x in ats)
             else:
-                (impacts if stempel else pops).append(b0)
+                (impacts if spec.get("type") == "stempel" else pops).append(b0)
             bfile = tmp / (f"broll{k}.mov" if stempel else f"broll{k}.mp4")
             enc = ["-c:v", "qtrle"] if stempel else ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "19"]
             bp = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgba" if stempel else "rgb24",
