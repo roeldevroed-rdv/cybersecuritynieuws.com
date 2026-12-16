@@ -1,0 +1,71 @@
+{
+  "id": "20261216-soa-testsysteem-ggd-offline-na-mogelijke-hack-zeventien-locaties-getroffen",
+  "slug": "soa-testsysteem-ggd-offline-na-mogelijke-hack-zeventien-locaties-getroffen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Soa-testsysteem van GGD'en offline na mogelijke hack: zeventien locaties getroffen",
+  "tldr": "Bij meer dan de helft van de GGD'en kun je je voorlopig niet laten testen op soa's. Het systeem voor afspraken en testuitslagen is offline gehaald nadat iemand zonder toestemming toegang kreeg. Volgens de GGD zijn er nog geen aanwijzingen dat gegevens zijn gelekt of dossiers zijn ingezien.",
+  "meta_description": "GGD's halen soa-testsysteem offline na mogelijke inbraak: zeventien locaties getroffen. Wat bekend is, of gegevens gelekt zijn en waar je nu op moet letten.",
+  "body": "Bij zeventien GGD-locaties, meer dan de helft van de GGD'en, kunnen mensen zich voorlopig niet laten testen op een seksueel overdraagbare aandoening. Het systeem waarmee afspraken worden gemaakt en testuitslagen worden verwerkt, is offline gehaald na een mogelijke digitale inbraak, [meldt de NOS](https://nos.nl/l/2644149). \"Er is zonder toestemming toegang verkregen tot de applicatie\", zegt een woordvoerder van de GGD.\n\n## Wat is er gebeurd?\n\nDe GGD'en die de applicatie gebruiken, haalden die vrijdag al offline. Verschillende regio's, zoals Gelderland-Zuid, melden dat op hun website. Het onderzoek naar de inbraak loopt nog. Volgens de woordvoerder zijn er tot nu toe geen aanwijzingen dat gegevens zijn gelekt of dat medische dossiers zijn ingezien. Welke leverancier het systeem levert en hoe de indringer binnenkwam, is niet bekendgemaakt.\n\nPas als vaststaat dat het systeem weer veilig is, kunnen mensen opnieuw afspraken maken. De GGD'en maken dan bekend wanneer dat is.\n\n## Waar moet je op letten?\n\nNa een (mogelijke) hack van een zorgsysteem duiken vaak oplichters op die inspelen op het nieuws. Wees dus alert op mails, sms'jes of telefoontjes die zogenaamd van de GGD komen over je testuitslag, een nieuwe afspraak of een betaling. Klik niet op links en geef geen gegevens door; kijk bij twijfel op de website van je eigen GGD. Lees in onze gids [Phishing via sms](/artikel/sms-phishing-smishing/) hoe je zulke berichten herkent.\n\nBlijkt later dat er toch gegevens zijn ingezien, dan moet de GGD de getroffen mensen informeren. Wat je dan zelf kunt doen, staat in onze gids [Datalek, wat nu?](/artikel/datalek-wat-nu/) Eerder deze week bleek ook bij epilepsiecentrum SEIN [gegevens van patiënten te zijn gestolen](/artikel/datalek-sein-groter-hackers-stalen-ook-medische-gegevens-van-patienten/).",
+  "actions": [
+    "Wacht op bericht van je eigen GGD over wanneer je weer een soa-test kunt plannen.",
+    "Klik niet op links in mails of sms'jes die zogenaamd van de GGD komen over je uitslag of afspraak.",
+    "Geef nooit gegevens of betalingen door aan iemand die je over dit incident belt.",
+    "Twijfel je over een bericht? Ga zelf naar de website van je GGD of bel het bekende nummer."
+  ],
+  "faq": [
+    {
+      "q": "Welke GGD'en zijn getroffen?",
+      "a": "Volgens de GGD gaat het om zeventien locaties, meer dan de helft van de GGD'en. Onder meer GGD Gelderland-Zuid meldt het op de eigen website."
+    },
+    {
+      "q": "Zijn mijn testuitslagen gelekt?",
+      "a": "Volgens de GGD zijn er tot nu toe geen aanwijzingen dat gegevens zijn gelekt of dat medische dossiers zijn ingezien. Het onderzoek loopt nog."
+    },
+    {
+      "q": "Wanneer kan ik weer een soa-test doen?",
+      "a": "Dat is nog niet bekend. De GGD'en maken het bekend zodra het systeem weer veilig kan worden gebruikt."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Zorg",
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "GGD hack",
+    "soa test GGD offline",
+    "GGD datalek",
+    "zorg cyberaanval",
+    "GGD systeem offline"
+  ],
+  "image_query": "medical laboratory test",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NOS",
+      "title": "GGD-systeem voor soa-testen op veel locaties sinds vrijdag offline na mogelijke hack",
+      "url": "https://nos.nl/l/2644149"
+    }
+  ],
+  "published": "2026-12-16T12:25:47+00:00",
+  "model": "redactie",
+  "ig_title": "Soa-testsysteem GGD offline na hack",
+  "ig_highlight": "GGD offline",
+  "instagram": true
+}

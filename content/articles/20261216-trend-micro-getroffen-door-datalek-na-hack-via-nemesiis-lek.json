@@ -1,0 +1,75 @@
+{
+  "id": "20261216-trend-micro-getroffen-door-datalek-na-hack-via-nemesiis-lek",
+  "slug": "trend-micro-getroffen-door-datalek-na-hack-via-nemesiis-lek",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Trend Micro getroffen door datalek na hack via NemesIIS-lek",
+  "tldr": "Beveiligingsbedrijf Trend Micro meldt een datalek: aanvallers kwamen via het NemesIIS-lek binnen op een IIS-server en stalen namen, e-mailadressen, gebruikersnamen en wachtwoorden voor het partnerportaal. De wachtwoorden zijn gereset; wie hetzelfde wachtwoord elders gebruikt, moet het daar veranderen.",
+  "meta_description": "Trend Micro meldt datalek na hack via NemesIIS-lek: gegevens van het partnerportaal gestolen. Wat buitgemaakt is en wat partners en klanten nu moeten doen.",
+  "body": "Het Japanse beveiligingsbedrijf Trend Micro is getroffen door een datalek. Aanvallers kwamen binnen op een IIS-webserver van het bedrijf via het [NemesIIS-lek](/artikel/nemesiis-lek-3200-servers-gehackt-ncsc-ga-uit-van-inbraak/) en stalen gegevens van gebruikers van het partnerportaal, [meldt Security.NL](https://www.security.nl/posting/966066/Antivirusbedrijf+Trend+Micro+getroffen+door+datalek+na+hack+van+IIS-server) op basis van een datalekmelding op de Japanse website van Trend Micro.\n\n## Welke gegevens zijn gestolen?\n\nHet gaat om namen, e-mailadressen, gebruikersnamen en wachtwoorden waarmee partners inloggen op het portaal. Hoeveel mensen getroffen zijn, maakt Trend Micro niet bekend. Alle gestolen wachtwoorden zijn gereset. Wie hetzelfde wachtwoord ook voor andere diensten gebruikt, krijgt het advies het daar zelf te veranderen. Volgens Trend Micro heeft de hack geen gevolgen voor de producten en diensten die het levert.\n\n## Wat is het NemesIIS-lek?\n\nNemesIIS (CVE-2026-142748) is een kritiek lek in het Microsoft .NET Framework. Via een speciaal verzoek aan een ASP.NET-applicatie kan een aanvaller zonder in te loggen code uitvoeren op de onderliggende IIS-server. Microsoft bracht op 8 december een patch uit; binnen enkele uren werd het eerste misbruik gemeld. Inmiddels verspreidt zich zelfs een worm via het lek. Dat ook een beveiligingsbedrijf getroffen wordt, laat zien hoe snel aanvallers toeslaan.\n\n## Wat betekent dit voor partners en klanten?\n\nGestolen inloggegevens van een partnerportaal zijn waardevol voor oplichters. Met namen en e-mailadressen van partners kunnen ze geloofwaardige phishingmails sturen, bijvoorbeeld over een zogenaamd nieuw contract, een factuur of een verplichte wachtwoordwijziging. Wees daarom extra voorzichtig met berichten die zich voordoen als Trend Micro en log altijd zelf in via het bekende adres. Organisaties die zelf IIS-servers met ASP.NET-applicaties beheren, doen er goed aan te controleren of de update van 8 december is geïnstalleerd, en of er sindsdien verdachte bestanden of accounts zijn bijgekomen.\n\nMeer over het bedrijf lees je in ons profiel [Trend Micro: wie zijn ze en wat doen ze?](/artikel/trend-micro-wie-zijn-ze-en-wat-doen-ze/) Wil je weten of je wachtwoord ergens is uitgelekt, gebruik dan onze gids [Is mijn wachtwoord gelekt?](/artikel/wachtwoord-gelekt-checken/)",
+  "actions": [
+    "Ben je partner van Trend Micro? Log in op het partnerportaal en stel een nieuw, uniek wachtwoord in.",
+    "Gebruikte je hetzelfde wachtwoord elders? Verander het daar ook en zet tweestapsverificatie aan.",
+    "Wees alert op phishingmails die zich voordoen als Trend Micro.",
+    "Beheer je zelf IIS-servers met ASP.NET? Installeer de .NET-update van 8 december en controleer op een inbraak."
+  ],
+  "faq": [
+    {
+      "q": "Welke gegevens zijn bij Trend Micro gestolen?",
+      "a": "Namen, e-mailadressen, gebruikersnamen en wachtwoorden van gebruikers van het partnerportaal. Het aantal getroffen mensen is niet bekendgemaakt."
+    },
+    {
+      "q": "Zijn Trend Micro-producten onveilig door deze hack?",
+      "a": "Volgens Trend Micro heeft de hack geen gevolgen voor de producten en diensten die het levert."
+    },
+    {
+      "q": "Hoe kwamen de aanvallers binnen?",
+      "a": "Via het NemesIIS-lek (CVE-2026-142748) in het Microsoft .NET Framework, op een IIS-webserver van Trend Micro."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft"
+    ]
+  },
+  "keywords": [
+    "Trend Micro datalek",
+    "NemesIIS",
+    "CVE-2026-142748",
+    "partnerportaal",
+    "IIS"
+  ],
+  "image_query": "data breach laptop",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": true,
+  "cves": [
+    "CVE-2026-142748"
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-142748",
+      "product": "Microsoft .NET Framework"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Antivirusbedrijf Trend Micro getroffen door datalek na hack van IIS-server",
+      "url": "https://www.security.nl/posting/966066/Antivirusbedrijf+Trend+Micro+getroffen+door+datalek+na+hack+van+IIS-server"
+    }
+  ],
+  "published": "2026-12-16T12:25:47+00:00",
+  "model": "redactie"
+}
