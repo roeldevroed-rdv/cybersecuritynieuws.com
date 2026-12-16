@@ -51,7 +51,15 @@
     "Apache Tomcat lek"
   ],
   "image_query": "server room data center",
-  "image": null,
+  "image": {
+    "id": 3362004,
+    "file": "cisa-zet-22-lekken-op-misbruiklijst-ook-f5-big-ip-next-js-grafana-en-apache.jpg",
+    "alt": "CISA zet 22 lekken op misbruiklijst: ook F5 BIG-IP, Next.js, Grafana en Apache",
+    "credit": "geralt",
+    "credit_url": "https://pixabay.com/users/geralt-9301/",
+    "page_url": "https://pixabay.com/photos/cloud-finger-tablet-storage-store-3362004/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,
