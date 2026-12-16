@@ -49,7 +49,15 @@
     "E-Business Suite"
   ],
   "image_query": "database server",
-  "image": null,
+  "image": {
+    "id": 1641937,
+    "file": "oracle-dicht-ruim-600-lekken-kritieke-fouten-in-database-server-en-weblogic.jpg",
+    "alt": "Oracle dicht ruim 600 lekken: kritieke fouten in Database Server, WebLogic en E-Business Suite",
+    "credit": "FreePhotosART",
+    "credit_url": "https://pixabay.com/users/FreePhotosART-3184606/",
+    "page_url": "https://pixabay.com/photos/information-data-disk-server-1641937/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,
