@@ -59,7 +59,15 @@
     "nepwebshop melden"
   ],
   "image_query": "online shopping laptop credit card",
-  "image": null,
+  "image": {
+    "id": 2140603,
+    "file": "nepwebshop-herkennen.jpg",
+    "alt": "Nepwebshop herkennen: zo check je of een webshop betrouwbaar is",
+    "credit": "Mediamodifier",
+    "credit_url": "https://pixabay.com/users/Mediamodifier-1567646/",
+    "page_url": "https://pixabay.com/photos/ecommerce-selling-online-2140603/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
