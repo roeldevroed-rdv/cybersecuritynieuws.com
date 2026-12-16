@@ -52,7 +52,15 @@
     "bankhelpdeskfraude"
   ],
   "image_query": "phone call smartphone",
-  "image": null,
+  "image": {
+    "id": 4193637,
+    "file": "oplichters-sturen-slachtoffers-naar-nagemaakte-ncsc-website-om-app-te-installeren.jpg",
+    "alt": "Oplichters sturen slachtoffers naar nagemaakte NCSC-website om app te installeren",
+    "credit": "Tumisu",
+    "credit_url": "https://pixabay.com/users/Tumisu-148124/",
+    "page_url": "https://pixabay.com/photos/contact-us-contact-call-us-message-4193637/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

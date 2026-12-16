@@ -48,7 +48,15 @@
     "WOZ-waarde gelekt"
   ],
   "image_query": "town hall netherlands",
-  "image": null,
+  "image": {
+    "id": 2642536,
+    "file": "datalek-gemeente-almelo-woongegevens-inwoners-twee-maanden-online.jpg",
+    "alt": "Datalek gemeente Almelo: woongegevens van inwoners twee maanden online in te zien",
+    "credit": "djedj",
+    "credit_url": "https://pixabay.com/users/djedj-59194/",
+    "page_url": "https://pixabay.com/photos/monument-town-hall-architecture-2642536/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
