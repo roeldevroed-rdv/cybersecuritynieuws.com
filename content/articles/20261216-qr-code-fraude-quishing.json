@@ -1,0 +1,91 @@
+{
+  "id": "20261216-qr-code-fraude-quishing",
+  "slug": "qr-code-fraude-quishing",
+  "type": "gids",
+  "topic_id": null,
+  "title": "QR-code fraude (quishing): zo herken je een nep-QR-code",
+  "tldr": "Bij QR-code fraude, ook wel quishing, plakken oplichters een eigen QR-code over een echte heen of sturen ze een code per mail of brief. Wie scant, komt op een nagemaakte betaalpagina. Bekijk daarom altijd het webadres voordat je iets opent, en betaal parkeren of laden liever via de officiële app.",
+  "meta_description": "QR-code fraude (quishing) herkennen? Zo zie je een nep-QR-code op parkeerautomaten, laadpalen, in mail en brieven, en dit doe je als je al hebt gescand.",
+  "body": "QR-code fraude, ook wel *quishing* genoemd, is phishing via een QR-code. Oplichters plakken een eigen code over de echte heen, bijvoorbeeld op een parkeerautomaat of laadpaal, of ze sturen een code mee in een mail of brief. Scan je die, dan kom je op een nagemaakte betaal- of inlogpagina. Bescherm jezelf door vóór het openen altijd het webadres te bekijken en voor betalingen liever de officiële app te gebruiken.\n\n## Waarom gebruiken oplichters QR-codes?\n\nEen QR-code verbergt het webadres. Bij een gewone link in een mail kun je nog zien waar hij naartoe gaat, maar een vierkantje zwart-wit zegt niets. Daarnaast scan je een code meestal met je telefoon, waar je minder goed ziet of een website echt is en waar beveiliging van je werk of mailprogramma vaak ontbreekt. Ook beveiligingsfilters van e-mail herkennen een kwaadaardige link in een afbeelding minder makkelijk dan een gewone link.\n\n## Waar kom je nep-QR-codes tegen?\n\n- **Parkeerautomaten en parkeerborden.** Fraudeurs plakken een sticker met een eigen code over de officiële code. Dat gebeurde onder meer in [Den Haag](https://www.denhaag.nl/nl/nieuws/valse-qr-codes-op-parkeerautomaten-in-scheveningen/) en in Mechelen. Begin december waarschuwden politie en parkeer-apps als EasyPark er opnieuw voor, [schreven wij](/artikel/politie-en-parkeer-apps-waarschuwen-voor-oplichting-met-qr-codes/).\n- **Laadpalen voor elektrische auto's.** In België plakten oplichters volgens de [Consumentenbond](https://www.consumentenbond.nl/veilig-internetten/qr-code-fraude-tips-en-risicos) een eigen code over die van een laadpaal, om de betaling van de laadsessie zelf te ontvangen.\n- **Collectes en goede doelen.** Bij supermarkten doen oplichters zich voor als collectant en laten ze je een code scannen of pinnen. Er wordt dan veel meer afgeschreven dan je denkt te geven.\n- **E-mails.** Een mail van zogenaamd je bank, de KVK of je werkgever vraagt je een code te scannen om je account te 'verifiëren' of een 'digitale sleutel' aan te vragen.\n- **Brieven.** Ook een papieren brief met een QR-code kan nep zijn, bijvoorbeeld een zogenaamde brief van je bank over een nieuwe pas.\n- **Verlopen codes.** Soms is de code zelf echt, maar is de website erachter verlopen en door iemand anders overgenomen, zoals bij [QR-codes op printers](/artikel/qr-codes-op-xerox-printers-verwezen-naar-pornosite-na-verlopen-domeinnaam/).\n\n## Hoe herken je een nep-QR-code?\n\n1. **Kijk of de code een losse sticker is.** Zit hij scheef, over een andere code heen, of ziet hij er anders uit dan de rest van de automaat? Niet scannen.\n2. **Bekijk het webadres vóór je het opent.** De meeste camera-apps tonen het adres eerst. Klopt de naam niet precies, of zie je een vreemde extensie of een verkort adres? Niet openen.\n3. **Wantrouw haast.** Een code die je binnen 24 uur moet scannen 'anders wordt je account geblokkeerd', is vrijwel altijd oplichting.\n4. **Let op wat de pagina vraagt.** Vraagt een site na het scannen om je inloggegevens, pincode, beveiligingscodes of een betaling, stop dan.\n5. **Banken vragen nooit om via een QR-code in een mail of brief in te loggen** of je pas te verifiëren. Lees ook onze gids [Nepmail van je bank herkennen](/artikel/nepmail-bank-herkennen/).\n\n## Wat kunnen bedrijven doen tegen quishing?\n\nOok medewerkers krijgen nepmails met een QR-code, vaak over een zogenaamd verlopen wachtwoord of een gedeeld document. Omdat ze de code met hun privételefoon scannen, valt de inlogpoging buiten de beveiliging van het bedrijfsnetwerk. Voor het mkb helpen een paar maatregelen:\n\n- **Neem QR-codes op in je phishingtraining.** Leg uit dat een code in een mail net zo verdacht is als een link.\n- **Gebruik phishingbestendige inlogmethoden**, zoals passkeys of een authenticator-app met nummermatching, zodat een gestolen wachtwoord alleen niet genoeg is.\n- **Spreek af dat niemand inlogt via een code in een mail.** Medewerkers gaan altijd zelf naar het bekende inlogportaal.\n- **Maak melden makkelijk**, bijvoorbeeld met een meldknop in het mailprogramma, zodat IT snel kan waarschuwen als er een golf nepmails rondgaat.\n\n## Hoe scan en betaal je veilig?\n\n- **Gebruik voor parkeren en laden de officiële app** of de betaalmogelijkheid op de automaat zelf, en vul het zonenummer met de hand in.\n- **Typ een webadres liever zelf over** in je browser als je twijfelt.\n- **Scan geen codes van onbekenden** op straat of bij een collecte. Wil je een goed doel steunen, ga dan zelf naar de officiële website.\n- **Zet [tweestapsverificatie](/artikel/tweestapsverificatie/) aan** op je belangrijke accounts. Vult iemand toch zijn wachtwoord in op een nepsite, dan komt een oplichter niet zomaar binnen.\n- **Houd je telefoon up-to-date**, zodat bekende beveiligingslekken dicht zijn.\n\n## Wat doe je als je een nep-QR-code hebt gescand?\n\n1. **Heb je betaald of bankgegevens ingevuld?** Bel direct je bank via het nummer op je pas of in de app en laat je pas of rekening zo nodig blokkeren.\n2. **Heb je een wachtwoord ingevuld?** Verander het meteen, ook op andere sites waar je hetzelfde wachtwoord gebruikt. Zie onze gids [Account gehackt](/artikel/account-gehackt/).\n3. **Bewaar bewijs**: maak een foto van de code en screenshots van de site.\n4. **Doe aangifte** bij de politie, online of via 0900-8844, en meld het bij de Fraudehelpdesk (088-786 73 72).\n5. **Meld een nepcode op straat** bij de gemeente of de eigenaar van de automaat, zodat de sticker wordt weggehaald.\n\nIn België meld je oplichting bij het [Meldpunt van de FOD Economie](https://meldpunt.belgie.be/meldpunt/nl/welkom) en doe je aangifte bij de lokale politie. Neem bij een betaling direct contact op met je bank.\n\nMeer oplichtingstrucs die nu rondgaan lees je in onze gidsen over [phishing via sms](/artikel/sms-phishing-smishing/) en [nepwebshops](/artikel/nepwebshop-herkennen/).",
+  "actions": [
+    "Bekijk altijd het webadres achter een QR-code voordat je de pagina opent.",
+    "Scan geen losse stickers op parkeerautomaten of laadpalen; gebruik de officiële app.",
+    "Vul nooit inloggegevens, pincodes of betaalgegevens in na het scannen van een code uit een mail of brief.",
+    "Toch gescand en betaald? Bel direct je bank en doe aangifte bij de politie.",
+    "Meld nepcodes op straat bij de gemeente of de eigenaar van de automaat."
+  ],
+  "faq": [
+    {
+      "q": "Wat is quishing?",
+      "a": "Quishing is phishing via een QR-code. Oplichters verbergen een link naar een nagemaakte website in een QR-code, bijvoorbeeld op een sticker, in een mail of in een brief."
+    },
+    {
+      "q": "Hoe herken ik een nep-QR-code op een parkeerautomaat?",
+      "a": "Let op losse of scheve stickers, codes over andere codes heen en een webadres dat niet precies klopt. Gebruik bij twijfel de officiële parkeer-app of betaal op de automaat zelf."
+    },
+    {
+      "q": "Kan alleen het scannen van een QR-code al kwaad?",
+      "a": "Scannen opent meestal alleen een webadres. Het risico ontstaat als je die pagina opent en daar gegevens invult, iets betaalt of een bestand downloadt. Bekijk daarom eerst het adres."
+    },
+    {
+      "q": "Stuurt mijn bank ooit een QR-code om in te loggen?",
+      "a": "Je bank vraagt nooit om via een QR-code in een mail of brief in te loggen of je pas te verifiëren. Krijg je zo'n verzoek, neem dan zelf contact op met je bank via het nummer op je pas."
+    },
+    {
+      "q": "Waar meld ik QR-code fraude?",
+      "a": "In Nederland bij de politie (0900-8844) en de Fraudehelpdesk (088-786 73 72), en een nepsticker bij de gemeente. In België bij het Meldpunt van de FOD Economie en de lokale politie."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "qr code fraude",
+    "quishing",
+    "nep qr code herkennen",
+    "qr code parkeerautomaat oplichting",
+    "qr code phishing",
+    "qr code laadpaal"
+  ],
+  "image_query": "qr code smartphone scan",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Consumentenbond",
+      "title": "QR-code fraude: tips en risico's",
+      "url": "https://www.consumentenbond.nl/veilig-internetten/qr-code-fraude-tips-en-risicos"
+    },
+    {
+      "name": "Gemeente Den Haag",
+      "title": "Valse QR-codes op parkeerautomaten in Scheveningen",
+      "url": "https://www.denhaag.nl/nl/nieuws/valse-qr-codes-op-parkeerautomaten-in-scheveningen/"
+    },
+    {
+      "name": "VRT NWS",
+      "title": "Mechelen waarschuwt voor valse QR-codes op parkeermeters",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/07/19/mechelen-oplichting-stickers-parkeermeters-cybercriminelen-oplic/"
+    },
+    {
+      "name": "Security.NL",
+      "title": "Politie en parkeer-apps waarschuwen voor oplichting via qr-codes",
+      "url": "https://www.security.nl/posting/965182/Politie+en+parkeer-apps+waarschuwen+voor+oplichting+via+qr-codes"
+    }
+  ],
+  "published": "2026-12-16T08:27:51+00:00",
+  "model": "redactie"
+}
