@@ -57,7 +57,15 @@
     "qr code laadpaal"
   ],
   "image_query": "qr code smartphone scan",
-  "image": null,
+  "image": {
+    "id": 1903447,
+    "file": "qr-code-fraude-quishing.jpg",
+    "alt": "QR-code fraude (quishing): zo herken je een nep-QR-code",
+    "credit": "geralt",
+    "credit_url": "https://pixabay.com/users/geralt-9301/",
+    "page_url": "https://pixabay.com/photos/qr-code-quick-response-code-to-scan-1903447/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
