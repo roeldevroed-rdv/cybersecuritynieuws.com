@@ -51,7 +51,15 @@
     "phishing Ziggo"
   ],
   "image_query": "smartphone notification phishing",
-  "image": null,
+  "image": {
+    "id": 1875813,
+    "file": "datalek-vodafoneziggo-gegevens-148000-klanten-en-medewerkers-via-leverancier-frontwave.jpg",
+    "alt": "Datalek VodafoneZiggo: gegevens van 148.000 klanten en medewerkers buitgemaakt via leverancier",
+    "credit": "FunkyFocus",
+    "credit_url": "https://pixabay.com/users/FunkyFocus-3900817/",
+    "page_url": "https://pixabay.com/photos/mobile-phone-smartphone-1875813/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
