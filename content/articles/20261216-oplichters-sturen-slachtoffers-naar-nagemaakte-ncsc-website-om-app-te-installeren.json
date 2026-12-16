@@ -1,0 +1,71 @@
+{
+  "id": "20261216-oplichters-sturen-slachtoffers-naar-nagemaakte-ncsc-website-om-app-te-installeren",
+  "slug": "oplichters-sturen-slachtoffers-naar-nagemaakte-ncsc-website-om-app-te-installeren",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Oplichters sturen slachtoffers naar nagemaakte NCSC-website om app te installeren",
+  "tldr": "Nepbankmedewerkers bellen mensen over zogenaamd misbruik van hun rekening en sturen hen daarna naar een nagemaakte website van het NCSC. Daar moeten ze een 'veiligheidsapp' installeren. Wat die app doet is onbekend, maar de Fraudehelpdesk waarschuwt dat oplichters zo toegang kunnen krijgen tot je gegevens of bankrekening. Installeer nooit een app op verzoek van een beller.",
+  "meta_description": "Oplichters bellen als bankmedewerker en laten slachtoffers een app installeren via een nep-NCSC-website. Zo werkt de truc en dit moet je doen als je wordt gebeld.",
+  "body": "Oplichters gebruiken een nagemaakte website van het Nationaal Cyber Security Centrum (NCSC) om slachtoffers een app te laten installeren. De Fraudehelpdesk heeft er meerdere meldingen over gekregen, [meldt Security.NL](https://www.security.nl/posting/966156/%27Fraudeurs+verspreiden+app+via+nagemaakte+NCSC-website%27). Wat de app precies doet, is nog niet bekend.\n\n## Hoe werkt de truc?\n\nHet begint met een telefoontje van iemand die zegt dat hij van je bank is. De beller vertelt dat er in een Carrefour-supermarkt in Brussel misbruik is gemaakt van je bankrekening. Om je rekening te 'beveiligen' moet je een website bezoeken die eruitziet als die van het NCSC. Daar word je gevraagd een app te installeren, als zogenaamd veiligheidsprotocol voor je telefoon.\n\n\"Het is niet bekend wat de app precies doet. Mogelijk proberen de oplichters hiermee toegang te krijgen tot persoonlijke gegevens of de bankrekening\", waarschuwt de Fraudehelpdesk.\n\n## Waarom is dit gevaarlijk?\n\nDe truc lijkt op een eerdere golf in België. Daar waarschuwde de overheid enkele weken geleden voor nepbankmedewerkers die slachtoffers een app lieten installeren om een transactie te 'blokkeren'. Die app bleek malware voor zogeheten NFC-relayfraude: daarmee kunnen criminelen de contactloze betaalfunctie van je bankpas of telefoon op afstand misbruiken om te pinnen of te betalen.\n\nDe combinatie van een overtuigende beller en een officieel ogende overheidssite maakt de truc extra geloofwaardig. Maar het NCSC belt nooit particulieren, en geen enkele bank of overheidsdienst vraagt je om via een website een app te installeren. Lees in onze gids [Telefoonfraude: nepbankmedewerker aan de lijn](/artikel/nep-bankmedewerker-telefoonfraude/) hoe je zo'n gesprek herkent en wat je dan doet. Ook onze gids [Je computer of telefoon gehackt?](/artikel/telefoon-computer-gehackt/) helpt als je al iets hebt geïnstalleerd.",
+  "actions": [
+    "Hang op als iemand namens je bank belt over misbruik van je rekening, en bel zelf het nummer op je bankpas.",
+    "Installeer nooit een app op verzoek van een beller, ook niet via een website die er officieel uitziet.",
+    "Al een app geïnstalleerd? Zet je telefoon in vliegtuigmodus, bel je bank en laat je pas blokkeren.",
+    "Verwijder de app en laat je telefoon zo nodig terugzetten naar fabrieksinstellingen.",
+    "Doe aangifte bij de politie (0900-8844) en meld het bij de Fraudehelpdesk."
+  ],
+  "faq": [
+    {
+      "q": "Belt het NCSC particulieren?",
+      "a": "Nee. Het Nationaal Cyber Security Centrum belt geen particulieren en vraagt nooit om een app te installeren."
+    },
+    {
+      "q": "Wat doet de app van de nep-NCSC-site?",
+      "a": "Dat is nog niet bekend. De Fraudehelpdesk waarschuwt dat oplichters er mogelijk toegang mee krijgen tot je gegevens of bankrekening. Bij een vergelijkbare truc in België ging het om malware voor NFC-relayfraude."
+    },
+    {
+      "q": "Wat doe ik als ik de app al heb geïnstalleerd?",
+      "a": "Zet je telefoon in vliegtuigmodus, bel direct je bank om je pas en rekening te laten blokkeren, verwijder de app en doe aangifte bij de politie."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": [
+      "Android"
+    ]
+  },
+  "keywords": [
+    "nep NCSC website",
+    "nepbankmedewerker app",
+    "Fraudehelpdesk waarschuwing",
+    "NFC-relayfraude",
+    "bankhelpdeskfraude"
+  ],
+  "image_query": "phone call smartphone",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "'Fraudeurs verspreiden app via nagemaakte NCSC-website'",
+      "url": "https://www.security.nl/posting/966156/%27Fraudeurs+verspreiden+app+via+nagemaakte+NCSC-website%27"
+    }
+  ],
+  "published": "2026-12-16T16:25:27+00:00",
+  "model": "redactie"
+}

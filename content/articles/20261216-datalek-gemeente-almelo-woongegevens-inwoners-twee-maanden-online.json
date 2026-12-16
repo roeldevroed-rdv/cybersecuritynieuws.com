@@ -1,0 +1,67 @@
+{
+  "id": "20261216-datalek-gemeente-almelo-woongegevens-inwoners-twee-maanden-online",
+  "slug": "datalek-gemeente-almelo-woongegevens-inwoners-twee-maanden-online",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalek gemeente Almelo: woongegevens van inwoners twee maanden online in te zien",
+  "tldr": "Door een menselijke fout stond een bestand met adres- en woongegevens van Almelose huishoudens twee maanden open op internet. Het ging om onder meer postcode, huisnummer, geboortedatum, burgerlijke staat, WOZ-waarde en het A-nummer uit de Basisregistratie Personen. Er zijn nog geen aanwijzingen voor misbruik.",
+  "meta_description": "Datalek bij gemeente Almelo: bestand met woongegevens van inwoners (2014-2025) stond twee maanden online. Welke gegevens het betreft en waar je nu op let.",
+  "body": "De gemeente Almelo waarschuwt voor een datalek: een bestand met gegevens van inwoners was twee maanden lang voor iedereen op internet in te zien en te downloaden, [meldt Security.NL](https://www.security.nl/posting/966172/Gemeente+Almelo+waarschuwt+voor+datalek+met+gegevens+inwoners). Om hoeveel mensen het gaat, heeft de gemeente niet bekendgemaakt.\n\n## Welke gegevens stonden online?\n\nHet bestand bevatte wijzigingen in adres- en woongegevens van Almelose huishoudens over de periode 2014 tot en met 2025. Daarin stonden postcode en huisnummer, leeftijd en geslacht, geboortedatum en eventueel overlijden, burgerlijke staat, de WOZ-waarde van de woning, of het om een koop- of huurwoning gaat, en het A-nummer. Dat is een uniek nummer waarmee overheidsorganisaties iemand herkennen in de Basisregistratie Personen.\n\nHet bestand was gemaakt door Kennispunt Twente, dat in opdracht van de gemeente gegevens verwerkt voor onderzoek naar de woningmarkt. Door een menselijke fout en onvoldoende controles was het bestand niet afgeschermd op een online platform voor grafieken en tabellen dat ambtenaren gebruiken.\n\n## Wat betekent dit voor inwoners?\n\nVolgens de gemeente zijn er geen aanwijzingen dat de gegevens zijn misbruikt. Het lek is gemeld bij de Autoriteit Persoonsgegevens. De gemeente waarschuwt wel dat oplichters deze gegevens kunnen combineren met gegevens uit andere datalekken, zoals dat van [VodafoneZiggo van vandaag](/artikel/datalek-vodafoneziggo-gegevens-148000-klanten-en-medewerkers-via-leverancier-frontwave/). Met een geboortedatum en adres erbij wordt een nepbericht een stuk geloofwaardiger.\n\nKennispunt Twente en de gemeente onderzoeken welke extra maatregelen nodig zijn om zulke fouten te voorkomen. Wat je zelf kunt doen na een datalek, lees je in onze gids [Datalek, wat nu?](/artikel/datalek-wat-nu/)",
+  "actions": [
+    "Woon je in Almelo? Wees extra alert op mails, brieven en telefoontjes die je persoonlijke gegevens noemen.",
+    "Klik niet op links in berichten over de WOZ-waarde, gemeentelijke belastingen of je woning; ga zelf naar de site van de gemeente.",
+    "Geef nooit je BSN, DigiD-gegevens of bankgegevens door aan iemand die je onverwacht benadert.",
+    "Twijfel je over een bericht van de gemeente? Bel het algemene nummer van de gemeente zelf."
+  ],
+  "faq": [
+    {
+      "q": "Welke gegevens zijn gelekt bij de gemeente Almelo?",
+      "a": "Postcode en huisnummer, leeftijd, geslacht, geboortedatum en overlijden, burgerlijke staat, WOZ-waarde, koop- of huurwoning en het A-nummer, over de periode 2014 tot en met 2025."
+    },
+    {
+      "q": "Hoe lang stond het bestand online?",
+      "a": "Twee maanden. Het was in te zien en te downloaden via een online platform voor grafieken en tabellen."
+    },
+    {
+      "q": "Zijn de gegevens misbruikt?",
+      "a": "Volgens de gemeente zijn er geen aanwijzingen voor misbruik. Het lek is gemeld bij de Autoriteit Persoonsgegevens."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "datalek Almelo",
+    "gemeente Almelo datalek",
+    "Kennispunt Twente",
+    "A-nummer",
+    "WOZ-waarde gelekt"
+  ],
+  "image_query": "town hall netherlands",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Gemeente Almelo waarschuwt voor datalek met gegevens inwoners",
+      "url": "https://www.security.nl/posting/966172/Gemeente+Almelo+waarschuwt+voor+datalek+met+gegevens+inwoners"
+    }
+  ],
+  "published": "2026-12-16T16:25:27+00:00",
+  "model": "redactie"
+}
