@@ -1,0 +1,117 @@
+{
+  "id": "20261216-cisa-zet-22-lekken-op-misbruiklijst-ook-f5-big-ip-next-js-grafana-en-apache",
+  "slug": "cisa-zet-22-lekken-op-misbruiklijst-ook-f5-big-ip-next-js-grafana-en-apache",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "CISA zet 22 lekken op misbruiklijst: ook F5 BIG-IP, Next.js, Grafana en Apache",
+  "tldr": "Het Amerikaanse CISA heeft in één keer 22 kwetsbaarheden toegevoegd aan zijn lijst van actief misbruikte lekken. Daar zitten nieuwe lekken tussen, zoals in Cisco-firewalls en F5 BIG-IP, maar ook oudere fouten in veelgebruikte software als Next.js, Grafana, Apache Tomcat en Apache HTTP Server. Voor bijna al deze lekken zijn al lang updates beschikbaar.",
+  "meta_description": "CISA voegt 22 actief misbruikte lekken toe aan de KEV-lijst, waaronder F5 BIG-IP, Next.js, Grafana, Apache Tomcat en Zyxel. Check welke software je moet updaten.",
+  "body": "Het Amerikaanse cyberagentschap CISA heeft op 16 december 22 kwetsbaarheden toegevoegd aan zijn [lijst van actief misbruikte lekken](https://www.cisa.gov/known-exploited-vulnerabilities-catalog), de Known Exploited Vulnerabilities-catalogus (KEV). Dat is ongebruikelijk veel in één keer, [meldt CISA zelf](https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog). Een lek komt op die lijst als er bewijs is dat aanvallers het in de praktijk misbruiken.\n\n## Welke lekken staan erop?\n\nEen deel van de lijst is nieuw en kwam al langs op onze site: het [Cisco ASA- en FTD-lek met score 10](/artikel/cisco-asa-en-ftd-lek-cve-2026-131524-met-score-10-actief-misbruikt/), het [FortiWeb-lek waarmee aanvallers beheerdersaccounts aanmaken](/artikel/fortiweb-lek-cve-2026-142383-actief-misbruikt-aanvallers-maken-beheerdersaccounts-aan/), het [kritieke SAP NetWeaver-lek](/artikel/kritiek-sap-netweaver-lek-cve-2026-120017-actief-misbruikt/) en de [lekken in Veeam Service Provider Console](/artikel/kritieke-lekken-in-veeam-service-provider-console-nu-actief-misbruikt/).\n\nNieuw op de lijst zijn onder meer:\n\n- **F5 BIG-IP** (CVE-2026-41225), het netwerkapparaat dat veel organisaties gebruiken voor loadbalancing en toegang.\n- **Vercel Next.js** (CVE-2025-29927), een veelgebruikt framework voor websites, waarbij aanvallers autorisatie kunnen omzeilen.\n- **Grafana** (CVE-2025-4123), dashboardsoftware met een lek voor cross-site scripting en doorverwijzing.\n- **Apache Tomcat** (CVE-2023-45648) en **Apache HTTP Server** (CVE-2024-38474), twee van de meestgebruikte webservers.\n- **Zyxel-firewalls** (CVE-2022-0342), met een fout in de authenticatie.\n- Verder lekken in **Argo CD**, **Adobe Experience Manager**, **Liferay**, **ADOdb**, **Claris FileMaker Server**, **Google Chromium** en oudere producten van **Apple**.\n\n## Waarom staan er zoveel oude lekken tussen?\n\nVeel van deze lekken zijn één tot vier jaar oud en hebben allang een update. Dat ze nu op de lijst komen, betekent dat CISA bewijs heeft dat ze nog steeds worden misbruikt. Aanvallers rekenen erop dat systemen jarenlang niet worden bijgewerkt, vooral servers en apparaten die 'gewoon werken' en waar niemand meer naar omkijkt.\n\nAmerikaanse overheidsdiensten moeten de meeste lekken voor 19 december oplossen, een paar voor 30 december. Voor Nederlandse en Belgische organisaties geldt die deadline niet, maar de lijst is wel een goede graadmeter voor wat je als eerste moet patchen. Lees in onze gids [Wat is ransomware?](/artikel/wat-is-ransomware/) waarom ongepatchte servers zo vaak de toegangsdeur zijn.",
+  "actions": [
+    "Loop na of je een van de genoemde producten gebruikt, ook op vergeten servers en testomgevingen.",
+    "Installeer de beschikbare updates; begin bij systemen die vanaf internet bereikbaar zijn, zoals firewalls, BIG-IP en webservers.",
+    "Gebruik je Next.js-, Grafana- of Tomcat-versies die jaren oud zijn? Werk ze bij naar een ondersteunde versie.",
+    "Controleer bij systemen die lang ongepatcht waren of er sporen van inbraak zijn.",
+    "Gebruik de KEV-lijst van CISA als prioriteitenlijst voor je patchbeleid."
+  ],
+  "faq": [
+    {
+      "q": "Wat is de KEV-lijst van CISA?",
+      "a": "De Known Exploited Vulnerabilities-catalogus is een lijst van het Amerikaanse cyberagentschap CISA met kwetsbaarheden waarvan bewezen is dat aanvallers ze in de praktijk misbruiken. Het is een handige prioriteitenlijst voor het installeren van updates."
+    },
+    {
+      "q": "Moeten Nederlandse organisaties zich aan de deadline houden?",
+      "a": "Nee, de deadlines gelden alleen voor Amerikaanse federale overheidsdiensten. Maar omdat de lekken aantoonbaar worden misbruikt, is het verstandig ze zo snel mogelijk te dichten."
+    },
+    {
+      "q": "Waarom staan er oude lekken op de lijst?",
+      "a": "Omdat CISA nieuw bewijs heeft dat ze nog steeds worden misbruikt. Veel organisaties werken systemen jarenlang niet bij, en daar maken aanvallers gebruik van."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": [
+      "Open source",
+      "Firewalls & VPN"
+    ]
+  },
+  "keywords": [
+    "CISA KEV",
+    "actief misbruikte lekken",
+    "F5 BIG-IP lek",
+    "Next.js CVE-2025-29927",
+    "Apache Tomcat lek"
+  ],
+  "image_query": "server room data center",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": true,
+  "cves": [
+    "CVE-2022-0342",
+    "CVE-2023-45648",
+    "CVE-2024-37152",
+    "CVE-2024-38474",
+    "CVE-2025-29927",
+    "CVE-2025-4123",
+    "CVE-2025-54249",
+    "CVE-2026-41225"
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2022-0342",
+      "product": "Zyxel Multiple Firewalls"
+    },
+    {
+      "cve": "CVE-2023-45648",
+      "product": "Apache Tomcat"
+    },
+    {
+      "cve": "CVE-2024-37152",
+      "product": "Argo Project Argo CD"
+    },
+    {
+      "cve": "CVE-2024-38474",
+      "product": "Apache HTTP Server"
+    },
+    {
+      "cve": "CVE-2025-29927",
+      "product": "Vercel Next.js"
+    },
+    {
+      "cve": "CVE-2025-4123",
+      "product": "Grafana Grafana"
+    },
+    {
+      "cve": "CVE-2025-54249",
+      "product": "Adobe Experience Manager"
+    },
+    {
+      "cve": "CVE-2026-41225",
+      "product": "F5 BIG-IP"
+    }
+  ],
+  "sources": [
+    {
+      "name": "CISA",
+      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "name": "CISA",
+      "title": "Known Exploited Vulnerabilities Catalog",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    }
+  ],
+  "published": "2026-12-16T22:24:56+00:00",
+  "model": "redactie"
+}
