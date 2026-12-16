@@ -569,12 +569,13 @@ def bericht_frames(spec: dict, secs: float):
     d.rounded_rectangle([20, 20, 20 + pw, 20 + ph], radius=70, fill=(20, 22, 28, 250), outline=(70, 74, 84, 255), width=6)
     sx0, sy0, sx1, sy1 = 44, 44, pw - 4, ph - 4
     d.rounded_rectangle([sx0, sy0, sx1, sy1], radius=52, fill=(236, 229, 221, 255))
-    d.rounded_rectangle([sx0, sy0, sx1, sy0 + 150], radius=52, fill=(7, 94, 84, 255))
-    d.rectangle([sx0, sy0 + 100, sx1, sy0 + 150], fill=(7, 94, 84, 255))
+    kop = tuple(spec.get("kleur", (7, 94, 84))) + (255,)
+    d.rounded_rectangle([sx0, sy0, sx1, sy0 + 150], radius=52, fill=kop)
+    d.rectangle([sx0, sy0 + 100, sx1, sy0 + 150], fill=kop)
     d.ellipse([sx0 + 30, sy0 + 45, sx0 + 110, sy0 + 125], fill=(200, 205, 210, 255))
     fh, fsm = _font("Carlito-Bold.ttf", 40), _font("Carlito-Regular.ttf", 28)
     d.text((sx0 + 130, sy0 + 48), afz, font=fh, fill=WIT)
-    d.text((sx0 + 130, sy0 + 92), "online", font=fsm, fill=(210, 235, 230))
+    d.text((sx0 + 130, sy0 + 92), spec.get("sub", "online"), font=fsm, fill=(210, 235, 230))
     fb, fl = _font("Carlito-Regular.ttf", 40), _font("Carlito-Bold.ttf", 38)
     maxw = sx1 - sx0 - 140
     lines = []
