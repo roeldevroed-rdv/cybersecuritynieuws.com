@@ -50,7 +50,15 @@
     "zzp fraude bank"
   ],
   "image_query": "smartphone banking app",
-  "image": null,
+  "image": {
+    "id": 5417252,
+    "file": "bunq-klant-verliest-81000-euro-aan-bankhelpdeskfraude-kifid-behandelt-klacht-niet.jpg",
+    "alt": "Bunq-klant verliest 81.000 euro aan bankhelpdeskfraude, Kifid behandelt klacht niet",
+    "credit": "viarami",
+    "credit_url": "https://pixabay.com/users/viarami-13458823/",
+    "page_url": "https://pixabay.com/photos/alipay-mobile-payment-qrcode-5417252/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
