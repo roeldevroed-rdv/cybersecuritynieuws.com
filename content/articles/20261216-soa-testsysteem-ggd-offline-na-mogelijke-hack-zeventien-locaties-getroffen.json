@@ -49,7 +49,15 @@
     "GGD systeem offline"
   ],
   "image_query": "medical laboratory test",
-  "image": null,
+  "image": {
+    "id": 5065426,
+    "file": "soa-testsysteem-ggd-offline-na-mogelijke-hack-zeventien-locaties-getroffen.jpg",
+    "alt": "Soa-testsysteem van GGD'en offline na mogelijke hack: zeventien locaties getroffen",
+    "credit": "fernandozhiminaicela",
+    "credit_url": "https://pixabay.com/users/fernandozhiminaicela-6246704/",
+    "page_url": "https://pixabay.com/photos/test-tube-covid-19-mask-face-mask-5065426/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

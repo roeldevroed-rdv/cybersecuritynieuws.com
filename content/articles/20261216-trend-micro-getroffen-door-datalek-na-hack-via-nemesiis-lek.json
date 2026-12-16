@@ -49,7 +49,15 @@
     "IIS"
   ],
   "image_query": "data breach laptop",
-  "image": null,
+  "image": {
+    "id": 5043758,
+    "file": "trend-micro-getroffen-door-datalek-na-hack-via-nemesiis-lek.jpg",
+    "alt": "Trend Micro getroffen door datalek na hack via NemesIIS-lek",
+    "credit": "Elchinator",
+    "credit_url": "https://pixabay.com/users/Elchinator-10722855/",
+    "page_url": "https://pixabay.com/photos/no-access-access-denied-monitor-5043758/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,
