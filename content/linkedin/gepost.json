@@ -71,5 +71,9 @@
   "vcenter-lek-cve-2026-123903-nu-actief-misbruikt-ook-onlyoffice-workspace-aangevallen": {
     "urn": "urn:li:share:7538912729160663040",
     "datum": "2026-12-16"
+  },
+  "kritiek-sap-netweaver-lek-cve-2026-120017-actief-misbruikt": {
+    "urn": "urn:li:share:7538945864510291968",
+    "datum": "2026-12-16"
   }
 }
