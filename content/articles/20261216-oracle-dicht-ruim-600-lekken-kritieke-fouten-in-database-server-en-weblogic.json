@@ -1,90 +1,97 @@
 {
-  "id": "20261216-oracle-dicht-ruim-600-lekken-kritieke-fouten-in-database-server-en-weblogic",
-  "slug": "oracle-dicht-ruim-600-lekken-kritieke-fouten-in-database-server-en-weblogic",
-  "type": "nieuws",
-  "topic_id": null,
-  "title": "Oracle dicht ruim 600 lekken: kritieke fouten in Database Server, WebLogic en E-Business Suite",
-  "tldr": "Oracle heeft in zijn laatste geplande patchronde van 2026 ruim 600 kwetsbaarheden verholpen. Daaronder zitten kritieke lekken in Database Server, WebLogic Server, E-Business Suite en Fusion Middleware. Voor een databaselek met score 9,8 is al een openbare proof-of-concept, meldt het NCSC.",
-  "meta_description": "Oracle patcht ruim 600 lekken, waaronder kritieke fouten in Database Server (CVSS 9,8 met openbare PoC), WebLogic en E-Business Suite. Wat beheerders moeten doen.",
-  "body": "Oracle heeft in zijn laatste geplande patchronde van 2026 ruim zeshonderd kwetsbaarheden in allerlei producten verholpen, [meldt Security.NL](https://www.security.nl/posting/966132/Oracle+publiceert+ruim+600+patches+voor+allerlei+kritieke+kwetsbaarheden). Het gaat onder meer om kritieke lekken in Oracle Access Manager, Fusion Middleware, WebLogic Server, PeopleSoft, E-Business Suite en Agile PLM. Via die lekken kunnen aanvallers systemen op afstand overnemen of gevoelige gegevens stelen.\n\n## Welke lekken zijn het ernstigst?\n\nHet Nationaal Cyber Security Centrum schaalt het lek in Oracle Database Server in als **hoog/hoog** ([NCSC-2026-0570](https://advisories.ncsc.nl/advisory?id=NCSC-2026-0570)). Twee van de drie databaselekken zijn kritiek:\n\n- **CVE-2026-127507** (CVSS 9,8) zit in de XML Database. Een aanvaller zonder account kan de database via HTTPS op afstand overnemen. Er is al een openbare proof-of-concept, al kon het NCSC de werking daarvan niet controleren.\n- **CVE-2026-127506** (CVSS 9,9) zit in Oracle Text. Een aanvaller met beperkte rechten kan de database via Oracle Net overnemen.\n\nOok in Oracle Analytics zijn vijftien lekken verholpen, waarvan zes zonder inloggen te misbruiken zijn. De ernstigste, CVE-2026-127566 (CVSS 9,1), zit in de beveiligingscomponent van Business Intelligence Enterprise Edition en geeft een aanvaller toegang tot gevoelige gegevens ([NCSC-2026-0571](https://advisories.ncsc.nl/advisory?id=NCSC-2026-0571)).\n\n## Waarom snel patchen?\n\nLekken in Oracle-producten als WebLogic, E-Business Suite en PeopleSoft zijn in het verleden vaak misbruikt, soms al uren of dagen nadat de patch verscheen. Oracle zegt zelf dat het nog steeds meldingen krijgt van klanten die zijn gehackt omdat ze beschikbare updates niet hadden geïnstalleerd. Eerder deze week bleek nog dat aanvallers een [kritiek SAP-lek misbruiken](/artikel/kritiek-sap-netweaver-lek-cve-2026-120017-actief-misbruikt/) waarvoor al een maand een patch was.\n\nVoor zover bekend worden de nieuwe Oracle-lekken nog niet misbruikt. Met een openbare proof-of-concept voor het databaselek kan dat snel veranderen. Lees in onze gids [Wat is ransomware?](/artikel/wat-is-ransomware/) waarom ongepatchte bedrijfssoftware zo vaak de toegangsdeur is.",
-  "actions": [
-    "Installeer de Critical Patch Update van december 2026 voor alle Oracle-producten die je gebruikt.",
-    "Geef voorrang aan Oracle Database Server (CVE-2026-127507 en CVE-2026-127506), WebLogic Server en E-Business Suite.",
-    "Zorg dat databases, WebLogic- en E-Business Suite-servers niet direct vanaf internet bereikbaar zijn.",
-    "Beperk accounts met databaserechten tot wat echt nodig is.",
-    "Houd de NCSC-adviezen en meldingen van misbruik in de gaten de komende dagen."
-  ],
-  "faq": [
-    {
-      "q": "Welke Oracle-lekken zijn het gevaarlijkst?",
-      "a": "CVE-2026-127507 (CVSS 9,8) in de XML Database van Oracle Database Server is zonder inloggen via HTTPS te misbruiken en er is een openbare proof-of-concept. CVE-2026-127506 (CVSS 9,9) in Oracle Text vraagt beperkte rechten."
-    },
-    {
-      "q": "Worden de lekken al misbruikt?",
-      "a": "Voor zover bekend nog niet. Wel is er voor CVE-2026-127507 een openbare proof-of-concept, al kon het NCSC de werking niet verifiëren."
-    },
-    {
-      "q": "Hoe schat het NCSC de risico's in?",
-      "a": "Het NCSC schaalt het advies voor Oracle Database Server in als hoog/hoog: grote kans op misbruik en grote schade."
-    }
-  ],
-  "category": "kwetsbaarheden",
-  "labels": {
-    "regio": [
-      "Wereld"
-    ],
-    "doelgroep": [
-      "IT-beheerders",
-      "Grote organisaties"
-    ],
-    "sector": [],
-    "technologie": []
+ "id": "20261216-oracle-dicht-ruim-600-lekken-kritieke-fouten-in-database-server-en-weblogic",
+ "slug": "oracle-dicht-ruim-600-lekken-kritieke-fouten-in-database-server-en-weblogic",
+ "type": "nieuws",
+ "topic_id": null,
+ "title": "Oracle dicht ruim 600 lekken: kritieke fouten in Database Server, WebLogic en E-Business Suite",
+ "tldr": "Oracle heeft in zijn laatste geplande patchronde van 2026 ruim 600 kwetsbaarheden verholpen. Daaronder zitten kritieke lekken in Database Server, WebLogic Server, E-Business Suite en Fusion Middleware. Voor een databaselek met score 9,8 is al een openbare proof-of-concept, meldt het NCSC.",
+ "meta_description": "Oracle patcht ruim 600 lekken, waaronder kritieke fouten in Database Server (CVSS 9,8 met openbare PoC), WebLogic en E-Business Suite. Wat beheerders moeten doen.",
+ "body": "Oracle heeft in zijn laatste geplande patchronde van 2026 ruim zeshonderd kwetsbaarheden in allerlei producten verholpen, [meldt Security.NL](https://www.security.nl/posting/966132/Oracle+publiceert+ruim+600+patches+voor+allerlei+kritieke+kwetsbaarheden). Het gaat onder meer om kritieke lekken in Oracle Access Manager, Fusion Middleware, WebLogic Server, PeopleSoft, E-Business Suite en Agile PLM. Via die lekken kunnen aanvallers systemen op afstand overnemen of gevoelige gegevens stelen.\n\n## Welke lekken zijn het ernstigst?\n\nHet Nationaal Cyber Security Centrum schaalt het lek in Oracle Database Server in als **hoog/hoog** ([NCSC-2026-0570](https://advisories.ncsc.nl/advisory?id=NCSC-2026-0570)). Twee van de drie databaselekken zijn kritiek:\n\n- **CVE-2026-127507** (CVSS 9,8) zit in de XML Database. Een aanvaller zonder account kan de database via HTTPS op afstand overnemen. Er is al een openbare proof-of-concept, al kon het NCSC de werking daarvan niet controleren.\n- **CVE-2026-127506** (CVSS 9,9) zit in Oracle Text. Een aanvaller met beperkte rechten kan de database via Oracle Net overnemen.\n\nOok in Oracle Analytics zijn vijftien lekken verholpen, waarvan zes zonder inloggen te misbruiken zijn. De ernstigste, CVE-2026-127566 (CVSS 9,1), zit in de beveiligingscomponent van Business Intelligence Enterprise Edition en geeft een aanvaller toegang tot gevoelige gegevens ([NCSC-2026-0571](https://advisories.ncsc.nl/advisory?id=NCSC-2026-0571)).\n\n## Waarom snel patchen?\n\nLekken in Oracle-producten als WebLogic, E-Business Suite en PeopleSoft zijn in het verleden vaak misbruikt, soms al uren of dagen nadat de patch verscheen. Oracle zegt zelf dat het nog steeds meldingen krijgt van klanten die zijn gehackt omdat ze beschikbare updates niet hadden geïnstalleerd. Eerder deze week bleek nog dat aanvallers een [kritiek SAP-lek misbruiken](/artikel/kritiek-sap-netweaver-lek-cve-2026-120017-actief-misbruikt/) waarvoor al een maand een patch was.\n\nVoor zover bekend worden de nieuwe Oracle-lekken nog niet misbruikt. Met een openbare proof-of-concept voor het databaselek kan dat snel veranderen. Lees in onze gids [Wat is ransomware?](/artikel/wat-is-ransomware/) waarom ongepatchte bedrijfssoftware zo vaak de toegangsdeur is.\n\n**Update 16 december, 19:30:** Securitybedrijf Xint, dat een van de databaselekken ontdekte, noemt het 'Oracle24Shell'. Het zit in XML DB, een standaardonderdeel van Oracle Database dat webverzoeken afhandelt, en zat er volgens Xint al 24 jaar in. Een aanvaller met netwerktoegang tot de database kan zonder account opdrachten op de onderliggende server uitvoeren, [meldt BleepingComputer](https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/). Het lek zit in de standaardconfiguratie. Installeer de update van deze maand dus zo snel mogelijk en zorg dat databases niet vanaf internet bereikbaar zijn.",
+ "actions": [
+  "Installeer de Critical Patch Update van december 2026 voor alle Oracle-producten die je gebruikt.",
+  "Geef voorrang aan Oracle Database Server (CVE-2026-127507 en CVE-2026-127506), WebLogic Server en E-Business Suite.",
+  "Zorg dat databases, WebLogic- en E-Business Suite-servers niet direct vanaf internet bereikbaar zijn.",
+  "Beperk accounts met databaserechten tot wat echt nodig is.",
+  "Houd de NCSC-adviezen en meldingen van misbruik in de gaten de komende dagen."
+ ],
+ "faq": [
+  {
+   "q": "Welke Oracle-lekken zijn het gevaarlijkst?",
+   "a": "CVE-2026-127507 (CVSS 9,8) in de XML Database van Oracle Database Server is zonder inloggen via HTTPS te misbruiken en er is een openbare proof-of-concept. CVE-2026-127506 (CVSS 9,9) in Oracle Text vraagt beperkte rechten."
   },
-  "keywords": [
-    "Oracle Critical Patch Update",
-    "Oracle Database Server",
-    "CVE-2026-127507",
-    "CVE-2026-127506",
-    "WebLogic",
-    "E-Business Suite"
-  ],
-  "image_query": "database server",
-  "image": {
-    "id": 1641937,
-    "file": "oracle-dicht-ruim-600-lekken-kritieke-fouten-in-database-server-en-weblogic.jpg",
-    "alt": "Oracle dicht ruim 600 lekken: kritieke fouten in Database Server, WebLogic en E-Business Suite",
-    "credit": "FreePhotosART",
-    "credit_url": "https://pixabay.com/users/FreePhotosART-3184606/",
-    "page_url": "https://pixabay.com/photos/information-data-disk-server-1641937/",
-    "provider": "Pixabay"
+  {
+   "q": "Worden de lekken al misbruikt?",
+   "a": "Voor zover bekend nog niet. Wel is er voor CVE-2026-127507 een openbare proof-of-concept, al kon het NCSC de werking niet verifiëren."
   },
-  "severity": "kritiek",
-  "zero_day": false,
-  "patch_available": true,
-  "exploited": false,
-  "cves": [
-    "CVE-2026-127506",
-    "CVE-2026-127507",
-    "CVE-2026-127566"
+  {
+   "q": "Hoe schat het NCSC de risico's in?",
+   "a": "Het NCSC schaalt het advies voor Oracle Database Server in als hoog/hoog: grote kans op misbruik en grote schade."
+  }
+ ],
+ "category": "kwetsbaarheden",
+ "labels": {
+  "regio": [
+   "Wereld"
   ],
-  "kev": [],
-  "sources": [
-    {
-      "name": "Security.NL",
-      "title": "Oracle publiceert ruim 600 patches voor allerlei kritieke kwetsbaarheden",
-      "url": "https://www.security.nl/posting/966132/Oracle+publiceert+ruim+600+patches+voor+allerlei+kritieke+kwetsbaarheden"
-    },
-    {
-      "name": "NCSC",
-      "title": "NCSC-2026-0570 Kwetsbaarheden verholpen in Oracle Database Server",
-      "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0570"
-    },
-    {
-      "name": "NCSC",
-      "title": "NCSC-2026-0571 Kwetsbaarheden verholpen in Oracle Analytics",
-      "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0571"
-    }
+  "doelgroep": [
+   "IT-beheerders",
+   "Grote organisaties"
   ],
-  "published": "2026-12-16T14:24:15+00:00",
-  "model": "redactie"
+  "sector": [],
+  "technologie": []
+ },
+ "keywords": [
+  "Oracle Critical Patch Update",
+  "Oracle Database Server",
+  "CVE-2026-127507",
+  "CVE-2026-127506",
+  "WebLogic",
+  "E-Business Suite"
+ ],
+ "image_query": "database server",
+ "image": {
+  "id": 1641937,
+  "file": "oracle-dicht-ruim-600-lekken-kritieke-fouten-in-database-server-en-weblogic.jpg",
+  "alt": "Oracle dicht ruim 600 lekken: kritieke fouten in Database Server, WebLogic en E-Business Suite",
+  "credit": "FreePhotosART",
+  "credit_url": "https://pixabay.com/users/FreePhotosART-3184606/",
+  "page_url": "https://pixabay.com/photos/information-data-disk-server-1641937/",
+  "provider": "Pixabay"
+ },
+ "severity": "kritiek",
+ "zero_day": false,
+ "patch_available": true,
+ "exploited": false,
+ "cves": [
+  "CVE-2026-127506",
+  "CVE-2026-127507",
+  "CVE-2026-127566"
+ ],
+ "kev": [],
+ "sources": [
+  {
+   "name": "Security.NL",
+   "title": "Oracle publiceert ruim 600 patches voor allerlei kritieke kwetsbaarheden",
+   "url": "https://www.security.nl/posting/966132/Oracle+publiceert+ruim+600+patches+voor+allerlei+kritieke+kwetsbaarheden"
+  },
+  {
+   "name": "NCSC",
+   "title": "NCSC-2026-0570 Kwetsbaarheden verholpen in Oracle Database Server",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0570"
+  },
+  {
+   "name": "NCSC",
+   "title": "NCSC-2026-0571 Kwetsbaarheden verholpen in Oracle Analytics",
+   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0571"
+  },
+  {
+   "name": "BleepingComputer",
+   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+   "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"
+  }
+ ],
+ "published": "2026-12-16T14:24:15+00:00",
+ "model": "redactie",
+ "updated": "2026-12-16T19:30:00+01:00",
+ "update_note": "Details over het databaselek Oracle24Shell toegevoegd."
 }

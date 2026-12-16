@@ -1,0 +1,69 @@
+{
+  "id": "20261216-bunq-klant-verliest-81000-euro-aan-bankhelpdeskfraude-kifid-behandelt-klacht-niet",
+  "slug": "bunq-klant-verliest-81000-euro-aan-bankhelpdeskfraude-kifid-behandelt-klacht-niet",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Bunq-klant verliest 81.000 euro aan bankhelpdeskfraude, Kifid behandelt klacht niet",
+  "tldr": "Een vrouw die door oplichters 81.000 euro overmaakte naar een nieuw geopende rekening bij bunq, krijgt geen uitspraak van klachteninstituut Kifid. De rekening stond op naam van haar eenmanszaak, en Kifid behandelt alleen klachten van consumenten over privédiensten. Voor zzp'ers betekent dit: bij fraude via een zakelijke rekening sta je zwakker.",
+  "meta_description": "Bunq-klant verloor 81.000 euro aan bankhelpdeskfraude via een zakelijke rekening. Kifid behandelt de klacht niet. Wat zzp'ers en consumenten hiervan leren.",
+  "body": "Een klant van bunq die 81.000 euro kwijtraakte aan bankhelpdeskfraude, vangt bot bij het financiële klachteninstituut Kifid. Het instituut heeft haar klacht als 'niet behandelbaar' beoordeeld, omdat het geld via een zakelijke rekening verdween, [meldt Security.NL](https://www.security.nl/posting/966151/Bunq-klant+die+door+fraude+81_000+euro+verloor+vangt+bot+bij+klachteninstituut).\n\n## Wat is er gebeurd?\n\nRuim twee jaar geleden werd de vrouw benaderd door oplichters die zich voordeden als medewerkers van de bank. Ze wisten haar zover te krijgen dat ze het geld van haar huisbank overmaakte naar een nieuw geopende rekening bij bunq. Vanaf die rekening werd in totaal 81.000 euro doorgesluisd naar derden.\n\nDie nieuwe rekening stond op naam van de eenmanszaak van de vrouw. Bunq kon met zijn administratie laten zien dat de rekening als zakelijke rekening was geopend en dat het geld van haar huisbank daarop binnenkwam. Volgens Kifid kon niet worden uitgesloten dat de klant die rekening zelf had geopend. Ze kreeg de kans om tegenbewijs te leveren, maar deed dat volgens het instituut niet.\n\n## Waarom behandelt Kifid de klacht niet?\n\nKifid behandelt volgens zijn reglement alleen klachten van consumenten die een financiële dienst voor privédoeleinden gebruiken. De vrouw voerde aan dat een eenmanszaak geen rechtspersoonlijkheid heeft en dat er juridisch dus geen verschil is tussen haar bedrijf en haar privévermogen. Kifid ging daar niet in mee: het gaat erom waarvoor de dienst is afgenomen, en een rekening op naam van een onderneming dient een zakelijk doel.\n\nDe zaak is inhoudelijk dus niet beoordeeld. Of bunq de fraude had moeten tegenhouden, blijft daarmee onbeantwoord. De klant kan nog naar de rechter, maar dat is duurder en duurt langer.\n\n## Wat leer je hiervan?\n\nBankhelpdeskfraude blijft een van de duurste vormen van oplichting in Nederland. Een vast patroon is dat je wordt gevraagd geld 'veilig te stellen' op een andere of nieuwe rekening. Een echte bank vraagt dat nooit. Lees in onze gids hoe je een [nepbankmedewerker aan de telefoon herkent](/artikel/nep-bankmedewerker-telefoonfraude/).\n\nVoor zzp'ers komt daar iets bij: bij fraude via een zakelijke rekening kun je niet altijd terecht bij Kifid, en ook de regels rond vergoeding door banken zijn vooral op consumenten gericht. Eerder bepaalde Kifid al dat [Rabobank betalingen met een gestolen telefoon niet hoefde te vergoeden](/artikel/kifid-rabobank-hoeft-betalingen-met-gestolen-telefoon-niet-te-vergoeden/). Voorkomen is dus nog belangrijker dan achteraf je geld terugvragen.",
+  "actions": [
+    "Maak nooit geld over naar een 'veilige' of nieuwe rekening op verzoek van iemand die belt, ook niet als die zegt van je bank te zijn.",
+    "Hang op als je twijfelt en bel zelf het nummer van je bank dat op je bankpas of op de officiële website staat.",
+    "Open nooit een nieuwe rekening op aanwijzing van een beller.",
+    "Ben je zzp'er? Controleer bij je bank welke fraudebescherming voor je zakelijke rekening geldt.",
+    "Ben je opgelicht? Bel direct je bank, doe aangifte bij de politie en meld het bij de Fraudehelpdesk."
+  ],
+  "faq": [
+    {
+      "q": "Wat is bankhelpdeskfraude?",
+      "a": "Oplichters bellen of appen en doen zich voor als medewerker van je bank. Ze zeggen dat je rekening in gevaar is en laten je zelf geld overmaken of codes geven, zodat ze je rekening kunnen leeghalen."
+    },
+    {
+      "q": "Waarom behandelde Kifid deze klacht niet?",
+      "a": "Kifid behandelt alleen klachten van consumenten over privédiensten. Het geld verdween via een rekening op naam van de eenmanszaak van de klant, en die gold als zakelijke rekening."
+    },
+    {
+      "q": "Kan een zzp'er wel naar de rechter?",
+      "a": "Ja. Als Kifid een klacht niet behandelt, kan de klant nog naar de rechter stappen. Dat is wel duurder en duurt meestal langer."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "bunq fraude",
+    "bankhelpdeskfraude",
+    "Kifid uitspraak",
+    "zakelijke rekening fraude",
+    "zzp fraude bank"
+  ],
+  "image_query": "smartphone banking app",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Bunq-klant die door fraude 81.000 euro verloor vangt bot bij klachteninstituut",
+      "url": "https://www.security.nl/posting/966151/Bunq-klant+die+door+fraude+81_000+euro+verloor+vangt+bot+bij+klachteninstituut"
+    }
+  ],
+  "published": "2026-12-16T18:25:24+00:00",
+  "model": "redactie"
+}
