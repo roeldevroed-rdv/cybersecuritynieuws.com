@@ -50,7 +50,15 @@
     "luxemerken ransomware"
   ],
   "image_query": "luxury fashion store",
-  "image": null,
+  "image": {
+    "id": 1850804,
+    "file": "ransomwarebende-emperador-claimt-aanvallen-op-loro-piana-brunello-cucinelli-gucci-en-prada.jpg",
+    "alt": "Ransomwarebende Emperador claimt aanvallen op Loro Piana, Brunello Cucinelli, Gucci en Prada",
+    "credit": "Pexels",
+    "credit_url": "https://pixabay.com/users/Pexels-2286921/",
+    "page_url": "https://pixabay.com/photos/apparel-boutique-bags-shoes-shop-1850804/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

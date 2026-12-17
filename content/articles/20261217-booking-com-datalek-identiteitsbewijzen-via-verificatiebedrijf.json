@@ -49,7 +49,15 @@
     "AU10TIX"
   ],
   "image_query": "passport travel",
-  "image": null,
+  "image": {
+    "id": 2714675,
+    "file": "booking-com-datalek-identiteitsbewijzen-via-verificatiebedrijf.jpg",
+    "alt": "Booking.com waarschuwt voor datalek met identiteitsbewijzen bij externe verificatiepartij",
+    "credit": "Pamjpat",
+    "credit_url": "https://pixabay.com/users/Pamjpat-6320763/",
+    "page_url": "https://pixabay.com/photos/passport-map-world-trip-tourism-2714675/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

@@ -48,7 +48,15 @@
     "retainer incidentrespons"
   ],
   "image_query": "security operations center",
-  "image": null,
+  "image": {
+    "id": 650534,
+    "file": "cybersecuritybedrijven-kunnen-toename-incidenten-nauwelijks-aan.jpg",
+    "alt": "Nederlandse cybersecuritybedrijven kunnen stroom aan incidenten nauwelijks aan",
+    "credit": "marionbrun",
+    "credit_url": "https://pixabay.com/users/marionbrun-804426/",
+    "page_url": "https://pixabay.com/photos/doctor-surgeon-operation-650534/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
