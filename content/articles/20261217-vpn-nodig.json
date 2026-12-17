@@ -58,7 +58,15 @@
     "vpn kiezen"
   ],
   "image_query": "laptop public wifi cafe",
-  "image": null,
+  "image": {
+    "id": 5534555,
+    "file": "vpn-nodig.jpg",
+    "alt": "Heb je een VPN nodig? Wat een VPN wel en niet doet",
+    "credit": "StefanCoders",
+    "credit_url": "https://pixabay.com/users/StefanCoders-11782809/",
+    "page_url": "https://pixabay.com/photos/laptop-screen-coffee-drink-5534555/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
