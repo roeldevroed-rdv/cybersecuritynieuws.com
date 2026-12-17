@@ -50,7 +50,15 @@
     "PHP security release"
   ],
   "image_query": "programming code",
-  "image": null,
+  "image": {
+    "id": 1839500,
+    "file": "php-dicht-15-lekken-waarvan-vijf-kritiek-update-naar-8-5-14.jpg",
+    "alt": "PHP dicht 15 lekken, waarvan vijf kritiek: update naar 8.5.14, 8.4.29 of 8.3.38",
+    "credit": "Pexels",
+    "credit_url": "https://pixabay.com/users/Pexels-2286921/",
+    "page_url": "https://pixabay.com/photos/man-computer-screen-desktop-imac-1839500/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,

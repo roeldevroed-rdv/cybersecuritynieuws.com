@@ -51,7 +51,15 @@
     "smart contract exploit"
   ],
   "image_query": "cryptocurrency bitcoin",
-  "image": null,
+  "image": {
+    "id": 2643159,
+    "file": "recordbedrag-van-9-miljard-dollar-aan-crypto-gestolen-in-2026.jpg",
+    "alt": "Recordbedrag van 9 miljard dollar aan crypto gestolen in 2026, vooral bij Binance",
+    "credit": "geralt",
+    "credit_url": "https://pixabay.com/users/geralt-9301/",
+    "page_url": "https://pixabay.com/photos/bitcoin-cryptocurrency-currency-2643159/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
