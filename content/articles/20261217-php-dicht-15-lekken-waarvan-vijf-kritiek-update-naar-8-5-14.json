@@ -1,0 +1,83 @@
+{
+  "id": "20261217-php-dicht-15-lekken-waarvan-vijf-kritiek-update-naar-8-5-14",
+  "slug": "php-dicht-15-lekken-waarvan-vijf-kritiek-update-naar-8-5-14",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "PHP dicht 15 lekken, waarvan vijf kritiek: update naar 8.5.14, 8.4.29 of 8.3.38",
+  "tldr": "Het PHP-team heeft 15 beveiligingslekken gedicht in alle ondersteunde versies, waarvan vijf kritiek met scores tot 9,3. De lekken zijn via het netwerk te misbruiken zonder inloggen, al hangt het per website af of ze bereikbaar zijn. Misbruik is niet bekend. Veilige versies zijn 8.2.37, 8.3.38, 8.4.29, 8.5.14 en 8.6.1.",
+  "meta_description": "PHP dicht 15 lekken, waarvan vijf kritiek, met scores tot 9,3. Update naar PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 of 8.6.1. Dit moeten beheerders doen.",
+  "body": "Het PHP-team heeft donderdag beveiligingsupdates uitgebracht die **15 kwetsbaarheden** verhelpen in PHP 8.2 tot en met 8.6. Vijf daarvan zijn als kritiek aangemerkt, met CVSS-scores tot 9,3, [meldt The Hacker News](https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html). Het NCSC schat de kans op misbruik en de schade beide als hoog in. Volgens het NCSC zijn alle 15 lekken via het netwerk te misbruiken zonder dat een aanvaller eerst rechten nodig heeft. Of een lek op een bepaalde website echt bereikbaar is, hangt af van de applicatie en de instellingen.\n\n## Wat kan een aanvaller met deze lekken?\n\nAfhankelijk van het lek kan een aanvaller code of opdrachten uitvoeren op de server, gegevens lezen of wijzigen, inlogcontroles omzeilen, JavaScript in de browser van een bezoeker uitvoeren of de website platleggen.\n\nHet ernstigste lek, **CVE-2026-151070** (score 9,3), is een SQL-injectie in de MySQL native driver (mysqlnd). Daarmee kan een aanvaller databaseopdrachten manipuleren. Dat werkt alleen als de applicatie de tekenset gb18030 gebruikt voor de databaseverbinding, wat in Nederland en België zelden voorkomt. **CVE-2026-151113** en **CVE-2026-150630** hebben allebei een score van 9,2. Volgens The Hacker News gaat het bij een deel van de kritieke lekken om oude fouten in de Apache-module van PHP waarmee opdrachten kunnen worden uitgevoerd.\n\nVolgens het [overzicht van Security Boulevard](https://securityboulevard.com/2026/12/php-december-2026-security-release-five-critical-flaws-in-every-supported-branch/) vragen de kritieke lekken meestal een niet-standaard configuratie. Van misbruik is niets bekend.\n\n## Welke versies moet je installeren?\n\nDe veilige versies zijn **PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 en 8.6.1**. Gebruik je PDO_MySQL met de MySQL-clientbibliotheek in plaats van mysqlnd, dan moet ook die bibliotheek worden bijgewerkt. Draai je nog een oudere PHP-versie, zoals 8.1 of 7.4, dan krijg je geen updates meer en is overstappen de enige oplossing.\n\n## Wat betekent dit voor mkb en websitebeheerders?\n\nPHP draait onder het grootste deel van alle websites, waaronder WordPress, Drupal en veel webwinkels. Heb je een website bij een hostingpartij, vraag dan na of PHP is bijgewerkt. Beheer je zelf servers, installeer de updates dan zo snel mogelijk: de details zijn openbaar en aanvallers zijn de laatste tijd snel met het misbruiken van lekken, zoals bij het [Drupal-lek](/artikel/drupal-lek-cve-2026-154269-in-json-api-actief-misbruikt-update-naar-11-5-1/) van deze week. Een goede [back-up](/artikel/back-up-maken/) helpt als het toch misgaat.",
+  "actions": [
+    "Werk PHP bij naar 8.2.37, 8.3.38, 8.4.29, 8.5.14 of 8.6.1, of vraag je hostingpartij of dat is gebeurd.",
+    "Gebruik je PDO_MySQL met de MySQL-clientbibliotheek, werk dan ook die bibliotheek bij.",
+    "Draai je nog PHP 8.1 of ouder, plan dan direct een overstap naar een ondersteunde versie.",
+    "Controleer na het updaten of je website en webwinkel nog goed werken, en houd logs in de gaten op ongewone verzoeken."
+  ],
+  "faq": [
+    {
+      "q": "Welke PHP-versies zijn veilig?",
+      "a": "PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 en 8.6.1. Oudere versies binnen die reeksen zijn kwetsbaar."
+    },
+    {
+      "q": "Worden de PHP-lekken al misbruikt?",
+      "a": "Daar is niets over bekend. De details zijn wel openbaar, dus snel updaten is verstandig."
+    },
+    {
+      "q": "Is mijn WordPress-site kwetsbaar?",
+      "a": "WordPress draait op PHP, dus de PHP-versie op je server moet worden bijgewerkt. Of een lek echt bereikbaar is, hangt af van je instellingen. Vraag je hostingpartij of PHP is geüpdatet."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": [
+      "Open source"
+    ]
+  },
+  "keywords": [
+    "PHP update december",
+    "PHP 8.5.14",
+    "PHP kwetsbaarheden",
+    "CVE-2026-151070",
+    "mysqlnd SQL-injectie",
+    "PHP security release"
+  ],
+  "image_query": "programming code",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-150630",
+    "CVE-2026-151070",
+    "CVE-2026-151113"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Hacker News",
+      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+      "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+    },
+    {
+      "name": "Security Boulevard",
+      "title": "PHP December 2026 security release: five critical flaws in every supported branch",
+      "url": "https://securityboulevard.com/2026/12/php-december-2026-security-release-five-critical-flaws-in-every-supported-branch/"
+    },
+    {
+      "name": "NCSC",
+      "title": "NCSC-2026-0588 Kwetsbaarheden verholpen in PHP",
+      "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0588"
+    }
+  ],
+  "published": "2026-12-17T16:25:43+00:00",
+  "model": "redactie"
+}

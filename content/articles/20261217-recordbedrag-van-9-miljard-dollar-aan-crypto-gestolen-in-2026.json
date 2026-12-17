@@ -1,0 +1,70 @@
+{
+  "id": "20261217-recordbedrag-van-9-miljard-dollar-aan-crypto-gestolen-in-2026",
+  "slug": "recordbedrag-van-9-miljard-dollar-aan-crypto-gestolen-in-2026",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Recordbedrag van 9 miljard dollar aan crypto gestolen in 2026, vooral bij Binance",
+  "tldr": "Criminelen stalen dit jaar volgens blockchain-analysebedrijf TRM Labs een recordbedrag van 9 miljard dollar aan crypto. Ruim 6,3 miljard daarvan werd buitgemaakt bij cryptobeurs Binance. Het aantal hacks verdrievoudigde bijna. Voor particulieren blijven gestolen seed phrases en private keys het grootste risico.",
+  "meta_description": "Volgens TRM Labs werd in 2026 een recordbedrag van 9 miljard dollar aan crypto gestolen, waarvan 6,36 miljard bij Binance. Zo bescherm je je crypto.",
+  "body": "Aanvallers stalen dit jaar een recordbedrag van **9 miljard dollar** aan cryptovaluta. Dat stelt blockchain-analysebedrijf TRM Labs, [meldt Security.NL](https://www.security.nl/posting/966382/%27Recordbedrag+van+9+miljard+dollar+aan+crypto+gestolen+dit+jaar%27). Het grootste deel, 6,36 miljard dollar, werd volgens TRM buitgemaakt bij cryptobeurs Binance.\n\n## Waarom is het bedrag zo hoog?\n\nNiet alleen het schadebedrag steeg: het aantal crypto-hacks nam volgens TRM bijna met een factor drie toe ten opzichte van vorig jaar. Vooral een paar enorme diefstallen trekken het totaal omhoog. Hacks waarbij 100 miljoen dollar of meer werd gestolen, waren goed voor 87 procent van het totaal. In 2025 was dat nog 67 procent.\n\n## Hoe stelen aanvallers crypto?\n\nVolgens TRM zitten achter de meeste hacks kleine fouten in code en aanvallen op de infrastructuur en protocollen van cryptoplatforms. Vooral het misbruik van fouten in smart contracts nam explosief toe, zoals invoer die niet goed wordt gecontroleerd en logicafouten. Daarnaast proberen criminelen crypto te stelen met buitgemaakte private keys en seed phrases.\n\nDat laatste raakt ook gewone beleggers. Oplichters proberen je herstelzin of sleutels te ontfutselen via nepwebsites, valse apps en berichten van zogenaamde helpdesks. Eerder deze maand werd nog een [cryptobeleggingsfraude op Cyprus opgerold](/artikel/cryptobeleggingsfraude-op-cyprus-opgerold-2600-slachtoffers-in-europa/) met duizenden Europese slachtoffers, en schreven we over [een aanval die cryptogebruikers via een AI-codeerassistent besteelt](/artikel/clickfix-aanval-misbruikt-ai-codeerassistent-om-cryptogebruikers-te-bestelen/).\n\n## Hoe bescherm je je crypto?\n\nDe belangrijkste regel: niemand heeft je herstelzin nodig. Geen beurs, geen helpdesk en geen app. Bewaar grotere bedragen niet op één beurs, maar in een eigen wallet waarvan alleen jij de sleutels hebt. En zet [tweestapsverificatie](/artikel/tweestapsverificatie/) aan op je account bij een cryptobeurs, liefst met een app of beveiligingssleutel in plaats van sms.",
+  "actions": [
+    "Deel je seed phrase of private key nooit met iemand, ook niet met een 'medewerker' van een beurs of wallet.",
+    "Zet tweestapsverificatie aan op je cryptobeurs, bij voorkeur met een authenticator-app of beveiligingssleutel.",
+    "Bewaar grotere bedragen in een eigen hardware-wallet in plaats van op één beurs.",
+    "Wantrouw beleggingstips via sociale media, WhatsApp of onbekende websites met gegarandeerd rendement."
+  ],
+  "faq": [
+    {
+      "q": "Hoeveel crypto is er in 2026 gestolen?",
+      "a": "Volgens blockchain-analysebedrijf TRM Labs een recordbedrag van 9 miljard dollar, waarvan 6,36 miljard bij cryptobeurs Binance."
+    },
+    {
+      "q": "Hoe stelen hackers crypto?",
+      "a": "Vooral via fouten in code en smart contracts en aanvallen op de infrastructuur van platforms. Daarnaast stelen ze private keys en seed phrases, vaak via phishing."
+    },
+    {
+      "q": "Hoe bescherm ik mijn crypto?",
+      "a": "Deel je herstelzin nooit, zet tweestapsverificatie aan en bewaar grotere bedragen in een eigen hardware-wallet."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": [
+      "Crypto"
+    ]
+  },
+  "keywords": [
+    "crypto gestolen 2026",
+    "TRM Labs",
+    "Binance hack",
+    "crypto hacks record",
+    "seed phrase gestolen",
+    "smart contract exploit"
+  ],
+  "image_query": "cryptocurrency bitcoin",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "'Recordbedrag van 9 miljard dollar aan crypto gestolen dit jaar'",
+      "url": "https://www.security.nl/posting/966382/%27Recordbedrag+van+9+miljard+dollar+aan+crypto+gestolen+dit+jaar%27"
+    }
+  ],
+  "published": "2026-12-17T16:25:43+00:00",
+  "model": "redactie"
+}
