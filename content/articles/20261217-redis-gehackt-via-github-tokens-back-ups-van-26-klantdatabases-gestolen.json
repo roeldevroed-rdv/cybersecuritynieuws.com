@@ -1,0 +1,80 @@
+{
+  "id": "20261217-redis-gehackt-via-github-tokens-back-ups-van-26-klantdatabases-gestolen",
+  "slug": "redis-gehackt-via-github-tokens-back-ups-van-26-klantdatabases-gestolen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Redis gehackt via GitHub-tokens: back-ups van 26 klantdatabases gestolen",
+  "tldr": "Een aanvaller is binnengedrongen in de ontwikkel- en releaseomgeving van Redis, het bedrijf achter de populaire database. Met gestolen GitHub-tokens zette hij kwaadaardige workflows in repositories en haalde hij back-ups van 26 kleine klantdatabases op. Volgens Redis zijn er geen releases of officiële clientbibliotheken aangepast.",
+  "meta_description": "Redis meldt een inbraak via gestolen GitHub-tokens: back-ups van 26 klantdatabases zijn gestolen. Releases zijn volgens Redis niet aangepast. Dit moet je doen.",
+  "body": "Redis, het bedrijf achter de veelgebruikte in-memory database, is gehackt. Een aanvaller kreeg toegang tot de ontwikkel- en releaseomgeving van het bedrijf, meldt Redis in een [eigen verklaring](https://redis.io/blog/security-incident-redis-development-systems-122026/). Ook [BleepingComputer](https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/) bericht erover.\n\n## Wat is er gebeurd?\n\nVolgens Redis kwam de aanvaller binnen via een dienst voor testresultaten. Met een buitgemaakte toegangssleutel las hij opgeslagen inloggegevens uit. Met gestolen GitHub-tokens zette hij op 14 december kwaadaardige workflows in openbare en interne repositories van Redis. In negen openbare repositories zijn zulke bestanden gevonden. Op 15 december had Redis GitHub Actions uitgeschakeld in 208 repositories.\n\nDe aanvaller haalde 8,4 MB aan back-updata op van **26 kleine Redis-databases** die via externe partijen zijn afgenomen. Andere abonnementen zijn volgens Redis niet geraakt. Het bedrijf heeft de eigenaren van de getroffen databases rechtstreeks benaderd. Wat er in die back-ups stond, heeft Redis niet gezegd.\n\nDaarnaast zijn volgens Redis \"een beperkt aantal\" inloggegevens buitgemaakt. Het bedrijf heeft drie sleutels van GitHub-apps die voor releases worden gebruikt vervangen en de oude ingetrokken.\n\n## Zijn Redis-releases besmet?\n\nVolgens Redis niet. Het bedrijf zegt geen aanwijzingen te hebben dat de aanvaller pakketten of releases heeft aangemaakt, verwijderd of aangepast. Ook de officiële clientbibliotheken zijn niet geraakt. [The Hacker News](https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html) meldt dat de GitHub-accounts van twee Redis-ontwikkelaars waren gekaapt, en dat de aanval zich richtte op een sleutel waarmee Linux-pakketten worden ondertekend.\n\nHet past in een reeks aanvallen op de software-toeleveringsketen. Eerder deze maand werd [HashiCorp via GitHub gehackt](/artikel/hashicorp-gehackt-via-github-sleutels-voor-ondertekenen-van-terraform-en-vault-gestolen/), en raakten honderden bedrijven besmet via [malafide updates van SerDia](/artikel/honderden-bedrijven-besmet-via-malafide-updates-van-deutz-software-serdia/). Een verband tussen de aanvallen op Redis en HashiCorp is niet bevestigd.",
+  "actions": [
+    "Gebruik je een Redis-database via een externe partij, vraag dan bij Redis-support na of jouw database bij de 26 getroffen hoort (met je abonnements- en database-ID).",
+    "Vervang wachtwoorden, API-sleutels en andere geheimen die in een getroffen Redis-database stonden.",
+    "Controleer of je Redis-pakketten en clientbibliotheken uit de officiële bronnen komen en houd ze bijgewerkt.",
+    "Beveilig je eigen GitHub-omgeving: gebruik kortlevende tokens, tweestapsverificatie en controleer welke workflows mogen draaien."
+  ],
+  "faq": [
+    {
+      "q": "Wat is er bij Redis gestolen?",
+      "a": "Back-updata van 26 kleine Redis-databases die via externe partijen zijn afgenomen, plus een beperkt aantal inloggegevens. Wat er in de back-ups stond, heeft Redis niet gezegd."
+    },
+    {
+      "q": "Zijn Redis-downloads of -updates besmet?",
+      "a": "Volgens Redis niet. Het bedrijf vond geen aanwijzingen dat pakketten, releases of officiële clientbibliotheken zijn aangepast."
+    },
+    {
+      "q": "Hoe kwam de aanvaller binnen?",
+      "a": "Via een dienst voor testresultaten. Daar werd een toegangssleutel buitgemaakt, waarmee de aanvaller inloggegevens en GitHub-tokens in handen kreeg."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": [
+      "Open source",
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Redis gehackt",
+    "Redis datalek",
+    "Redis GitHub",
+    "supply chain aanval",
+    "GitHub Actions gehackt",
+    "Redis back-ups gestolen"
+  ],
+  "image_query": "database server",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Redis",
+      "title": "Security Incident: Redis development systems",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+    },
+    {
+      "name": "BleepingComputer",
+      "title": "Redis suffers security breach exposing customer database backups",
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+    },
+    {
+      "name": "The Hacker News",
+      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
+    }
+  ],
+  "published": "2026-12-17T20:25:26+00:00",
+  "model": "redactie"
+}
