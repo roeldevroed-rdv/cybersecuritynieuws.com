@@ -51,7 +51,15 @@
     "Cyberbeveiligingswet"
   ],
   "image_query": "town hall netherlands",
-  "image": null,
+  "image": {
+    "id": 2913931,
+    "file": "gemeente-stichtse-vecht-haalt-servers-offline-na-cyberaanval.jpg",
+    "alt": "Gemeente Stichtse Vecht haalt twee servers offline na cyberaanval via Microsoft-lekken",
+    "credit": "quemalque",
+    "credit_url": "https://pixabay.com/users/quemalque-6919067/",
+    "page_url": "https://pixabay.com/photos/maastricht-city-hall-holland-2913931/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": true,

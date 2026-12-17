@@ -51,7 +51,15 @@
     "Windows update december"
   ],
   "image_query": "server room",
-  "image": null,
+  "image": {
+    "id": 2181947,
+    "file": "iis2bleed-lek-in-windows-http-sys-nu-actief-misbruikt.jpg",
+    "alt": "IIS2Bleed-lek in Windows HTTP.sys nu actief misbruikt: installeer de update van december",
+    "credit": "Pexels",
+    "credit_url": "https://pixabay.com/users/Pexels-2286921/",
+    "page_url": "https://pixabay.com/photos/chairs-floor-furniture-indoors-2181947/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,
