@@ -1,0 +1,82 @@
+{
+  "id": "20261217-iis2bleed-lek-in-windows-http-sys-nu-actief-misbruikt",
+  "slug": "iis2bleed-lek-in-windows-http-sys-nu-actief-misbruikt",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "IIS2Bleed-lek in Windows HTTP.sys nu actief misbruikt: installeer de update van december",
+  "tldr": "Microsoft meldt dat aanvallers het IIS2Bleed-lek (CVE-2026-145705) in Windows HTTP.sys actief misbruiken. Via het lek lezen ze zonder in te loggen geheugen van een server uit, waaronder geheime ASP.NET-sleutels. De update van 8 december dicht het lek; CISA heeft het op zijn lijst van misbruikte lekken gezet.",
+  "meta_description": "Aanvallers misbruiken het IIS2Bleed-lek CVE-2026-145705 in Windows HTTP.sys. Installeer de Windows-update van december en vervang gelekte ASP.NET-sleutels.",
+  "body": "Het **IIS2Bleed**-lek in Windows wordt actief misbruikt. Microsoft heeft sinds 16 december \"betrouwbaar bewijs\" dat aanvallers de kwetsbaarheid gebruiken, [meldt Security.NL](https://www.security.nl/posting/966258/Microsoft+meldt+actief+misbruik+van+iis2bleed-lek+in+Windows+HTTP_sys). Ook [SecurityWeek](https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/) bericht erover. Het Amerikaanse CISA heeft het lek toegevoegd aan zijn lijst van aangevallen kwetsbaarheden. Details over de aanvallen heeft Microsoft niet gegeven.\n\n## Wat is IIS2Bleed?\n\nIIS2Bleed, officieel **CVE-2026-145705**, zit in HTTP.sys: het Windows-onderdeel dat webverzoeken afhandelt voor onder meer IIS-webservers. Een aanvaller kan er zonder in te loggen gevoelige informatie mee uit het geheugen van een server halen, zoals de cryptografische sleutels van ASP.NET-applicaties. Het lek werd door zes onderzoekers los van elkaar bij Microsoft gemeld.\n\nMicrosoft gaf het lek bij de patch op 8 december een score van 7,5 en schatte de kans op misbruik toen klein in. De onderzoekers vonden dat het eigenlijk een 9,8 moest zijn. Onderzoekers van HWG Sababa en Equixly lieten zien dat je met de buitgemaakte sleutels code kunt uitvoeren op een IIS-server, al gelden daarvoor wel voorwaarden, zoals een handmatig ingestelde machineKey. We schreven eerder over [IIS2Bleed en NemesIIS](/artikel/twee-lekken-maken-iis-webservers-kwetsbaar-voor-overname-zonder-inloggen/).\n\n## Waarom is dit extra zorgelijk?\n\nIIS-servers liggen al dagen onder vuur. Het andere IIS-lek, NemesIIS, werd grootschalig misbruikt: het NCSC adviseerde organisaties uit te gaan van een inbraak, en duizenden servers werden gehackt. Lees daarover [ons bericht over NemesIIS](/artikel/nemesiis-lek-3200-servers-gehackt-ncsc-ga-uit-van-inbraak/). Wie de updates van december nog niet heeft geïnstalleerd, loopt nu dus via twee wegen risico.\n\nEen gelekte ASP.NET-sleutel blijft bovendien bruikbaar na het patchen. Heeft een aanvaller de sleutel al uitgelezen, dan helpt de update alleen niet: de sleutel zelf moet dan worden vervangen.",
+  "actions": [
+    "Installeer de Windows-beveiligingsupdate van 8 december op alle servers met IIS of andere diensten die HTTP.sys gebruiken.",
+    "Installeer ook de .NET Framework-update van december tegen NemesIIS en start de servers opnieuw op.",
+    "Vervang de ASP.NET-machineKey en andere geheime sleutels van servers die vóór het patchen bereikbaar waren vanaf internet.",
+    "Controleer logs op ongewone HTTP/2- of HTTP/3-verzoeken en onverwachte processen, en schakel bij twijfel een incidentresponsepartij in."
+  ],
+  "faq": [
+    {
+      "q": "Wat is IIS2Bleed?",
+      "a": "IIS2Bleed (CVE-2026-145705) is een lek in Windows HTTP.sys waarmee een aanvaller zonder in te loggen geheugen van een server kan uitlezen, inclusief geheime ASP.NET-sleutels."
+    },
+    {
+      "q": "Wordt IIS2Bleed misbruikt?",
+      "a": "Ja. Microsoft heeft sinds 16 december betrouwbaar bewijs van misbruik, en CISA heeft het lek op zijn lijst van actief misbruikte kwetsbaarheden gezet."
+    },
+    {
+      "q": "Is patchen genoeg?",
+      "a": "De update van 8 december dicht het lek. Maar als een aanvaller de ASP.NET-sleutels al heeft uitgelezen, moet je die sleutels ook vervangen."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "MKB",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft"
+    ]
+  },
+  "keywords": [
+    "IIS2Bleed",
+    "CVE-2026-145705",
+    "HTTP.sys lek",
+    "IIS actief misbruikt",
+    "ASP.NET machineKey",
+    "Windows update december"
+  ],
+  "image_query": "server room",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": true,
+  "cves": [
+    "CVE-2026-145705"
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-145705",
+      "product": "Microsoft Windows"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Microsoft meldt actief misbruik van iis2bleed-lek in Windows HTTP.sys",
+      "url": "https://www.security.nl/posting/966258/Microsoft+meldt+actief+misbruik+van+iis2bleed-lek+in+Windows+HTTP_sys"
+    },
+    {
+      "name": "SecurityWeek",
+      "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+      "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
+    }
+  ],
+  "published": "2026-12-17T12:25:48+00:00",
+  "model": "redactie"
+}

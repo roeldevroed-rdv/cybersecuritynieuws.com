@@ -1,0 +1,70 @@
+{
+  "id": "20261217-gemeente-stichtse-vecht-haalt-servers-offline-na-cyberaanval",
+  "slug": "gemeente-stichtse-vecht-haalt-servers-offline-na-cyberaanval",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Gemeente Stichtse Vecht haalt twee servers offline na cyberaanval via Microsoft-lekken",
+  "tldr": "De gemeente Stichtse Vecht heeft twee Microsoft-servers offline gehaald nadat de ict-beheerder verdacht netwerkverkeer zag. Volgens de gemeente kwam de aanval via lekken in Microsoft-systemen die wereldwijd worden misbruikt. Inlogpogingen waren niet succesvol, maar de gemeente heeft uit voorzorg een melding gedaan bij de AP en het NCSC.",
+  "meta_description": "Gemeente Stichtse Vecht haalt twee Microsoft-servers offline na een cyberaanval via misbruikte Microsoft-lekken. Melding gedaan bij AP en NCSC.",
+  "body": "De gemeente Stichtse Vecht is getroffen door een cyberaanval en heeft twee Microsoft-servers offline gehaald. Dat schrijft de gemeente in een raadsinformatiebrief, [meldt Security.NL](https://www.security.nl/posting/966296/Gemeente+Stichtse+Vecht+haalt+Microsoft-servers+wegens+cyberaanval+offline). \"Afgelopen week zijn wereldwijd kwetsbaarheden in Microsoft-systemen bekend geworden die actief misbruikt worden om ongeautoriseerde toegang te verkrijgen tot it-systemen en servers. Helaas hebben we moeten constateren dat dit ook effect heeft gehad op onze servers\", aldus de gemeente.\n\n## Wat is er gebeurd?\n\nDe ict-beheerder van de gemeente zag verdacht netwerkverkeer in de logs. De betreffende server is daarop direct offline gehaald en in quarantaine geplaatst. Op zaterdag werd ook op een tweede server verdacht verkeer gezien. Ook die server is uit voorzorg offline gehaald en onderzocht.\n\nUit dat onderzoek blijkt dat er op beide servers meerdere pogingen zijn gedaan om zonder toestemming in te loggen. Volgens de beheerder waren die pogingen niet succesvol. Omdat de servers mogelijk wel waren gecompromitteerd, heeft de gemeente een voorlopige melding gedaan bij de Autoriteit Persoonsgegevens. Daarnaast is het incident onder de Cyberbeveiligingswet gemeld bij het NCSC. Of er gegevens van inwoners zijn ingezien of gestolen, heeft de gemeente niet gemeld. Stichtse Vecht telt ruim 66.000 inwoners.\n\n## Welke lekken zijn gebruikt?\n\nDe gemeente noemt de lekken niet bij naam. Wel werd vorige week grootschalig misbruik gemeld van het NemesIIS-lek in het .NET Framework, waarmee aanvallers IIS-webservers kunnen overnemen. Lees daarover [ons bericht over NemesIIS](/artikel/nemesiis-lek-3200-servers-gehackt-ncsc-ga-uit-van-inbraak/). Inmiddels wordt ook een tweede IIS-lek, [IIS2Bleed](/artikel/iis2bleed-lek-in-windows-http-sys-nu-actief-misbruikt/), actief misbruikt.\n\n\"Dit incident laat zien hoe kwetsbaar we als overheidsorganisaties zijn en in welke mate we moeten blijven investeren om de gegevens die wij bezitten veilig te houden\", schrijft de gemeente.\n\n## Wat betekent dit voor inwoners?\n\nVoor zover bekend zijn er geen gegevens van inwoners buitgemaakt. Wees wel alert op berichten die zogenaamd van de gemeente komen en vragen om op een link te klikken of gegevens door te geven. Na een cyberaanval duiken zulke nepberichten vaak op. Hoe je die herkent, lees je in onze gids over [sms-phishing](/artikel/sms-phishing-smishing/).",
+  "actions": [
+    "Inwoners: wees alert op mails en sms'jes die van de gemeente Stichtse Vecht lijken te komen en klik niet op links; ga zelf naar de website van de gemeente.",
+    "Beheerders: installeer de Windows- en .NET Framework-updates van december op alle IIS-servers.",
+    "Controleer servers die vóór het patchen bereikbaar waren op sporen van inbraak, zoals verdachte inlogpogingen en onbekende bestanden.",
+    "Haal een verdachte server direct offline en meld een incident op tijd bij de AP en, als je onder de Cyberbeveiligingswet valt, bij het NCSC."
+  ],
+  "faq": [
+    {
+      "q": "Wat is er gebeurd bij de gemeente Stichtse Vecht?",
+      "a": "De gemeente zag verdacht netwerkverkeer op twee Microsoft-servers en heeft die offline gehaald. Volgens de gemeente kwam de aanval via misbruikte Microsoft-lekken."
+    },
+    {
+      "q": "Zijn er gegevens van inwoners gelekt?",
+      "a": "Dat heeft de gemeente niet gemeld. Inlogpogingen waren volgens de beheerder niet succesvol, maar uit voorzorg is een voorlopige melding gedaan bij de Autoriteit Persoonsgegevens."
+    },
+    {
+      "q": "Welke lekken zijn gebruikt?",
+      "a": "De gemeente noemt ze niet. Vorige week werd grootschalig misbruik gemeld van het NemesIIS-lek in Microsoft IIS-servers."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "IT-beheerders"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": [
+      "Microsoft"
+    ]
+  },
+  "keywords": [
+    "Stichtse Vecht cyberaanval",
+    "gemeente Stichtse Vecht hack",
+    "gemeente servers offline",
+    "NemesIIS",
+    "Cyberbeveiligingswet"
+  ],
+  "image_query": "town hall netherlands",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Gemeente Stichtse Vecht haalt Microsoft-servers wegens cyberaanval offline",
+      "url": "https://www.security.nl/posting/966296/Gemeente+Stichtse+Vecht+haalt+Microsoft-servers+wegens+cyberaanval+offline"
+    }
+  ],
+  "published": "2026-12-17T12:25:48+00:00",
+  "model": "redactie"
+}
