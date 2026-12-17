@@ -1,0 +1,78 @@
+{
+  "id": "20261217-autoriteit-persoonsgegevens-ruim-500-datalekken-door-cyberaanvallen-in-een-week",
+  "slug": "autoriteit-persoonsgegevens-ruim-500-datalekken-door-cyberaanvallen-in-een-week",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Autoriteit Persoonsgegevens: ruim 500 datalekken door cyberaanvallen in één week",
+  "tldr": "De Autoriteit Persoonsgegevens telde onlangs in één week meer dan 500 datalekken door cyberaanvallen, terwijl het er vorig jaar in het hele jaar bijna 2500 waren. De toezichthouder ziet aanwijzingen dat aanvallers AI inzetten, waardoor aanvallen sneller en op grotere schaal gebeuren. Voor gewone mensen betekent dat: meer kans dat je gegevens ergens uitlekken en daarna worden misbruikt voor oplichting.",
+  "meta_description": "De Autoriteit Persoonsgegevens telde ruim 500 datalekken door cyberaanvallen in één week, mede door AI. Wat betekent dat voor jou en wat kun je doen?",
+  "body": "Het aantal datalekken door cyberaanvallen in Nederland is in korte tijd sterk gestegen. Dat meldt de [Autoriteit Persoonsgegevens](https://nos.nl/l/2644306) (AP). Vorig jaar registreerde de privacytoezichthouder bijna 2500 datalekken die door cyberaanvallen werden veroorzaakt, over het hele jaar. Onlangs telde de AP er in één week al meer dan 500.\n\nBij die lekken worden vaak grote hoeveelheden persoonsgegevens buitgemaakt. Vorige maand kreeg de AP een melding van één aanval waarbij gegevens van bijna drie miljoen mensen werden gestolen, [meldt Security.NL](https://www.security.nl/posting/966225/AP+ziet+sterke+toename+van+het+aantal+datalekken+in+Nederland). Om welke organisatie het ging, heeft de AP niet bekendgemaakt.\n\n## Waarom stijgt het aantal datalekken zo snel?\n\nDe AP ziet in de meldingen aanwijzingen dat aanvallers AI gebruiken. Volgens de toezichthouder zetten criminelen zogeheten AI-agents in: programma's die deels zelfstandig handelen en zo snel en op grote schaal data bij organisaties kunnen stelen. Ook [NU.nl](https://www.nu.nl/economie/6420155/aantal-datalekken-door-cyberaanvallen-mede-door-ai-razendsnel-toegenomen.html) bericht over de toename. \"Cyberaanvallen door AI vormen een serieuze dreiging. De vraag is niet of het gebeurt, maar wanneer\", zegt AP-vicevoorzitter Monique Verdier.\n\nNederland staat daarin niet alleen. Een dag eerder meldde de Zweedse privacytoezichthouder IMY een explosieve stijging van het aantal gemelde datalekken. Volgens IMY kunnen aanvallers met AI zwakke plekken vinden die er altijd al waren, maar eerder lastiger te ontdekken waren.\n\nDe afgelopen weken zagen we die golf ook in het nieuws, met grote lekken bij onder meer [VodafoneZiggo](/artikel/datalek-vodafoneziggo-gegevens-148000-klanten-en-medewerkers-via-leverancier-frontwave/) en de epilepsiekliniek SEIN.\n\n## Wat adviseert de AP aan organisaties?\n\nDe AP vraagt organisaties om digitale weerbaarheid voorrang te geven:\n\n- controleer of de basisbeveiliging aan de wettelijke eisen voldoet;\n- weet wat je moet doen bij een cyberaanval, en zorg voor een noodplan om systemen snel offline te halen;\n- verzamel niet meer persoonsgegevens dan nodig en bewaar ze niet langer dan nodig: \"Wat u niet heeft, kan ook niet lekken of gestolen worden\";\n- houd een overzicht bij van alle digitale systemen en overweeg canary tokens, valstrikbestanden die alarm slaan als iemand ze opent.\n\n## Wat betekent dit voor jou?\n\nHoe meer datalekken, hoe groter de kans dat jouw naam, e-mailadres of telefoonnummer bij criminelen terechtkomt. Die gegevens worden daarna vaak gebruikt voor geloofwaardige phishing: een mail of sms met je echte naam erin. Wat je na een datalek het best kunt doen, lees je in onze gids [Datalek: wat nu?](/artikel/datalek-wat-nu/). Wil je weten of jouw gegevens al ergens zijn uitgelekt, gebruik dan onze uitleg [Is mijn wachtwoord of e-mailadres gelekt?](/artikel/wachtwoord-gelekt-checken/).",
+  "actions": [
+    "Gebruik voor elke site een ander wachtwoord, bijvoorbeeld met een wachtwoordmanager.",
+    "Zet tweestapsverificatie aan op je mail, WhatsApp en bankapp.",
+    "Wantrouw berichten met je echte naam erin die vragen om te klikken of te betalen; ga zelf naar de app of website.",
+    "Ben je ondernemer: controleer je basisbeveiliging, maak een noodplan voor een cyberaanval en ruim persoonsgegevens op die je niet meer nodig hebt."
+  ],
+  "faq": [
+    {
+      "q": "Hoeveel datalekken door cyberaanvallen zijn er in Nederland?",
+      "a": "Vorig jaar registreerde de Autoriteit Persoonsgegevens bijna 2500 datalekken door cyberaanvallen in het hele jaar. Onlangs telde de AP er meer dan 500 in één week."
+    },
+    {
+      "q": "Waarom zijn er zoveel meer datalekken?",
+      "a": "De AP ziet aanwijzingen dat criminelen AI-agents gebruiken, programma's die deels zelfstandig handelen. Daardoor verlopen aanvallen sneller en op grotere schaal."
+    },
+    {
+      "q": "Wat moet ik doen als mijn gegevens bij een datalek zijn buitgemaakt?",
+      "a": "Verander het wachtwoord als dat is gelekt, zet tweestapsverificatie aan en wees extra alert op phishing die je echte gegevens gebruikt. Klik niet op links in onverwachte berichten."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "datalekken Nederland",
+    "Autoriteit Persoonsgegevens",
+    "AP datalekken",
+    "AI cyberaanvallen",
+    "500 datalekken",
+    "AI-agents"
+  ],
+  "image_query": "data security laptop",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NOS",
+      "title": "Aantal datalekken schiet omhoog door AI: ruim 500 in één week",
+      "url": "https://nos.nl/l/2644306"
+    },
+    {
+      "name": "NU.nl",
+      "title": "Aantal datalekken door cyberaanvallen mede door AI razendsnel toegenomen",
+      "url": "https://www.nu.nl/economie/6420155/aantal-datalekken-door-cyberaanvallen-mede-door-ai-razendsnel-toegenomen.html"
+    },
+    {
+      "name": "Security.NL",
+      "title": "AP ziet sterke toename van het aantal datalekken in Nederland",
+      "url": "https://www.security.nl/posting/966225/AP+ziet+sterke+toename+van+het+aantal+datalekken+in+Nederland"
+    }
+  ],
+  "published": "2026-12-17T10:26:46+00:00",
+  "model": "redactie"
+}
