@@ -1,0 +1,87 @@
+{
+  "id": "20261217-vpn-nodig",
+  "slug": "vpn-nodig",
+  "type": "gids",
+  "topic_id": null,
+  "title": "Heb je een VPN nodig? Wat een VPN wel en niet doet",
+  "tldr": "Voor de meeste mensen thuis is een VPN niet nodig: je wifi is beveiligd en bijna alle websites versleutelen je verbinding al. Een VPN is wel nuttig op openbare wifi, als je werkgever het vraagt of als je je locatie wilt afschermen. Een VPN beschermt je niet tegen phishing, nepwebshops of malware. Kies nooit een onbekende gratis VPN.",
+  "meta_description": "Heb je een VPN nodig? Zo werkt een VPN, wanneer het zinvol is (openbare wifi) en wanneer niet, waarom gratis VPN's riskant zijn en waar je op let bij kiezen.",
+  "body": "Voor de meeste mensen is een VPN thuis niet nodig. Je thuisnetwerk is beveiligd en bijna alle websites en apps versleutelen je verbinding al. Een VPN is wel nuttig als je vaak openbare wifi gebruikt, als je werkgever het vereist of als je niet wilt dat je internetprovider of het netwerk ziet welke sites je bezoekt.\n\nVPN-aanbieders adverteren veel en beloven vaak dat je 'onzichtbaar' of 'volledig veilig' wordt. Dat klopt niet. Volgens de [Consumentenbond](https://www.consumentenbond.nl/veilig-internetten/veiliger-internetten-met-een-vpn) is een VPN voor de gemiddelde gebruiker niet nodig en geen wondermiddel. In deze gids lees je wat een VPN wel en niet doet.\n\n## Wat is een VPN en hoe werkt het?\n\nVPN staat voor Virtual Private Network. Een VPN-app maakt een versleutelde verbinding, een soort tunnel, tussen jouw apparaat en een server van de VPN-aanbieder. Al je internetverkeer gaat door die tunnel. Pas bij de VPN-server gaat het verder het internet op.\n\nDat heeft twee gevolgen:\n\n- **Het netwerk waarop je zit, ziet niet welke sites je bezoekt.** Denk aan de wifi van een hotel, café of trein, of je internetprovider.\n- **Websites zien het IP-adres van de VPN-server in plaats van het jouwe.** Daardoor lijkt het alsof je vanaf een andere plek internet.\n\nBelangrijk: je verplaatst het vertrouwen. In plaats van je provider of het wifinetwerk kan nu de VPN-aanbieder je verkeer zien. Je moet die aanbieder dus kunnen vertrouwen.\n\n## Wanneer is een VPN wel zinvol?\n\n1. **Op openbare wifi.** In treinen, hotels, cafés en op vliegvelden weet je niet wie het netwerk beheert of meekijkt. Een VPN versleutelt je verkeer tot aan de VPN-server, zodat anderen op dat netwerk niet kunnen meelezen.\n2. **Voor je werk.** Veel organisaties laten medewerkers via een zakelijke VPN inloggen op het bedrijfsnetwerk. Die VPN regelt je werkgever; gebruik hem zoals voorgeschreven.\n3. **Als je je surfgedrag wilt afschermen** voor je internetprovider of het netwerk waarop je zit.\n4. **Op reis**, als je in een land bent waar internetverkeer wordt gecensureerd of gevolgd. Let op: in sommige landen is VPN-gebruik beperkt of verboden.\n\n## Wanneer heb je er niets aan?\n\nEen VPN versleutelt alleen het transport. Volgens de Consumentenbond ben je met een VPN nog steeds kwetsbaar voor malware, fraude en de meeste hackpogingen. Een VPN beschermt je niet tegen:\n\n- **Phishing.** Klik je op een link in een nepmail en vul je je gegevens in, dan helpt een VPN niets. Lees hoe je [phishing herkent](/artikel/wat-is-phishing/).\n- **Nepwebshops.** Een VPN ziet niet of een webwinkel betrouwbaar is. Zie onze gids [Nepwebshop herkennen](/artikel/nepwebshop-herkennen/).\n- **Malware en virussen** op je computer of telefoon. Daarvoor heb je updates en een goede beveiliging nodig.\n- **Gestolen wachtwoorden.** Daartegen helpen een [wachtwoordmanager](/artikel/wachtwoordmanager/) en [tweestapsverificatie](/artikel/tweestapsverificatie/).\n- **Volgen door websites.** Ben je ingelogd bij Google, Facebook of een webwinkel, dan weten die nog steeds wie je bent.\n\nThuis is het verstandiger om eerst je eigen netwerk op orde te hebben. Lees hoe je je [wifi-router in 5 stappen beveiligt](/artikel/wifi-router-beveiligen/).\n\n## Is een gratis VPN veilig?\n\nWees voorzichtig met gratis VPN's. Een VPN-dienst kost geld om te draaien, en een gratis aanbieder moet dat ergens anders terugverdienen. Sommige doen dat met advertenties of door gegevens over je surfgedrag te verkopen. Juist dan geef je je verkeer in handen van een partij die je niet kent. Ook de [Universiteit Twente](https://www.utwente.nl/nl/cyber-safety/blogs/het-gevaar-van-onbekende-vpn-providers/) waarschuwt voor de gevaren van onbekende VPN-aanbieders.\n\nGratis VPN's van bekende, betrouwbare aanbieders bestaan wel, maar hebben meestal beperkingen, zoals een datalimiet, minder servers of een lagere snelheid.\n\n## Waar let je op bij het kiezen van een VPN?\n\nAls je een VPN wilt gebruiken, let dan op deze punten:\n\n1. **Bekende aanbieder** met een goede reputatie en een duidelijk privacybeleid. Onafhankelijke tests, zoals die van de [Consumentenbond](https://www.consumentenbond.nl/vpn), helpen bij het kiezen.\n2. **Geen logbeleid** (no-logs): de aanbieder bewaart niet welke sites je bezoekt. Liefst bevestigd door een onafhankelijke audit.\n3. **Apps voor al je apparaten**, met een automatische 'kill switch' die je internet stopt als de VPN-verbinding wegvalt.\n4. **Moderne versleuteling**, zoals WireGuard of OpenVPN.\n5. **Download de app alleen uit de officiële appwinkel** of van de site van de aanbieder. Nep-VPN-apps worden gebruikt om malware te verspreiden.\n\n## Hoe stel je een VPN in?\n\nDe meeste VPN-diensten werken met een eenvoudige app. Zo ga je te werk:\n\n1. Kies een betrouwbare aanbieder en neem een abonnement, of gebruik de VPN die je werkgever je geeft.\n2. Installeer de app op je telefoon, laptop of tablet via de officiële appwinkel.\n3. Log in en kies een server, bij voorkeur in Nederland of een buurland voor de beste snelheid.\n4. Zet in de instellingen 'automatisch verbinden op onbekende wifi' en de kill switch aan.\n5. Controleer na het verbinden of het VPN-symbool in je statusbalk staat.\n\nMerk je dat websites trager laden? Dat is normaal, want je verkeer maakt een omweg via de server van de aanbieder. Kies dan een server dichterbij.\n\n## Waarom zijn zakelijke VPN's vaak doelwit?\n\nVoor bedrijven is een VPN de digitale voordeur waarlangs medewerkers op afstand binnenkomen. Daarom zoeken aanvallers juist daar naar zwakke plekken. Deze week nog bleek dat een [lek in de VPN-functie van Cisco-firewalls](/artikel/cisco-asa-en-ftd-lek-cve-2026-131524-met-score-10-actief-misbruikt/) al sinds november wordt misbruikt. Werk je bij een bedrijf, dan is het belangrijk dat de VPN-apparatuur altijd snel wordt bijgewerkt en dat inloggen alleen kan met tweestapsverificatie.\n\n## Is een VPN legaal?\n\nIn Nederland en België is het gebruik van een VPN legaal. Wat je via een VPN doet, moet natuurlijk wel binnen de wet blijven. Streamingdiensten kunnen in hun voorwaarden verbieden dat je een VPN gebruikt om content uit een ander land te bekijken.",
+  "actions": [
+    "Gebruik thuis vooral een goed beveiligde router; een VPN is daar meestal niet nodig.",
+    "Zet een VPN aan als je openbare wifi gebruikt in de trein, een hotel of een café.",
+    "Kies een bekende aanbieder met een no-logsbeleid en vermijd onbekende gratis VPN's.",
+    "Download VPN-apps alleen uit de officiële appwinkel of van de site van de aanbieder.",
+    "Vertrouw niet alleen op een VPN: blijf alert op phishing en gebruik tweestapsverificatie."
+  ],
+  "faq": [
+    {
+      "q": "Heb ik thuis een VPN nodig?",
+      "a": "Meestal niet. Je thuisnetwerk is beveiligd en de meeste websites versleutelen je verbinding al. Het is belangrijker om je router goed te beveiligen en je apparaten up-to-date te houden."
+    },
+    {
+      "q": "Beschermt een VPN tegen hackers?",
+      "a": "Alleen tegen meekijken op het netwerk, zoals op openbare wifi. Tegen phishing, nepwebshops, malware en gestolen wachtwoorden beschermt een VPN niet."
+    },
+    {
+      "q": "Is een gratis VPN veilig?",
+      "a": "Wees voorzichtig. Onbekende gratis aanbieders verdienen soms geld met advertenties of jouw gegevens. Gratis versies van bekende aanbieders zijn betrouwbaarder, maar hebben vaak een datalimiet of lagere snelheid."
+    },
+    {
+      "q": "Is een VPN legaal in Nederland en België?",
+      "a": "Ja, een VPN gebruiken is legaal. Wat je via de VPN doet moet wel binnen de wet blijven, en streamingdiensten kunnen VPN-gebruik in hun voorwaarden verbieden."
+    },
+    {
+      "q": "Maakt een VPN mij anoniem?",
+      "a": "Niet helemaal. Websites zien het IP-adres van de VPN-server, maar als je bent ingelogd weten ze nog steeds wie je bent. En de VPN-aanbieder kan je verkeer in principe zien."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": [
+      "Firewalls & VPN"
+    ]
+  },
+  "keywords": [
+    "vpn nodig",
+    "wat is een vpn",
+    "gratis vpn veilig",
+    "vpn openbare wifi",
+    "vpn kiezen"
+  ],
+  "image_query": "laptop public wifi cafe",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Consumentenbond",
+      "title": "Veiliger internetten met een VPN",
+      "url": "https://www.consumentenbond.nl/veilig-internetten/veiliger-internetten-met-een-vpn"
+    },
+    {
+      "name": "Consumentenbond",
+      "title": "VPN-diensten vergelijken",
+      "url": "https://www.consumentenbond.nl/vpn"
+    },
+    {
+      "name": "Universiteit Twente",
+      "title": "Het gevaar van onbekende VPN-providers",
+      "url": "https://www.utwente.nl/nl/cyber-safety/blogs/het-gevaar-van-onbekende-vpn-providers/"
+    }
+  ],
+  "published": "2026-12-17T08:26:29+00:00",
+  "model": "redactie"
+}
