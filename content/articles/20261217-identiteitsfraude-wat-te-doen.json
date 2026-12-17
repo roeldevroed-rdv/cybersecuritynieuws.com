@@ -56,7 +56,15 @@
     "iemand misbruikt mijn gegevens"
   ],
   "image_query": "passport identity document",
-  "image": null,
+  "image": {
+    "id": 1143485,
+    "file": "identiteitsfraude-wat-te-doen.jpg",
+    "alt": "Identiteitsfraude: wat moet je doen als iemand je identiteit misbruikt?",
+    "credit": "jackmac34",
+    "credit_url": "https://pixabay.com/users/jackmac34-483877/",
+    "page_url": "https://pixabay.com/photos/buffer-passport-travel-borders-1143485/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
