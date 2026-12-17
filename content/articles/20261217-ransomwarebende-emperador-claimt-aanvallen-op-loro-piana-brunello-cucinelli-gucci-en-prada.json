@@ -1,0 +1,69 @@
+{
+  "id": "20261217-ransomwarebende-emperador-claimt-aanvallen-op-loro-piana-brunello-cucinelli-gucci-en-prada",
+  "slug": "ransomwarebende-emperador-claimt-aanvallen-op-loro-piana-brunello-cucinelli-gucci-en-prada",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Ransomwarebende Emperador claimt aanvallen op Loro Piana, Brunello Cucinelli, Gucci en Prada",
+  "tldr": "De ransomwarebende Emperador zegt data te hebben gestolen bij vier Italiaanse luxemerken en eist samen 1,55 miljoen dollar. Brunello Cucinelli en Loro Piana onderzoeken een mogelijke aanval; Gucci en Prada reageerden niet. Dezelfde groep claimde vorige week de aanval op Nestlé.",
+  "meta_description": "Ransomwarebende Emperador claimt data van Loro Piana, Brunello Cucinelli, Gucci en Prada en eist 1,55 miljoen dollar. Wat is bevestigd en wat niet?",
+  "body": "De Italiaanse luxemerken Brunello Cucinelli en Loro Piana onderzoeken een mogelijke cyberaanval. Aanleiding is een claim van de ransomwarebende **Emperador**, die zegt data te hebben gestolen bij vier grote modehuizen en samen 1,55 miljoen dollar losgeld eist, [meldt The Record](https://therecord.media/italy-fashion-ransomware-cyberattacks). Volgens de bende gaat het ook om Gucci en Prada Group. Die twee hebben nog niet gereageerd.\n\n## Wat is bevestigd?\n\nBrunello Cucinelli ontdekte dinsdag een aanval op een server waarop de website voor beleggers draait. De winkels en interne systemen werken volgens het bedrijf gewoon. De hackers zeggen gegevens te hebben van sollicitaties, zendingen en aanmeldingen voor beleggersberichten. Het bedrijf onderzoekt of dat klopt en werkt samen met de Italiaanse politie.\n\nLoro Piana, onderdeel van LVMH, heeft volgens Reuters nog geen aanwijzingen gevonden dat gevoelige of vertrouwelijke informatie is buitgemaakt. Ook daar draait het bedrijf normaal door.\n\n## Wat claimen de hackers?\n\nEmperador zegt onder meer te beschikken over:\n\n- ruim 5800 accountgegevens van medewerkers van Loro Piana, inclusief versleutelde wachtwoorden;\n- bijna 84.000 gegevens van sollicitanten bij Brunello Cucinelli;\n- gegevens van zo'n 22.000 bezoekers van evenementen van Prada Group;\n- 32.500 accountgegevens van Gucci, inclusief betaalkaartgegevens.\n\nDie claims zijn niet onafhankelijk bevestigd. Ook is onduidelijk of de aanvallen met elkaar samenhangen.\n\n## Wie is Emperador?\n\nEmperador is een relatief nieuwe ransomwaregroep die sinds ten minste augustus actief is en al meer dan zeventig slachtoffers claimde. Volgens Symantec verhuurt de groep haar ransomware aan andere criminelen. De malware versleutelt bestanden, wist back-ups en schakelt beveiliging uit op Windows en Linux. Vorige week eiste Emperador de aanval op [Nestlé](/artikel/nestle-onderzoekt-mogelijke-cyberaanval-hackers-claimen-bijna-een-miljoen-records/) op. Hoe je je als organisatie wapent tegen zulke aanvallen, lees je in [Wat is ransomware?](/artikel/wat-is-ransomware/).",
+  "actions": [
+    "Heb je een account bij een van deze merken: verander je wachtwoord, zeker als je het ook elders gebruikt.",
+    "Controleer je creditcardafschriften op onbekende betalingen en blokkeer je kaart bij twijfel.",
+    "Wees alert op phishing in naam van Gucci, Prada, Loro Piana of Brunello Cucinelli, bijvoorbeeld over bestellingen of sollicitaties.",
+    "Organisaties: bewaar back-ups offline en test regelmatig of je ze kunt terugzetten."
+  ],
+  "faq": [
+    {
+      "q": "Welke modemerken zijn getroffen door Emperador?",
+      "a": "De bende claimt Loro Piana, Brunello Cucinelli, Gucci en Prada Group. Brunello Cucinelli en Loro Piana onderzoeken een mogelijke aanval; Gucci en Prada reageerden niet."
+    },
+    {
+      "q": "Zijn betaalgegevens van klanten gelekt?",
+      "a": "Emperador claimt betaalkaartgegevens van Gucci-accounts, maar dat is niet bevestigd. Gucci heeft niet gereageerd."
+    },
+    {
+      "q": "Wie is Emperador?",
+      "a": "Een ransomwaregroep die sinds ten minste augustus actief is, meer dan zeventig slachtoffers claimde en haar malware verhuurt aan andere criminelen. De groep claimde ook de aanval op Nestlé."
+    }
+  ],
+  "category": "ransomware",
+  "labels": {
+    "regio": [
+      "Europa"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Retail"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Emperador ransomware",
+    "Loro Piana hack",
+    "Brunello Cucinelli cyberaanval",
+    "Gucci datalek",
+    "Prada hack",
+    "luxemerken ransomware"
+  ],
+  "image_query": "luxury fashion store",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Record",
+      "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
+      "url": "https://therecord.media/italy-fashion-ransomware-cyberattacks"
+    }
+  ],
+  "published": "2026-12-17T14:25:41+00:00",
+  "model": "redactie"
+}

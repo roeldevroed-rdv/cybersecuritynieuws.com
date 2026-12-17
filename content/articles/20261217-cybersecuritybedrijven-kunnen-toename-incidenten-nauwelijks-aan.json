@@ -1,0 +1,72 @@
+{
+  "id": "20261217-cybersecuritybedrijven-kunnen-toename-incidenten-nauwelijks-aan",
+  "slug": "cybersecuritybedrijven-kunnen-toename-incidenten-nauwelijks-aan",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Nederlandse cybersecuritybedrijven kunnen stroom aan incidenten nauwelijks aan",
+  "tldr": "Incidentresponsbedrijven in Nederland hebben nauwelijks nog ruimte om nieuwe organisaties te helpen, waarschuwt branchevereniging Cyberveilig Nederland. Ook het NCSC ziet hoge druk: aanvallen die vroeger dagen duurden, gebeuren nu in minuten, mede door AI. Organisaties zonder vaste afspraak met een incidentresponspartij lopen het risico dat niemand ze direct kan helpen.",
+  "meta_description": "Cyberveilig Nederland: incidentresponsbedrijven kunnen de toename van cyberincidenten nauwelijks aan. Wat betekent dat voor jouw organisatie?",
+  "body": "Nederlandse cybersecuritybedrijven kunnen de groei van het aantal beveiligingsincidenten nauwelijks bijbenen. Dat zegt branchevereniging Cyberveilig Nederland, [meldt Security.NL](https://www.security.nl/posting/966327/%27Nederlandse+cybersecuritybedrijven+kunnen+toename+incidenten+nauwelijks+aan%27). Ook het Nationaal Cyber Security Centrum (NCSC) ziet dat incidentresponsbedrijven het zeer druk hebben.\n\n## Waarom is het zo druk?\n\n\"Aanvallen die voorheen dagen duurden, gebeuren nu binnen minuten. Daardoor is er minder tijd om in te grijpen en raken verdedigingsprocessen sneller overbelast\", aldus het NCSC. Volgens Cyberveilig Nederland is de stroom incidenten groot en divers: van CEO-fraude via e-mail en ransomware tot gehackte websites en reserveringssystemen. Daarbij maakt AI aanvallen sneller en complexer, waardoor elk onderzoek meer tijd kost.\n\nHet past in het beeld van deze week. De Autoriteit Persoonsgegevens telde onlangs [ruim 500 datalekken door cyberaanvallen in één week](/artikel/autoriteit-persoonsgegevens-ruim-500-datalekken-door-cyberaanvallen-in-een-week/), en duizenden servers werden gehackt via het [NemesIIS-lek](/artikel/nemesiis-lek-3200-servers-gehackt-ncsc-ga-uit-van-inbraak/).\n\n## Wat betekent dit voor organisaties?\n\nDoor de drukte krijgen klanten met een vast contract, een zogeheten retainer, voorrang. Veel hulpvragen van nieuwe klanten worden afgewezen of doorgeschoven naar volgend jaar. Dat raakt volgens de branchevereniging ook organisaties die onder de Cyberbeveiligingswet vallen. Bovendien zetten bedrijven mensen in die normaal aan preventie werken, waardoor ook het vooraf beveiligen onder druk komt. Bij een groot incident met maatschappelijke impact kan er straks te weinig capaciteit zijn om iedereen op tijd te helpen.\n\nHet NCSC zegt publieke en private partijen bij elkaar te brengen om tot oplossingen te komen. Daarnaast maakte het NCSC vandaag 42 eerder vertrouwelijke Flash-reports openbaar, met informatie over dreigingen en concrete adviezen, onder meer over NemesIIS, [meldt Security.NL](https://www.security.nl/posting/966315/NCSC+maakt+Flash-reports+met+informatie+over+cyberdreigingen+openbaar).\n\n## Wat kun je nu doen?\n\nWacht niet tot het misgaat. Zorg dat je weet wie je belt bij een incident en dat je zelf de eerste stappen kunt zetten. Goede back-ups zijn daarbij je belangrijkste vangnet: lees onze gids [Back-ups maken](/artikel/back-up-maken/).",
+  "actions": [
+    "Maak nu al afspraken met een incidentresponspartij, bijvoorbeeld via een retainercontract, zodat je niet achteraan in de rij staat.",
+    "Stel een incidentplan op: wie belt wie, hoe haal je systemen snel offline en hoe meld je een datalek bij de AP.",
+    "Zorg voor offline back-ups en test of je ze daadwerkelijk kunt terugzetten.",
+    "Lees de openbare Flash-reports van het NCSC en voer de adviezen uit die voor jouw systemen gelden."
+  ],
+  "faq": [
+    {
+      "q": "Waarom kunnen cybersecuritybedrijven de vraag niet aan?",
+      "a": "Het aantal incidenten neemt snel toe en aanvallen worden door AI sneller en complexer. Daardoor kost elk onderzoek meer capaciteit, zeggen Cyberveilig Nederland en het NCSC."
+    },
+    {
+      "q": "Wat is een retainercontract?",
+      "a": "Een vaste afspraak met een incidentresponsbedrijf, zodat het je bij een incident direct helpt. Zulke klanten krijgen nu voorrang op nieuwe klanten."
+    },
+    {
+      "q": "Wat zijn Flash-reports van het NCSC?",
+      "a": "Korte rapporten over actuele dreigingen, kwetsbaarheden en incidenten met concrete adviezen. Het NCSC heeft er 42 openbaar gemaakt, onder meer over NemesIIS."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "Cyberveilig Nederland",
+    "incidentrespons capaciteit",
+    "NCSC Flash-reports",
+    "cyberincidenten toename",
+    "retainer incidentrespons"
+  ],
+  "image_query": "security operations center",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "'Nederlandse cybersecuritybedrijven kunnen toename incidenten nauwelijks aan'",
+      "url": "https://www.security.nl/posting/966327/%27Nederlandse+cybersecuritybedrijven+kunnen+toename+incidenten+nauwelijks+aan%27"
+    },
+    {
+      "name": "Security.NL",
+      "title": "NCSC maakt Flash-reports met informatie over cyberdreigingen openbaar",
+      "url": "https://www.security.nl/posting/966315/NCSC+maakt+Flash-reports+met+informatie+over+cyberdreigingen+openbaar"
+    }
+  ],
+  "published": "2026-12-17T14:25:41+00:00",
+  "model": "redactie"
+}
