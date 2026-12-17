@@ -49,7 +49,15 @@
     "AI-agents"
   ],
   "image_query": "data security laptop",
-  "image": null,
+  "image": {
+    "id": 3233754,
+    "file": "autoriteit-persoonsgegevens-ruim-500-datalekken-door-cyberaanvallen-in-een-week.jpg",
+    "alt": "Autoriteit Persoonsgegevens: ruim 500 datalekken door cyberaanvallen in één week",
+    "credit": "TheDigitalArtist",
+    "credit_url": "https://pixabay.com/users/TheDigitalArtist-202249/",
+    "page_url": "https://pixabay.com/photos/computer-business-gdpr-legislation-3233754/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
