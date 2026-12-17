@@ -51,7 +51,15 @@
     "Redis back-ups gestolen"
   ],
   "image_query": "database server",
-  "image": null,
+  "image": {
+    "id": 2546330,
+    "file": "redis-gehackt-via-github-tokens-back-ups-van-26-klantdatabases-gestolen.jpg",
+    "alt": "Redis gehackt via GitHub-tokens: back-ups van 26 klantdatabases gestolen",
+    "credit": "frabre",
+    "credit_url": "https://pixabay.com/users/frabre-18391/",
+    "page_url": "https://pixabay.com/photos/server-network-computer-2546330/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
