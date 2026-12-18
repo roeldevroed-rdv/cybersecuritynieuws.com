@@ -48,7 +48,15 @@
     "kerstvakantie IT beveiliging"
   ],
   "image_query": "christmas office computer",
-  "image": null,
+  "image": {
+    "id": 6856832,
+    "file": "ncsc-meer-cyberincidenten-door-ai-tools-zo-bereid-je-je-voor-op-de-feestdagen.jpg",
+    "alt": "NCSC ziet meer cyberincidenten door AI-tools: zo bereid je je organisatie voor op de feestdagen",
+    "credit": "Camera-man",
+    "credit_url": "https://pixabay.com/users/Camera-man-16096197/",
+    "page_url": "https://pixabay.com/photos/keyboard-mouse-computer-christmas-6856832/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
