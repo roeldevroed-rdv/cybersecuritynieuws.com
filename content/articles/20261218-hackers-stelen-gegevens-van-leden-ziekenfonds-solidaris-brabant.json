@@ -49,7 +49,15 @@
     "Mijn e-Mut"
   ],
   "image_query": "hospital health insurance",
-  "image": null,
+  "image": {
+    "id": 781422,
+    "file": "hackers-stelen-gegevens-van-leden-ziekenfonds-solidaris-brabant.jpg",
+    "alt": "Hackers stelen gegevens van leden ziekenfonds Solidaris Brabant, ook rijksregisternummers",
+    "credit": "vjohns1580",
+    "credit_url": "https://pixabay.com/users/vjohns1580-765651/",
+    "page_url": "https://pixabay.com/photos/medical-record-health-patient-form-781422/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
