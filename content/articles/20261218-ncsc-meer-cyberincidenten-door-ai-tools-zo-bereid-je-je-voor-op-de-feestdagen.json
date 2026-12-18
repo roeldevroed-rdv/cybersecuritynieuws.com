@@ -1,0 +1,72 @@
+{
+  "id": "20261218-ncsc-meer-cyberincidenten-door-ai-tools-zo-bereid-je-je-voor-op-de-feestdagen",
+  "slug": "ncsc-meer-cyberincidenten-door-ai-tools-zo-bereid-je-je-voor-op-de-feestdagen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "NCSC ziet meer cyberincidenten door AI-tools: zo bereid je je organisatie voor op de feestdagen",
+  "tldr": "Het NCSC ziet een stijgend aantal cyberincidenten in Nederland waarbij aanvallers AI-tools zoals ARTEX inzetten. De aanvalstechnieken blijven hetzelfde, maar snelheid en schaal nemen toe. Voor de feestdagen adviseert het NCSC ongebruikte accounts uit te schakelen, te blijven monitoren, tijdig te patchen en af te spreken wie bereikbaar is bij een incident.",
+  "meta_description": "NCSC: meer cyberincidenten in Nederland door AI-tools zoals ARTEX. Met deze stappen bereid je je organisatie voor op de feestdagen.",
+  "body": "Het Nationaal Cyber Security Centrum (NCSC) ziet een **stijgend aantal cyberincidenten in Nederland waarbij aanvallers AI-tools gebruiken**. Het gaat vooral om frameworks zoals **ARTEX**, een autonoom hulpmiddel voor penetratietests waarmee aanvallers bijna een hele aanval kunnen automatiseren, van verkenning tot het stelen van data. Dat meldt [Security.NL](https://www.security.nl/posting/966597/NCSC+ziet+toename+van+aantal+cyberincidenten+in+Nederland+door+AI-tools). Eerder zag ook de Autoriteit Persoonsgegevens meer datalekken door aanvallen waarbij AI werd ingezet.\n\n## Wat verandert er door AI-aanvallen?\n\n\"Hoewel de aanvalstechnieken grotendeels hetzelfde blijven, veranderen de snelheid en schaal\", aldus het NCSC. AI verlaagt bovendien de drempel: ook minder ervaren aanvallers kunnen nu op grote schaal toeslaan. ARTEX dook eerder op bij [hacks bij Amerikaanse overheidsdiensten](/artikel/hacks-bij-cia-fbi-en-usda-vermoedelijk-door-chinese-hackers-met-ai-tool-artex/), en Nederlandse incidentresponsbedrijven [kunnen de stroom incidenten nauwelijks aan](/artikel/cybersecuritybedrijven-kunnen-toename-incidenten-nauwelijks-aan/).\n\nDe kern van de verdediging blijft volgens het NCSC wel gelijk: **de basis op orde en zicht op afwijkingen**.\n\n## Hoe bereid je je organisatie voor op de feestdagen?\n\nAanvallers slaan graag toe als er weinig mensen werken. Het NCSC adviseert:\n\n1. **Schakel tijdelijke toegang en ongebruikte accounts uit**, bijvoorbeeld van leveranciers of oud-medewerkers.\n2. **Blijf monitoren**, ook tijdens de vakantie.\n3. **Installeer patches op tijd**, vooral op systemen die vanaf internet bereikbaar zijn.\n4. **Zorg voor goede back-ups** en controleer dat je ze kunt terugzetten.\n5. **Spreek af wie bereikbaar is** bij een digitaal incident, inclusief een incidentresponspartij.\n\nDe Australische overheid gaat nog een stap verder en raadt bedrijven aan systemen die niet nodig zijn tijdens de feestdagen **offline te halen**, meldt [Security.NL](https://www.security.nl/posting/966574/Australi%C3%AB+adviseert+bedrijven+om+systemen+tijdens+feestdagen+offline+te+halen). Voor het mkb: vraag je IT-beheerder om vóór de vakantie alle systemen die vanaf internet bereikbaar zijn bij te werken en overbodige systemen los te koppelen.\n\n## Wat betekent dit voor thuisgebruikers?\n\nAI maakt ook phishing overtuigender: foutloze mails, persoonlijke berichten en zelfs nagebootste stemmen. Rond de feestdagen gaan bovendien veel nep-pakketberichten en nep-webshops rond. Lees hoe je [een nepwebshop herkent](/artikel/nepwebshop-herkennen/) en zorg dat je [een back-up](/artikel/back-up-maken/) hebt van je belangrijkste bestanden.",
+  "actions": [
+    "Schakel vóór de feestdagen tijdelijke en ongebruikte accounts uit, ook die van leveranciers.",
+    "Installeer openstaande updates op systemen die vanaf internet bereikbaar zijn.",
+    "Haal systemen die je tijdens de vakantie niet nodig hebt tijdelijk offline.",
+    "Controleer of je back-ups werken en terug te zetten zijn.",
+    "Spreek af wie bereikbaar is bij een incident en zet het nummer van je incidentresponspartij klaar."
+  ],
+  "faq": [
+    {
+      "q": "Wat is ARTEX?",
+      "a": "Een autonoom AI-framework voor penetratietests. Aanvallers misbruiken de AI-agents ervan om grote delen van een aanval te automatiseren, van verkenning tot datadiefstal."
+    },
+    {
+      "q": "Zijn AI-aanvallen anders dan gewone aanvallen?",
+      "a": "Volgens het NCSC blijven de technieken grotendeels hetzelfde, maar nemen snelheid en schaal toe. De basis op orde hebben en afwijkingen snel zien blijft de beste verdediging."
+    },
+    {
+      "q": "Wat moet mijn bedrijf doen voor de feestdagen?",
+      "a": "Ongebruikte accounts uitschakelen, blijven monitoren, tijdig patchen, back-ups controleren en afspreken wie bereikbaar is bij een incident."
+    }
+  ],
+  "category": "ai",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "MKB",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "NCSC AI aanvallen",
+    "ARTEX",
+    "cyberincidenten AI Nederland",
+    "feestdagen cybersecurity",
+    "kerstvakantie IT beveiliging"
+  ],
+  "image_query": "christmas office computer",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "NCSC ziet toename van aantal cyberincidenten in Nederland door AI-tools",
+      "url": "https://www.security.nl/posting/966597/NCSC+ziet+toename+van+aantal+cyberincidenten+in+Nederland+door+AI-tools"
+    },
+    {
+      "name": "Security.NL",
+      "title": "Australië adviseert bedrijven om systemen tijdens feestdagen offline te halen",
+      "url": "https://www.security.nl/posting/966574/Australi%C3%AB+adviseert+bedrijven+om+systemen+tijdens+feestdagen+offline+te+halen"
+    }
+  ],
+  "published": "2026-12-18T16:24:33+00:00",
+  "model": "redactie"
+}
