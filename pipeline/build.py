@@ -376,7 +376,7 @@ def build(config: dict) -> None:
     write_rss(config, arts[:40])
     write_linkedin_feed(config, arts)
     url = config["site"]["url"].rstrip("/")
-    lastmod = {a["url"]: a["published"][:10] for a in arts}
+    lastmod = {a["url"]: (a.get("updated") or a["published"])[:10] for a in arts}
     (DIST / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                       + "".join(f"  <url><loc>{url}{escape(u)}</loc>" + (f"<lastmod>{lastmod[u]}</lastmod>" if u in lastmod else "")
                                                 + "</url>\n" for u in site.urls) + "</urlset>\n")
