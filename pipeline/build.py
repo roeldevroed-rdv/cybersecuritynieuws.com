@@ -12,6 +12,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 import markdown
+import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -308,10 +309,21 @@ def build(config: dict) -> None:
         related = sorted((b for b in arts if b is not a), key=lambda b: (relatedness(a, b), b["dt"]), reverse=True)[:4]
         site.page(a["url"], "article.html", a=a, related=related)
 
+    # Introteksten voor overzichtspagina's (content/intros.yaml): maakt van lijsten echte onderwerppagina's
+    intros_file = ROOT / "content" / "intros.yaml"
+    intros = yaml.safe_load(intros_file.read_text(encoding="utf-8")) if intros_file.exists() else {}
+    by_slug = {a["slug"]: a for a in arts}
+
+    def hub(key: str, fallback: str = "") -> dict:
+        h = intros.get(key) or {}
+        return {"intro": h.get("intro") or fallback,
+                "uitleg_html": markdown.markdown(h["tekst"], extensions=["extra"]) if h.get("tekst") else "",
+                "hub_gidsen": [by_slug[s] for s in h.get("gidsen", []) if s in by_slug]}
+
     for slug, name in config["categories"].items():
-        site.listing(f"/thema/{slug}/", name, by_cat.get(slug, []), kind="Thema")
+        site.listing(f"/thema/{slug}/", name, by_cat.get(slug, []), kind="Thema", **hub(f"thema/{slug}"))
     for label, items in by_label.items():
-        site.listing(f"/label/{label_slug(label)}/", label, items, kind="Label")
+        site.listing(f"/label/{label_slug(label)}/", label, items, kind="Label", **hub(f"label/{label_slug(label)}"))
     site.listing("/actief-misbruikt/", "Actief misbruikt", exploited, kind="Urgent",
                  intro="Kwetsbaarheden die aanvallers nu al misbruiken (bevestigd via de CISA KEV-lijst) en zero-days. Patch deze als eerste.")
     week = [a for a in arts if a["dt"] > datetime.now(timezone.utc) - timedelta(days=7)]
@@ -358,7 +370,7 @@ def build(config: dict) -> None:
         items = [a for a in arts if product_matches(a, p["match"])]
         prod_items.append((p, items))
         site.listing(f"/product/{p['slug']}/", f"Beveiligingsnieuws over {p['name']}", items, kind="Product", onderwerp=p["name"],
-                     intro=f"Alle kwetsbaarheden, updates en incidenten rond {p['name']}, met per bericht wat je moet doen.")
+                     **hub(f"product/{p['slug']}", f"Alle kwetsbaarheden, updates en incidenten rond {p['name']}, met per bericht wat je moet doen."))
     site.page("/producten/", "producten.html", prod_items=prod_items)
     # Ransomware-tracker en Patch Tuesday
     rw = [a for a in arts if a["category"] == "ransomware" or "ransomware" in (a["title"] + " " + " ".join(a.get("keywords", []))).lower()]

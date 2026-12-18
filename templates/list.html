@@ -29,6 +29,18 @@
     {% if intro %}<p class="page-head__intro">{{ intro }}</p>{% endif %}
   </header>
 
+  {% if page_num == 1 and (uitleg_html or hub_gidsen) %}
+  <section class="hub-intro">
+    {% if uitleg_html %}<div class="hub-intro__tekst prose">{{ uitleg_html|safe }}</div>{% endif %}
+    {% if hub_gidsen %}
+    <div class="hub-intro__gidsen">
+      <h2 class="panel__title">Handige gidsen</h2>
+      <ul>{% for g in hub_gidsen %}<li><a href="{{ g.url }}">{{ g.title }}</a></li>{% endfor %}</ul>
+    </div>
+    {% endif %}
+  </section>
+  {% endif %}
+
   {% if items %}
   <div class="cards cards--wide">
     {% for a in items %}{{ card(a) }}{% endfor %}

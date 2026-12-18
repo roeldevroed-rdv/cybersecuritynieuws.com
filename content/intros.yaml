@@ -1,0 +1,369 @@
+# Introteksten voor overzichtspagina's (thema, label, product).
+# intro  = korte inleiding onder de kop + meta-description (140-160 tekens)
+# tekst  = uitleg (markdown) op pagina 1, maakt van de lijst een echte onderwerppagina
+# gidsen = slugs van gidsen die onder de uitleg worden getoond
+# Sleutels: thema/<slug>, label/<slug>, product/<slug>
+
+# ---------- Thema's ----------
+thema/kwetsbaarheden:
+  intro: "Nieuws over kwetsbaarheden en beveiligingsupdates: welke lekken worden misbruikt, welke versies zijn veilig en wat moet je als eerste patchen?"
+  tekst: |
+    Elke week verschijnen er beveiligingsupdates voor software die je dagelijks gebruikt: van Windows en iPhone tot firewalls, vpn's en webservers. Niet elk lek is even urgent. Wij zetten per bericht op een rij **wie geraakt is, of het lek al wordt misbruikt en welke versie veilig is**.
+
+    Berichten met het label **Actief misbruikt** gaan over lekken die volgens de CISA-lijst van misbruikte kwetsbaarheden al in de praktijk worden aangevallen. Die patch je als eerste. Thuis geldt vooral: zet automatische updates aan en herstart je apparaten op tijd.
+  gidsen: [wifi-router-beveiligen, telefoon-computer-gehackt, back-up-maken]
+
+thema/ransomware:
+  intro: "Nieuws over ransomware: welke bendes zijn actief, welke organisaties zijn getroffen en hoe bescherm je je bedrijf tegen gijzelsoftware?"
+  tekst: |
+    Bij ransomware versleutelen criminelen de bestanden en systemen van een organisatie en eisen ze losgeld. Vaak stelen ze eerst gegevens, zodat ze ook kunnen dreigen met publicatie. Ziekenhuizen, gemeenten, scholen en mkb-bedrijven zijn regelmatig het doelwit.
+
+    Hier lees je welke bendes actief zijn, hoe ze binnenkomen en wat getroffen organisaties hebben geleerd. De belangrijkste verdediging blijft hetzelfde: **updates op tijd installeren, tweestapsverificatie op alle accounts en back-ups die aanvallers niet kunnen bereiken**.
+  gidsen: [wat-is-ransomware, back-up-maken, tweestapsverificatie]
+
+thema/datalekken:
+  intro: "Nieuws over datalekken in Nederland, België en daarbuiten: welke gegevens zijn gelekt, wie is getroffen en wat moet je nu doen?"
+  tekst: |
+    Bij een datalek komen persoonsgegevens in verkeerde handen: namen, adressen, e-mailadressen, BSN- of rijksregisternummers, soms ook wachtwoorden of medische gegevens. Vaak gebeurt dat niet bij het bedrijf zelf, maar bij een leverancier.
+
+    Na een datalek volgt bijna altijd **phishing**: criminelen gebruiken de gestolen gegevens om geloofwaardige nepberichten te sturen. Daarom staat bij elk bericht wat je moet doen als je getroffen bent, en waar je extra op moet letten.
+  gidsen: [datalek-wat-nu, wachtwoord-gelekt-checken, identiteitsfraude-wat-te-doen]
+
+thema/aanvallen:
+  intro: "Nieuws over cyberaanvallen en malware: hacks bij bedrijven en overheden, spionage, spyware en nieuwe aanvalstechnieken, met concreet advies."
+  tekst: |
+    Cyberaanvallen komen in veel vormen: van criminelen die een bedrijf platleggen tot statelijke hackers die spioneren, en van malware op je computer tot spyware op je telefoon. Hier lees je welke aanvallen er spelen, hoe de aanvallers binnenkwamen en wie het doelwit was.
+
+    Bij elk bericht staat wat het voor jou betekent: als thuisgebruiker, als ondernemer of als IT-beheerder. Twijfel je of je zelf getroffen bent? Lees dan de signalen dat je apparaat gehackt is.
+  gidsen: [telefoon-computer-gehackt, account-gehackt, vpn-nodig]
+
+thema/phishing:
+  intro: "Nieuws over phishing, oplichting en digitale fraude: de nieuwste nepmails, sms'jes en WhatsApp-trucs, en hoe je voorkomt dat je erin trapt."
+  tekst: |
+    Phishing is de meest voorkomende vorm van online oplichting: nepberichten die je naar een valse website lokken, om een betaling vragen of je laten bellen met een 'medewerker'. In 2026 kreeg de Fraudehelpdesk er veel meer meldingen over dan het jaar ervoor, vaak in combinatie met gegevens uit datalekken.
+
+    Hier lees je welke trucs nu rondgaan, zodat je ze herkent voordat je erin trapt. De vaste regel: **klik niet op links in onverwachte berichten, maar ga zelf naar de app of website, en bel bij twijfel zelf een nummer dat je al kende**.
+  gidsen: [wat-is-phishing, nepmail-bank-herkennen, whatsapp-fraude-hoi-mam, sms-phishing-smishing]
+
+thema/overheid:
+  intro: "Nieuws over overheid, wetgeving en beleid rond cybersecurity: NIS2, privacy, toezicht en wat nieuwe regels betekenen voor jou en je organisatie."
+  tekst: |
+    Overheden spelen een steeds grotere rol in cybersecurity: met wetten zoals de NIS2-richtlijn, met toezicht door privacytoezichthouders en met waarschuwingen van het NCSC in Nederland en het Centrum voor Cybersecurity België.
+
+    Hier lees je welke regels eraan komen, welke boetes en uitspraken er zijn, en hoe overheden zelf worden getroffen door aanvallen. Steeds met de vraag: wat betekent dit in de praktijk voor burgers en organisaties?
+  gidsen: [datalek-wat-nu, ceo-fraude-factuurfraude-herkennen]
+
+thema/ai:
+  intro: "Nieuws over AI en security: hoe criminelen AI gebruiken voor phishing en hacks, nagebootste stemmen, en lekken in AI-tools en chatbots."
+  tekst: |
+    Kunstmatige intelligentie verandert cybersecurity aan twee kanten. Criminelen gebruiken AI voor foutloze phishingmails, nagebootste stemmen en geautomatiseerde aanvallen. Tegelijk zitten er zelf lekken in AI-tools, chatbots en de platforms waarop ze draaien.
+
+    Hier lees je wat er speelt en wat het voor jou betekent. Een belangrijke les: de oude tip 'let op taalfouten' werkt steeds minder. Controleer verzoeken daarom altijd via een tweede kanaal, zeker als er geld of inloggegevens mee gemoeid zijn.
+  gidsen: [ceo-fraude-factuurfraude-herkennen, wat-is-phishing]
+
+thema/markt:
+  intro: "Marktnieuws uit de cybersecuritywereld: overnames, investeringen, lanceringen en leiderschapswissels bij securitybedrijven, neutraal en zonder reclame."
+  tekst: |
+    De cybersecuritymarkt beweegt snel: bedrijven worden overgenomen, krijgen nieuwe investeringen of brengen grote nieuwe diensten uit. Hier volg je de belangrijkste ontwikkelingen bij securityleveranciers, neutraal en zonder reclame.
+
+    Wil je weten wie een bepaalde leverancier is en wat die doet? In onze bedrijfsprofielen lees je per bedrijf de achtergrond, de belangrijkste producten en recente ontwikkelingen.
+  gidsen: [crowdstrike-wie-zijn-ze-en-wat-doen-ze, palo-alto-networks-wie-zijn-ze-en-wat-doen-ze, sentinelone-wie-zijn-ze-en-wat-doen-ze]
+
+# ---------- Labels: regio ----------
+label/nederland:
+  intro: "Cybersecuritynieuws uit Nederland: hacks, datalekken en oplichting bij Nederlandse bedrijven en overheden, met advies wat je zelf moet doen."
+  tekst: |
+    Alle berichten over Nederland op één plek: datalekken bij bedrijven waar je klant bent, aanvallen op gemeenten, scholen en zorginstellingen, waarschuwingen van het NCSC en de Fraudehelpdesk, en oplichtingstrucs die nu in Nederland rondgaan.
+
+    Ben je slachtoffer van oplichting? Bel direct je bank, doe aangifte bij de politie via 0900-8844 en meld het bij de Fraudehelpdesk.
+  gidsen: [datalek-wat-nu, nepmail-bank-herkennen, whatsapp-fraude-hoi-mam]
+
+label/belgie:
+  intro: "Cybersecuritynieuws uit België: datalekken met rijksregisternummers, aanvallen op Belgische organisaties en waarschuwingen van Safeonweb en het CCB."
+  tekst: |
+    Alle berichten over België op één plek: datalekken bij Belgische bedrijven en ziekenfondsen, aanvallen op overheden en waarschuwingen van Safeonweb en het Centrum voor Cybersecurity België.
+
+    Na lekken met rijksregisternummers volgt vaak phishing in naam van banken, ziekenfondsen of de overheid. Verdachte berichten stuur je door naar verdacht@safeonweb.be.
+  gidsen: [datalek-wat-nu, identiteitsfraude-wat-te-doen, wat-is-phishing]
+
+label/europa:
+  intro: "Cybersecuritynieuws uit Europa: aanvallen en datalekken in andere EU-landen, Europese wetgeving en internationale operaties tegen cybercriminelen."
+  tekst: |
+    Veel aanvallen stoppen niet bij de grens. Hier lees je over hacks en datalekken in andere Europese landen, Europese regels zoals NIS2 en internationale acties van politie en justitie tegen cybercriminelen.
+
+    Ook als een incident niet in Nederland of België speelt, kan het jou raken: bijvoorbeeld als je klant bent van een Europees bedrijf of als criminelen dezelfde truc ook hier gaan gebruiken.
+  gidsen: [datalek-wat-nu, wat-is-ransomware]
+
+label/wereld:
+  intro: "Internationaal cybersecuritynieuws: grote hacks, lekken bij wereldwijde softwaremakers en aanvallen die ook Nederlandse en Belgische gebruikers raken."
+  tekst: |
+    De software die je gebruikt komt vaak uit de VS of Azië, en aanvallen op grote internationale bedrijven raken ook Nederlandse en Belgische klanten. Hier lees je het belangrijkste internationale securitynieuws, met steeds de vraag wat het voor jou betekent.
+  gidsen: [telefoon-computer-gehackt, wachtwoord-gelekt-checken]
+
+# ---------- Labels: doelgroep ----------
+label/thuisgebruiker:
+  intro: "Cybersecuritynieuws voor thuisgebruikers: oplichting, datalekken en updates voor je telefoon en computer, in gewone taal en met concrete tips."
+  tekst: |
+    Je hoeft geen IT-expert te zijn om je online goed te beschermen. Hier vind je alle berichten die gewone gebruikers raken: nieuwe oplichtingstrucs, datalekken bij bedrijven waar je klant bent, en updates die je telefoon, computer of router nodig heeft.
+
+    Drie dingen leveren het meeste op: **tweestapsverificatie aanzetten, een wachtwoordmanager gebruiken en updates direct installeren**.
+  gidsen: [tweestapsverificatie, wachtwoordmanager, wat-is-phishing, back-up-maken]
+
+label/mkb:
+  intro: "Cybersecuritynieuws voor het mkb: aanvallen, fraude en lekken die kleine en middelgrote bedrijven raken, met praktische maatregelen zonder vakjargon."
+  tekst: |
+    Kleine en middelgrote bedrijven zijn een geliefd doelwit: weinig tijd voor IT, maar wel geld en klantgegevens. Hier lees je over ransomware, factuurfraude, lekken in veelgebruikte software en datalekken bij leveranciers.
+
+    Begin bij de basis: **tweestapsverificatie op alle accounts, updates op tijd, back-ups die losstaan van je netwerk en een vaste terugbelregel voor betalingen**.
+  gidsen: [ceo-fraude-factuurfraude-herkennen, back-up-maken, wat-is-ransomware, tweestapsverificatie]
+
+label/grote-organisaties:
+  intro: "Cybersecuritynieuws voor grote organisaties: gerichte aanvallen, ransomware, statelijke hackers en kwetsbaarheden in bedrijfssystemen."
+  tekst: |
+    Grote organisaties hebben te maken met gerichte aanvallen: ransomwarebendes, statelijke hackers en aanvallen via leveranciers. Hier lees je welke incidenten er spelen, hoe aanvallers binnenkwamen en welke lessen andere organisaties eruit trokken.
+  gidsen: [wat-is-ransomware, ceo-fraude-factuurfraude-herkennen]
+
+label/it-beheerders:
+  intro: "Cybersecuritynieuws voor IT-beheerders: kritieke lekken, actief misbruikte kwetsbaarheden en patches, met veilige versies en tijdelijke maatregelen."
+  tekst: |
+    Voor beheerders telt vooral: wat moet ik vandaag patchen? Bij elk bericht staan de getroffen producten, de veilige versies en, waar beschikbaar, tijdelijke maatregelen als updaten nog niet kan.
+
+    Lekken met het label **Actief misbruikt** staan op de CISA-lijst van kwetsbaarheden die al worden aangevallen. Die verdienen voorrang, zeker bij systemen die vanaf internet bereikbaar zijn, zoals firewalls, vpn's en webservers.
+  gidsen: [wat-is-ransomware, back-up-maken, vpn-nodig]
+
+# ---------- Labels: sector ----------
+label/zorg:
+  intro: "Cybersecuritynieuws uit de zorg: datalekken bij ziekenhuizen, ziekenfondsen en zorginstellingen, en wat patiënten moeten doen na een lek."
+  tekst: |
+    Zorgorganisaties beheren zeer gevoelige gegevens en zijn daarom een aantrekkelijk doelwit. Hier lees je over aanvallen en datalekken bij ziekenhuizen, zorginstellingen, ziekenfondsen en hun leveranciers.
+
+    Ben je patiënt of lid van een getroffen organisatie? Wees extra alert op berichten die zogenaamd van je zorgverlener, verzekeraar of ziekenfonds komen.
+  gidsen: [datalek-wat-nu, identiteitsfraude-wat-te-doen, wat-is-phishing]
+
+label/onderwijs:
+  intro: "Cybersecuritynieuws uit het onderwijs: aanvallen op universiteiten, hogescholen en scholen, datalekken bij onderwijsleveranciers en spionage."
+  tekst: |
+    Universiteiten en scholen zijn open organisaties met veel gebruikers en waardevolle kennis. Daardoor zijn ze doelwit van zowel criminelen als statelijke hackers. Hier lees je over aanvallen, datalekken bij onderwijsleveranciers en wat studenten, ouders en medewerkers moeten doen.
+  gidsen: [wat-is-phishing, tweestapsverificatie]
+
+label/overheid:
+  intro: "Cybersecuritynieuws over de overheid: aanvallen op gemeenten en ministeries, datalekken bij overheidsdiensten en waarschuwingen van NCSC en CCB."
+  tekst: |
+    Gemeenten, ministeries en uitvoeringsorganisaties worden regelmatig aangevallen. Tegelijk misbruiken oplichters de naam van de Belastingdienst, DigiD en andere overheidsdiensten. Hier lees je beide kanten: aanvallen op de overheid en oplichting in naam van de overheid.
+  gidsen: [sms-phishing-smishing, wat-is-phishing, veilige-kopie-identiteitsbewijs]
+
+label/financieel:
+  intro: "Cybersecuritynieuws uit de financiële sector: bankfraude, crypto-diefstal, datalekken bij financiële dienstverleners en uitspraken van Kifid."
+  tekst: |
+    Banken, betaalbedrijven en cryptoplatforms zijn een logisch doelwit voor criminelen. Hier lees je over aanvallen op financiële dienstverleners, bankhelpdeskfraude, crypto-diefstal en uitspraken over wie opdraait voor de schade.
+
+    Een bank vraagt nooit om je pincode, codes of om geld over te maken naar een 'veilige rekening'. Krijg je zo'n verzoek: ophangen en zelf je bank bellen.
+  gidsen: [nep-bankmedewerker-telefoonfraude, nepmail-bank-herkennen]
+
+label/industrie-en-ot:
+  intro: "Cybersecuritynieuws over industrie en OT: kwetsbaarheden in industriële systemen, aanvallen op fabrieken en vitale infrastructuur."
+  tekst: |
+    Industriële besturingssystemen (OT) sturen fabrieken, pompen, koelinstallaties en energienetten aan. Een aanval kan daar fysieke gevolgen hebben. Hier lees je over kwetsbaarheden in industriële software en apparatuur en over aanvallen op de maakindustrie.
+
+    De belangrijkste les keert steeds terug: **industriële systemen horen niet direct aan internet te hangen**.
+  gidsen: [wat-is-ransomware, back-up-maken]
+
+label/retail:
+  intro: "Cybersecuritynieuws uit de retail: datalekken bij winkels en webshops, aanvallen op kassasystemen en cadeaukaarten, en phishing in naam van merken."
+  tekst: |
+    Winkels en webshops bewaren gegevens van miljoenen klanten. Een aanval kan kassa's, webshops of cadeaukaarten platleggen, en na een datalek volgen vaak nepberichten in naam van het merk. Hier lees je wat er speelt en waar je als klant op moet letten.
+  gidsen: [nepwebshop-herkennen, datalek-wat-nu]
+
+label/telecom:
+  intro: "Cybersecuritynieuws uit de telecom: datalekken bij providers, aanvallen op netwerken en phishing in naam van telecombedrijven."
+  tekst: |
+    Telecomproviders kennen je naam, adres, telefoonnummer en vaak ook je rekeningnummer. Een datalek bij een provider is daarom goud waard voor oplichters. Hier lees je over aanvallen op providers en netwerken, en welke nepberichten daarna rondgaan.
+  gidsen: [datalek-wat-nu, sms-phishing-smishing]
+
+label/energie:
+  intro: "Cybersecuritynieuws uit de energiesector: aanvallen op energiebedrijven en netbeheerders, en oplichting rond zonnepanelen en thuisbatterijen."
+  tekst: |
+    Energiebedrijven en netbeheerders zijn vitale infrastructuur en daarom een doelwit voor zowel criminelen als statelijke hackers. Daarnaast spelen oplichters in op zonnepanelen, thuisbatterijen en energiecontracten. Hier lees je beide kanten.
+  gidsen: [wat-is-phishing, wat-is-ransomware]
+
+# ---------- Labels: technologie ----------
+label/microsoft:
+  intro: "Beveiligingsnieuws over Microsoft: Windows-lekken, Patch Tuesday, Exchange, Microsoft 365 en Azure, met wat je moet installeren."
+  tekst: |
+    Microsoft-software draait op de meeste computers en servers, en lekken erin worden snel misbruikt. Elke tweede dinsdag van de maand verschijnt Patch Tuesday; daarnaast komen er soms noodpatches. Hier lees je welke lekken er spelen en welke updates je als eerste installeert.
+  gidsen: [tweestapsverificatie, telefoon-computer-gehackt]
+
+label/apple:
+  intro: "Beveiligingsnieuws over Apple: lekken in iPhone, iPad en Mac, beveiligingsupdates voor iOS en macOS en oplichting in naam van Apple."
+  tekst: |
+    Ook Apple-apparaten zijn niet immuun voor lekken: Apple brengt regelmatig updates uit, soms voor zero-days die al worden misbruikt. Hier lees je welke updates belangrijk zijn. Tip: zet automatische updates aan via Instellingen > Algemeen > Software-update.
+  gidsen: [telefoon-computer-gehackt, instagram-facebook-account-gehackt]
+
+label/android:
+  intro: "Beveiligingsnieuws over Android: lekken, maandelijkse updates, malafide apps en malware op Android-telefoons, met tips om veilig te blijven."
+  tekst: |
+    Android-telefoons krijgen maandelijkse beveiligingsupdates, maar niet elk toestel krijgt ze even lang. Daarnaast duiken er regelmatig malafide apps en malware op. Hier lees je wat er speelt en hoe je je telefoon veilig houdt: installeer apps alleen uit de Play Store en update zodra het kan.
+  gidsen: [telefoon-computer-gehackt, sms-phishing-smishing]
+
+label/google:
+  intro: "Beveiligingsnieuws over Google: lekken in Chrome, Gmail en Google-diensten, zero-days en phishing die je Google-account probeert over te nemen."
+  tekst: |
+    Chrome is de meest gebruikte browser en dus een geliefd doelwit; Google brengt regelmatig noodupdates uit voor zero-days. Daarnaast proberen oplichters Google-accounts over te nemen. Hier lees je wat er speelt en hoe je je account beschermt.
+  gidsen: [tweestapsverificatie, account-gehackt]
+
+label/linux:
+  intro: "Beveiligingsnieuws over Linux: kernellekken, kwetsbaarheden in veelgebruikte serversoftware en distributies, met veilige versies."
+  tekst: |
+    Linux draait op de meeste webservers, in de cloud en in veel apparaten zoals routers. Hier lees je over lekken in de kernel en in veelgebruikte serversoftware, met de versies waarin ze zijn opgelost.
+  gidsen: [wifi-router-beveiligen, back-up-maken]
+
+label/cloud:
+  intro: "Beveiligingsnieuws over cloud en virtualisatie: lekken in cloudplatforms en VMware, misconfiguraties en aanvallen via gestolen toegangssleutels."
+  tekst: |
+    Steeds meer organisaties draaien hun systemen in de cloud of op gevirtualiseerde servers. Hier lees je over lekken in cloudplatforms en virtualisatiesoftware, gelekte toegangssleutels en aanvallen via cloudleveranciers.
+  gidsen: [tweestapsverificatie, back-up-maken]
+
+label/firewalls-en-vpn:
+  intro: "Beveiligingsnieuws over firewalls en vpn's: kritieke lekken in Cisco, Fortinet, Palo Alto, Ivanti en SonicWall, en welke versies veilig zijn."
+  tekst: |
+    Firewalls en vpn-servers staan aan de rand van het netwerk en zijn vanaf internet bereikbaar. Daardoor zijn lekken erin extra gevaarlijk en worden ze vaak binnen dagen misbruikt, ook door ransomwarebendes. Hier lees je welke lekken er spelen en welke versies veilig zijn.
+  gidsen: [vpn-nodig, wat-is-ransomware]
+
+label/browsers:
+  intro: "Beveiligingsnieuws over browsers: lekken en updates voor Chrome, Firefox, Edge en Safari, zero-days en kwaadaardige extensies."
+  tekst: |
+    Je browser is je venster op internet en daarmee een belangrijk doelwit. Hier lees je over lekken en noodupdates voor Chrome, Firefox, Edge en Safari, en over kwaadaardige extensies. Tip: herstart je browser regelmatig, zodat updates ook echt worden geïnstalleerd.
+  gidsen: [nepwebshop-herkennen, wat-is-phishing]
+
+label/crypto:
+  intro: "Nieuws over crypto en security: hacks bij cryptoplatforms, diefstal van crypto, nep-beleggingsplatforms en oplichting met cryptomunten."
+  tekst: |
+    Cryptomunten trekken criminelen aan: van hacks bij exchanges tot nep-beleggingsplatforms en advertenties met bekende Nederlanders. Hier lees je wat er speelt. Vuistregel: beleg nooit via een advertentie of iemand die jou benadert.
+  gidsen: [wat-is-phishing, identiteitsfraude-wat-te-doen]
+
+label/open-source:
+  intro: "Beveiligingsnieuws over open source: lekken in veelgebruikte bibliotheken en tools, besmette pakketten en aanvallen via de softwareketen."
+  tekst: |
+    Bijna alle software bevat open-sourceonderdelen. Een lek in een veelgebruikte bibliotheek of een besmet pakket kan daardoor duizenden toepassingen tegelijk raken. Hier lees je over kwetsbaarheden in open-sourcesoftware en aanvallen via de softwareketen.
+  gidsen: [wachtwoordmanager, back-up-maken]
+
+# ---------- Producten ----------
+product/microsoft:
+  intro: "Alle beveiligingsnieuws over Microsoft: Windows, Exchange, Microsoft 365, Azure en Entra, met per lek welke update je moet installeren."
+  tekst: |
+    Op deze pagina staat al ons nieuws over Microsoft-producten: lekken in Windows, Exchange, SharePoint, Microsoft 365, Azure en Entra ID, de maandelijkse Patch Tuesday en noodpatches. Bij elk bericht lees je of het lek al wordt misbruikt en welke update het oplost.
+  gidsen: [microsoft-security-wie-zijn-ze-en-wat-doen-ze, tweestapsverificatie]
+
+product/apple:
+  intro: "Alle beveiligingsnieuws over Apple: lekken en updates voor iPhone, iPad, Mac en Safari, zero-days en oplichting in naam van Apple."
+  tekst: |
+    Al ons nieuws over Apple op één plek: beveiligingsupdates voor iOS, iPadOS, macOS en Safari, zero-days die al worden misbruikt en oplichting via nepberichten van 'Apple'. Bij elk bericht staat welke versie veilig is.
+  gidsen: [telefoon-computer-gehackt, instagram-facebook-account-gehackt]
+
+product/google:
+  intro: "Alle beveiligingsnieuws over Google: Chrome-updates, Android-lekken, Gmail en Google-accounts, met per bericht wat je moet doen."
+  tekst: |
+    Al ons nieuws over Google-producten: noodupdates voor Chrome, maandelijkse Android-updates, aanvallen op Gmail- en Google-accounts en lekken in Google-diensten. Bij elk bericht lees je welke versie veilig is.
+  gidsen: [tweestapsverificatie, account-gehackt]
+
+product/whatsapp:
+  intro: "Alle nieuws over WhatsApp en security: oplichting, overgenomen accounts, nep-betaalverzoeken en nieuwe beveiligingsfuncties van WhatsApp."
+  tekst: |
+    WhatsApp is in Nederland en België een van de belangrijkste kanalen voor oplichting geworden: van 'Hoi mam'-fraude tot nep-betaalverzoeken na een boeking en overgenomen accounts. Hier lees je welke trucs nu rondgaan en hoe je je account beschermt. Geef nooit je verificatiecode door en zet tweestapsverificatie aan.
+  gidsen: [whatsapp-fraude-hoi-mam, account-gehackt, tweestapsverificatie]
+
+product/cisco:
+  intro: "Alle beveiligingsnieuws over Cisco: lekken in firewalls (ASA, FTD), routers, switches en IOS XE, met veilige versies en misbruikstatus."
+  tekst: |
+    Cisco-apparatuur staat in veel bedrijfsnetwerken, vaak direct aan internet. Lekken in Cisco-firewalls en -routers worden daarom regelmatig misbruikt. Hier lees je welke lekken er spelen, of ze al worden aangevallen en welke versie veilig is.
+  gidsen: [vpn-nodig, wat-is-ransomware]
+
+product/fortinet:
+  intro: "Alle beveiligingsnieuws over Fortinet: lekken in FortiGate, FortiOS, FortiWeb en andere producten, met veilige versies en misbruikstatus."
+  tekst: |
+    Fortinet-firewalls en -vpn's worden veel gebruikt, ook in het mkb. Lekken erin worden vaak snel misbruikt. Hier lees je welke kwetsbaarheden er spelen en welke versies veilig zijn.
+  gidsen: [fortinet-wie-zijn-ze-en-wat-doen-ze, vpn-nodig]
+
+product/palo-alto:
+  intro: "Alle beveiligingsnieuws over Palo Alto Networks: lekken in PAN-OS en GlobalProtect, updates en marktnieuws over de securityleverancier."
+  tekst: |
+    Palo Alto Networks maakt firewalls en securitysoftware voor grote organisaties. Hier lees je over lekken in PAN-OS en GlobalProtect, welke versies veilig zijn, en over overnames en andere ontwikkelingen bij het bedrijf.
+  gidsen: [palo-alto-networks-wie-zijn-ze-en-wat-doen-ze, vpn-nodig]
+
+product/ivanti:
+  intro: "Alle beveiligingsnieuws over Ivanti: lekken in Connect Secure, Policy Secure, EPMM en andere producten, met veilige versies en misbruikstatus."
+  tekst: |
+    Ivanti maakt onder meer vpn- en beheersoftware die veel bij overheden en bedrijven wordt gebruikt. Lekken in Ivanti-producten zijn de afgelopen jaren vaak misbruikt. Hier lees je welke kwetsbaarheden er spelen en wat je moet doen.
+  gidsen: [vpn-nodig, wat-is-ransomware]
+
+product/citrix:
+  intro: "Alle beveiligingsnieuws over Citrix: lekken in NetScaler ADC en Gateway, misbruik door aanvallers en welke versies je moet installeren."
+  tekst: |
+    Citrix NetScaler wordt veel gebruikt om medewerkers op afstand toegang te geven. Lekken erin geven aanvallers soms direct toegang tot het bedrijfsnetwerk. Hier lees je welke kwetsbaarheden er spelen en welke versies veilig zijn.
+  gidsen: [vpn-nodig, wat-is-ransomware]
+
+product/vmware:
+  intro: "Alle beveiligingsnieuws over VMware: lekken in ESXi, vCenter, Workstation en Fusion, VM-escapes en misbruik door ransomwarebendes."
+  tekst: |
+    VMware-software draait in veel datacenters. Ransomwarebendes richten zich er graag op, omdat ze met één aanval veel servers tegelijk kunnen versleutelen. Hier lees je welke lekken er spelen in ESXi, vCenter, Workstation en Fusion, en welke builds veilig zijn.
+  gidsen: [wat-is-ransomware, back-up-maken]
+
+product/linux:
+  intro: "Alle beveiligingsnieuws over Linux: kernellekken, kwetsbaarheden in distributies en serversoftware, en welke updates je moet installeren."
+  tekst: |
+    Al ons nieuws over Linux op één plek: lekken in de kernel, in distributies en in veelgebruikte serversoftware. Bij elk bericht staat welke versie het lek oplost.
+  gidsen: [back-up-maken, wifi-router-beveiligen]
+
+product/mozilla:
+  intro: "Alle beveiligingsnieuws over Mozilla: lekken en updates voor Firefox en Thunderbird, zero-days en wat je moet installeren."
+  tekst: |
+    Mozilla brengt regelmatig beveiligingsupdates uit voor Firefox en Thunderbird, soms als noodupdate voor een lek dat al wordt misbruikt. Hier lees je welke updates belangrijk zijn. Firefox werkt zichzelf normaal automatisch bij; herstart de browser om de update te voltooien.
+  gidsen: [wat-is-phishing, nepwebshop-herkennen]
+
+product/connectwise:
+  intro: "Alle beveiligingsnieuws over ConnectWise: lekken in ScreenConnect en andere beheersoftware, misbruik door aanvallers en veilige versies."
+  tekst: |
+    ConnectWise maakt software waarmee IT-dienstverleners systemen op afstand beheren, zoals ScreenConnect. Een lek daarin kan aanvallers toegang geven tot veel klanten tegelijk. Hier lees je welke kwetsbaarheden er spelen en wat je moet doen.
+  gidsen: [wat-is-ransomware, tweestapsverificatie]
+
+product/hpe:
+  intro: "Alle beveiligingsnieuws over HPE: lekken in Aruba-netwerkapparatuur, servers en beheersoftware van Hewlett Packard Enterprise."
+  tekst: |
+    Hewlett Packard Enterprise (HPE) maakt servers, opslag en via Aruba netwerkapparatuur. Hier lees je over beveiligingslekken in HPE- en Aruba-producten en welke updates je moet installeren.
+  gidsen: [wifi-router-beveiligen, vpn-nodig]
+
+product/crowdstrike:
+  intro: "Alle nieuws over CrowdStrike: ontwikkelingen bij de securityleverancier, de Falcon-producten, overnames en onderzoek naar aanvallers."
+  tekst: |
+    CrowdStrike is een van de grootste leveranciers van endpointbeveiliging. Hier lees je het nieuws over het bedrijf en zijn Falcon-platform, en de onderzoeken die CrowdStrike publiceert over aanvallers en hun technieken.
+  gidsen: [crowdstrike-wie-zijn-ze-en-wat-doen-ze]
+
+product/sentinelone:
+  intro: "Alle nieuws over SentinelOne: ontwikkelingen bij de securityleverancier, de Singularity-producten, overnames en onderzoek naar aanvallers."
+  tekst: |
+    SentinelOne levert endpoint- en cloudbeveiliging met veel nadruk op automatische detectie. Hier lees je het nieuws over het bedrijf, zijn producten en de onderzoeken van zijn onderzoeksteam.
+  gidsen: [sentinelone-wie-zijn-ze-en-wat-doen-ze]
+
+product/arctic-wolf:
+  intro: "Alle nieuws over Arctic Wolf: ontwikkelingen bij de aanbieder van managed detection and response, overnames en onderzoek naar aanvallen."
+  tekst: |
+    Arctic Wolf levert beveiliging als dienst, met een team dat dag en nacht meekijkt (managed detection and response). Hier lees je het nieuws over het bedrijf, zijn diensten en zijn onderzoek naar aanvallen.
+  gidsen: [arctic-wolf-wie-zijn-ze-en-wat-doen-ze]
+
+product/check-point:
+  intro: "Alle nieuws over Check Point: lekken in Check Point-firewalls en -vpn's, updates, overnames en onderzoek van Check Point Research."
+  tekst: |
+    Check Point maakt firewalls en securitysoftware en publiceert via Check Point Research veel onderzoek naar aanvallen. Hier lees je over lekken in Check Point-producten en over ontwikkelingen bij het bedrijf.
+  gidsen: [check-point-wie-zijn-ze-en-wat-doen-ze, vpn-nodig]
+
+product/sophos:
+  intro: "Alle nieuws over Sophos: lekken in Sophos-firewalls, updates, ontwikkelingen bij de securityleverancier en onderzoek naar ransomware."
+  tekst: |
+    Sophos levert firewalls, endpointbeveiliging en beheerde diensten, vooral aan het mkb. Hier lees je over lekken in Sophos-producten, ontwikkelingen bij het bedrijf en zijn onderzoek naar ransomware.
+  gidsen: [sophos-wie-zijn-ze-en-wat-doen-ze, wat-is-ransomware]
+
+product/eset:
+  intro: "Alle nieuws over ESET: ontwikkelingen bij de Europese securityleverancier, zijn antivirusproducten en onderzoek naar malware en spionage."
+  tekst: |
+    ESET is een Europese maker van antivirus- en endpointbeveiliging en publiceert veel onderzoek naar malware en spionagecampagnes. Hier lees je het nieuws over het bedrijf en zijn onderzoeken.
+  gidsen: [eset-wie-zijn-ze-en-wat-doen-ze]

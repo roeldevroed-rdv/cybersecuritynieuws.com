@@ -609,3 +609,12 @@ main { padding: 24px 0 64px; min-height: 60vh; }
 
 /* Voorpagina: gidsen en interviews als eigen blokken */
 .home-extra { margin-top: 48px; }
+
+/* Introductie op overzichtspagina's (thema, label, product) */
+.hub-intro { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 24px; margin: 0 0 28px; padding: 20px 22px; border: 1px solid var(--line, rgba(127,127,127,.2)); border-radius: 12px; }
+.hub-intro__tekst p { margin: 0 0 12px; max-width: 70ch; }
+.hub-intro__tekst p:last-child { margin-bottom: 0; }
+.hub-intro__gidsen ul { list-style: none; margin: 8px 0 0; padding: 0; }
+.hub-intro__gidsen li { margin: 0 0 8px; }
+.hub-intro__gidsen a { font-weight: 600; }
+@media (max-width: 760px) { .hub-intro { grid-template-columns: 1fr; padding: 16px; } }
