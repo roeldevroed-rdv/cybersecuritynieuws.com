@@ -49,7 +49,15 @@
     "MyMinfin cyberaanval"
   ],
   "image_query": "belgium government building",
-  "image": null,
+  "image": {
+    "id": 3595351,
+    "file": "hack-bij-fod-financien-gegevens-van-600000-belgen-gestolen.jpg",
+    "alt": "Hack bij FOD Financiën: gegevens van 600.000 Belgen gestolen, bij 27.000 ook rekeningnummers",
+    "credit": "dimitrisvetsikas1969",
+    "credit_url": "https://pixabay.com/users/dimitrisvetsikas1969-1857980/",
+    "page_url": "https://pixabay.com/photos/belgium-brussels-european-commission-3595351/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
