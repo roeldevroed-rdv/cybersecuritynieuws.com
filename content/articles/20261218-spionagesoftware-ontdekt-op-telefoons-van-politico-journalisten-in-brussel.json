@@ -45,7 +45,15 @@
     "telefoon spyware"
   ],
   "image_query": "smartphone security",
-  "image": null,
+  "image": {
+    "id": 2765707,
+    "file": "spionagesoftware-ontdekt-op-telefoons-van-politico-journalisten-in-brussel.jpg",
+    "alt": "Spionagesoftware ontdekt op telefoons van twee Politico-journalisten in Brussel",
+    "credit": "BiljaST",
+    "credit_url": "https://pixabay.com/users/BiljaST-2868488/",
+    "page_url": "https://pixabay.com/photos/cyber-security-smartphone-cell-phone-2765707/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

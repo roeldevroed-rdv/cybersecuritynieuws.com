@@ -49,7 +49,15 @@
     "Keycloak update"
   ],
   "image_query": "login password security",
-  "image": null,
+  "image": {
+    "id": 2904774,
+    "file": "kritiek-lek-in-keycloak-laat-aanvaller-inloggen-als-elke-gebruiker.jpg",
+    "alt": "Kritiek lek in Keycloak laat aanvaller inloggen als elke gebruiker, ook beheerders",
+    "credit": "geralt",
+    "credit_url": "https://pixabay.com/users/geralt-9301/",
+    "page_url": "https://pixabay.com/photos/fingerprint-unlock-network-man-2904774/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": false,
