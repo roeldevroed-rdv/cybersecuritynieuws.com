@@ -47,7 +47,15 @@
     "KNVB app offline"
   ],
   "image_query": "football field grass",
-  "image": null,
+  "image": {
+    "id": 2778583,
+    "file": "cyberincident-bij-sportlink-knvb-meldt-datalek-apps-sportbonden-offline.jpg",
+    "alt": "Cyberincident bij Sportlink: KNVB meldt datalek, apps van sportbonden offline",
+    "credit": "derJani",
+    "credit_url": "https://pixabay.com/users/derJani-451098/",
+    "page_url": "https://pixabay.com/photos/football-grass-ball-green-grass-2778583/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
