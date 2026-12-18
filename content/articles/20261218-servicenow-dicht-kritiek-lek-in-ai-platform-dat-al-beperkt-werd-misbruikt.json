@@ -1,0 +1,75 @@
+{
+  "id": "20261218-servicenow-dicht-kritiek-lek-in-ai-platform-dat-al-beperkt-werd-misbruikt",
+  "slug": "servicenow-dicht-kritiek-lek-in-ai-platform-dat-al-beperkt-werd-misbruikt",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "ServiceNow dicht kritiek lek in AI Platform dat al beperkt werd misbruikt",
+  "tldr": "ServiceNow heeft drie lekken in zijn AI Platform gedicht, waaronder het kritieke CVE-2026-138442 (score 9,3). Een aanvaller kan daarmee zonder in te loggen uit de scriptsandbox breken en code uitvoeren. Volgens ServiceNow is het lek vóór de patch al beperkt misbruikt. Klanten met een eigen of afwijkende release moeten snel updaten.",
+  "meta_description": "ServiceNow dicht kritiek lek CVE-2026-138442 (score 9,3) in zijn AI Platform, dat al beperkt werd misbruikt. Controleer je release en installeer de patch.",
+  "body": "ServiceNow heeft updates uitgebracht voor drie kwetsbaarheden in het **ServiceNow AI Platform**, waaronder één kritiek lek, [meldt The Hacker News](https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html). Het gaat om **CVE-2026-138442** met een CVSS-score van 9,3.\n\n## Wat is het probleem?\n\nServiceNow is een platform waarmee veel grote organisaties hun IT-servicedesk, HR-processen en andere workflows regelen. Het lek maakt het mogelijk om uit de zogeheten scriptsandbox te breken: de afgeschermde omgeving waarin scripts op het platform draaien. Een aanvaller hoeft daarvoor niet in te loggen en kan vervolgens willekeurige code uitvoeren op de getroffen omgeving.\n\nIn de officiële CVE-beschrijving schrijft ServiceNow dat het **beperkt misbruik** van het lek heeft gezien voordat het werd verholpen. Wanneer de aanvallen begonnen en hoeveel klanten zijn getroffen, heeft het bedrijf niet gezegd. Niet alle bronnen zijn het daarover eens: [SecurityOnline](https://securityonline.info/servicenow-sandbox-escape-cve-2026-138442/) meldt dat er nog geen bevestigd misbruik is. Op de lijst van actief misbruikte lekken van CISA staat het lek nog niet.\n\n## Welke versies zijn veilig?\n\nVolgens de berichtgeving zit de oplossing onder meer in Zurich Patch 12a, Australia Patch 5b en Brazil Patch 2 en nieuwer. De precieze versies verschillen per release, dus controleer het beveiligingsadvies van ServiceNow voor jouw omgeving. ServiceNow werkt de cloudomgevingen van klanten meestal zelf bij, maar organisaties met een afwijkend upgradeschema of een eigen installatie moeten zelf in actie komen.\n\nIn dezelfde update dichtte ServiceNow ook CVE-2026-129922 en CVE-2026-133518, een minder ernstig lek in de toegangscontrole.\n\n## Waarom is dit belangrijk?\n\nIn een ServiceNow-omgeving staan vaak gevoelige gegevens van medewerkers en klanten, plus koppelingen met andere systemen. Een aanvaller die daar code kan uitvoeren, kan die gegevens inzien of de koppelingen misbruiken. Dat incidentresponsbedrijven het momenteel erg druk hebben, maakt snel patchen extra belangrijk: lees ons bericht over de [krapte bij incidentrespons](/artikel/cybersecuritybedrijven-kunnen-toename-incidenten-nauwelijks-aan/).",
+  "actions": [
+    "Controleer in het beveiligingsadvies van ServiceNow of jouw release en patchniveau de oplossing voor CVE-2026-138442 bevat.",
+    "Plan de upgrade direct in als je instance nog niet is bijgewerkt, ook voor test- en ontwikkelomgevingen.",
+    "Controleer logs op ongebruikelijke scriptactiviteit en onbekende accounts of integraties.",
+    "Beperk waar mogelijk wie de instance vanaf internet kan bereiken."
+  ],
+  "faq": [
+    {
+      "q": "Wat is CVE-2026-138442?",
+      "a": "Een kritiek lek (score 9,3) in het ServiceNow AI Platform waarmee een aanvaller zonder in te loggen uit de scriptsandbox kan breken en code kan uitvoeren."
+    },
+    {
+      "q": "Wordt het ServiceNow-lek misbruikt?",
+      "a": "Volgens ServiceNow is het lek vóór de patch al beperkt misbruikt. Details zijn niet bekendgemaakt, en het staat nog niet op de KEV-lijst van CISA."
+    },
+    {
+      "q": "Moet ik als ServiceNow-klant zelf iets doen?",
+      "a": "Controleer of je release de oplossing bevat. ServiceNow werkt veel omgevingen zelf bij, maar met een afwijkend upgradeschema moet je zelf updaten."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "ServiceNow lek",
+    "CVE-2026-138442",
+    "ServiceNow AI Platform",
+    "sandbox escape",
+    "ServiceNow patch december"
+  ],
+  "image_query": "office servers",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": true,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-138442"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Hacker News",
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+    },
+    {
+      "name": "SecurityOnline",
+      "title": "ServiceNow Dec 2026 Fixes 3 Flaws, RCE CVE-2026-138442",
+      "url": "https://securityonline.info/servicenow-sandbox-escape-cve-2026-138442/"
+    }
+  ],
+  "published": "2026-12-18T06:25:28+00:00",
+  "model": "redactie"
+}

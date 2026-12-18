@@ -1,0 +1,76 @@
+{
+  "id": "20261218-sonicwall-waarschuwt-voor-aanvalspogingen-op-kritiek-lek-in-sma-1000",
+  "slug": "sonicwall-waarschuwt-voor-aanvalspogingen-op-kritiek-lek-in-sma-1000",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "SonicWall waarschuwt voor aanvalspogingen op kritiek lek in SMA 1000-vpn",
+  "tldr": "SonicWall heeft een kritiek lek (CVE-2026-152654, score 9,8) gedicht in de beheer-API van SMA 1000-apparaten voor veilige thuiswerktoegang. Een aanvaller kan zonder in te loggen de configuratie lezen en beveiligingsinstellingen wijzigen. SonicWall ziet aanvalspogingen, maar nog geen bevestigde inbraken. Update naar firmware 12.4.3-04052.",
+  "meta_description": "SonicWall ziet aanvalspogingen op kritiek SMA 1000-lek CVE-2026-152654 (score 9,8). Update naar firmware 12.4.3-04052 en scherm de beheerinterface af.",
+  "body": "SonicWall heeft een kritieke kwetsbaarheid gedicht in zijn **SMA 1000**-apparaten, die organisaties gebruiken om medewerkers veilig op afstand te laten inloggen. Het bedrijf is op de hoogte van pogingen om het lek te misbruiken, [meldt The Hacker News](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html).\n\n## Wat is het probleem?\n\nHet lek, **CVE-2026-152654**, heeft een CVSS-score van 9,8. Het zit in de REST-API van de beheerconsole. Een aanvaller die de beheerinterface kan bereiken, kan zonder in te loggen de configuratie van het apparaat uitlezen en beveiligingsinstellingen aanpassen, staat in het [beveiligingsadvies van SonicWall](https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024).\n\nGetroffen zijn de modellen 6210, 7210 en 8200v met firmware 12.4.3-03670 (platform-hotfix) en ouder. Versie 12.4.3-04052 en nieuwer verhelpt het probleem. Apparaten met firmware 12.5 zijn volgens SonicWall niet kwetsbaar.\n\n## Wordt het lek al misbruikt?\n\nSonicWall zegt aanvalspogingen te zien, maar heeft nog geen bewijs dat systemen van klanten daadwerkelijk zijn binnengedrongen. Toch is haast geboden. Apparaten voor externe toegang zijn een geliefd doelwit: deze week werd ook een [kritiek lek in Cisco-firewalls](/artikel/cisco-asa-en-ftd-lek-cve-2026-131524-met-score-10-actief-misbruikt/) actief misbruikt. Wie de configuratie van zo'n apparaat kan wijzigen, kan in het ergste geval de deur naar het hele bedrijfsnetwerk openzetten.\n\n## Wat als je niet direct kunt updaten?\n\nSonicWall adviseert de beheertoegang te beperken tot vertrouwde beheernetwerken, SSH alleen toe te staan vanaf specifieke beheeradressen en te controleren of er geslaagde verzoeken op de beheer-API zijn vanaf onbekende adressen. Lees in onze gids [Heb je een VPN nodig?](/artikel/vpn-nodig/) waarom zakelijke vpn-apparaten zo vaak doelwit zijn.",
+  "actions": [
+    "Werk SMA 1000-apparaten (6210, 7210, 8200v) bij naar firmware 12.4.3-04052 of nieuwer, of naar 12.5.",
+    "Maak de beheerinterface niet bereikbaar vanaf internet en beperk SSH tot vaste beheeradressen.",
+    "Controleer logs op geslaagde beheer-API-verzoeken vanaf onbekende adressen en op onverwachte configuratiewijzigingen.",
+    "Vervang wachtwoorden en sleutels die in de configuratie staan als je sporen van misbruik vindt."
+  ],
+  "faq": [
+    {
+      "q": "Welke SonicWall-apparaten zijn kwetsbaar?",
+      "a": "SMA 1000-modellen 6210, 7210 en 8200v met firmware 12.4.3-03670 (platform-hotfix) en ouder. Versie 12.5 is volgens SonicWall niet kwetsbaar."
+    },
+    {
+      "q": "Wordt CVE-2026-152654 misbruikt?",
+      "a": "SonicWall ziet aanvalspogingen, maar heeft nog geen bevestigde inbraken bij klanten."
+    },
+    {
+      "q": "Wat kan een aanvaller met dit lek?",
+      "a": "Zonder in te loggen de configuratie van het apparaat uitlezen en beveiligingsinstellingen wijzigen, als hij de beheerinterface kan bereiken."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "MKB",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": [
+      "Firewalls & VPN"
+    ]
+  },
+  "keywords": [
+    "SonicWall SMA 1000",
+    "CVE-2026-152654",
+    "SonicWall lek",
+    "SMA 1000 update",
+    "vpn lek"
+  ],
+  "image_query": "network firewall",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-152654"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Hacker News",
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+    },
+    {
+      "name": "SonicWall",
+      "title": "Security Advisory SNWLID-2026-0024",
+      "url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024"
+    }
+  ],
+  "published": "2026-12-18T06:25:28+00:00",
+  "model": "redactie"
+}
