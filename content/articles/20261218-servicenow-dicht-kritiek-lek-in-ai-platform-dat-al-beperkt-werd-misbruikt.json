@@ -49,7 +49,15 @@
     "ServiceNow patch december"
   ],
   "image_query": "office servers",
-  "image": null,
+  "image": {
+    "id": 4605834,
+    "file": "servicenow-dicht-kritiek-lek-in-ai-platform-dat-al-beperkt-werd-misbruikt.jpg",
+    "alt": "ServiceNow dicht kritiek lek in AI Platform dat al beperkt werd misbruikt",
+    "credit": "kevinandthepup",
+    "credit_url": "https://pixabay.com/users/kevinandthepup-14173621/",
+    "page_url": "https://pixabay.com/photos/proxy-proxy-server-free-proxy-4605834/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": true,
   "patch_available": true,

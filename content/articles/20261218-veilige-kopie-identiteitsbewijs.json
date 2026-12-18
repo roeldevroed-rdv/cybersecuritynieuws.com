@@ -56,7 +56,15 @@
     "moet ik kopie ID geven"
   ],
   "image_query": "passport document",
-  "image": null,
+  "image": {
+    "id": 2642170,
+    "file": "veilige-kopie-identiteitsbewijs.jpg",
+    "alt": "Veilige kopie van je identiteitsbewijs maken: zo doe je dat",
+    "credit": "cytis",
+    "credit_url": "https://pixabay.com/users/cytis-1661754/",
+    "page_url": "https://pixabay.com/photos/passport-flag-travel-visa-2642170/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
