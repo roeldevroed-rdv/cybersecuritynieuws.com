@@ -1,0 +1,71 @@
+{
+  "id": "20261218-cyberincident-bij-sportlink-knvb-meldt-datalek-apps-sportbonden-offline",
+  "slug": "cyberincident-bij-sportlink-knvb-meldt-datalek-apps-sportbonden-offline",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Cyberincident bij Sportlink: KNVB meldt datalek, apps van sportbonden offline",
+  "tldr": "Sportlink, de ICT-leverancier van onder meer de KNVB, de korfbal-, handbal- en zwembond, is getroffen door een cyberincident. Onbevoegden probeerden bij een klein aantal clubs persoonsgegevens te bemachtigen. De KNVB spreekt van een datalek, maar zegt niet welke gegevens zijn gelekt. Apps van meerdere bonden zijn uit voorzorg offline.",
+  "meta_description": "Cyberincident bij Sportlink: KNVB meldt een datalek en apps van sportbonden zijn offline. Wat is er bekend en waar moeten leden van sportclubs op letten?",
+  "body": "Sportlink, het platform waarop Nederlandse sportbonden hun ledenadministratie en wedstrijden regelen, is getroffen door een cyberincident. Volgens het bedrijf hebben onbevoegden geprobeerd via de systemen persoonsgegevens te bemachtigen bij een klein aantal sportclubs, meldt de [NOS](https://nos.nl/l/2644556). De KNVB zegt dat het incident bij de voetbalbond tot een datalek heeft geleid.\n\n## Welke sportbonden en apps zijn getroffen?\n\nSportlink heeft uit voorzorg systemen offline gehaald. Daardoor zijn applicaties van onder meer de **KNVB**, de **korfbalbond**, de **handbalbond**, de **waterpolo- en zwembond** en de **Belgische hockeybond** tijdelijk niet bereikbaar. Volgens Sportlink onderzoekt een team van specialisten de aard en omvang van het incident, en zijn er extra maatregelen genomen om verdere toegang te voorkomen. Alle aangesloten bonden zijn geïnformeerd.\n\n## Zijn mijn gegevens als sporter gelekt?\n\nDat is nog niet duidelijk, en de berichten spreken elkaar deels tegen. De KNVB meldt een datalek, maar zegt niet welke gegevens zijn uitgelekt; betrokkenen van wie gegevens zijn gelekt, krijgen bericht. [NU.nl](https://www.nu.nl/voetbal/6420383/datalek-bij-ict-leverancier-van-grote-sportbonden-we-betreuren-dit-zeer.html) schrijft dat er voor zover bekend geen persoonsgegevens zijn gestolen. De korfbalbond meldt dat het incident voor zover bekend geen gevolgen had voor de gegevens van zijn leden.\n\nHet is de tweede keer in korte tijd dat de ledenadministratie van sportclubs wordt geraakt: in november lekten al gegevens via een [hack bij AllUnited](/artikel/datalek-allunited-raakt-honderden-sportclubs/), een ander ledensysteem voor sportverenigingen.\n\n## Waar moet je nu op letten?\n\nDe KNVB roept leden op om extra alert te zijn op verdachte mails, sms'jes en telefoontjes. Oplichters gebruiken nieuws over een datalek graag als aanleiding: een bericht 'van je club' of 'van de bond' over een contributie die niet is betaald, een boete of het 'controleren' van je gegevens. Betaal of log nooit in via een link in zo'n bericht, maar neem zelf contact op met je club. In onze gidsen lees je [hoe je sms-phishing herkent](/artikel/sms-phishing-smishing/) en [wat je doet na een datalek](/artikel/datalek-wat-nu/).",
+  "actions": [
+    "Lid van een voetbal-, korfbal-, handbal- of zwemclub? Wees extra alert op mails, sms'jes en telefoontjes over je club of bond.",
+    "Betaal geen contributie of boetes via een link in een onverwacht bericht; check het bij je club zelf.",
+    "Log alleen in op apps en sites van je bond via de officiële app of website, niet via een link.",
+    "Krijg je bericht dat jouw gegevens zijn gelekt? Lees goed welke gegevens het zijn en blijf daar de komende maanden alert op."
+  ],
+  "faq": [
+    {
+      "q": "Wat is Sportlink?",
+      "a": "Sportlink is een ICT-leverancier waarop sportbonden zoals de KNVB en de korfbal-, handbal- en zwembond hun ledenadministratie en de organisatie van wedstrijden regelen."
+    },
+    {
+      "q": "Zijn er gegevens van sporters gestolen?",
+      "a": "Dat is nog onduidelijk. De KNVB spreekt van een datalek maar noemt niet welke gegevens. Volgens NU.nl zijn er voor zover bekend geen persoonsgegevens gestolen. Betrokkenen krijgen bericht."
+    },
+    {
+      "q": "Waarom werken de apps van mijn sportbond niet?",
+      "a": "Sportlink heeft uit voorzorg systemen offline gehaald. Daardoor zijn applicaties van onder meer de KNVB en de korfbal-, handbal- en zwembond tijdelijk niet bereikbaar."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "Sportlink cyberincident",
+    "KNVB datalek",
+    "Sportlink hack",
+    "sportbond datalek",
+    "KNVB app offline"
+  ],
+  "image_query": "football field grass",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NOS",
+      "title": "'Cyberincident' treft platform met gegevens van amateursporters, leidt tot datalek KNVB",
+      "url": "https://nos.nl/l/2644556"
+    },
+    {
+      "name": "NU.nl",
+      "title": "Datalek bij ICT-leverancier van grote sportbonden: 'We betreuren dit zeer'",
+      "url": "https://www.nu.nl/voetbal/6420383/datalek-bij-ict-leverancier-van-grote-sportbonden-we-betreuren-dit-zeer.html"
+    }
+  ],
+  "published": "2026-12-18T20:24:31+00:00",
+  "model": "redactie"
+}
