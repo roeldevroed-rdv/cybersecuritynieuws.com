@@ -57,7 +57,15 @@
     "Fraudehelpdesk cijfers 2026"
   ],
   "image_query": "smartphone scam warning",
-  "image": null,
+  "image": {
+    "id": 763731,
+    "file": "oplichtingstrucs-2026.jpg",
+    "alt": "Top 10 oplichtingstrucs van 2026: zo herken je ze",
+    "credit": "Firmbee",
+    "credit_url": "https://pixabay.com/users/Firmbee-663163/",
+    "page_url": "https://pixabay.com/photos/social-media-facebook-smartphone-763731/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
