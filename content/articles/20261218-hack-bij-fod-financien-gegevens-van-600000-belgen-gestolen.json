@@ -1,0 +1,81 @@
+{
+  "id": "20261218-hack-bij-fod-financien-gegevens-van-600000-belgen-gestolen",
+  "slug": "hack-bij-fod-financien-gegevens-van-600000-belgen-gestolen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Hack bij FOD Financiën: gegevens van 600.000 Belgen gestolen, bij 27.000 ook rekeningnummers",
+  "tldr": "Hackers hebben bij de Belgische FOD Financiën persoonsgegevens van ongeveer 600.000 mensen buitgemaakt. Bij de meesten gaat het om naam en postcode, maar in zo'n 27.000 oudere dossiers zaten ook adressen en bankrekeningnummers. Getroffen Belgen krijgen bericht via hun eBox. Verwacht gerichte phishing in naam van de belastingdienst.",
+  "meta_description": "Hack bij FOD Financiën: persoonsgegevens van 600.000 Belgen gestolen, bij 27.000 ook rekeningnummers. Wat is er gelekt en hoe herken je de phishing die volgt?",
+  "body": "De Belgische Federale Overheidsdienst (FOD) Financiën is gehackt. Daarbij zijn persoonsgegevens van ongeveer 600.000 Belgen gestolen, meldt [Tweakers](https://tweakers.net/nieuws/255816/hackers-stelen-persoonsgegevens-van-600000-belgen-via-fod-financien.html). Bij een kleinere groep van zo'n 27.000 mensen hebben de aanvallers ook adressen en bankrekeningnummers buitgemaakt. Getroffen mensen worden persoonlijk ingelicht.\n\n## Welke gegevens zijn gestolen bij FOD Financiën?\n\nBij het grootste deel van de 600.000 getroffen Belgen gaat het om **naam en postcode**. Volgens de berichtgeving beschikten de aanvallers vaak al over rijksregisternummers, waarmee ze de gegevens aan elkaar konden koppelen. In ongeveer **27.000 oudere dossiers**, van vóór medio 2020, zaten ook **adressen en bankrekeningnummers**, schrijft onder meer [Nieuws.nl](https://nieuws.nl/buitenland/gegevens-van-600000-belgen-op-straat-na-hack-bij-belastingdienst).\n\nDe FOD zegt de inbraak te hebben ontdekt en het wegsluizen van gegevens direct te hebben gestopt. Het Centrum voor Cybersecurity België (CCB), de Gegevensbeschermingsautoriteit en de federale politie zijn ingelicht. Wie achter de aanval zit en hoe de aanvallers binnenkwamen, is niet bekend. Eind oktober lagen MyMinfin en andere onlinediensten van de FOD al eens plat na een cyberaanval; of beide incidenten met elkaar te maken hebben, is niet bevestigd.\n\n## Kunnen oplichters nu bij mijn bankrekening?\n\nNee, niet rechtstreeks. Volgens de FOD geven de gestolen gegevens op zichzelf geen toegang tot bankrekeningen, itsme of je identiteitskaart. Het grootste risico is **gerichte phishing**: een mail, sms of telefoontje 'van Financiën' of 'van je bank' waarin oplichters je naam, adres of zelfs je rekeningnummer noemen. Daardoor lijkt het bericht extra echt.\n\nLet vooral op berichten over een belastingteruggave, een openstaande schuld of een 'controle' van je gegevens. De FOD waarschuwt al langer voor [valse eBox-meldingen](https://fin.belgium.be/nl/news/let-op-voor-valse-ebox-meldingen-naam-van-de-fod-financien) die naar nagemaakte inlogpagina's leiden. Kort geleden werden ook bij [ziekenfonds Solidaris Brabant](/artikel/hackers-stelen-gegevens-van-leden-ziekenfonds-solidaris-brabant/) en [AG Insurance](/artikel/datalek-bij-ag-insurance-ook-rekening-en-rijksregisternummers-gelekt/) rekening- en rijksregisternummers buitgemaakt.\n\n## Hoe weet ik of ik getroffen ben?\n\nGetroffen Belgen krijgen een persoonlijk bericht. Volgens de berichtgeving gebeurt dat vanaf maandag via hun **eBox**, de officiële digitale brievenbus van de overheid. Open je eBox altijd zelf via de officiële website of app, nooit via een link in een mail of sms. In onze gids [Datalek: wat nu?](/artikel/datalek-wat-nu/) lees je wat je na een datalek kunt doen, en in [Identiteitsfraude: wat te doen?](/artikel/identiteitsfraude-wat-te-doen/) hoe je misbruik van je gegevens herkent.",
+  "actions": [
+    "Wacht op het officiële bericht in je eBox en open de eBox zelf via de officiële site of app, niet via een link.",
+    "Wees extra alert op mails, sms'jes en telefoontjes 'van Financiën' of 'van je bank', ook als je naam of rekeningnummer erin staat.",
+    "Klik niet op links over belastingteruggaven of schulden en geef nooit codes of je pincode door.",
+    "Controleer de komende maanden je bankafschriften en meld verdachte afschrijvingen meteen bij je bank.",
+    "Ontvang je een verdacht bericht? Stuur het door naar verdacht@safeonweb.be."
+  ],
+  "faq": [
+    {
+      "q": "Welke gegevens zijn gestolen bij de hack op FOD Financiën?",
+      "a": "Bij de meeste van de ongeveer 600.000 getroffen Belgen gaat het om naam en postcode. In zo'n 27.000 oudere dossiers, van vóór medio 2020, zaten ook adressen en bankrekeningnummers."
+    },
+    {
+      "q": "Kunnen hackers met deze gegevens bij mijn bankrekening?",
+      "a": "Volgens de FOD niet rechtstreeks: de gegevens geven op zichzelf geen toegang tot bankrekeningen, itsme of je identiteitskaart. Het risico is gerichte phishing waarin oplichters je echte gegevens gebruiken."
+    },
+    {
+      "q": "Hoe hoor ik of ik getroffen ben?",
+      "a": "Getroffen mensen worden persoonlijk ingelicht, volgens de berichtgeving vanaf maandag via hun eBox. Open je eBox altijd zelf via de officiële site of app."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "FOD Financiën hack",
+    "FOD Financiën datalek",
+    "600.000 Belgen gegevens gestolen",
+    "eBox phishing",
+    "MyMinfin cyberaanval"
+  ],
+  "image_query": "belgium government building",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Tweakers",
+      "title": "Hackers stelen persoonsgegevens van 600.000 Belgen via FOD Financiën",
+      "url": "https://tweakers.net/nieuws/255816/hackers-stelen-persoonsgegevens-van-600000-belgen-via-fod-financien.html"
+    },
+    {
+      "name": "Nieuws.nl (ANP)",
+      "title": "Gegevens van 600.000 Belgen op straat na hack bij belastingdienst",
+      "url": "https://nieuws.nl/buitenland/gegevens-van-600000-belgen-op-straat-na-hack-bij-belastingdienst"
+    },
+    {
+      "name": "FOD Financiën",
+      "title": "Let op voor valse eBox-meldingen in naam van de FOD Financiën",
+      "url": "https://fin.belgium.be/nl/news/let-op-voor-valse-ebox-meldingen-naam-van-de-fod-financien"
+    }
+  ],
+  "published": "2026-12-18T18:25:01+00:00",
+  "model": "redactie",
+  "ig_title": "Hack bij FOD Financiën: gegevens van 600.000 Belgen gestolen",
+  "ig_highlight": "600.000 Belgen",
+  "instagram": true
+}
