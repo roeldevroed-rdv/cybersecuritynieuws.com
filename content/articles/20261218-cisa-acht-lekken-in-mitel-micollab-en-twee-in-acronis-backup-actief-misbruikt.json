@@ -46,7 +46,15 @@
     "MiVoice kwetsbaarheid"
   ],
   "image_query": "office telephone network",
-  "image": null,
+  "image": {
+    "id": 3994018,
+    "file": "cisa-acht-lekken-in-mitel-micollab-en-twee-in-acronis-backup-actief-misbruikt.jpg",
+    "alt": "CISA: acht lekken in Mitel MiCollab en twee in Acronis Backup actief misbruikt",
+    "credit": "geralt",
+    "credit_url": "https://pixabay.com/users/geralt-9301/",
+    "page_url": "https://pixabay.com/photos/contact-team-office-business-3994018/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": false,
