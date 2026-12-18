@@ -1,0 +1,78 @@
+{
+  "id": "20261218-vmware-dicht-kritieke-lekken-waarmee-aanvaller-uit-virtuele-machine-breekt",
+  "slug": "vmware-dicht-kritieke-lekken-waarmee-aanvaller-uit-virtuele-machine-breekt",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "VMware dicht kritieke lekken waarmee een aanvaller uit een virtuele machine breekt",
+  "tldr": "Broadcom heeft updates uitgebracht voor VMware ESX, Workstation, Fusion en vCenter. Drie lekken krijgen de score 9,3: een aanvaller met beheerdersrechten in een virtuele machine kan daarmee code uitvoeren op de host. Er is geen misbruik bekend. Workstation en Fusion 26H2 verhelpen de kritieke lekken.",
+  "meta_description": "VMware dicht kritieke lekken in ESX, Workstation, Fusion en vCenter waarmee een aanvaller uit een virtuele machine breekt. Welke versies zijn veilig?",
+  "body": "Broadcom heeft beveiligingsupdates uitgebracht voor **VMware ESX, vCenter, Workstation en Fusion**. De ernstigste lekken maken een zogeheten *VM escape* mogelijk: een aanvaller die beheerdersrechten heeft binnen een virtuele machine, kan code uitvoeren op het **hostsysteem** eronder, zonder dat een gebruiker iets hoeft te doen. Dat meldt het [NCSC](https://advisories.ncsc.nl/advisory?id=NCSC-2026-0590), dat het risico inschat als middel/hoog. Volgens Broadcom worden de lekken nog niet misbruikt.\n\n## Welke VMware-lekken zijn kritiek?\n\nIn totaal gaat het om een reeks van twaalf tot dertien lekken; [The Hacker News](https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html) spreekt van dertien, het NCSC telt er twaalf in de reeks CVE-2026-149556 tot en met CVE-2026-149567. Drie krijgen de hoogste score van 9,3:\n\n- **CVE-2026-149556:** een geheugenfout in de virtuele SVGA-grafische adapter van ESX, Workstation en Fusion. Alleen te misbruiken als **3D-versnelling** aanstaat voor de virtuele machine.\n- **CVE-2026-149557:** een heapoverflow in de functie voor gedeelde mappen (9PFS) van Workstation en Fusion. Die functie staat standaard uit.\n- **CVE-2026-149558:** schrijven buiten het toegewezen geheugen bij virtuele machines met een **VMXNET3**-netwerkkaart, in Workstation en Fusion.\n\nDe overige lekken, onder meer in vCenter en Remote Console, zijn minder ernstig.\n\n## Waarom is een VM escape gevaarlijk?\n\nVirtuele machines zijn juist bedoeld om systemen van elkaar te scheiden. Breekt een aanvaller daaruit, dan kan hij vanaf één overgenomen server bij de host en daarmee bij alle andere virtuele machines komen. Ransomwarebendes richten zich daarom graag op VMware-omgevingen: deze week nog bleek dat ze [een oud lek in VMware Tools misbruiken](/artikel/ransomwarebendes-misbruiken-oud-lek-in-vmware-tools-cve-2023-20867/). Eind november dichtte VMware ook al [23 lekken, waaronder een kritiek vCenter-lek](/artikel/vmware-dicht-23-lekken-waaronder-kritiek-vcenter-lek/).\n\n## Welke versies zijn veilig?\n\nVoor ESX is het SVGA-lek verholpen in de builds ESXi80U3m-25926933, ESXi-9.0.2.0200-25953133 en ESXi-9.1.2.0-25946735. **Workstation en Fusion 26H2** verhelpen alle drie de kritieke lekken.",
+  "actions": [
+    "Installeer de nieuwste ESXi-build en update Workstation en Fusion naar versie 26H2.",
+    "Kun je niet direct updaten? Zet 3D-versnelling uit in virtuele machines die dat niet nodig hebben.",
+    "Laat gedeelde mappen (9PFS) uitgeschakeld als je ze niet gebruikt.",
+    "Werk ook vCenter bij volgens het advies van Broadcom.",
+    "Beperk wie beheerdersrechten heeft binnen virtuele machines."
+  ],
+  "faq": [
+    {
+      "q": "Worden de nieuwe VMware-lekken al misbruikt?",
+      "a": "Nee, volgens Broadcom is er geen misbruik bekend. Omdat VMware-omgevingen populair zijn bij ransomwarebendes, is snel updaten wel verstandig."
+    },
+    {
+      "q": "Wat is een VM escape?",
+      "a": "Een aanval waarbij iemand vanuit een virtuele machine code uitvoert op de computer of server waarop die virtuele machine draait. Daarmee vervalt de scheiding tussen systemen."
+    },
+    {
+      "q": "Welke versie van VMware Workstation is veilig?",
+      "a": "Versie 26H2 van Workstation en Fusion verhelpt alle drie de kritieke lekken."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "VMware lek",
+    "VMware Workstation 26H2",
+    "VM escape",
+    "CVE-2026-149556",
+    "ESXi update december 2026"
+  ],
+  "image_query": "server room data center",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-149556",
+    "CVE-2026-149557",
+    "CVE-2026-149558"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NCSC",
+      "title": "NCSC-2026-0590: kwetsbaarheden verholpen in VMware Workstation, Fusion en vCenter",
+      "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0590"
+    },
+    {
+      "name": "The Hacker News",
+      "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+    }
+  ],
+  "published": "2026-12-18T10:25:29+00:00",
+  "model": "redactie"
+}

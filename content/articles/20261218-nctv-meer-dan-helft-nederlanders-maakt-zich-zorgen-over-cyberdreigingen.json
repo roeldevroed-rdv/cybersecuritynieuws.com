@@ -1,0 +1,62 @@
+{
+  "id": "20261218-nctv-meer-dan-helft-nederlanders-maakt-zich-zorgen-over-cyberdreigingen",
+  "slug": "nctv-meer-dan-helft-nederlanders-maakt-zich-zorgen-over-cyberdreigingen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "NCTV: meer dan helft van Nederlanders maakt zich zorgen over cyberdreigingen",
+  "tldr": "Cyberdreigingen staan bovenaan de lijst van zorgen van Nederlanders: 55 procent noemt ze, blijkt uit de Risico- en Crisisbarometer van de NCTV. In 2019 was dat nog 25 procent. Tegelijk zeggen mensen er relatief weinig van te weten.",
+  "meta_description": "55 procent van de Nederlanders maakt zich zorgen over cyberdreigingen, blijkt uit onderzoek van de NCTV. Maar hun kennis erover blijft achter.",
+  "body": "Meer dan de helft van de Nederlanders maakt zich zorgen over **cyberdreigingen**. In de Risico- en Crisisbarometer van de Nationaal Coördinator Terrorismebestrijding en Veiligheid (NCTV) noemt **55 procent** cyberdreigingen bij de vijf zaken waarover ze zich het meest zorgen maken. Daarmee staan ze bovenaan, meldt [Security.NL](https://www.security.nl/posting/966250/NCTV%3A+ruim+helft+Nederlanders+maakt+zich+zorgen+over+cyberdreigingen). Ipsos I&O ondervroeg daarvoor 6.400 mensen.\n\n## Hoe zijn de zorgen over cyberdreigingen veranderd?\n\nIn 2019 maakte nog 25 procent zich zorgen over cyberdreigingen; sinds 2022 is dat percentage flink gestegen. Op de vraag welke dreiging het meest waarschijnlijk is, noemt **86 procent** cyberdreigingen.\n\nIn open antwoorden noemen veel mensen aanvallen, sabotage en digitale ontwrichting van **energie, water, communicatie en betaalsystemen**. \"Volgens inwoners maakt de afhankelijkheid van digitale systemen Nederland kwetsbaar\", schrijven de onderzoekers.\n\n## Weten Nederlanders genoeg over cyberdreigingen?\n\nNiet echt. Mensen zeggen veel te weten over extreem weer, spanningen tussen bevolkingsgroepen en natuurbranden, maar cyberdreigingen staan als het om kennis gaat **in de onderste helft** van het overzicht. Zorgen en kennis lopen dus uit elkaar.\n\nWie wel iets doet, noemt vooral betere wachtwoorden, tweefactorauthenticatie, beter beveiligde apparaten en bewuster omgaan met online gegevens. Dat zijn precies de stappen die het meeste opleveren.\n\n## Wat kun je zelf doen?\n\nDe meeste aanvallen op gewone mensen beginnen met een gestolen wachtwoord of een nepbericht. Met een paar maatregelen sluit je het grootste deel van die risico's af: gebruik een [wachtwoordmanager](/artikel/wachtwoordmanager/), zet [tweestapsverificatie](/artikel/tweestapsverificatie/) aan en leer [phishing herkennen](/artikel/wat-is-phishing/).",
+  "actions": [
+    "Gebruik voor elk account een ander, sterk wachtwoord, bij voorkeur via een wachtwoordmanager.",
+    "Zet tweestapsverificatie aan op je mail, bank, WhatsApp en sociale media.",
+    "Installeer updates op je telefoon, computer en router zodra ze beschikbaar zijn.",
+    "Klik niet op links in onverwachte berichten; ga zelf naar de app of website."
+  ],
+  "faq": [
+    {
+      "q": "Hoeveel Nederlanders maken zich zorgen over cyberdreigingen?",
+      "a": "55 procent noemt cyberdreigingen bij de vijf zaken waarover ze zich het meest zorgen maken, blijkt uit de Risico- en Crisisbarometer van de NCTV. In 2019 was dat 25 procent."
+    },
+    {
+      "q": "Wat is de Risico- en Crisisbarometer?",
+      "a": "Een onderzoek van de NCTV naar hoe Nederlanders risico's en dreigingen voor de nationale veiligheid ervaren. Het wordt twee keer per jaar uitgevoerd, dit keer door Ipsos I&O onder 6.400 mensen."
+    }
+  ],
+  "category": "overheid",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "NCTV cyberdreigingen",
+    "Risico- en Crisisbarometer",
+    "zorgen cyberdreigingen Nederlanders",
+    "cyberveiligheid Nederland"
+  ],
+  "image_query": "netherlands city night",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "NCTV: ruim helft Nederlanders maakt zich zorgen over cyberdreigingen",
+      "url": "https://www.security.nl/posting/966250/NCTV%3A+ruim+helft+Nederlanders+maakt+zich+zorgen+over+cyberdreigingen"
+    }
+  ],
+  "published": "2026-12-18T10:25:29+00:00",
+  "model": "redactie"
+}
