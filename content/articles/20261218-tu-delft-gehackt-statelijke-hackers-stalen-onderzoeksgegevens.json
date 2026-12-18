@@ -1,0 +1,69 @@
+{
+  "id": "20261218-tu-delft-gehackt-statelijke-hackers-stalen-onderzoeksgegevens",
+  "slug": "tu-delft-gehackt-statelijke-hackers-stalen-onderzoeksgegevens",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "TU Delft gehackt: statelijke hackers stalen onderzoeksgegevens",
+  "tldr": "De TU Delft maakt bekend dat hackers in oktober onderzoeksgegevens hebben gestolen. Volgens de universiteit wijst de werkwijze op hackers die voor een land werken. Om de aanval te stoppen gingen servers, accounts en laboratoria op slot. Welk land erachter zit en welk onderzoek is geraakt, zegt de TU niet.",
+  "meta_description": "TU Delft gehackt: vermoedelijk statelijke hackers stalen in oktober onderzoeksgegevens. Servers, accounts en labs gingen op slot. Wat weten we?",
+  "body": "De TU Delft is in oktober getroffen door een gerichte hack waarbij **onderzoeksgegevens zijn gestolen**. Volgens de universiteit zit er vermoedelijk een *statelijke actor* achter: hackers die voor een land werken. Dat meldt de [NOS](https://nos.nl/l/2644451) op basis van universiteitsblad Delta. De TU maakt het nu pas bekend, naar eigen zeggen om veiligheidsredenen.\n\n## Wat is er gebeurd bij de TU Delft?\n\nOm de aanval te stoppen en verdere schade te voorkomen, sloot de universiteit meerdere **servers, accounts en laboratoria** af. Hoe lang dat duurde, is niet bekend. Over de precieze toedracht zegt de TU weinig: openheid over details zou de aanvallers volgens de universiteit verder helpen. \"Zij leren dan wat wij weten en hoe wij hen op het spoor kwamen.\"\n\nDat het om een staat gaat, leidt de TU af uit de werkwijze van de hackers. Welk land, zegt de universiteit niet: officieel een aanval aan een land toeschrijven is aan de overheid.\n\n## Waarom zijn universiteiten een doelwit?\n\nAan de TU Delft wordt op acht faculteiten onderzoek gedaan, onder meer in biotechnologie en lucht- en ruimtevaarttechniek. Zulke kennis is interessant voor landen die technologie willen binnenhalen zonder er zelf jaren aan te werken. Universiteiten zijn bovendien open organisaties met veel gebruikers, gasten en samenwerkingen, wat het lastig maakt om alles dicht te zetten.\n\nEerder werden ook andere Nederlandse onderwijsinstellingen geraakt, onder meer via [het datalek bij Turnitin](/artikel/datalek-turnitin-raakt-nederlandse-universiteiten-en-hogescholen-ook-plagiaatscores-gelekt/).\n\nCyberveiligheidsexpert Bert Hubert waarschuwde in het NOS-programma Met het Oog op Morgen voor een snelle toename van hacks met hulp van AI, en riep bedrijven en vooral de overheid op zich daartegen te wapenen.\n\n## Waar moeten medewerkers nu op letten?\n\nDe TU roept medewerkers op om tijdens de feestdagen extra alert te zijn op onverwachte e-mails, links, bijlagen en inlogverzoeken. Gerichte aanvallen beginnen vaak met een geloofwaardige phishingmail of een nagemaakt inlogscherm. Lees ook [hoe je phishing herkent](/artikel/wat-is-phishing/).",
+  "actions": [
+    "Werk je bij een universiteit of onderzoeksinstelling? Wees extra kritisch op onverwachte mails, bijlagen en inlogverzoeken.",
+    "Log nooit in via een link in een mail; ga zelf naar het portaal van je organisatie.",
+    "Zet tweestapsverificatie aan op alle accounts waar dat kan.",
+    "Meld verdachte berichten direct bij de IT- of securityafdeling, ook als je al hebt geklikt."
+  ],
+  "faq": [
+    {
+      "q": "Wanneer is de TU Delft gehackt?",
+      "a": "De hack vond in oktober 2026 plaats. De universiteit maakte het in december bekend en zegt dat om veiligheidsredenen te hebben uitgesteld."
+    },
+    {
+      "q": "Wie zit achter de hack bij de TU Delft?",
+      "a": "Volgens de TU wijst de werkwijze op hackers die voor een land werken. Welk land, zegt de universiteit niet: officiële toeschrijving is aan de overheid."
+    },
+    {
+      "q": "Zijn er persoonsgegevens gestolen?",
+      "a": "De TU spreekt over gestolen onderzoeksgegevens. Over persoonsgegevens is niets bekendgemaakt."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Onderwijs"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "TU Delft hack",
+    "TU Delft gehackt",
+    "statelijke actor",
+    "onderzoeksgegevens gestolen",
+    "universiteit cyberaanval"
+  ],
+  "image_query": "university campus",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NOS",
+      "title": "'Hackers van ander land maakten onderzoeksgegevens TU Delft buit'",
+      "url": "https://nos.nl/l/2644451"
+    }
+  ],
+  "published": "2026-12-18T08:26:34+00:00",
+  "model": "redactie",
+  "linkedin_tekst": "Hackers die vermoedelijk voor een ander land werken, hebben onderzoeksgegevens van de TU Delft gestolen. De aanval vond al in oktober plaats; om hem te stoppen gingen servers, accounts en laboratoria op slot. Welk land en welk onderzoek, zegt de universiteit niet. Alle details:",
+  "linkedin": true
+}
