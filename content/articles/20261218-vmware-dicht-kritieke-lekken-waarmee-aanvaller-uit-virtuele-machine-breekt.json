@@ -50,7 +50,15 @@
     "ESXi update december 2026"
   ],
   "image_query": "server room data center",
-  "image": null,
+  "image": {
+    "id": 1685092,
+    "file": "vmware-dicht-kritieke-lekken-waarmee-aanvaller-uit-virtuele-machine-breekt.jpg",
+    "alt": "VMware dicht kritieke lekken waarmee een aanvaller uit een virtuele machine breekt",
+    "credit": "joffi",
+    "credit_url": "https://pixabay.com/users/joffi-1229850/",
+    "page_url": "https://pixabay.com/photos/hacking-hacker-computer-internet-1685092/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

@@ -43,7 +43,15 @@
     "cyberveiligheid Nederland"
   ],
   "image_query": "netherlands city night",
-  "image": null,
+  "image": {
+    "id": 114290,
+    "file": "nctv-meer-dan-helft-nederlanders-maakt-zich-zorgen-over-cyberdreigingen.jpg",
+    "alt": "NCTV: meer dan helft van Nederlanders maakt zich zorgen over cyberdreigingen",
+    "credit": "8300",
+    "credit_url": "https://pixabay.com/users/8300-8300/",
+    "page_url": "https://pixabay.com/photos/canal-buildings-city-114290/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
