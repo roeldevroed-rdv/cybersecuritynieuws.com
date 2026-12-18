@@ -57,7 +57,15 @@
     "CEO-fraude melden"
   ],
   "image_query": "office invoice payment",
-  "image": null,
+  "image": {
+    "id": 761599,
+    "file": "ceo-fraude-factuurfraude-herkennen.jpg",
+    "alt": "CEO-fraude en factuurfraude herkennen: zo voorkom je dat je bedrijf betaalt",
+    "credit": "777546",
+    "credit_url": "https://pixabay.com/users/777546-777546/",
+    "page_url": "https://pixabay.com/photos/accounting-report-credit-card-761599/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,

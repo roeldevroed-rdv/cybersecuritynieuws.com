@@ -48,7 +48,15 @@
     "universiteit cyberaanval"
   ],
   "image_query": "university campus",
-  "image": null,
+  "image": {
+    "id": 5757815,
+    "file": "tu-delft-gehackt-statelijke-hackers-stalen-onderzoeksgegevens.jpg",
+    "alt": "TU Delft gehackt: statelijke hackers stalen onderzoeksgegevens",
+    "credit": "okmarian",
+    "credit_url": "https://pixabay.com/users/okmarian-1925687/",
+    "page_url": "https://pixabay.com/photos/college-buildings-university-school-5757815/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
