@@ -1,0 +1,64 @@
+{
+  "id": "20261218-spionagesoftware-ontdekt-op-telefoons-van-politico-journalisten-in-brussel",
+  "slug": "spionagesoftware-ontdekt-op-telefoons-van-politico-journalisten-in-brussel",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Spionagesoftware ontdekt op telefoons van twee Politico-journalisten in Brussel",
+  "tldr": "Op de telefoons van twee Brusselse journalisten van Politico is spionagesoftware gevonden, bevestigen de Belgische inlichtingendiensten. Een van de telefoons maakte op 3 maart contact met een spywareserver; een gesprek van die dag dook later op YouTube op. Wie erachter zit en om welke spyware het gaat, is nog niet bekend.",
+  "meta_description": "Spyware gevonden op telefoons van twee Politico-journalisten in Brussel. Belgische inlichtingendiensten bevestigen het. Wat weten we en wie zit erachter?",
+  "body": "Op de telefoons van **twee journalisten van Politico** in Brussel is spionagesoftware gevonden. Dat melden Belgische media en Politico zelf, en de **Belgische inlichtingendiensten bevestigen** het, schrijft de [NOS](https://nos.nl/l/2644497). Beide journalisten volgen de Europese politiek.\n\n## Wat is er precies gevonden?\n\nHoe lang de telefoons besmet waren, is niet bekendgemaakt. Wel staat vast dat een van de toestellen op **3 maart 2026** contact maakte met een server van de spyware. Diezelfde dag sprak een van de journalisten met een woordvoerder van Europees Commissievoorzitter Ursula von der Leyen. Twee weken later stond een opname van negen minuten van dat gesprek op YouTube. Op verzoek van Politico is de video verwijderd.\n\nPolitico noemt het \"een onaanvaardbare schending van de privacy\" en \"een directe aanval op de persvrijheid\".\n\n## Wie zit erachter?\n\nDat is nog niet duidelijk, en ook niet om welke spyware het gaat. Volgens de Belgische inlichtingendiensten gaat het waarschijnlijk om een **niet-democratische staat** of een zeer vermogend persoon die belang heeft bij informatie over Europese besluitvorming.\n\nGeavanceerde spyware wordt vaak verkocht aan overheden en kan een telefoon soms besmetten zonder dat de gebruiker iets aanklikt. Eerder dit jaar ontdekten onderzoekers ook [spyware die maandenlang in de App Store van Apple stond](/artikel/spyware-ultramob-stond-zes-maanden-in-apple-app-store-als-mysupport/).\n\n## Kan dit ook gewone gebruikers overkomen?\n\nDit soort dure spyware wordt vooral gericht ingezet tegen journalisten, politici, activisten en diplomaten. Voor de meeste mensen is het risico klein. Toch helpen dezelfde basismaatregelen: houd je telefoon up-to-date en wees alert op signalen dat [je telefoon gehackt is](/artikel/telefoon-computer-gehackt/).",
+  "actions": [
+    "Installeer updates voor iOS en Android zodra ze verschijnen; die dichten vaak lekken die spyware misbruikt.",
+    "Werk je als journalist, politicus of diplomaat? Zet op iPhone de Isolatiemodus (Lockdown Mode) aan.",
+    "Start je telefoon regelmatig opnieuw op; sommige spyware overleeft een herstart niet.",
+    "Vermoed je spyware? Laat je toestel onderzoeken door een gespecialiseerde partij."
+  ],
+  "faq": [
+    {
+      "q": "Welke spyware is gevonden bij Politico?",
+      "a": "Dat is nog niet bekendgemaakt. Ook wie erachter zit, is onbekend. Volgens de Belgische inlichtingendiensten gaat het waarschijnlijk om een niet-democratische staat of een zeer vermogend persoon."
+    },
+    {
+      "q": "Wanneer waren de telefoons besmet?",
+      "a": "Hoe lang precies is niet bekend. Vast staat dat een van de telefoons op 3 maart 2026 contact maakte met een spywareserver."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "België",
+      "Europa"
+    ],
+    "doelgroep": [
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Politico spyware",
+    "spionagesoftware journalisten",
+    "spyware Brussel",
+    "persvrijheid spyware",
+    "telefoon spyware"
+  ],
+  "image_query": "smartphone security",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NOS",
+      "title": "Spionagesoftware ontdekt op telefoons van twee Politico-journalisten",
+      "url": "https://nos.nl/l/2644497"
+    }
+  ],
+  "published": "2026-12-18T14:25:08+00:00",
+  "model": "redactie"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "20261218-kritiek-lek-in-keycloak-laat-aanvaller-inloggen-als-elke-gebruiker",
+  "slug": "kritiek-lek-in-keycloak-laat-aanvaller-inloggen-als-elke-gebruiker",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Kritiek lek in Keycloak laat aanvaller inloggen als elke gebruiker, ook beheerders",
+  "tldr": "Red Hat heeft een kritiek lek in Keycloak gedicht (CVE-2026-127227, score 9,6). Bij omgevingen met externe identity brokering kan een aanvaller inloggen als elke gebruiker, ook beheerders, zonder wachtwoord of MFA. Er is een openbare proof-of-concept. Misbruik is nog niet gemeld.",
+  "meta_description": "Kritiek Keycloak-lek CVE-2026-127227 (score 9,6) laat aanvallers inloggen als elke gebruiker zonder wachtwoord of MFA. Proof-of-concept is openbaar.",
+  "body": "Red Hat heeft een **kritiek lek in Keycloak** gedicht, het veelgebruikte opensourcesysteem voor inloggen en single sign-on. Via het lek, **CVE-2026-127227** met een score van **9,6**, kan een aanvaller inloggen als **elke lokale gebruiker**, inclusief beheerders. Hij heeft daarvoor alleen de gebruikersnaam van het slachtoffer nodig: geen wachtwoord, geen multifactorauthenticatie en geen actie van het slachtoffer. Dat meldt het [NCSC](https://advisories.ncsc.nl/advisory?id=NCSC-2026-0593), dat het risico inschat als middel/hoog.\n\n## Welke Keycloak-omgevingen zijn kwetsbaar?\n\nHet lek zit in de afhandeling van de *identity provider broker login flow*: Keycloak houdt niet bij welke gebruiker die stap heeft afgerond. Alleen omgevingen die **externe identity brokering** gebruiken zijn kwetsbaar, bijvoorbeeld inloggen via een andere identiteitsprovider die aan een realm is gekoppeld.\n\nKwetsbaar zijn onder meer:\n\n- upstream **Keycloak 26.8.2**;\n- **Red Hat build of Keycloak 26.4 en 26.6**;\n- **Red Hat Single Sign-On 7.6**.\n\n## Hoe gevaarlijk is dit lek?\n\nDe aanvaller moet een geldig account hebben bij een externe identiteitsprovider die aan de realm is gekoppeld. Maar wie dat heeft, kan vervolgens elk account overnemen, ook dat van een realm-beheerder. Daarmee kan hij gevoelige gegevens lezen, wijzigen of verwijderen.\n\nEr is al een **openbare proof-of-concept**. Misbruik in de praktijk is nog niet gemeld, maar met openbare aanvalscode kan dat snel veranderen. Inlogsystemen zijn een geliefd doelwit: deze week bleek ook [een lek in PingAM actief misbruikt te worden](/artikel/pingam-lek-cve-2026-133146-actief-misbruikt-zelfregistratie-geeft-extra-rechten/).",
+  "actions": [
+    "Controleer of je Keycloak met externe identity brokering gebruikt en installeer de update van Red Hat of de nieuwste upstream-versie.",
+    "Kun je niet direct updaten? Beperk tijdelijk welke externe identiteitsproviders aan je realms gekoppeld zijn.",
+    "Controleer de inloglogboeken op onverwachte inlogs van beheerdersaccounts via een externe provider.",
+    "Vervang na een vermoedelijk misbruik de geheimen en sleutels van gekoppelde applicaties."
+  ],
+  "faq": [
+    {
+      "q": "Wat is CVE-2026-127227?",
+      "a": "Een kritiek lek in Keycloak (score 9,6) waarmee een aanvaller met een account bij een gekoppelde externe identiteitsprovider kan inloggen als elke lokale gebruiker, zonder wachtwoord of MFA."
+    },
+    {
+      "q": "Wordt het Keycloak-lek al misbruikt?",
+      "a": "Misbruik is nog niet gemeld, maar er is wel een openbare proof-of-concept. Snel updaten is daarom verstandig."
+    },
+    {
+      "q": "Ben ik kwetsbaar als ik geen identity brokering gebruik?",
+      "a": "Volgens het NCSC treft het lek alleen omgevingen die externe identity brokering gebruiken."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Open source",
+      "Linux"
+    ]
+  },
+  "keywords": [
+    "Keycloak lek",
+    "CVE-2026-127227",
+    "Keycloak identity brokering",
+    "Red Hat Single Sign-On kwetsbaarheid",
+    "Keycloak update"
+  ],
+  "image_query": "login password security",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-127227"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NCSC",
+      "title": "NCSC-2026-0593: kwetsbaarheid verholpen in Keycloak",
+      "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0593"
+    }
+  ],
+  "published": "2026-12-18T14:25:08+00:00",
+  "model": "redactie"
+}
