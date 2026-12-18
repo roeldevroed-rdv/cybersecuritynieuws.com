@@ -1,0 +1,85 @@
+{
+  "id": "20261218-hackers-stelen-gegevens-van-leden-ziekenfonds-solidaris-brabant",
+  "slug": "hackers-stelen-gegevens-van-leden-ziekenfonds-solidaris-brabant",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Hackers stelen gegevens van leden ziekenfonds Solidaris Brabant, ook rijksregisternummers",
+  "tldr": "Bij een cyberaanval op Solidaris Brabant hebben hackers gegevens van leden gestolen, waaronder namen, rijksregisternummers, contactgegevens, aansluitingsnummers en bankrekeningnummers. Alleen leden in Brussel en Vlaams-Brabant zijn getroffen. Medische gegevens lijken niet gelekt. Leden moeten alert zijn op phishing.",
+  "meta_description": "Datalek bij ziekenfonds Solidaris Brabant: namen, rijksregisternummers en rekeningnummers van leden gestolen. Wat betekent dit en wat moet je doen?",
+  "body": "Het Belgische ziekenfonds **Solidaris Brabant** is getroffen door een cyberaanval waarbij persoonsgegevens van leden zijn gestolen. Het gaat om **namen, rijksregisternummers, contactgegevens, aansluitingsnummers en bankrekeningnummers**, meldt [VRT NWS](https://www.vrt.be/vrtnws/nl/2026/12/18/hackers-stelen-gegevens-van-leden-solidaris-brabant-kijk-uit-vo/). Hoeveel leden getroffen zijn, is nog niet bekend.\n\n## Wat is er gebeurd bij Solidaris?\n\nDe aanval was gericht op de online dienst **Mijn e-Mut** en werd op maandag 14 december ontdekt, schrijft [Bruzz](https://www.bruzz.be/actua/veiligheid/gegevens-gestolen-bij-cyberaanval-op-ziekenfonds-solidaris-brabant-2026-12-17). Uit voorzorg zijn alle onlinediensten van Solidaris Brabant stilgelegd. Wanneer die weer beschikbaar zijn, is nog niet bekend.\n\nAlleen leden van **Solidaris Brussel en Solidaris Vlaams-Brabant** zijn getroffen; leden van Solidaris Wallonië niet. Volgens [Tweakers](https://tweakers.net/nieuws/255794/rijksregisternummers-lekken-uit-bij-hack-op-belgisch-zorgfonds-solidaris.html) lijken medische gegevens niet te zijn uitgelekt, maar zijn mogelijk ook wachtwoorden van de online omgeving buitgemaakt. Solidaris heeft het incident gemeld bij de Gegevensbeschermingsautoriteit en het Centrum voor Cybersecurity België.\n\n## Waarom is een gelekt rijksregisternummer riskant?\n\nMet een rijksregisternummer, naam en rekeningnummer kunnen oplichters heel geloofwaardige berichten sturen, zogenaamd van het ziekenfonds, de bank of de overheid. Ze kennen dan precies je gegevens, waardoor je minder snel argwaan krijgt. Dit jaar lekten rijksregisternummers ook al bij onder meer [hey! telecom](/artikel/hey-telecom-meldt-datalek-rijksregister-id-en-rekeningnummers-gestolen/).\n\n## Hoe herken je phishing na dit lek?\n\nSolidaris waarschuwt leden voor verdachte mails, sms'jes en telefoontjes waarin om bank- of persoonsgegevens wordt gevraagd, meldt [ITdaily](https://itdaily.be/blogs/beveiliging/solidaris-brabant-hack-gegevens-leden/). Een ziekenfonds vraagt nooit om je pincode of om via een link te betalen. Lees ook [wat je doet na een datalek](/artikel/datalek-wat-nu/) en [hoe je phishing herkent](/artikel/wat-is-phishing/).",
+  "actions": [
+    "Ben je lid van Solidaris Brussel of Vlaams-Brabant? Wees extra alert op mails, sms'jes en telefoontjes over je ziekenfonds of bank.",
+    "Klik niet op links en geef nooit je pincode of codes door; neem zelf contact op via het bekende nummer van Solidaris.",
+    "Wijzig je wachtwoord van Mijn e-Mut zodra de dienst weer beschikbaar is, en overal waar je hetzelfde wachtwoord gebruikt.",
+    "Stuur verdachte berichten door naar verdacht@safeonweb.be.",
+    "Controleer je bankafschriften op onbekende afschrijvingen."
+  ],
+  "faq": [
+    {
+      "q": "Welke gegevens zijn gestolen bij Solidaris?",
+      "a": "Namen, rijksregisternummers, contactgegevens, aansluitingsnummers en bankrekeningnummers van leden. Mogelijk ook wachtwoorden van de online omgeving. Medische gegevens lijken niet gelekt."
+    },
+    {
+      "q": "Welke Solidaris-leden zijn getroffen?",
+      "a": "Alleen leden van Solidaris Brussel en Solidaris Vlaams-Brabant. Leden van Solidaris Wallonië zijn niet getroffen."
+    },
+    {
+      "q": "Wat moet ik doen als ik lid ben?",
+      "a": "Wees alert op phishing, geef nooit codes of bankgegevens door via een bericht of telefoontje, en wijzig je wachtwoord zodra de online dienst weer werkt."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Zorg"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Solidaris datalek",
+    "Solidaris hack",
+    "Solidaris Brabant cyberaanval",
+    "rijksregisternummer gelekt",
+    "Mijn e-Mut"
+  ],
+  "image_query": "hospital health insurance",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "VRT NWS",
+      "title": "Hackers stelen gegevens van leden Solidaris Brabant: kijk uit voor verdachte mails en berichten",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/hackers-stelen-gegevens-van-leden-solidaris-brabant-kijk-uit-vo/"
+    },
+    {
+      "name": "Bruzz",
+      "title": "Gegevens gestolen bij cyberaanval op ziekenfonds Solidaris Brabant",
+      "url": "https://www.bruzz.be/actua/veiligheid/gegevens-gestolen-bij-cyberaanval-op-ziekenfonds-solidaris-brabant-2026-12-17"
+    },
+    {
+      "name": "ITdaily",
+      "title": "Hackers stelen gegevens van leden Solidaris Brabant",
+      "url": "https://itdaily.be/blogs/beveiliging/solidaris-brabant-hack-gegevens-leden/"
+    },
+    {
+      "name": "Tweakers",
+      "title": "Rijksregisternummers lekken uit bij hack op Belgisch zorgfonds Solidaris",
+      "url": "https://tweakers.net/nieuws/255794/rijksregisternummers-lekken-uit-bij-hack-op-belgisch-zorgfonds-solidaris.html"
+    }
+  ],
+  "published": "2026-12-18T12:25:09+00:00",
+  "model": "redactie",
+  "linkedin_tekst": "Lid van Solidaris in Brussel of Vlaams-Brabant? Dan zijn je gegevens mogelijk gestolen. Bij een cyberaanval op het ziekenfonds zijn namen, rijksregisternummers, contactgegevens en bankrekeningnummers van leden buitgemaakt. Leden moeten alert zijn op phishing. Alle details:",
+  "linkedin": true
+}
