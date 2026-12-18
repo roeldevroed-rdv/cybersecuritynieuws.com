@@ -1,0 +1,122 @@
+{
+  "id": "20261218-cisa-acht-lekken-in-mitel-micollab-en-twee-in-acronis-backup-actief-misbruikt",
+  "slug": "cisa-acht-lekken-in-mitel-micollab-en-twee-in-acronis-backup-actief-misbruikt",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "CISA: acht lekken in Mitel MiCollab en twee in Acronis Backup actief misbruikt",
+  "tldr": "De Amerikaanse cyberdienst CISA heeft tien actief misbruikte lekken aan zijn KEV-lijst toegevoegd: acht in Mitel MiCollab en MiVoice en twee in Acronis Backup. Mitel bevestigde eerder het misbruik. Organisaties met deze systemen moeten het hardeningscript van Mitel toepassen en controleren of ze al gehackt zijn.",
+  "meta_description": "CISA meldt acht actief misbruikte lekken in Mitel MiCollab en MiVoice en twee in Acronis Backup. Welke systemen lopen risico en wat moeten beheerders nu doen?",
+  "body": "De Amerikaanse cyberdienst CISA heeft tien kwetsbaarheden toegevoegd aan zijn lijst van actief misbruikte lekken, de [Known Exploited Vulnerabilities-catalogus](https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog). Acht daarvan zitten in **Mitel MiCollab** en **MiVoice**, twee in **Acronis Backup**. Mitel bevestigde donderdag zelf dat aanvallers de acht lekken misbruiken, meldt [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html).\n\n## Welke Mitel-lekken worden misbruikt?\n\nHet gaat om een reeks fouten in MiCollab, Mitels platform voor samenwerking en telefonie, en in MiVoice Business Solution Virtual Instance (MiVB SVI). Volgens CISA zijn het onder meer:\n\n- meerdere **command injection**-lekken (CVE-2026-146859, CVE-2026-146888, CVE-2026-155111 en CVE-2026-155112), waarmee een aanvaller opdrachten op het systeem kan uitvoeren;\n- een **SQL-injectie** (CVE-2026-146857);\n- **ingebouwde inloggegevens** (CVE-2026-146879);\n- het **uploaden van gevaarlijke bestanden** (CVE-2026-146868);\n- een fout waarmee een aanvaller **hogere rechten** kan krijgen (CVE-2026-155117).\n\nCVE-2026-146888 heeft een CVSS-score van 9,0. Mitel bracht begin december een hardeningscript uit om systemen te beschermen en heeft dat kort geleden bijgewerkt. Het [NCSC waarschuwde eerder](/artikel/ncsc-waarschuwt-voor-aanvallen-op-mitel-micollab-ook-gepatchte-systemen-mogelijk-gehackt/) al dat ook systemen die later zijn beveiligd mogelijk al gehackt zijn.\n\n## Wat is er bekend over de Acronis-lekken?\n\nIn Acronis Backup gaat het om een fout in de autorisatie (CVE-2026-152070) en een command injection-lek (CVE-2026-152079). CISA geeft geen details over de aanvallen. Back-upsoftware is een geliefd doelwit van ransomwarebendes: wie de back-ups uitschakelt of versleutelt, maakt herstel na een aanval veel moeilijker. Lees ook onze gids over [back-ups maken](/artikel/back-up-maken/).\n\nAmerikaanse federale instanties moeten de lekken versneld verhelpen. Voor andere organisaties is de KEV-lijst een duidelijk signaal dat deze lekken nu al worden gebruikt bij echte aanvallen.",
+  "actions": [
+    "Gebruik je Mitel MiCollab of MiVoice MiVB SVI? Pas direct het (bijgewerkte) hardeningscript van Mitel toe en installeer updates zodra ze er zijn.",
+    "Controleer Mitel-systemen op tekenen van inbraak, ook als ze inmiddels zijn beveiligd.",
+    "Haal de beheerinterfaces van MiCollab en Acronis Backup van het internet af of scherm ze af met een vpn.",
+    "Controleer of je Acronis Backup gebruikt en installeer de nieuwste versie of beveiligingsupdate van Acronis.",
+    "Zorg voor een offline of onveranderbare back-up die aanvallers niet kunnen wissen."
+  ],
+  "faq": [
+    {
+      "q": "Welke Mitel-producten zijn kwetsbaar?",
+      "a": "Mitel MiCollab en MiVoice Business Solution Virtual Instance (MiVB SVI). Mitel bevestigde dat acht lekken in deze producten actief worden misbruikt."
+    },
+    {
+      "q": "Wat is de KEV-lijst van CISA?",
+      "a": "De Known Exploited Vulnerabilities-catalogus is een lijst van de Amerikaanse cyberdienst CISA met lekken waarvan bewezen is dat ze bij echte aanvallen worden misbruikt. Staat een lek erop, dan heeft patchen hoge prioriteit."
+    },
+    {
+      "q": "Waarom is een lek in back-upsoftware gevaarlijk?",
+      "a": "Ransomwarebendes proberen eerst de back-ups uit te schakelen of te versleutelen. Lukt dat, dan kan een organisatie na een aanval veel moeilijker herstellen en neemt de druk om losgeld te betalen toe."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [],
+    "doelgroep": [
+      "IT-beheerders",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "Mitel MiCollab lek",
+    "Mitel MiCollab misbruikt",
+    "Acronis Backup lek",
+    "CISA KEV december 2026",
+    "MiVoice kwetsbaarheid"
+  ],
+  "image_query": "office telephone network",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": true,
+  "cves": [
+    "CVE-2026-146857",
+    "CVE-2026-146859",
+    "CVE-2026-146868",
+    "CVE-2026-146879",
+    "CVE-2026-146888",
+    "CVE-2026-152070",
+    "CVE-2026-152079",
+    "CVE-2026-155111",
+    "CVE-2026-155112",
+    "CVE-2026-155117"
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-146857",
+      "product": "Mitel MiCollab"
+    },
+    {
+      "cve": "CVE-2026-146859",
+      "product": "Mitel MiCollab"
+    },
+    {
+      "cve": "CVE-2026-146868",
+      "product": "Mitel MiCollab and MiVoice"
+    },
+    {
+      "cve": "CVE-2026-146879",
+      "product": "Mitel MiCollab"
+    },
+    {
+      "cve": "CVE-2026-146888",
+      "product": "Mitel MiCollab"
+    },
+    {
+      "cve": "CVE-2026-152070",
+      "product": "Acronis Acronis Backup"
+    },
+    {
+      "cve": "CVE-2026-152079",
+      "product": "Acronis Acronis Backup"
+    },
+    {
+      "cve": "CVE-2026-155111",
+      "product": "Mitel MiCollab"
+    },
+    {
+      "cve": "CVE-2026-155112",
+      "product": "Mitel MiCollab"
+    },
+    {
+      "cve": "CVE-2026-155117",
+      "product": "Mitel MiCollab"
+    }
+  ],
+  "sources": [
+    {
+      "name": "CISA",
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "name": "The Hacker News",
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+    }
+  ],
+  "published": "2026-12-18T22:29:18+00:00",
+  "model": "redactie"
+}
