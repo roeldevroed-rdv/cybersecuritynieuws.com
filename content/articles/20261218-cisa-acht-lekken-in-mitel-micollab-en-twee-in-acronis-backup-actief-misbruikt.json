@@ -128,10 +128,15 @@
       "name": "The Hacker News",
       "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+    },
+    {
+      "name": "NCSC",
+      "title": "NCSC-2026-0594: Kwetsbaarheden verholpen in Mitel MiCollab",
+      "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0594"
     }
   ],
   "published": "2026-12-18T22:29:18+00:00",
   "model": "redactie",
-  "updated": "2026-12-19T08:40:00+00:00",
-  "update_note": "Acronis bevestigt dat de twee lekken in de Backup-plug-in voor cPanel & WHM gericht zijn misbruikt; build 1.9.3.1039 verhelpt ze."
+  "updated": "2026-12-19T16:45:00+00:00",
+  "update_note": "Acronis bevestigt dat de twee lekken in de Backup-plug-in voor cPanel & WHM gericht zijn misbruikt; build 1.9.3.1039 verhelpt ze. 19 dec, 17:45: het NCSC schat de lekken in Mitel MiCollab in als hoog/hoog. Twee lekken in de voicemailcomponent NuPoint (CVE-2026-155120 en CVE-2026-155121) hebben de maximale score van 10.0. Herstelversies: MiCollab 10.3 HF1 (10.3.0.105) en MiVB SVI R2.1.0.9-6."
 }
