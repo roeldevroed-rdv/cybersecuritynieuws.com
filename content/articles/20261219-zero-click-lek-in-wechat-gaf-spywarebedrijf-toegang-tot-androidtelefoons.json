@@ -1,0 +1,67 @@
+{
+  "id": "20261219-zero-click-lek-in-wechat-gaf-spywarebedrijf-toegang-tot-androidtelefoons",
+  "slug": "zero-click-lek-in-wechat-gaf-spywarebedrijf-toegang-tot-androidtelefoons",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Zero-click-lek in WeChat gaf spywarebedrijf toegang tot Android-telefoons",
+  "tldr": "Via een lek in WeChat voor Android konden aanvallers een telefoon binnendringen zonder dat het slachtoffer iets hoefde te doen. Het spywarebedrijf Candiru gebruikte de aanval; Citizen Lab ontdekte het en Tencent heeft het probleem verholpen in WeChat 8.0.80. Gebruik je WeChat, update dan meteen.",
+  "meta_description": "Zero-click-lek in WeChat voor Android liet spywarebedrijf Candiru telefoons binnendringen via een vriendschapsverzoek. Update naar WeChat 8.0.80.",
+  "body": "Een beveiligingsprobleem in **WeChat voor Android** maakte het mogelijk om een telefoon binnen te dringen zonder dat de gebruiker ergens op hoefde te klikken. Het lek werd misbruikt door het Israëlische spywarebedrijf **Candiru** en is verholpen in **WeChat versie 8.0.80**. Dat meldt [Security.NL](https://www.security.nl/posting/966364/WeChat+zeroclick-lek+gaf+spywarebedrijf+toegang+tot+Androidtelefoons) op basis van onderzoek van Citizen Lab van de Universiteit van Toronto.\n\nWeChat is de grootste chatapp van China en heeft volgens maker Tencent meer dan 1,4 miljard gebruikers, ook in Nederland en België.\n\n## Hoe werkte de aanval?\n\nDe aanvaller stuurde een **vriendschapsverzoek** met een speciaal gemaakte link naar een profielfoto. Omdat de WeChat-server aanhalingstekens in die link niet goed filterde, werd er op de telefoon van het slachtoffer een kwaadaardige databaseopdracht uitgevoerd. Daarna downloadde de app een bestand dat de ingebouwde browser van WeChat verving door een kwaadaardige versie.\n\nHet slachtoffer hoefde het verzoek **niet te accepteren**: twee keer de WeChat-app openen was genoeg. De aanval combineerde drie bekende soorten fouten: SQL-injectie, path traversal en een fout in de controle van downloads. De kwaadaardige code draaide met de rechten van WeChat. Citizen Lab vermoedt dat de aanvallers extra lekken gebruikten om het toestel volledig over te nemen.\n\n## Hoe kwam het lek aan het licht?\n\nCandiru lekte de informatie zelf door een fout. Tijdens ander onderzoek naar het bedrijf vonden de onderzoekers van Citizen Lab eind september een openstaand controlepaneel. Zo ontdekten ze de aanval en konden ze Tencent waarschuwen. Hoeveel mensen zijn aangevallen en wie het doelwit waren, is niet bekend. Spyware van dit soort bedrijven wordt meestal gericht ingezet tegen bijvoorbeeld journalisten, activisten en politici, zoals onlangs bij [journalisten van Politico in Brussel](/artikel/spionagesoftware-ontdekt-op-telefoons-van-politico-journalisten-in-brussel/).\n\n## Loopt een gewone gebruiker risico?\n\nVoor de meeste mensen is het risico klein, omdat zulke aanvallen duur zijn en gericht worden ingezet. Toch is updaten belangrijk: nu het lek bekend is, kunnen ook andere aanvallers het proberen te misbruiken. Twijfel je of je telefoon besmet is, lees dan onze gids [telefoon of computer gehackt?](/artikel/telefoon-computer-gehackt/)",
+  "actions": [
+    "Update WeChat op Android via de Play Store naar versie 8.0.80 of nieuwer.",
+    "Zet automatische updates aan voor je apps.",
+    "Gebruik je WeChat niet meer? Verwijder de app dan.",
+    "Werk je als journalist, activist of in een gevoelige functie? Overweeg de vergrendelingsmodus of geavanceerde beveiliging van je telefoon in te schakelen."
+  ],
+  "faq": [
+    {
+      "q": "Welke WeChat-versie is veilig?",
+      "a": "Tencent heeft het lek verholpen in WeChat 8.0.80 voor Android. Update naar die versie of een nieuwere."
+    },
+    {
+      "q": "Moest je op iets klikken om besmet te raken?",
+      "a": "Nee. Een vriendschapsverzoek van de aanvaller was genoeg, ook als je het niet accepteerde. Twee keer de app openen volstond voor de aanval."
+    },
+    {
+      "q": "Wie gebruikte het lek?",
+      "a": "Volgens Citizen Lab het Israëlische spywarebedrijf Candiru, dat zijn spyware verkoopt aan overheden."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": [
+      "Android"
+    ]
+  },
+  "keywords": [
+    "WeChat lek",
+    "zero-click",
+    "Candiru",
+    "Citizen Lab",
+    "spyware Android"
+  ],
+  "image_query": "smartphone chat app",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": true,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "WeChat zeroclick-lek gaf spywarebedrijf toegang tot Androidtelefoons",
+      "url": "https://www.security.nl/posting/966364/WeChat+zeroclick-lek+gaf+spywarebedrijf+toegang+tot+Androidtelefoons"
+    }
+  ],
+  "published": "2026-12-19T10:29:09+00:00",
+  "model": "redactie"
+}
