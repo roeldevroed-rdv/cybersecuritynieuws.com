@@ -48,7 +48,15 @@
     "spyware Android"
   ],
   "image_query": "smartphone chat app",
-  "image": null,
+  "image": {
+    "id": 1212017,
+    "file": "zero-click-lek-in-wechat-gaf-spywarebedrijf-toegang-tot-androidtelefoons.jpg",
+    "alt": "Zero-click-lek in WeChat gaf spywarebedrijf toegang tot Android-telefoons",
+    "credit": "antonbe",
+    "credit_url": "https://pixabay.com/users/antonbe-633106/",
+    "page_url": "https://pixabay.com/photos/whatsapp-tech-technology-iphone-1212017/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": true,
   "patch_available": true,
