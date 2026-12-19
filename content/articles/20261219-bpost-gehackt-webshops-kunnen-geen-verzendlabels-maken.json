@@ -1,0 +1,75 @@
+{
+  "id": "20261219-bpost-gehackt-webshops-kunnen-geen-verzendlabels-maken",
+  "slug": "bpost-gehackt-webshops-kunnen-geen-verzendlabels-maken",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Bpost gehackt: webshops in België kunnen geen verzendlabels maken",
+  "tldr": "Het Belgische postbedrijf Bpost is gehackt. Onbevoegden kregen toegang tot platforms van Bpost, waardoor veel webshops geen verzendlabels kunnen maken. Ook de webshop van Bpost ligt plat. Of er persoonsgegevens zijn gestolen, wordt nog onderzocht. Pakjes die al onderweg zijn, worden wel bezorgd. Verwacht nep-sms'jes over je pakket.",
+  "meta_description": "Bpost gehackt: Belgische webshops kunnen geen verzendlabels maken, bestellingen lopen vertraging op. Pas op voor nep-sms'jes over je pakket.",
+  "body": "Het Belgische postbedrijf **Bpost is gehackt**. Volgens een woordvoerder hebben onbevoegden toegang gekregen tot platforms van Bpost, meldt de [NOS](https://nos.nl/artikel/2644654-belgisch-postplatform-bpost-gehackt-postnl-neemt-deel-service-over) op basis van persbureau ANP. Daardoor kunnen **veel webshops in België geen verzendlabels maken**, vlak voor de feestdagen.\n\n## Wat werkt er niet?\n\nHet probleem zit vooral bij het aanmaken van verzendlabels, waar veel kleine en middelgrote webwinkels van afhankelijk zijn. Ook de **webshop van Bpost** en het platform om postkaartjes te maken zijn offline. Postkantoren en pakjesautomaten werken nog, meldt [The Brussels Times](https://www.brusselstimes.com/belgium/2457763/bpost-unable-to-create-shipping-labels-after-cyberattack).\n\nVolgens Bpost hebben pakjes en post die al in het netwerk zitten geen last van de storing. Bol zegt tegen HLN dat bestellingen in België vertraging kunnen oplopen. **PostNL België neemt een deel van de leveringen over.**\n\n## Wat betekent dit voor webshops?\n\nBpost is in België voor veel webwinkels de belangrijkste vervoerder. Vooral kleinere webshops die hun labels via het platform van Bpost maken, kunnen nu geen nieuwe pakketten verzenden. Bpost zegt dat het met de webshops in gesprek is over een oplossing. Wie een andere vervoerder kan gebruiken, kan zo vertraging beperken. Grotere webwinkels die met meerdere vervoerders werken, hebben minder last.\n\n## Zijn er gegevens gestolen?\n\nDat is nog niet duidelijk. Bpost zegt dat het te vroeg is om te zeggen of er persoonsgegevens zijn buitgemaakt. Hoe de aanvallers binnenkwamen en wie erachter zit, is ook niet bekend.\n\nVoor klanten is vooral de komende tijd belangrijk. Rond de feestdagen gaan er altijd veel **nep-sms'jes over pakketjes** rond, en oplichters springen graag in op nieuws als dit. Denk aan een bericht dat je pakket 'vastzit' en dat je via een link verzendkosten moet bijbetalen. Lees in onze gids hoe je [sms-phishing herkent](/artikel/sms-phishing-smishing/) en wat je doet [na een datalek](/artikel/datalek-wat-nu/).",
+  "actions": [
+    "Krijg je een sms of mail over een pakket van Bpost of PostNL? Klik niet op de link, maar volg je pakket via de officiële app of website.",
+    "Betaal nooit 'verzendkosten' of 'douanekosten' via een link in een bericht.",
+    "Heb je een webshop? Volg de berichten van Bpost en overweeg tijdelijk een andere vervoerder.",
+    "Meld verdachte berichten in België via verdacht@safeonweb.be."
+  ],
+  "faq": [
+    {
+      "q": "Komen pakjes van Bpost nog aan?",
+      "a": "Volgens Bpost worden pakjes en post die al in het netwerk zitten gewoon bezorgd. Nieuwe zendingen van webshops kunnen vertraging oplopen, omdat er geen verzendlabels gemaakt kunnen worden. PostNL België neemt een deel van de leveringen over."
+    },
+    {
+      "q": "Zijn mijn gegevens gestolen bij de hack van Bpost?",
+      "a": "Dat is nog niet bekend. Bpost zegt dat het te vroeg is om te zeggen of er persoonsgegevens zijn buitgemaakt."
+    },
+    {
+      "q": "Waar moet ik nu op letten?",
+      "a": "Pas op voor nep-sms'jes en mails over je pakket, zeker als je via een link moet betalen. Volg je pakket alleen via de officiële app of website van de vervoerder."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [
+      "Retail"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Bpost gehackt",
+    "Bpost cyberaanval",
+    "verzendlabels",
+    "pakket sms phishing",
+    "PostNL België"
+  ],
+  "image_query": "parcel delivery boxes",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NOS",
+      "title": "Belgisch postplatform Bpost gehackt, PostNL neemt deel service over",
+      "url": "https://nos.nl/artikel/2644654-belgisch-postplatform-bpost-gehackt-postnl-neemt-deel-service-over"
+    },
+    {
+      "name": "The Brussels Times",
+      "title": "Bpost unable to create shipping labels after cyberattack",
+      "url": "https://www.brusselstimes.com/belgium/2457763/bpost-unable-to-create-shipping-labels-after-cyberattack"
+    }
+  ],
+  "published": "2026-12-19T18:28:22+00:00",
+  "model": "redactie",
+  "linkedin_tekst": "Bpost is gehackt, vlak voor de feestdagen.\n\nOnbevoegden kregen toegang tot platforms van het Belgische postbedrijf. Veel webshops kunnen daardoor geen verzendlabels maken, en bestellingen in België lopen vertraging op. Of er persoonsgegevens zijn gestolen, wordt nog onderzocht.\n\nAlle details:",
+  "linkedin": true
+}
