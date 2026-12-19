@@ -1,0 +1,78 @@
+{
+  "id": "20261219-ikea-patagonia-en-andere-webwinkels-waarschuwen-klanten-na-hack-bij-yotpo",
+  "slug": "ikea-patagonia-en-andere-webwinkels-waarschuwen-klanten-na-hack-bij-yotpo",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "IKEA, Patagonia en andere webwinkels waarschuwen klanten na hack bij Yotpo",
+  "tldr": "Door een hack bij Yotpo, een platform voor klantreviews, zijn gegevens van klanten van onder meer IKEA, Patagonia, Kamera Express en Dekbed Discounter in handen van criminelen gekomen. Het gaat om namen, e-mailadressen en bestelinformatie, soms ook telefoonnummers en adressen. Wachtwoorden en betaalgegevens zijn volgens de bedrijven niet geraakt. Verwacht nepmails in naam van deze winkels.",
+  "meta_description": "Hack bij reviewplatform Yotpo treft klanten van IKEA, Patagonia, Kamera Express en meer. Namen, e-mail en bestellingen gelekt. Pas op voor nepmails.",
+  "body": "Steeds meer webwinkels waarschuwen hun klanten voor een **datalek na een hack bij Yotpo**, een marketingplatform dat winkels helpt om klantbeoordelingen te verzamelen. Na [XXL Nutrition](/artikel/xxl-nutrition-getroffen-door-datalek-bij-reviewplatform-yotpo/) en Marie-Stella-Maris melden nu ook **IKEA, Patagonia, Kamera Express, Dekbed Discounter en LaDress** dat gegevens van hun klanten zijn buitgemaakt, meldt [NU.nl](https://www.nu.nl/tech/6420435/ikea-patagonia-en-diverse-andere-bedrijven-waarschuwen-voor-datalek-na-hack.html).\n\n## Welke gegevens zijn gelekt?\n\nPer winkel verschilt het wat er precies is buitgemaakt. Genoemd worden **namen, e-mailadressen, bestelgegevens** en bij een deel van de winkels ook **telefoonnummers en adresgegevens**, schrijft [Hart van Nederland](https://www.hartvannederland.nl/112/crime/artikelen/ikea-dekbed-discounter-ladress-cyberincidenten-blijven-komen). Volgens Patagonia heeft Yotpo bevestigd dat er geen wachtwoorden of betaalkaartgegevens zijn geraakt.\n\nYotpo liet zijn klanten op 10 december weten dat het een melding had gekregen over onbevoegde toegang tot zijn gegevens. IKEA zegt dat het lek inmiddels is gedicht en dat het de Autoriteit Persoonsgegevens heeft ingelicht. Hoeveel klanten in totaal zijn getroffen, is niet bekend.\n\n## Waarom is dit gevaarlijk?\n\nMet een naam, e-mailadres en echte bestelgegevens kunnen oplichters heel geloofwaardige nepmails maken. Denk aan een bericht 'van IKEA' over een probleem met je levering, een terugbetaling of een review waarvoor je een cadeaubon krijgt. Omdat de mail klopt met wat je echt hebt besteld, trappen mensen er sneller in. IKEA waarschuwt zelf ook voor mails die van IKEA lijken te komen maar van oplichters zijn.\n\nLees in onze gids [wat je doet na een datalek](/artikel/datalek-wat-nu/) en hoe je [phishing herkent](/artikel/wat-is-phishing/).",
+  "actions": [
+    "Ben je klant bij IKEA, Patagonia, Kamera Express, Dekbed Discounter, LaDress of XXL Nutrition? Wees extra alert op mails en sms'jes over je bestelling, levering of een terugbetaling.",
+    "Klik niet op links in zo'n bericht: log zelf in via de website of app van de winkel.",
+    "Betaal nooit iets extra's via een link, ook niet voor 'verzendkosten' of 'douane'.",
+    "Krijg je een verdacht bericht? Meld het bij de Fraudehelpdesk en verwijder het."
+  ],
+  "faq": [
+    {
+      "q": "Welke winkels zijn getroffen door de hack bij Yotpo?",
+      "a": "Onder meer IKEA, Patagonia, Kamera Express, Dekbed Discounter, LaDress, XXL Nutrition en Marie-Stella-Maris hebben klanten gewaarschuwd. Er kunnen nog meer winkels volgen."
+    },
+    {
+      "q": "Zijn mijn wachtwoord en betaalgegevens gelekt?",
+      "a": "Volgens Patagonia heeft Yotpo bevestigd dat er geen wachtwoorden of betaalkaartgegevens zijn geraakt. Het gaat vooral om namen, e-mailadressen, bestelgegevens en soms telefoonnummers en adressen."
+    },
+    {
+      "q": "Moet ik iets doen?",
+      "a": "Je hoeft niets te wijzigen, maar wees extra alert op nepmails en sms'jes die je echte bestelling noemen. Klik niet op links en log zelf in via de officiële website of app."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Retail"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Yotpo datalek",
+    "IKEA datalek",
+    "Patagonia datalek",
+    "Kamera Express datalek",
+    "webwinkel hack"
+  ],
+  "image_query": "online shopping laptop",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NU.nl",
+      "title": "IKEA, Patagonia en diverse andere bedrijven waarschuwen voor datalek na hack",
+      "url": "https://www.nu.nl/tech/6420435/ikea-patagonia-en-diverse-andere-bedrijven-waarschuwen-voor-datalek-na-hack.html"
+    },
+    {
+      "name": "Hart van Nederland",
+      "title": "IKEA, Dekbed Discounter, LaDress... Cyberincidenten blijven komen",
+      "url": "https://www.hartvannederland.nl/112/crime/artikelen/ikea-dekbed-discounter-ladress-cyberincidenten-blijven-komen"
+    }
+  ],
+  "published": "2026-12-19T14:25:03+00:00",
+  "model": "redactie",
+  "ig_title": "Datalek bij IKEA en andere webwinkels",
+  "ig_highlight": "IKEA-klant?",
+  "linkedin_tekst": "Klant bij IKEA, Patagonia of Kamera Express? Let dan extra op je mailbox.\n\nDoor een hack bij reviewplatform Yotpo zijn namen, e-mailadressen en bestelgegevens van klanten van tientallen webwinkels buitgemaakt. Oplichters kunnen daarmee heel geloofwaardige nepmails over je bestelling sturen.\n\nAlle details:",
+  "linkedin": true,
+  "instagram": true
+}
