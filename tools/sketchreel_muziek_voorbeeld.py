@@ -60,22 +60,18 @@ def logo(path, box=230):
 def pill(im, text, y):
     d = ImageDraw.Draw(im); f = F("Carlito-Bold.ttf", 52); w = d.textlength(text, font=f)
     d.rounded_rectangle([(W - w) / 2 - 34, y, (W + w) / 2 + 34, y + 86], 43, fill=BLUE); d.text(((W - w) / 2, y + 14), text, font=f, fill=(255, 255, 255))
-A = grad(); d = ImageDraw.Draw(A)
-centered(d, 430, "Zo gaat het echt:", F("BarlowCondensed-Bold.ttf", 80), (255, 214, 0), 90)
-centered(d, 560, "Een mail of sms\n'van je bank' met\neen link om in te loggen", F("BarlowCondensed-Bold.ttf", 104), (255, 255, 255), 116)
-centered(d, 960, "Je logt in op een nepsite.\nOplichters halen je rekening leeg.", F("Carlito-Bold.ttf", 56), (200, 222, 255), 68)
-centered(d, 1130, "Phishing was in 2025 de grootste\noorzaak van betaalfraude (DNB)", F("Carlito-Bold.ttf", 48), (255, 214, 0), 60)
-pill(A, HANDLE, 1300)
-A.convert("RGB").save(T / "endA.png")
-B = grad(); d = ImageDraw.Draw(B)
-d.rounded_rectangle([110, 430, W - 110, 530], 50, fill=(220, 30, 40))
-centered(d, 442, "ONTHOUD", F("BarlowCondensed-Bold.ttf", 80), (255, 255, 255), 90)
-centered(d, 590, "Je bank vraagt nooit\nvia een link om in te loggen.", F("BarlowCondensed-Bold.ttf", 92), (255, 255, 255), 104)
-centered(d, 820, "Twijfel? Open zelf je bankapp.", F("BarlowCondensed-Bold.ttf", 84), (255, 214, 0), 96)
-centered(d, 1000, "Stuur dit naar iemand\ndie erin kan trappen", F("Carlito-Bold.ttf", 62), (255, 255, 255), 76)
-centered(d, 1180, "Heb jij zo'n mail gehad?\nLaat het weten in de reacties.", F("Carlito-Bold.ttf", 58), (200, 222, 255), 72)
-pill(B, "Volg " + HANDLE, 1400)
-B.convert("RGB").save(T / "endB.png")
+from tools.reel_eindkaart import kaart
+kaart([("label", "Zo gaat het echt"),
+       ("kop", "Een mail of sms\n'van je bank'\nmet een inloglink"),
+       ("tekst", "Je logt in op een nepsite.\nOplichters halen je rekening leeg."),
+       ("bron", "Phishing was in 2025 de grootste\noorzaak van betaalfraude (DNB)")],
+      T / "endA.png", handle=HANDLE, volg=False)
+kaart([("label", "Onthoud"),
+       ("kop", "Je bank vraagt nooit\nvia een link\nom in te loggen"),
+       ("accent", "Twijfel?\nOpen zelf je bankapp."),
+       ("cta", "Stuur dit naar iemand\ndie erin kan trappen"),
+       ("vraag", "Heb jij zo'n mail gehad?\nLaat het weten in de reacties.")],
+      T / "endB.png", handle=HANDLE)
 
 # --- audio: vrolijk loopje, foutpiep, plaat-stop, paniek-tikken, eindakkoord
 buf = np.zeros(int((DUR + 1) * SR))
