@@ -58,7 +58,15 @@
     "valse-email@belastingdienst.nl"
   ],
   "image_query": "tax documents laptop",
-  "image": null,
+  "image": {
+    "id": 7529921,
+    "file": "nepmail-belastingdienst-herkennen.jpg",
+    "alt": "Nepmail of sms van de Belastingdienst? Zo herken je het",
+    "credit": "Flyfin",
+    "credit_url": "https://pixabay.com/users/Flyfin-30682062/",
+    "page_url": "https://pixabay.com/photos/finance-accounting-tax-7529921/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
