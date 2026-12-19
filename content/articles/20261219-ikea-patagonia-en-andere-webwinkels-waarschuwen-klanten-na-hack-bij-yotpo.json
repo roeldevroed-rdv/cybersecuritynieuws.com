@@ -49,7 +49,15 @@
     "webwinkel hack"
   ],
   "image_query": "online shopping laptop",
-  "image": null,
+  "image": {
+    "id": 3692440,
+    "file": "ikea-patagonia-en-andere-webwinkels-waarschuwen-klanten-na-hack-bij-yotpo.jpg",
+    "alt": "IKEA, Patagonia en andere webwinkels waarschuwen klanten na hack bij Yotpo",
+    "credit": "athree23",
+    "credit_url": "https://pixabay.com/users/athree23-6195572/",
+    "page_url": "https://pixabay.com/photos/e-commerce-online-commerce-3692440/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
