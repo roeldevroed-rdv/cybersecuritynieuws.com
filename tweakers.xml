@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" >
+    <channel>
+        <copyright>Copyright 1998 - 2026 DPG Media B.V.</copyright>
+        <pubDate>Sat, 19 Dec 2026 16:31:01 +0100</pubDate>
+        <lastBuildDate>Sat, 19 Dec 2026 16:31:01 +0100</lastBuildDate>
+        <description>Tweakers: tech-community, nieuws, reviews en de Pricewatch</description>
+        <image>
+            <link>https://tweakers.net/</link>
+            <title>Tweakers</title>
+            <url>https://tweakers.net/icon-192.png</url>
+            <width>192</width>
+            <height>192</height>
+            <description>Tweakers: tech-community, nieuws, reviews en de Pricewatch</description>
+        </image>
+        <language>nl-NL</language>
+        <link>https://tweakers.net/nieuws/</link>
+        <title>Tweakers Nieuws</title>
+        <webMaster>gathering@tweakers.net</webMaster>
+        <item>
+            <title>Minister VS wil dat chipmakers gesmokkelde AI-chips op afstand bricken</title>
+            <link>https://tweakers.net/nieuws/255834/minister-vs-wil-dat-chipmakers-gesmokkelde-ai-chips-op-afstand-bricken.html</link>
+            <description>De Amerikaanse overheid werkt aan nieuwe regels die chipsmokkel moeten tegengaan. Dat zei handelsminister Howard Lutnick deze week tijdens zijn verhoor voor de senaat. Hij wil dat chipmakers op afstand hun AI-chips bricken als ze worden gesmokkeld naar landen als China.</description>
+            <author>Daan van Monsjou</author>
+            <category>Nieuws / IT Pro / Politiek en recht</category>
+            <comments>https://tweakers.net/nieuws/255834/minister-vs-wil-dat-chipmakers-gesmokkelde-ai-chips-op-afstand-bricken.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255834</guid>
+            <pubDate>Sat, 19 Dec 2026 12:49:31 +0100</pubDate>
+        </item>
+        <item>
+            <title>Google maakt Linux-apps op Googlebook installeerbaar met één muisklik</title>
+            <link>https://tweakers.net/nieuws/255828/google-maakt-linux-apps-op-googlebook-installeerbaar-met-een-muisklik.html</link>
+            <description>Google heeft een preview van een nieuwe Apps Lab-functie uitgebracht voor Googlebook OS. Gebruikers kunnen daarmee gemakkelijker Linux-apps draaien op hun Googlebook. Voorheen moest dat via een omslachtig installatieproces in de terminal.</description>
+            <author>Daan van Monsjou</author>
+            <category>Nieuws / Computers / Laptops</category>
+            <comments>https://tweakers.net/nieuws/255828/google-maakt-linux-apps-op-googlebook-installeerbaar-met-een-muisklik.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255828</guid>
+            <pubDate>Sat, 19 Dec 2026 11:42:28 +0100</pubDate>
+        </item>
+        <item>
+            <title>Pepper waarschuwt voor datalek waarbij gehashte wachtwoorden zijn gestolen</title>
+            <link>https://tweakers.net/nieuws/255826/pepper-waarschuwt-voor-datalek-waarbij-gehashte-wachtwoorden-zijn-gestolen.html</link>
+            <description>Aanbiedingenwebsite Pepper waarschuwt gebruikers voor een datalek. Daarbij zijn volgens het platform onder andere gebruikersnamen en gehashte wachtwoorden gestolen. Pepper vraagt gebruikers om uit voorzorg hun wachtwoord te veranderen.</description>
+            <author>Daan van Monsjou</author>
+            <category>Nieuws / Computers / Beveiliging en antivirus</category>
+            <comments>https://tweakers.net/nieuws/255826/pepper-waarschuwt-voor-datalek-waarbij-gehashte-wachtwoorden-zijn-gestolen.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255826</guid>
+            <pubDate>Sat, 19 Dec 2026 09:57:08 +0100</pubDate>
+        </item>
+        <item>
+            <title>Microsoft vervroegt overstap op postquantumcryptografie naar 2027</title>
+            <link>https://tweakers.net/nieuws/255824/microsoft-vervroegt-overstap-op-postquantumcryptografie-naar-2027.html</link>
+            <description>Microsoft wil zijn overstap naar postquantumcryptografie vervroegen. Eerst wilde het bedrijf zijn kritieke diensten in 2029 overzetten op de robuustere encryptiestandaarden, maar nu wil het dat al in 2027 doen. De techgigant waarschuwde onlangs samen met andere partijen dat de huidige encryptiemethodes door AI niet meer veilig genoeg zijn.</description>
+            <author>Kevin Krikhaar</author>
+            <category>Nieuws / Computers / Beveiliging en antivirus</category>
+            <comments>https://tweakers.net/nieuws/255824/microsoft-vervroegt-overstap-op-postquantumcryptografie-naar-2027.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255824</guid>
+            <pubDate>Fri, 18 Dec 2026 21:04:46 +0100</pubDate>
+        </item>
+        <item>
+            <title>ChatGPT&#039;s spraakmodus kan sneller en uit zichzelf reageren op camerabeelden</title>
+            <link>https://tweakers.net/nieuws/255822/chatgpts-spraakmodus-kan-sneller-en-uit-zichzelf-reageren-op-camerabeelden.html</link>
+            <description>OpenAI maakt het mogelijk om het camerabeeld en het telefoonscherm te delen met zijn nieuwe GPT-Live-spraakmodus. Daardoor kunnen gebruikers iets laten zien aan het model en daar vragen over stellen. Dit kon ook al met de voorganger, Advanced Voice, maar die functie was beperkter.</description>
+            <author>Kevin Krikhaar</author>
+            <category>Nieuws / IT Pro / Internet</category>
+            <comments>https://tweakers.net/nieuws/255822/chatgpts-spraakmodus-kan-sneller-en-uit-zichzelf-reageren-op-camerabeelden.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255822</guid>
+            <pubDate>Fri, 18 Dec 2026 20:23:36 +0100</pubDate>
+        </item>
+        <item>
+            <title>Gerucht: Google Pixel 11a heeft langere accuduur en hogere helderheid dan 10a</title>
+            <link>https://tweakers.net/nieuws/255820/gerucht-google-pixel-11a-heeft-langere-accuduur-en-hogere-helderheid-dan-10a.html</link>
+            <description>De specificaties van de Google Pixel 11a lijken te zijn uitgelekt. De budgettelefoon krijgt naar verluidt dezelfde Tensor G6-chip als de rest van de Pixel 11-lijn. Het scherm zou helderder zijn dan dat van de Pixel 10a en de accuduur langer.</description>
+            <author>Kevin Krikhaar</author>
+            <category>Nieuws / Tablets en telefoons / Smartphones</category>
+            <comments>https://tweakers.net/nieuws/255820/gerucht-google-pixel-11a-heeft-langere-accuduur-en-hogere-helderheid-dan-10a.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255820</guid>
+            <pubDate>Fri, 18 Dec 2026 19:20:31 +0100</pubDate>
+        </item>
+        <item>
+            <title>Hackers stelen persoonsgegevens van 600.000 Belgen via FOD Financiën</title>
+            <link>https://tweakers.net/nieuws/255816/hackers-stelen-persoonsgegevens-van-600000-belgen-via-fod-financien.html</link>
+            <description>De Belgische Federale Overheidsdienst Financiën is getroffen door een hack waarbij persoonsgegevens zijn gestolen van ongeveer 600.000 Belgen. Er zijn onder meer bankrekeningnummers buitgemaakt.</description>
+            <author>Kevin Krikhaar</author>
+            <category>Nieuws / Computers / Beveiliging en antivirus</category>
+            <comments>https://tweakers.net/nieuws/255816/hackers-stelen-persoonsgegevens-van-600000-belgen-via-fod-financien.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255816</guid>
+            <pubDate>Fri, 18 Dec 2026 17:40:10 +0100</pubDate>
+        </item>
+        <item>
+            <title>IO Interactive werkt aan vervolg op succesvolle James Bond-game 007 First Light</title>
+            <link>https://tweakers.net/nieuws/255814/io-interactive-werkt-aan-vervolg-op-succesvolle-james-bond-game-007-first-light.html</link>
+            <description>Er komt een vervolg op de succesvolle James Bond-game 007 First Light. Hitman-ontwikkelaar IO Interactive maakt ook dit tweede deel. Verder is er nog weinig bekend over de nieuwe game.</description>
+            <author>Kevin Krikhaar</author>
+            <category>Nieuws / Gaming / Games</category>
+            <comments>https://tweakers.net/nieuws/255814/io-interactive-werkt-aan-vervolg-op-succesvolle-james-bond-game-007-first-light.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255814</guid>
+            <pubDate>Fri, 18 Dec 2026 16:52:40 +0100</pubDate>
+        </item>
+        <item>
+            <title>Rijkswaterstaat stopt met livestreams van snelwegcamera&#039;s na zorgen om spionage</title>
+            <link>https://tweakers.net/nieuws/255810/rijkswaterstaat-stopt-met-livestreams-van-snelwegcameras-na-zorgen-om-spionage.html</link>
+            <description>De Nederlandse Rijkswaterstaat stopt met zijn livestreams van verkeerscamera&#039;s langs de snelweg. Dat besluit komt na een waarschuwing van de inlichtingen- en veiligheidsdiensten AIVD en MIVD. Zij ontdekten dat Rusland dergelijke beelden gebruikt voor spionagedoeleinden.</description>
+            <author>Kevin Krikhaar</author>
+            <category>Nieuws / Computers / Beveiliging en antivirus</category>
+            <comments>https://tweakers.net/nieuws/255810/rijkswaterstaat-stopt-met-livestreams-van-snelwegcameras-na-zorgen-om-spionage.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255810</guid>
+            <pubDate>Fri, 18 Dec 2026 15:46:57 +0100</pubDate>
+        </item>
+        <item>
+            <title>&#039;Vermoedelijke statelijke actor&#039; steelt onderzoeksgegevens van TU Delft</title>
+            <link>https://tweakers.net/nieuws/255800/vermoedelijke-statelijke-actor-steelt-onderzoeksgegevens-van-tu-delft.html</link>
+            <description>De TU Delft is in oktober door een &#039;vermoedelijke statelijke actor&#039; gehackt, heeft de universiteit donderdagavond bekendgemaakt. De hackers hebben onderzoeksgegevens gestolen. De universiteit verzoekt medewerkers extra waakzaam te zijn voor phishing.</description>
+            <author>Lumen Heijdendael</author>
+            <category>Nieuws / IT Pro / Economie en maatschappij</category>
+            <comments>https://tweakers.net/nieuws/255800/vermoedelijke-statelijke-actor-steelt-onderzoeksgegevens-van-tu-delft.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255800</guid>
+            <pubDate>Fri, 18 Dec 2026 15:33:59 +0100</pubDate>
+        </item>
+        <item>
+            <title>Ticketmaster moet doorverkoop via andere platforms twee jaar langer toestaan</title>
+            <link>https://tweakers.net/nieuws/255808/ticketmaster-moet-doorverkoop-via-andere-platforms-twee-jaar-langer-toestaan.html</link>
+            <description>Ticketmaster moet de gratis doorverkoop van mobiele tickets via andere verkoopplatforms twee jaar langer toestaan. Dat heeft de Nederlandse Autoriteit Consument &amp; Markt (ACM) besloten. De toezichthouder vreest dat Ticketmaster zonder deze verplichting een oneerlijk concurrentievoordeel krijgt.</description>
+            <author>Kevin Krikhaar</author>
+            <category>Nieuws / IT Pro / Politiek en recht</category>
+            <comments>https://tweakers.net/nieuws/255808/ticketmaster-moet-doorverkoop-via-andere-platforms-twee-jaar-langer-toestaan.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255808</guid>
+            <pubDate>Fri, 18 Dec 2026 15:23:23 +0100</pubDate>
+        </item>
+        <item>
+            <title>Linux Mint 27 op basis van Ubuntu 26.04 is uit met ondersteuning tot 2031</title>
+            <link>https://tweakers.net/nieuws/255806/linux-mint-27-op-basis-van-ubuntu-2604-is-uit-met-ondersteuning-tot-2031.html</link>
+            <description>Linux Mint 27 is uit. &#039;Adrien&#039; is gebaseerd op Ubuntu 26.04 LTS en krijgt daarmee tot 2031 ondersteuning. Het OS gebruikt Cinnamon 6.8 als desktopomgeving en stapt daarmee definitief over op Wayland als displayprotocol in plaats van X11. Ook heeft Mint 27 onder andere nieuwe tools voor de agenda en de klok.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / Computers / Besturingssystemen</category>
+            <comments>https://tweakers.net/nieuws/255806/linux-mint-27-op-basis-van-ubuntu-2604-is-uit-met-ondersteuning-tot-2031.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255806</guid>
+            <pubDate>Fri, 18 Dec 2026 14:52:18 +0100</pubDate>
+        </item>
+        <item>
+            <title>Beheerder van .be waarschuwt dat websites kunnen uitvallen na vertrek Cloudflare</title>
+            <link>https://tweakers.net/nieuws/255798/beheerder-van-be-waarschuwt-dat-websites-kunnen-uitvallen-na-vertrek-cloudflare.html</link>
+            <description>Zo&#039;n negen procent van de Belgische internetgebruikers kan problemen krijgen als Cloudflare en OpenDNS zich terugtrekken uit België. Daarvoor waarschuwt .be-beheerder DNS Belgium. Het gaat om bedrijven, overheden of diensten die hun DNS-beheer via die partijen laten lopen. Daardoor kunnen websites of applicaties onverwacht niet meer werken.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / IT Pro / Internettoegang</category>
+            <comments>https://tweakers.net/nieuws/255798/beheerder-van-be-waarschuwt-dat-websites-kunnen-uitvallen-na-vertrek-cloudflare.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255798</guid>
+            <pubDate>Fri, 18 Dec 2026 14:21:59 +0100</pubDate>
+        </item>
+        <item>
+            <title>AP: AI-uitkleedapps zijn ondanks EU-verbod nog volop beschikbaar</title>
+            <link>https://tweakers.net/nieuws/255804/ap-ai-uitkleedapps-zijn-ondanks-eu-verbod-nog-volop-beschikbaar.html</link>
+            <description>De Autoriteit Persoonsgegevens (AP) waarschuwt dat AI-uitkleedapps nog steeds op grote schaal beschikbaar zijn, hoewel ze sinds 2 december verboden zijn in de Europese Unie. De AP werkt met andere Europese toezichthouders aan een &#039;gezamenlijke aanpak&#039; van dergelijke apps.</description>
+            <author>Kevin Krikhaar</author>
+            <category>Nieuws / IT Pro / Politiek en recht</category>
+            <comments>https://tweakers.net/nieuws/255804/ap-ai-uitkleedapps-zijn-ondanks-eu-verbod-nog-volop-beschikbaar.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255804</guid>
+            <pubDate>Fri, 18 Dec 2026 14:18:20 +0100</pubDate>
+        </item>
+        <item>
+            <title>Gainward brengt RTX 3070 Ti in China uit met dezelfde gpu als in RTX 3080 Ti</title>
+            <link>https://tweakers.net/nieuws/255802/gainward-brengt-rtx-3070-ti-in-china-uit-met-dezelfde-gpu-als-in-rtx-3080-ti.html</link>
+            <description>Gainward heeft in China de RTX 3070 Ti opnieuw uitgegeven. Het gaat om een videokaarten met drie fans en 8GB geheugen. Ze bevatten overgebleven Ampere-gpu&#039;s die ook in de RTX 3080 Ti werden gebruikt.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / Computers / Videokaarten</category>
+            <comments>https://tweakers.net/nieuws/255802/gainward-brengt-rtx-3070-ti-in-china-uit-met-dezelfde-gpu-als-in-rtx-3080-ti.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255802</guid>
+            <pubDate>Fri, 18 Dec 2026 13:38:41 +0100</pubDate>
+        </item>
+        <item>
+            <title>Hackers konden via nepsollicitatie code naar productie pushen bij 1Password</title>
+            <link>https://tweakers.net/nieuws/255796/hackers-konden-via-nepsollicitatie-code-naar-productie-pushen-bij-1password.html</link>
+            <description>De hackers die 1Password vorige maand wisten binnen te dringen, konden dat doen via een in scène gezet sollicitatiegesprek met een werknemer. Die werknemer had met zijn persoonlijke laptop onbeveiligde SSH-toegang tot de GitHub-codebase van 1Password. De aanvallers konden code naar productie pushen door alleen de tags van de release te gebruiken. Daarmee lijkt 1Password een paar cruciale beveiligingsfouten te hebben gemaakt.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / Computers / Beveiliging en antivirus</category>
+            <comments>https://tweakers.net/nieuws/255796/hackers-konden-via-nepsollicitatie-code-naar-productie-pushen-bij-1password.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255796</guid>
+            <pubDate>Fri, 18 Dec 2026 12:58:37 +0100</pubDate>
+        </item>
+        <item>
+            <title>Odido en Tampnet maken roamen op Noordzee veel goedkoper</title>
+            <link>https://tweakers.net/nieuws/255790/odido-en-tampnet-maken-roamen-op-noordzee-veel-goedkoper.html</link>
+            <description>Odido en offshoretelecomaanbieder Tampnet hebben hun offshoretelecomnetwerk genaamd &#039;Odido@sea&#039; voor iedereen beschikbaar gemaakt. Dat is een mobiel netwerk voor zeevarenden op de Noordzee, die daarmee geen hoge roamingkosten meer hoeven te betalen.</description>
+            <author>Lumen Heijdendael</author>
+            <category>Nieuws / IT Pro / Economie en maatschappij</category>
+            <comments>https://tweakers.net/nieuws/255790/odido-en-tampnet-maken-roamen-op-noordzee-veel-goedkoper.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255790</guid>
+            <pubDate>Fri, 18 Dec 2026 12:06:01 +0100</pubDate>
+        </item>
+        <item>
+            <title>Rijksregisternummers lekken uit bij hack op Belgisch zorgfonds Solidaris</title>
+            <link>https://tweakers.net/nieuws/255794/rijksregisternummers-lekken-uit-bij-hack-op-belgisch-zorgfonds-solidaris.html</link>
+            <description>Bij een datalek bij het Belgische ziekenfonds Solidaris zijn onder andere bankrekeninggegevens en rijksregisternummers uitgelekt. Dat geldt mogelijk ook voor wachtwoorden van de patiëntenomgevingen. Medische gegevens lijken niet te zijn uitgelekt.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / Computers / Beveiliging en antivirus</category>
+            <comments>https://tweakers.net/nieuws/255794/rijksregisternummers-lekken-uit-bij-hack-op-belgisch-zorgfonds-solidaris.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255794</guid>
+            <pubDate>Fri, 18 Dec 2026 11:44:36 +0100</pubDate>
+        </item>
+        <item>
+            <title>Meta waarschuwt tieners na 15 minuten scrollen, maar tipt meteen andere video’s</title>
+            <link>https://tweakers.net/nieuws/255786/meta-waarschuwt-tieners-na-15-minuten-scrollen-maar-tipt-meteen-andere-videos.html</link>
+            <description>Meta heeft in de VS voor het eerst strengere regels voor tieners ingevoerd op Facebook en Instagram. Dat is een gevolg van de spraakmakende zaak waarbij Meta voor miljarden schikte met Amerikaanse aanklagers. De eerste maatregelen, zoals waarschuwingen om te stoppen met scrollen en ouderlijk toezicht, worden nu doorgevoerd. In februari volgen verdere maatregelen.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / IT Pro / Websites en community&#039;s</category>
+            <comments>https://tweakers.net/nieuws/255786/meta-waarschuwt-tieners-na-15-minuten-scrollen-maar-tipt-meteen-andere-videos.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255786</guid>
+            <pubDate>Fri, 18 Dec 2026 10:32:56 +0100</pubDate>
+        </item>
+        <item>
+            <title>Storing bij wedstrijdplatform Sportlink zorgt voor afgelaste amateurwedstrijden</title>
+            <link>https://tweakers.net/nieuws/255788/storing-bij-wedstrijdplatform-sportlink-zorgt-voor-afgelaste-amateurwedstrijden.html</link>
+            <description>Veel amateursportwedstrijden in Nederland kunnen dit weekend mogelijk niet doorgaan door een storing bij Sportlink. Dat is een platform voor het bijhouden van wedstrijduitslagen en andere -gegevens. Omdat het platform niet werkt, zijn sommige wedstrijden eerder al afgelast. Bij andere wedstrijden kunnen clubs geen uitslagen invullen of bepaald voorbereidend werk doen. Het is niet duidelijk wat er aan de hand is.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / IT Pro / Internettoegang</category>
+            <comments>https://tweakers.net/nieuws/255788/storing-bij-wedstrijdplatform-sportlink-zorgt-voor-afgelaste-amateurwedstrijden.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255788</guid>
+            <pubDate>Fri, 18 Dec 2026 09:40:14 +0100</pubDate>
+        </item>
+        <item>
+            <title>Keychron waarschuwt dat zijn software mogelijk malware bevatte</title>
+            <link>https://tweakers.net/nieuws/255784/keychron-waarschuwt-dat-zijn-software-mogelijk-malware-bevatte.html</link>
+            <description>Keychron waarschuwt downloads van de softwarepakketten Keychron Assist en QMK Toolbox op zijn website mogelijk een tijd niet veilig waren. Het kan daarom zijn dat sommige gebruikers malware hebben gedownload, maar de fabrikant van invoerapparatuur zegt dat niet expliciet.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / Computers / Beveiliging en antivirus</category>
+            <comments>https://tweakers.net/nieuws/255784/keychron-waarschuwt-dat-zijn-software-mogelijk-malware-bevatte.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255784</guid>
+            <pubDate>Fri, 18 Dec 2026 08:05:27 +0100</pubDate>
+        </item>
+        <item>
+            <title>Sony heeft geen haast met PlayStation 6 omdat PS5 het nog &#039;erg goed&#039; doet</title>
+            <link>https://tweakers.net/nieuws/255780/sony-heeft-geen-haast-met-playstation-6-omdat-ps5-het-nog-erg-goed-doet.html</link>
+            <description>Sony heeft geen haast om een nieuwe PlayStation-generatie op de markt te brengen. Dat meldt ceo Hiroki Totoki in een interview. Hij geeft de PlayStation 5 als reden: die console doet het nog altijd &#039;erg goed&#039;. Totoki zei eerder al dat de PlayStation 6 nog geen interne releasedatum heeft.</description>
+            <author>Daan van Monsjou</author>
+            <category>Nieuws / Gaming / Consoles</category>
+            <comments>https://tweakers.net/nieuws/255780/sony-heeft-geen-haast-met-playstation-6-omdat-ps5-het-nog-erg-goed-doet.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255780</guid>
+            <pubDate>Thu, 17 Dec 2026 20:56:37 +0100</pubDate>
+        </item>
+        <item>
+            <title>Vier Nvidia-bestuursleden moeten in januari openbaar getuigen over chipsmokkel</title>
+            <link>https://tweakers.net/nieuws/255778/vier-nvidia-bestuursleden-moeten-in-januari-openbaar-getuigen-over-chipsmokkel.html</link>
+            <description>Nvidia-bestuursvoorzitter Harvey Jones en drie andere bestuursleden moeten getuigen voor het Amerikaanse congres. Twee Amerikaanse senatoren hebben hen verzocht om in januari hoorzittingen bij te wonen. Als ze weigeren, wordt hun aanwezigheid juridisch afgedwongen.</description>
+            <author>Daan van Monsjou</author>
+            <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+            <comments>https://tweakers.net/nieuws/255778/vier-nvidia-bestuursleden-moeten-in-januari-openbaar-getuigen-over-chipsmokkel.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255778</guid>
+            <pubDate>Thu, 17 Dec 2026 20:19:36 +0100</pubDate>
+        </item>
+        <item>
+            <title>Booking.com waarschuwt voor datalek met identiteitsbewijzen bij leverancier</title>
+            <link>https://tweakers.net/nieuws/255772/booking-punt-com-waarschuwt-voor-datalek-met-identiteitsbewijzen-bij-leverancier.html</link>
+            <description>Booking.com waarschuwt sommige gebruikers voor een datalek bij een externe leverancier. Daarbij heeft een onbevoegde partij &#039;mogelijk&#039; toegang gekregen tot kopieën van identiteitsbewijzen.</description>
+            <author>Daan van Monsjou</author>
+            <category>Nieuws / Computers / Beveiliging en antivirus</category>
+            <comments>https://tweakers.net/nieuws/255772/booking-punt-com-waarschuwt-voor-datalek-met-identiteitsbewijzen-bij-leverancier.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255772</guid>
+            <pubDate>Thu, 17 Dec 2026 19:17:37 +0100</pubDate>
+        </item>
+        <item>
+            <title>&#039;OpenAI onthult donutvormige AI-speaker op zijn vroegst in maart&#039;</title>
+            <link>https://tweakers.net/nieuws/255776/openai-onthult-donutvormige-ai-speaker-op-zijn-vroegst-in-maart.html</link>
+            <description>OpenAI onthult zijn AI-speaker op zijn vroegst in maart 2027. Dat zeggen bronnen tegen The Information. Het apparaat, dat OpenAI maakt met oud-Apple-ontwerper Jony Ive, gaat volgens dat medium meer dan 300 dollar kosten.</description>
+            <author>Daan van Monsjou</author>
+            <category>Nieuws / Beeld en geluid / Speakers</category>
+            <comments>https://tweakers.net/nieuws/255776/openai-onthult-donutvormige-ai-speaker-op-zijn-vroegst-in-maart.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255776</guid>
+            <pubDate>Thu, 17 Dec 2026 18:42:34 +0100</pubDate>
+        </item>
+        <item>
+            <title>Spotify laat gebruikers eigen audio overal streamen en delen met vrienden</title>
+            <link>https://tweakers.net/nieuws/255774/spotify-laat-gebruikers-eigen-audio-overal-streamen-en-delen-met-vrienden.html</link>
+            <description>Spotify laat gebruikers eigen audio uploaden naar de streamingdienst. Ze kunnen die audio vervolgens zelf streamen op al hun apparaten en delen met maximaal tien andere gebruikers. De functie komt vanaf nu beschikbaar in &#039;selecte markten&#039;, maar Spotify zegt niets over beschikbaarheid in de Benelux.</description>
+            <author>Daan van Monsjou</author>
+            <category>Nieuws / Beeld en geluid / Audio</category>
+            <comments>https://tweakers.net/nieuws/255774/spotify-laat-gebruikers-eigen-audio-overal-streamen-en-delen-met-vrienden.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255774</guid>
+            <pubDate>Thu, 17 Dec 2026 17:40:08 +0100</pubDate>
+        </item>
+        <item>
+            <title>Anker sluit schikking met Philips en mag draadloze laders weer verkopen</title>
+            <link>https://tweakers.net/nieuws/255770/anker-sluit-schikking-met-philips-en-mag-draadloze-laders-weer-verkopen.html</link>
+            <description>Anker hervat dankzij een schikking met Philips de verkoop van zijn draadloze laders in acht Europese landen, waaronder Nederland en België. De laderfabrikant kreeg begin december een verkoopverbod opgelegd in een rechtszaak over patenten op draadlozelaadtechnologie.</description>
+            <author>Jasper Bakker</author>
+            <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+            <comments>https://tweakers.net/nieuws/255770/anker-sluit-schikking-met-philips-en-mag-draadloze-laders-weer-verkopen.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255770</guid>
+            <pubDate>Thu, 17 Dec 2026 16:23:56 +0100</pubDate>
+        </item>
+        <item>
+            <title>Adobe laat Photoshop- en Lightroom-gebruikers generatieve AI uitschakelen</title>
+            <link>https://tweakers.net/nieuws/255768/adobe-laat-photoshop-en-lightroom-gebruikers-generatieve-ai-uitschakelen.html</link>
+            <description>Photoshop- en Lightroom-gebruikers kunnen voortaan alle generatieve-AI-functies in die software uitschakelen. Beide apps krijgen daarvoor een nieuwe knop. Generatieve AI staat standaard wel ingeschakeld in de software.</description>
+            <author>Daan van Monsjou</author>
+            <category>Nieuws / Computers / Design en multimedia</category>
+            <comments>https://tweakers.net/nieuws/255768/adobe-laat-photoshop-en-lightroom-gebruikers-generatieve-ai-uitschakelen.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255768</guid>
+            <pubDate>Thu, 17 Dec 2026 16:13:24 +0100</pubDate>
+        </item>
+        <item>
+            <title>Microsoft verlengt Outlook Classic-ondersteuning tot minstens 2035</title>
+            <link>https://tweakers.net/nieuws/255766/microsoft-verlengt-outlook-classic-ondersteuning-tot-minstens-2035.html</link>
+            <description>Microsoft verlengt de ondersteuning van Outlook Classic met zeker zes jaar, tot minstens 2035. Het bedrijf schrapt ook plannen om de nieuwe Outlook-versie vanaf maart aan gebruikers op te dringen.</description>
+            <author>Daan van Monsjou</author>
+            <category>Nieuws / Computers / Software</category>
+            <comments>https://tweakers.net/nieuws/255766/microsoft-verlengt-outlook-classic-ondersteuning-tot-minstens-2035.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255766</guid>
+            <pubDate>Thu, 17 Dec 2026 16:03:16 +0100</pubDate>
+        </item>
+        <item>
+            <title>Googles Gemini Titanium-model vindt meer dan 100 zerodays in 48 uur</title>
+            <link>https://tweakers.net/nieuws/255744/googles-gemini-titanium-model-vindt-meer-dan-100-zerodays-in-48-uur.html</link>
+            <description>Google heeft zijn nieuwe Gemini Titanium-cybersecuritymodel onthuld. Volgens het bedrijf vond het model in 48 uur meer dan honderd zerodays. Titanium is voorlopig alleen beschikbaar voor goedgekeurde partners.</description>
+            <author>Imre Himmelbauer</author>
+            <category>Nieuws / IT Pro / Internet</category>
+            <comments>https://tweakers.net/nieuws/255744/googles-gemini-titanium-model-vindt-meer-dan-100-zerodays-in-48-uur.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255744</guid>
+            <pubDate>Thu, 17 Dec 2026 15:48:43 +0100</pubDate>
+        </item>
+        <item>
+            <title>Bungie-game Marathon krijgt in maart gratis Starter Edition voor nieuwe spelers</title>
+            <link>https://tweakers.net/nieuws/255764/bungie-game-marathon-krijgt-in-maart-gratis-starter-edition-voor-nieuwe-spelers.html</link>
+            <description>Marathon, de recentste game van Destiny-maker Bungie, krijgt in maart 2027 een gratis versie. Die moet het makkelijker maken voor nieuwe spelers om de game uit te proberen. Bungie zegt niet welke beperkingen deze Starter Edition krijgt ten opzichte van de betaalde versie.</description>
+            <author>Daan van Monsjou</author>
+            <category>Nieuws / Gaming / Games</category>
+            <comments>https://tweakers.net/nieuws/255764/bungie-game-marathon-krijgt-in-maart-gratis-starter-edition-voor-nieuwe-spelers.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255764</guid>
+            <pubDate>Thu, 17 Dec 2026 15:00:55 +0100</pubDate>
+        </item>
+        <item>
+            <title>Google zet zoekresultaten na drie pagina&#039;s achter inlogmuur</title>
+            <link>https://tweakers.net/nieuws/255762/google-zet-zoekresultaten-na-drie-paginas-achter-inlogmuur.html</link>
+            <description>Google beperkt de toegang tot Google Zoeken voor desktopgebruikers die niet zijn ingelogd. Zij krijgen nu alleen nog de eerste drie pagina&#039;s met resultaten te zien. Daarna moeten ze inloggen om meer resultaten te bekijken.</description>
+            <author>Imre Himmelbauer</author>
+            <category>Nieuws / IT Pro / Websites en community&#039;s</category>
+            <comments>https://tweakers.net/nieuws/255762/google-zet-zoekresultaten-na-drie-paginas-achter-inlogmuur.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255762</guid>
+            <pubDate>Thu, 17 Dec 2026 14:58:39 +0100</pubDate>
+        </item>
+        <item>
+            <title>TSMC gaat voor 22,6 miljard dollar 2nm-chipfabriek bouwen in Texas</title>
+            <link>https://tweakers.net/nieuws/255760/tsmc-gaat-voor-22-komma-6-miljard-dollar-2nm-chipfabriek-bouwen-in-texas.html</link>
+            <description>TSMC gaat een eerste chipfabriek bouwen in de Amerikaanse staat Texas. Volgens de Taiwanese chipmaker, die onder meer produceert voor AMD, Nvidia en Apple, kan die fabriek straks &#039;2nm&#039;-chips produceren. Het bedrijf schat de kosten op 22,6 miljard dollar.</description>
+            <author>Daan van Monsjou</author>
+            <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+            <comments>https://tweakers.net/nieuws/255760/tsmc-gaat-voor-22-komma-6-miljard-dollar-2nm-chipfabriek-bouwen-in-texas.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255760</guid>
+            <pubDate>Thu, 17 Dec 2026 14:53:37 +0100</pubDate>
+        </item>
+        <item>
+            <title>LG verhoogt helderheid naar 1700cd/m² voor 5k2k-oledmonitor van 45&quot;</title>
+            <link>https://tweakers.net/nieuws/255758/lg-verhoogt-helderheid-naar-1700cd-m2-voor-5k2k-oledmonitor-van-45-inch.html</link>
+            <description>Op de CES toont LG binnenkort een nieuwe 45&quot;-gamingmonitor: de UltraGear evo 45GX950C. Hij heeft dezelfde 5120x2160-resolutie als de 45GX950A van twee jaar geleden, maar met een hogere piekhelderheid. De AIbyME-assistent kan vragen beantwoorden op basis van wat er op het scherm staat.</description>
+            <author>Friso Weijers</author>
+            <category>Nieuws / Computers / Monitors</category>
+            <comments>https://tweakers.net/nieuws/255758/lg-verhoogt-helderheid-naar-1700cd-m2-voor-5k2k-oledmonitor-van-45-inch.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255758</guid>
+            <pubDate>Thu, 17 Dec 2026 14:47:18 +0100</pubDate>
+        </item>
+        <item>
+            <title>Gmail blijft versturen vanaf andere e-mailadressen toch ondersteunen</title>
+            <link>https://tweakers.net/nieuws/255754/gmail-blijft-versturen-vanaf-andere-e-mailadressen-toch-ondersteunen.html</link>
+            <description>Google verwijdert de Send as-functie toch niet uit de webversie van Gmail. Die laat gebruikers e-mails versturen vanaf e-mailadressen bij andere aanbieders. Google had eerst aangekondigd de functie te schrappen, maar daar ziet het bedrijf &#039;na feedback van klanten&#039; vanaf.</description>
+            <author>Imre Himmelbauer</author>
+            <category>Nieuws / IT Pro / Websites en community&#039;s</category>
+            <comments>https://tweakers.net/nieuws/255754/gmail-blijft-versturen-vanaf-andere-e-mailadressen-toch-ondersteunen.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255754</guid>
+            <pubDate>Thu, 17 Dec 2026 14:21:27 +0100</pubDate>
+        </item>
+        <item>
+            <title>Europa geeft TikTok recordboete van 1,91 miljard euro voor verslavende app</title>
+            <link>https://tweakers.net/nieuws/255756/europa-geeft-tiktok-recordboete-van-1-komma-91-miljard-euro-voor-verslavende-app.html</link>
+            <description>De Europese Commissie (EC) geeft TikTok een boete van 1,91 miljard euro vanwege het verslavende ontwerp van zijn app. Met dat ontwerp schendt het bedrijf de Digital Services Act (DSA). Het is de hoogste DSA-boete die een bedrijf tot nu toe kreeg.</description>
+            <author>Imre Himmelbauer</author>
+            <category>Nieuws / IT Pro / Internet</category>
+            <comments>https://tweakers.net/nieuws/255756/europa-geeft-tiktok-recordboete-van-1-komma-91-miljard-euro-voor-verslavende-app.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255756</guid>
+            <pubDate>Thu, 17 Dec 2026 13:01:14 +0100</pubDate>
+        </item>
+        <item>
+            <title>Kabinet brengt ict-diensten BelastingTelefoon onder bij clouddienst VS</title>
+            <link>https://tweakers.net/nieuws/255752/kabinet-brengt-ict-diensten-belastingtelefoon-onder-bij-clouddienst-vs.html</link>
+            <description>De Contact Center as a Service-dienst van de Belastingdienst, Douane en Toeslagen komt vanaf 2028 bij een niet nader genoemde Amerikaanse clouddienst. Dat maakt staatssecretaris van Financiën Eelco Eerenberg bekend. Het gaat onder meer om ict-diensten achter de BelastingTelefoon.</description>
+            <author>Imre Himmelbauer</author>
+            <category>Nieuws / IT Pro / Politiek en recht</category>
+            <comments>https://tweakers.net/nieuws/255752/kabinet-brengt-ict-diensten-belastingtelefoon-onder-bij-clouddienst-vs.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255752</guid>
+            <pubDate>Thu, 17 Dec 2026 12:30:27 +0100</pubDate>
+        </item>
+        <item>
+            <title>PHP brengt donderdag om 15.00 uur patches uit voor kritieke kwetsbaarheden</title>
+            <link>https://tweakers.net/nieuws/255748/php-brengt-donderdag-om-1500-uur-patches-uit-voor-kritieke-kwetsbaarheden.html</link>
+            <description>PHP brengt donderdag om 15.00 uur updates uit die kritieke beveiligingsproblemen in de programmeertaal oplossen. Het is nog niet bekend wat die kwetsbaarheden precies zijn en of hackers ze al misbruiken. Bij de release van de patches volgt meer informatie.</description>
+            <author>Imre Himmelbauer</author>
+            <category>Nieuws / IT Pro / Economie en maatschappij</category>
+            <comments>https://tweakers.net/nieuws/255748/php-brengt-donderdag-om-1500-uur-patches-uit-voor-kritieke-kwetsbaarheden.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255748</guid>
+            <pubDate>Thu, 17 Dec 2026 10:46:33 +0100</pubDate>
+        </item>
+        <item>
+            <title>&#039;Lenovo Legion 7n wordt eerste gaminglaptop met RTX Spark&#039;</title>
+            <link>https://tweakers.net/nieuws/255746/lenovo-legion-7n-wordt-eerste-gaminglaptop-met-rtx-spark.html</link>
+            <description>Lenovo kondigt binnenkort de eerste gaminglaptop met een RTX Spark-chip aan, meldt Windows Latest. Het is nog niet bekend wanneer de Lenovo Legion 7n precies beschikbaar komt of wat hij gaat kosten. De introductie vindt volgens het medium waarschijnlijk &#039;over een paar weken&#039; plaats.</description>
+            <author>Imre Himmelbauer</author>
+            <category>Nieuws / Computers / Laptops</category>
+            <comments>https://tweakers.net/nieuws/255746/lenovo-legion-7n-wordt-eerste-gaminglaptop-met-rtx-spark.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255746</guid>
+            <pubDate>Thu, 17 Dec 2026 10:01:03 +0100</pubDate>
+        </item>
+        <item>
+            <title>Google betaalt 1 miljard dollar ‘boete’ en laat scholen AI-diensten uitzetten</title>
+            <link>https://tweakers.net/nieuws/255742/google-betaalt-1-miljard-dollar-boete-en-laat-scholen-ai-diensten-uitzetten.html</link>
+            <description>Google gaat scholen toch niet dwingen om AI-tools af te nemen als zij Google-diensten willen gebruiken. De zoekgigant gaat een versie van Google Zoeken aanbieden die geen AI-overzichten, AI-modus of Google Lens bevat. Ook betaalt Google 1 miljard dollar aan de Amerikaanse toezichthouder FTC.</description>
+            <author>Imre Himmelbauer</author>
+            <category>Nieuws / IT Pro / Websites en community&#039;s</category>
+            <comments>https://tweakers.net/nieuws/255742/google-betaalt-1-miljard-dollar-boete-en-laat-scholen-ai-diensten-uitzetten.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255742</guid>
+            <pubDate>Thu, 17 Dec 2026 09:22:25 +0100</pubDate>
+        </item>
+    </channel>
+</rss>

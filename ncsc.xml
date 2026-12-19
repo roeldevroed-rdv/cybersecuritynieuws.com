@@ -1,0 +1,358 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>NCSC Security Advisories</title>
+    <link>https://advisories.ncsc.nl/rss/advisories</link>
+    <description>Security Advisories van het NCSC</description>
+    <copyright>Copyright 2026 - NCSC-NL</copyright>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <language>nl-NL</language>
+    <lastBuildDate>Sat, 19 Dec 2026 14:56:24 +0000</lastBuildDate>
+    <webMaster>kwetsbaarheden@ncsc.nl</webMaster>
+    <item>
+      <title>NCSC-2026-0594 [1.00] [H/H] Kwetsbaarheden verholpen in Mitel MiCollab</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0594</link>
+      <description>Mitel heeft meerdere kwetsbaarheden verholpen in Mitel MiCollab, specifiek in de componenten:  NuPoint Unified Messaging; Audio; Web;  Video Conferencing (AWV) en de MiCollab Client Service Van de vijftien kwetsbaarheden in Mitel MiCollab hebben CVE-2026-155120 en CVE-2026-155121 de hoogste CVSS 3.1-score van 10.0. Via beide kwetsbaarheden kan een aanvaller zonder authenticatie of gebruikersinteractie op afstand willekeurige commando’s uitvoeren in de voicemailcomponent NuPoint.
+
+In de conferentiedienst is dit ook mogelijk via CVE-2026-146888 als de aanvaller de identificatiecode van een actieve conferentie kent. MiVoice Business Solution Virtual Instance (MiVB SVI) is alleen getroffen door CVE-2026-146868. Via deze kwetsbaarheid in de MiCollab Client Service kan een aangemelde aanvaller een bestand uploaden en code uitvoeren met de rechten van de webserver. De herstelversies zijn MiCollab 10.3 HF1 (10.3.0.105) en MiVB SVI R2.1.0.9-6. 
+
+Mitel bevestigt actief misbruik van acht kwetsbaarheden, waaronder CVE-2026-146888 en CVE-2026-146868. </description>
+      <guid isPermaLink="false">NCSC-2026-0594 [1.00]</guid>
+      <pubDate>Sat, 19 Dec 2026 14:56:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0593 [1.00] [M/H] Kwetsbaarheid verholpen in Keycloak </title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0593</link>
+      <description>Red Hat heeft een kwetsbaarheid verholpen in Keycloak. De kwetsbaarheid bevindt zich in de afhandeling van de identity provider broker login flow, waarbij Keycloak niet bijhoudt welke gebruiker de flow heeft afgerond. De kwetsbaarheid treft omgevingen die gebruikmaken van externe identity brokering. Het gaat om upstream Keycloak 26.8.2, Red Hat build of Keycloak 26.4 en 26.6 en Red Hat Single Sign-On 7.6. De kwetsbaarheid met kenmerk CVE-2026-127227 heeft een CVSS-score van 9.6 en er is publieke proof-of-concept beschikbaar. 
+
+Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand misbruiken om ongeautoriseerd gevoelige gegevens te lezen, te wijzigen of te verwijderen. Misbruik vereist dat de aanvaller beschikt over een geldig account bij een externe identity provider die als broker aan de realm is gekoppeld. Een kwaadwillende kan inloggen als elke lokale gebruiker van de realm, inclusief realm-beheerders, waarbij alleen de gebruikersnaam van het slachtoffer nodig is en het wachtwoord, de multifactor-authenticatie en interactie van het slachtoffer niet vereist zijn.</description>
+      <guid isPermaLink="false">NCSC-2026-0593 [1.00]</guid>
+      <pubDate>Fri, 18 Dec 2026 13:11:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0592 [1.00] [M/H] Kwetsbaarheid verholpen in Node.js</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0592</link>
+      <description>Node.js Foundation heeft een kwetsbaarheid verholpen in Node.js versies 26.x en 27.x. De kwetsbaarheid betreft een use-after-free in de JSON parser van de V8 JavaScript-engine. Een niet-geauthenticeerde aanvaller kan de kwetsbaarheid op afstand misbruiken door speciaal geprepareerde, ongeldig gevormde JSON-data aan een kwetsbare applicatie aan te bieden. Succesvol misbruik kan leiden tot een crash van het Node.js-proces en, onder bepaalde omstandigheden, het uitvoeren van willekeurige code met de rechten van het getroffen proces.
+
+Voor deze kwetsbaarheid is een publieke Proof-of-Concept verschenen die Denial-of-Service demonstreert. Voor succesvolle exploitatie van de RCE moet voldaan worden aan aanvullende voorwaarden.</description>
+      <guid isPermaLink="false">NCSC-2026-0592 [1.00]</guid>
+      <pubDate>Fri, 18 Dec 2026 10:36:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0591 [1.00] [H/H] Kwetsbaarheid verholpen in SonicWall SMA 1000 Series</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0591</link>
+      <description>SonicWall heeft een kritieke kwetsbaarheid bekendgemaakt in SonicWall Secure Mobile Access (SMA) 1000 Series. De kwetsbaarheid treft de modellen 6210, 7210 en 8200v met firmwareversie 12.4.3-03670 en oudere 12.4.x-versies. SonicWall meldt vermoedelijke pogingen tot misbruik van de kwetsbaarheid. Voor succesvol misbruik moet de kwaadwillende netwerktoegang hebben tot de beheerinterface. Succesvol misbruik op systemen van klanten is vooralsnog niet bevestigd.
+
+De kwetsbaarheid met kenmerk CVE-2026-152654, met een CVSS-score van 9.8, betreft het omzeilen van authenticatie binnen de REST API van de beheerinterface. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om de configuratie uit te lezen en beveiligingsinstellingen te wijzigen. Indien SSH bereikbaar is, kan de kwaadwillende mogelijk het onderliggende besturingssysteem overnemen.
+
+Voor succesvol misbruik moet de kwaadwillende netwerktoegang hebben tot de beheerinterface.</description>
+      <guid isPermaLink="false">NCSC-2026-0591 [1.00]</guid>
+      <pubDate>Fri, 18 Dec 2026 10:31:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0590 [1.00] [M/H] Kwetsbaarheden verholpen in VMware Workstation, Fusion en vCenter</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0590</link>
+      <description>VMware heeft meerdere kwetsbaarheden verholpen in VMware Workstation, Fusion en vCenter. Van de twaalf kwetsbaarheden in de reeks CVE-2026-149556 tot en met CVE-2026-149567 geeft Broadcom er drie de hoogste CVSS 3.1-basisscore van 9.3. Bij elk van deze drie kan een aanvaller met lokale beheerdersrechten in een virtuele machine zonder verdere gebruikersinteractie code uitvoeren op het hostsysteem. De publicatie van Broadcom bevat geen specifieke informatie over waargenomen actief misbruik van deze kwetsbaarheden. 
+
+CVE-2026-149556 betreft een geheugenfout in de virtuele SVGA-grafische adapter van VMware ESX, Workstation en Fusion. Misbruik is mogelijk als 3D-versnelling voor de virtuele machine is ingeschakeld. Broadcom heeft de fout voor ESX verholpen in de builds ESXi80U3m-25926933, ESXi-9.0.2.0200-25953133 en ESXi-9.1.2.0-25946735.
+
+CVE-2026-149557 en CVE-2026-149558 treffen VMware Workstation en Fusion. CVE-2026-149557 is een heapoverflow in de 9PFS-functie voor gedeelde mappen. Misbruik vereist dat deze functie is ingeschakeld. Standaard staat zij uit. CVE-2026-149558 maakt het mogelijk buiten het toegewezen geheugen te schrijven als de virtuele machine een VMXNET3-netwerkadapter gebruikt. Versie 26H2 van zowel Workstation als Fusion verhelpt alle drie de kritieke kwetsbaarheden.</description>
+      <guid isPermaLink="false">NCSC-2026-0590 [1.00]</guid>
+      <pubDate>Fri, 18 Dec 2026 09:03:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0589 [1.00] [M/H] Kwetsbaarheid verholpen in Ping Identity PingAM</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0589</link>
+      <description>Ping Identity heeft een kwetsbaarheid verholpen in PingAM. De kwetsbaarheid treft standaard, niet-geharde self-hosted omgevingen van PingAM, waaronder standalone PingAM met PingIDM en ForgeOps-omgevingen, als self-service registratie in de top-level realm beschikbaar is gesteld. Het gaat om PingAM 7.0.0 tot en met 8.1.1. De kwetsbaarheid met kenmerk CVE-2026-133146 heeft een CVSS-score van 9.5 en bevindt zich in de self-service registratie van PingAM. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om PingAM over te nemen. 
+
+Aanvallers kunnen deze kwetsbaarheid misbruiken door gebruikersnamen te registreren die botsen met gereserveerde identiteiten, waardoor zij tijdelijk verhoogde toegang binnen het systeem verkrijgen. De kwetsbaarheid betreft onjuiste inputvalidatie in de self-service registratie van PingAM. Dit probleem doet zich voor bij standaardconfiguraties zonder aanvullende beveiligingsmaatregelen. 
+
+Succesvol misbruik vereist specifieke omstandigheden. CISA meldt via de Known Exploited Vulnerabilities-catalogus (KEV) dat de kwetsbaarheid met kenmerk CVE-2026-133146 actief wordt misbruikt.</description>
+      <guid isPermaLink="false">NCSC-2026-0589 [1.00]</guid>
+      <pubDate>Fri, 18 Dec 2026 08:08:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0588 [1.00] [M/H] Kwetsbaarheden verholpen in PHP</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0588</link>
+      <description>De PHP-group heeft 15 kwetsbaarheden verholpen in PHP. De kwetsbaarheden treffen verschillende versies van PHP 8.2, 8.3, 8.4, 8.5 en 8.6. Van de 15 kwetsbaarheden heeft het PHP-ontwikkelteam er vijf als kritiek aangemerkt. De kwetsbaarheden hebben CVSS-basisscores variërend van 5.3 tot 9.3. Volgens de CVSS-vectoren kunnen alle 15 kwetsbaarheden via het netwerk worden misbruikt zonder vooraf vereiste toegangsrechten tot het kwetsbare systeem. De specifieke applicatie en configuratie bepalen of deze kwetsbaarheden daadwerkelijk bereikbaar zijn.
+
+Een kwaadwillende kan de kwetsbaarheden misbruiken om willekeurige code of opdrachten uit te voeren, ongeautoriseerd gegevens te lezen of te wijzigen, authenticatiecontroles te omzeilen, JavaScript in de browser van een gebruiker uit te voeren of een Denial-of-Service (DoS) te veroorzaken.
+
+De kwetsbaarheid met kenmerk CVE-2026-151070, met CVSS-score 9.3, betreft SQL-injectie in de MySQL native driver (mysqlnd). Een kwaadwillende kan de kwetsbaarheid op afstand misbruiken om SQL-opdrachten te manipuleren en, afhankelijk van de rechten van het databaseaccount, gegevens te lezen of te wijzigen of authenticatiecontroles te omzeilen. Voor succesvol misbruik moet de applicatie de tekencodering gb18030 gebruiken voor de databaseverbinding en door de kwaadwillende beïnvloedbare gegevens verwerken via de kwetsbare functionaliteit.
+
+De kwetsbaarheden met kenmerk CVE-2026-151113 en CVE-2026-150630 hebben beide een CVSS-score van 9.2 en bevinden zich in de PHP-module voor Apache (mod_php). Een kwaadwillende kan geheugenbeschadiging veroorzaken en mogelijk op afstand willekeurige code uitvoeren met de rechten van het Apache-proces. De eerstgenoemde kwetsbaarheid betreft een use-after-free bij interne omleidingen; de tweede betreft geheugenbeschadiging na het voortijdig beëindigen van een opgenomen PHP-script. Voor succesvol misbruik is een specifieke Apache-configuratie of applicatiefunctionaliteit vereist. PHP-FPM en PHP-CGI worden door deze twee kwetsbaarheden niet getroffen.
+
+De kwetsbaarheid met kenmerk CVE-2026-128988, met CVSS-score 9.2, betreft command-injectie in de shell-escapingfunctionaliteit van PHP. Een kwaadwillende kan op afstand willekeurige opdrachten uitvoeren met de rechten van het PHP- of webserverproces. Voor succesvol misbruik moet de applicatie door de kwaadwillende beïnvloedbare gegevens verwerken via de kwetsbare functionaliteit en moet een getroffen multibyte-tekencodering worden gebruikt.
+
+De kwetsbaarheid met kenmerk CVE-2026-150691, met CVSS-score 9.2, betreft geheugenbeschadiging in de JIT-compiler van OPcache. Misbruik kan leiden tot een DoS, openbaarmaking van procesgeheugen en mogelijk het uitvoeren van willekeurige code. Hiervoor moet JIT zijn ingeschakeld, moeten meerdere PHP-processen OPcache delen en moet een proces tijdens een compilatie worden beëindigd.
+
+De kwetsbaarheid met kenmerk CVE-2024-8928, met CVSS-score 8.7, stelt een niet-geauthenticeerde kwaadwillende in staat om op afstand een DoS te veroorzaken doordat tijdelijke bestanden na voortijdig beëindigde verzoeken achterblijven. Herhaaldelijk misbruik kan de beschikbare schijfruimte uitputten en ook andere diensten verstoren.
+
+De kwetsbaarheden met kenmerk CVE-2026-150185 (CVSS-score 8.7) en CVE-2026-150739 (CVSS-score 8.2) kunnen onder specifieke omstandigheden worden misbruikt om een DoS te veroorzaken. De kwetsbaarheden treffen respectievelijk de shell-escapingfunctionaliteit op thread-safe PHP-builds en de datum- en tijdzonefunctionaliteit.</description>
+      <guid isPermaLink="false">NCSC-2026-0588 [1.00]</guid>
+      <pubDate>Thu, 17 Dec 2026 15:08:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0585 [1.02] [H/H] Kwetsbaarheden verholpen in Cisco Secure Firewall ASA en FTD VPN webservers</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0585</link>
+      <description>Cisco heeft vijf kwetsbaarheden verholpen in Cisco Secure Firewall Adaptive Security Appliance (ASA) en Secure Firewall Threat Defense (FTD). De kwetsbaarheden bevinden zich in de VPN-webserver en de authenticatiefunctionaliteit van Remote Access SSL VPN. Een kwaadwillende kan de kwetsbaarheden misbruiken om willekeurige code met rootrechten uit te voeren, authenticatie te omzeilen, VPN-sessies over te nemen en een Denial-of-Service (DoS) te veroorzaken. Cisco bevestigt dat de kwetsbaarheid met kenmerk CVE-2026-131524 actief wordt misbruikt. Cisco heeft in november 2026 kennisgenomen van dit misbruik. Voor de overige vier kwetsbaarheden heeft Cisco geen misbruik gemeld.
+
+Cisco heeft de kwetsbaarheid met kenmerk CVE-2026-131524 op 16 december 2026 afzonderlijk openbaar gemaakt. De kwetsbaarheid was echter reeds verholpen in de beveiligingsupdates van september 2026.
+
+Van de vijf kwetsbaarheden in deze advisory, heeft Cisco één kwetsbaarheid als kritiek aangemerkt. De kwetsbaarheden hebben CVSS-scores variërend van 5.3 tot 10.0. Alle vijf kunnen zonder authenticatie op afstand worden misbruikt.
+
+De meest kritieke kwetsbaarheid met kenmerk CVE-2026-131524, met CVSS-score 10.0, betreft een heap-based buffer overflow in de VPN-webserver. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om willekeurige code met rootrechten uit te voeren of een DoS te veroorzaken. Succesvol misbruik kan leiden tot volledige compromittering van de firewall. Hiervoor is geen gebruikersinteractie vereist. Wel moet SSL VPN of IKEv2 Remote Access VPN met client services zijn ingeschakeld.
+
+De kwetsbaarheid met kenmerk CVE-2026-131525, met CVSS-score 7.4, betreft een fout in het authenticatieproces van Remote Access SSL VPN. Een kwaadwillende kan de kwetsbaarheid op afstand misbruiken om authenticatie te omzeilen en ongeautoriseerd een VPN-verbinding tot stand te brengen.
+
+De kwetsbaarheid met kenmerk CVE-2026-131527, met CVSS-score 6.8, stelt een kwaadwillende in staat om een lopend VPN-aanmeldproces van een andere gebruiker over te nemen en zonder wachtwoord een VPN-verbinding tot stand te brengen. Voor succesvol misbruik is interactie van die gebruiker vereist.
+
+De kwetsbaarheid met kenmerk CVE-2026-131526, met CVSS-score 5.3, kan worden misbruikt om een lopend authenticatieproces van een andere gebruiker te onderbreken, waardoor de betreffende aanmeldpoging mislukt.
+
+De kwetsbaarheid met kenmerk CVE-2026-131529, eveneens met CVSS-score 5.3, stelt een kwaadwillende in staat om een nog niet voltooide VPN-sessie van een andere gebruiker over te nemen.
+
+De vier laatstgenoemde kwetsbaarheden treffen systemen waarop Remote Access SSL VPN is geconfigureerd met interactieve authenticatiemethoden, zoals LDAP, RADIUS of LOCAL. Systemen waarop alle tunnel groups, inclusief DefaultWEBVPNGroup, uitsluitend digitale certificaten gebruiken voor authenticatie en SCEP-enrollment is uitgeschakeld, zijn volgens Cisco niet getroffen door deze vier kwetsbaarheden.</description>
+      <guid isPermaLink="false">NCSC-2026-0585 [1.02]</guid>
+      <pubDate>Thu, 17 Dec 2026 14:12:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0550 [1.01] [H/H] Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0550</link>
+      <description>Microsoft heeft kwetsbaarheden verholpen in .NET Framework en in de Windows HTTP.sys component. De kwetsbaarheid met kenmerk CVE-2026-142748 heeft een CVSS-score van 9.8 en betreft code-injectie binnen de dynamische compilatiefunctionaliteit van ASP.NET. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om willekeurige code uit te voeren op een kwetsbare IIS-server. Hiervoor is geen gebruikersinteractie vereist.
+
+De kwetsbaarheid met kenmerk CVE-2026-145705 heeft een CVSS-score van 7.5 en betreft een out-of-bounds read in Windows HTTP.sys. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om gevoelige informatie uit het geheugen van de server uit te lezen. Onderzoekers hebben aangetoond dat onder specifieke omstandigheden cryptografische sleutels uit het configuratiebestand web.config kunnen worden verkregen, waarmee vervolgens willekeurige code op de server kan worden uitgevoerd.
+
+Microsoft heeft beveiligingsupdates uitgebracht om beide kwetsbaarheden te verhelpen. Voor CVE-2026-142748 adviseert Microsoft de toepasselijke beveiligingsupdates voor .NET Framework te installeren en getroffen servers opnieuw op te starten. Voor CVE-2026-145705 heeft Microsoft beveiligingsupdates voor de getroffen Windows-versies beschikbaar gesteld.
+
+Microsoft heeft daarnaast voor CVE-2026-142748 aanvullende beveiligingsmaatregelen gepubliceerd in de vorm van specifieke regels voor Azure Web Application Firewall (WAF). Deze maatregelen bieden aanvullende bescherming, maar vervangen de beveiligingsupdates niet. Raadpleeg het MSRC-portaal voor aanvullende informatie. 
+
+Voor CVE-2026-142748 zijn exploitpogingen waargenomen. Daarnaast is publieke exploitcode beschikbaar. Het NCSC verwacht op korte termijn meer pogingen tot misbruik van deze kwetsbaarheid. Op 16 december 2026 heeft Microsoft bevestigd dat ook de kwetsbaarheid met kenmerk CVE-2026-145705 wordt misbruikt.
+</description>
+      <guid isPermaLink="false">NCSC-2026-0550 [1.01]</guid>
+      <pubDate>Thu, 17 Dec 2026 14:03:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0587 [1.00] [H/H] Kwetsbaarheid verholpen in Barracuda Email Security Gateway</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0587</link>
+      <description>Barracuda heeft een kritieke kwetsbaarheid verholpen in Barracuda Email Security Gateway (ESG). De kwetsbaarheid treft firmwareversies 9.4.x en ouder. Barracuda heeft succesvol misbruik van de kwetsbaarheid waargenomen op een beperkt aantal ESG-appliances.
+
+De kwetsbaarheid met kenmerk CVE-2026-151754, met CVSS-score 9.2, betreft OS-command-injectie in de webinterface van ESG. Een kwaadwillende kan de kwetsbaarheid op afstand misbruiken om willekeurige commando's uit te voeren. Barracuda heeft waargenomen dat kwaadwillenden hierbij rootrechten hebben verkregen, kwaadaardige bestanden hebben geïnstalleerd en loggegevens hebben verwijderd.
+
+Voor succesvol misbruik zijn geen authenticatie of gebruikersinteractie vereist. De kwaadwillende moet wel netwerktoegang hebben tot de kwetsbare webinterface.</description>
+      <guid isPermaLink="false">NCSC-2026-0587 [1.00]</guid>
+      <pubDate>Thu, 17 Dec 2026 13:01:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0586 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Fusion Middleware</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0586</link>
+      <description>Oracle heeft 62 kwetsbaarheden verholpen in Oracle Fusion Middleware, waarvan er 36 zonder authenticatie op afstand via het netwerk kunnen worden misbruikt. De kwetsbaarheden treffen onder meer Oracle Forms, Oracle Internet Directory, Oracle Managed File Transfer, Service Delivery Platform en Oracle Business Process Management Suite. Van de 62 kwetsbaarheden hebben er elf een CVSS-score van 9.0 of hoger, variërend van 9.0 tot 9.9. Zes van deze elf kwetsbaarheden kunnen zonder authenticatie op afstand via het netwerk worden misbruikt.
+
+De kwetsbaarheden met kenmerk CVE-2026-127470 en CVE-2026-127430 hebben beide een CVSS-score van 9.9 en bevinden zich in Oracle Forms en Service Delivery Platform. Een kwaadwillende met beperkte gebruikersrechten kan deze kwetsbaarheden op afstand via respectievelijk HTTP en T3/IIOP misbruiken om de betreffende applicaties over te nemen. Volgens Oracle kunnen de gevolgen zich ook uitstrekken tot andere producten.
+
+De kwetsbaarheid met kenmerk CVE-2026-127468 heeft een CVSS-score van 9.8 en bevindt zich in Oracle Forms. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTP misbruiken om de applicatie over te nemen.
+
+De kwetsbaarheden met kenmerk CVE-2026-127448, CVE-2026-127451, CVE-2026-127454 en CVE-2026-127463 hebben alle vier een CVSS-score van 9.8 en bevinden zich in de LDAP-server van Oracle Internet Directory. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheden op afstand via LDAP misbruiken om Oracle Internet Directory over te nemen.
+
+De kwetsbaarheid met kenmerk CVE-2026-127438 heeft een CVSS-score van 9.8 en bevindt zich in de MFT Runtime Server van Oracle Managed File Transfer. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via SOAP misbruiken om de applicatie over te nemen.
+
+De kwetsbaarheid met kenmerk CVE-2026-127434 heeft een CVSS-score van 9.6 en bevindt zich in de Human Workflow-component van Oracle Business Process Management Suite. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand via SOAP misbruiken om ongeautoriseerd gevoelige gegevens te lezen, te wijzigen of te verwijderen.
+
+De kwetsbaarheid met kenmerk CVE-2026-127457 heeft een CVSS-score van 9.1 en bevindt zich in de OID Replication Server van Oracle Internet Directory. Een kwaadwillende met hoge gebruikersrechten kan de kwetsbaarheid op afstand via LDAP misbruiken om Oracle Internet Directory over te nemen.
+
+De kwetsbaarheid met kenmerk CVE-2026-127436 heeft een CVSS-score van 9.0 en bevindt zich in de BPM Composer-component van Oracle Business Process Management Suite. Een kwaadwillende met lokale toegang tot de onderliggende infrastructuur kan de kwetsbaarheid misbruiken om ongeautoriseerd gevoelige gegevens te lezen, te wijzigen of te verwijderen.</description>
+      <guid isPermaLink="false">NCSC-2026-0586 [1.00]</guid>
+      <pubDate>Thu, 17 Dec 2026 07:14:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0569 [1.01] [M/H] Kwetsbaarheden verholpen in Apple MacOS</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0569</link>
+      <description>Apple heeft meerdere kwetsbaarheden verholpen in macOS Golden Gate 27.3, macOS Sequoia 15.8.4 en macOS Tahoe 26.7.4. Daarnaast zijn beveiligingsproblemen aangepakt in Safari 27.3.
+
+ De beveiligingsupdates verhelpen uiteenlopende kwetsbaarheden in verschillende systeemonderdelen en applicaties, waaronder onvoldoende validatie van symbolische koppelingen, onjuiste autorisatie- en permissiecontroles, out-of-bounds lees- en schrijfbewerkingen, buffer overflows, integer overflows, use-after-free-fouten, double-free-fouten, race conditions, type confusion en fouten in de validatie en verwerking van bestandspaden en systeemstatussen.
+
+Afhankelijk van de specifieke kwetsbaarheid kunnen deze beveiligingsproblemen leiden tot geheugenbeschadiging, het uitlekken van gevoelige gebruikers- of kernelgegevens, het overschrijven of verwijderen van bestanden waarvoor een applicatie normaal gesproken geen rechten heeft, het verkrijgen van verhoogde rechten, het doorbreken van sandboxbeperkingen, het omzeilen van Gatekeeper-controles en het uitvoeren van willekeurige code. Daarnaast kunnen sommige kwetsbaarheden leiden tot het onverwacht vastlopen van applicaties of het beëindigen van systeemprocessen.
+
+Misbruik van de kwetsbaarheden kan onder andere plaatsvinden door het verwerken van speciaal vervaardigde webcontent, afbeeldingen, bestanden, ZIP-archieven of schijfkopieën, of door het uitvoeren van een malafide applicatie. Ook kunnen bepaalde kwetsbaarheden worden misbruikt door interactie met kwetsbare systeemonderdelen, bijvoorbeeld via netwerkverbindingen of door het bezoeken van een speciaal geprepareerde website.</description>
+      <guid isPermaLink="false">NCSC-2026-0569 [1.01]</guid>
+      <pubDate>Wed, 16 Dec 2026 15:39:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0584 [1.00] [M/H]  Kwetsbaarheden verholpen in Apple iOS en iPadOS</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0584</link>
+      <description>Apple heeft meerdere kwetsbaarheden verholpen in iOS 27.3 en iPadOS 27.3. Daarnaast zijn beveiligingsproblemen aangepakt in iOS 26.7.4 en iPadOS 26.7.4. De beveiligingsupdates verhelpen uiteenlopende kwetsbaarheden in verschillende systeemonderdelen, waaronder autorisatie- en permissieproblemen, out-of-bounds lees- en schrijfbewerkingen, buffer- en stack overflows, integer overflows en underflows, use-after-free-fouten, double-free-fouten, race conditions en type confusion.
+
+Afhankelijk van de kwetsbaarheid kunnen deze problemen leiden tot geheugenbeschadiging, het uitlekken van gevoelige gebruikers-, proces- of kernelgegevens, ongeautoriseerde toegang tot persoonlijke informatie, privilege-escalatie, het doorbreken van sandboxbeperkingen, het uitvoeren van willekeurige code en denial-of-service.
+
+Misbruik kan onder andere plaatsvinden via speciaal vervaardigde webcontent, afbeeldingen, audiobestanden en andere bestanden, maar ook via netwerkverbindingen of applicaties. In bepaalde gevallen kan een aanvaller op afstand of een aanvaller op hetzelfde lokale netwerk misbruik maken van de kwetsbaarheden.</description>
+      <guid isPermaLink="false">NCSC-2026-0584 [1.00]</guid>
+      <pubDate>Wed, 16 Dec 2026 15:31:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0583 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hospitality Applications</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0583</link>
+      <description>Oracle heeft 7 kwetsbaarheden verholpen in Oracle Hospitality Applications. Twee daarvan kunnen zonder inloggegevens op afstand worden misbruikt, deze zitten in OPERA 5 Property Services en in Cruise Shipboard Property Management (SPMS). Kwetsbaar zijn OPERA 5 versie 5.6.27.0 tot en met 5.6.28.3 en SPMS versie 23.3.4 tot en met 23.3.6 Van de 7 kwetsbaarheden heeft er 1 een CVSS-score van 9.0 of hoger, namelijk 9.0, en 2 een CVSS-score van 8.0 tot 9.0. 2 van deze kwetsbaarheden kunnen zonder authenticatie op afstand via het netwerk worden misbruikt. De Oracle-publicatie bevat geen specifieke informatie over waargenomen actief misbruik van deze kwetsbaarheden.
+
+De kwetsbaarheid met kenmerk CVE-2026-127581 heeft een CVSS-score van 9.0 en bevindt zich in Opera Servlet van Oracle Hospitality OPERA 5 Property Services. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand via HTTP, waarbij interactie van een gebruiker vereist is, misbruiken om Oracle Hospitality OPERA 5 Property Services over te nemen. 
+
+De kwetsbaarheid met kenmerk CVE-2026-114938 heeft een CVSS-score van 8.1 en bevindt zich in Next-Gen SPMS van Oracle Hospitality Cruise Shipboard Property Management (SPMS). Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTP misbruiken om Oracle Hospitality Cruise Shipboard Property Management (SPMS) over te nemen. Succesvol misbruik vereist specifieke omstandigheden.
+
+De kwetsbaarheid met kenmerk CVE-2026-127580 heeft een CVSS-score van 8.1 en bevindt zich in Opera van Oracle Hospitality OPERA 5 Property Services. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTP, waarbij interactie van een gebruiker vereist is, misbruiken om ongeautoriseerd gevoelige gegevens te lezen, te wijzigen of te verwijderen.</description>
+      <guid isPermaLink="false">NCSC-2026-0583 [1.00]</guid>
+      <pubDate>Wed, 16 Dec 2026 14:57:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0582 [1.00] [M/H] Kwetsbaarheden verholpen in diverse Oracle producten</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0582</link>
+      <description>Oracle heeft 6 kwetsbaarheden verholpen in Oracle Autonomous Database Serverless, Oracle Application Testing Suite en Oracle Utilities Applications. Daarvan kunnen 4 kwetsbaarheden zonder authenticatie op afstand via het netwerk worden misbruikt. 
+
+Het gaat om de volgende producten en versies:
+
+- Oracle Autonomous Database Serverless 26.9.4.1-26ai en 26.9.4.2
+- Oracle Application Testing Suite 13.3.0.1
+- Utilities Framework 4.4.0.2.0 tot en met 4.5.0.2.0, 25.4, 26.4 en 26.10 Van de 6 kwetsbaarheden hebben er drie een CVSS-score van 9.0 of hoger, variërend van 9.1 tot 9.8, en twee een CVSS-score van 8.0 tot 9.0. Drie van deze kwetsbaarheden kunnen zonder authenticatie op afstand via het netwerk worden misbruikt. De Oracle-publicatie bevat geen specifieke informatie over waargenomen actief misbruik van deze kwetsbaarheden.
+
+De kwetsbaarheid met kenmerk CVE-2026-110879 heeft een CVSS-score van 9.8 en bevindt zich in Third Party (jackson-databind) van Utilities Framework. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTPS misbruiken om Utilities Framework over te nemen.
+
+De kwetsbaarheid met kenmerk CVE-2026-127505 heeft een CVSS-score van 9.1 en bevindt zich in ADBS Docker Image van Oracle Autonomous Database Serverless. Een kwaadwillende met hoge gebruikersrechten kan de kwetsbaarheid op afstand via Oracle Net misbruiken om Oracle Autonomous Database Serverless over te nemen. 
+
+De kwetsbaarheid met kenmerk CVE-2026-58062 heeft een CVSS-score van 9.1 en bevindt zich in Third Party (Bouncy Castle Java Library) van Utilities Framework. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTPS misbruiken om ongeautoriseerd gevoelige gegevens te lezen, te wijzigen of te verwijderen.
+
+De kwetsbaarheid met kenmerk CVE-2026-127513 heeft een CVSS-score van 8.8 en bevindt zich in Load Testing for Web Apps van Oracle Application Testing Suite. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand via meerdere protocollen misbruiken om Oracle Application Testing Suite over te nemen.
+
+De kwetsbaarheid met kenmerk CVE-2026-127514 heeft een CVSS-score van 8.1 en bevindt zich in OpenScript van Oracle Application Testing Suite. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via TCP misbruiken om Oracle Application Testing Suite over te nemen. Succesvol misbruik vereist specifieke omstandigheden.</description>
+      <guid isPermaLink="false">NCSC-2026-0582 [1.00]</guid>
+      <pubDate>Wed, 16 Dec 2026 14:55:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0581 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Virtualization</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0581</link>
+      <description>Oracle heeft 15 kwetsbaarheden verholpen in Oracle Virtualization. Daarvan kunnen 4 kwetsbaarheden zonder authenticatie op afstand via het netwerk worden misbruikt. Alle kwetsbaarheden bevinden zich in de component Core van Oracle VM VirtualBox. Het gaat om Oracle VM VirtualBox 7.2.22. De 4 kwetsbaarheden die zonder authenticatie op afstand misbruikt kunnen worden, zijn CVE-2026-127413, CVE-2026-127427 en CVE-2026-127572 via RDP en CVE-2026-127426 via TFTP. Zij hebben een CVSS-score van 7.4 tot en met 7.5.
+
+Van de 15 kwetsbaarheden hebben er 3 een CVSS-score van 8.0 tot 9.0. Geen van deze kwetsbaarheden kan zonder authenticatie op afstand via het netwerk worden misbruikt. De Oracle-publicatie bevat geen specifieke informatie over waargenomen actief misbruik van deze kwetsbaarheden.
+
+De kwetsbaarheid met kenmerk CVE-2026-127421 heeft een CVSS-score van 8.6 en bevindt zich in Core van Oracle VM VirtualBox. Een kwaadwillende met lokale toegang tot de onderliggende infrastructuur kan de kwetsbaarheid, waarbij interactie van een gebruiker vereist is, misbruiken om Oracle VM VirtualBox over te nemen.
+
+De kwetsbaarheid met kenmerk CVE-2026-127573 heeft een CVSS-score van 8.2 en bevindt zich in Core van Oracle VM VirtualBox. Een kwaadwillende met lokale toegang tot de onderliggende infrastructuur kan de kwetsbaarheid misbruiken om Oracle VM VirtualBox over te nemen.
+
+De kwetsbaarheid met kenmerk CVE-2026-127425 heeft een CVSS-score van 8.1 en bevindt zich in Core van Oracle VM VirtualBox. Een kwaadwillende met lokale toegang tot de onderliggende infrastructuur kan de kwetsbaarheid misbruiken om ongeautoriseerd gegevens te wijzigen of te verwijderen en een denial-of-service te veroorzaken. Volgens Oracle kunnen de gevolgen zich ook uitstrekken tot andere producten.</description>
+      <guid isPermaLink="false">NCSC-2026-0581 [1.00]</guid>
+      <pubDate>Wed, 16 Dec 2026 14:16:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0580 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Siebel CRM</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0580</link>
+      <description>Oracle heeft 19 kwetsbaarheden verholpen in Oracle Siebel CRM. Daarvan kunnen 12 kwetsbaarheden zonder authenticatie op afstand via het netwerk worden misbruikt. De zwaarste kwetsbaarheden bevinden zich onder meer in Siebel CRM Deployment en Siebel CRM Development. Het gaat om Siebel CRM Deployment en Siebel CRM Development 17.0 tot en met 26.10. Van de 19 kwetsbaarheden hebben er 2 een CVSS-score van 9.0 of hoger, namelijk 9.8, en 3 een CVSS-score van 8.0 tot 9.0. Vier van deze kwetsbaarheden kunnen zonder authenticatie op afstand via het netwerk worden misbruikt. De Oracle-publicatie bevat geen specifieke informatie over waargenomen actief misbruik van deze kwetsbaarheden.
+
+De kwetsbaarheden met kenmerk CVE-2026-65905 en CVE-2026-47890 hebben beide een CVSS-score van 9.8 en bevinden zich in de Application Interface (Apache Tomcat) van Siebel CRM Deployment en Siebel Approval Manager (Spring Framework). Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheden op afstand via HTTP misbruiken om de applicatie over te nemen.
+
+De kwetsbaarheid met kenmerk CVE-2026-6637 heeft een CVSS-score van 8.8 en bevindt zich in Open Integration (PostgreSQL) van Siebel CRM Integration. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand via SQL misbruiken om Siebel CRM Integration over te nemen.
+
+De kwetsbaarheid met kenmerk CVE-2026-114938 heeft een CVSS-score van 8.1 en bevindt zich in Installation van Siebel CRM Deployment. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTP misbruiken om Siebel CRM Deployment over te nemen. Succesvol misbruik vereist specifieke omstandigheden.
+
+De kwetsbaarheid met kenmerk CVE-2026-127556 heeft een CVSS-score van 8.1 en bevindt zich in Siebel Management Console van Siebel CRM Deployment. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid vanuit een aangrenzend netwerk via TLS misbruiken om ongeautoriseerd gevoelige gegevens te lezen, te wijzigen of te verwijderen.</description>
+      <guid isPermaLink="false">NCSC-2026-0580 [1.00]</guid>
+      <pubDate>Wed, 16 Dec 2026 14:13:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0579 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle PeopleSoft Enterprise</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0579</link>
+      <description>Oracle heeft 13 kwetsbaarheden verholpen in Oracle PeopleSoft. Daarvan kunnen 4 kwetsbaarheden zonder authenticatie op afstand via het netwerk worden misbruikt. Het gaat om PeopleSoft Enterprise PeopleTools 8.61 tot en met 8.63. De kwetsbaarheden hebben een CVSS-score van 2.3 tot en met 8.1. De hoogste score is toegekend aan CVE-2026-133949 en CVE-2026-114938. De Oracle-publicatie bevat geen specifieke informatie over waargenomen actief misbruik van deze kwetsbaarheden.
+
+De kwetsbaarheden met kenmerk CVE-2026-133949 en CVE-2026-114938 hebben beide een CVSS-score van 8.1 en bevinden zich in respectievelijk Porting (Python) en Weblogic (Java) van PeopleSoft Enterprise PeopleTools. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheden op afstand via HTTP misbruiken om PeopleSoft Enterprise PeopleTools over te nemen. Succesvol misbruik vereist specifieke omstandigheden.</description>
+      <guid isPermaLink="false">NCSC-2026-0579 [1.00]</guid>
+      <pubDate>Wed, 16 Dec 2026 14:08:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0578 [1.00] [M/H] Kwetsbaarheid verholpen in Oracle Financial Services</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0578</link>
+      <description>Oracle heeft een kwetsbaarheid verholpen in Oracle Financial Services Enterprise Case Management. De kwetsbaarheid treft versie 8.1.2.10 en kan zonder authenticatie op afstand via het netwerk worden misbruikt. De kwetsbaarheid met kenmerk CVE-2026-127510 heeft een CVSS-score van 7.5 en bevindt zich in de Web UI-component. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTP misbruiken om ongeautoriseerde toegang te verkrijgen tot gevoelige gegevens. Succesvol misbruik kan leiden tot volledige toegang tot de gegevens die via de kwetsbare applicatie toegankelijk zijn.</description>
+      <guid isPermaLink="false">NCSC-2026-0578 [1.00]</guid>
+      <pubDate>Wed, 16 Dec 2026 14:04:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0577 [1.00] [M/H] Kwetsbaarheid verholpen in JD Edwards EnterpriseOne</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0577</link>
+      <description>Oracle heeft 1 kwetsbaarheid verholpen in Oracle JD Edwards. De kwetsbaarheid bevindt zich in de component One-Click Provisioning (Node.js) van JD Edwards EnterpriseOne Tools. Het gaat om JD Edwards EnterpriseOne Tools 9.2.0.0 tot en met 9.2.26.6. 
+De kwetsbaarheid met kenmerk CVE-2026-111497 heeft een CVSS-score van 9.8 en kan zonder authenticatie op afstand via het netwerk worden misbruikt.  De Oracle-publicatie bevat geen specifieke informatie over waargenomen actief misbruik van deze kwetsbaarheden. Deze bevindt zich in One-Click Provisioning (Node.js) van JD Edwards EnterpriseOne Tools. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTP misbruiken om JD Edwards EnterpriseOne Tools over te nemen.</description>
+      <guid isPermaLink="false">NCSC-2026-0577 [1.00]</guid>
+      <pubDate>Wed, 16 Dec 2026 14:02:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0576 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Enterprise Manager</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0576</link>
+      <description>Oracle heeft vijf kwetsbaarheden verholpen in Oracle Enterprise Manager. De kwetsbaarheden treffen versies 13.5 en 24.1 van Oracle Enterprise Manager en versie 24.1.1.0.0 van Oracle Enterprise Manager for Miscellaneous Plug-ins. Van de vijf kwetsbaarheden hebben er vier een CVSS-score van 8.8. De vijfde kwetsbaarheid heeft een CVSS-score van 7.8.
+
+De kwetsbaarheid met kenmerk CVE-2026-127484 heeft een CVSS-score van 8.8 en bevindt zich in de WebLogic Discovery-component van Oracle Enterprise Manager for Fusion Middleware. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand via HTTPS misbruiken om de betreffende applicatie over te nemen.
+
+De kwetsbaarheden met kenmerk CVE-2026-127471, CVE-2026-114936 en CVE-2026-114922 hebben alle drie een CVSS-score van 8.8. Deze kwetsbaarheden bevinden zich in de Apache Tomcat-, JBoss EAP- en WebSphere AS-plug-ins van Oracle Enterprise Manager for Miscellaneous Plug-ins. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheden op afstand via HTTP misbruiken om de betreffende applicatie over te nemen.
+
+De overige kwetsbaarheid, CVE-2026-115045, heeft een CVSS-score van 7.8 en vereist lokale toegang en beperkte gebruikersrechten.</description>
+      <guid isPermaLink="false">NCSC-2026-0576 [1.00]</guid>
+      <pubDate>Wed, 16 Dec 2026 14:02:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0575 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle E-Business Suite</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0575</link>
+      <description>Oracle heeft 27 kwetsbaarheden verholpen in Oracle E-Business Suite, waarvan er vijf zonder authenticatie op afstand via het netwerk kunnen worden misbruikt. De kwetsbaarheden treffen versies 12.2.3 tot en met 12.2.15. De Oracle-publicatie bevat geen specifieke informatie over waargenomen actief misbruik van deze kwetsbaarheden. Van de 27 kwetsbaarheden hebben tien een CVSS-score van 8.1 of hoger, variërend van 8.1 tot 8.8.
+
+De kwetsbaarheden met kenmerk CVE-2026-127534, CVE-2026-127525, CVE-2026-127543 en CVE-2026-127540 hebben alle vier een CVSS-score van 8.8. Deze kwetsbaarheden bevinden zich in Oracle Application Object Library, Oracle Field Service, Oracle Report Manager en Oracle Web Applications Desktop Integrator. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheden op afstand via HTTP misbruiken om de betreffende applicatiecomponenten over te nemen.
+
+De kwetsbaarheid met kenmerk CVE-2026-127520 heeft een CVSS-score van 8.7 en bevindt zich in Document Management and Collaboration. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand misbruiken om gevoelige gegevens te lezen, te wijzigen of te verwijderen. Voor succesvol misbruik is gebruikersinteractie vereist.
+
+De kwetsbaarheid met kenmerk CVE-2026-127521 heeft een CVSS-score van 8.6 en bevindt zich in Oracle Customer Support. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTP misbruiken om ongeautoriseerde toegang te verkrijgen tot gevoelige gegevens.
+
+De kwetsbaarheid met kenmerk CVE-2026-127536 heeft een CVSS-score van 8.5 en bevindt zich in Oracle CRM Technical Foundation. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand misbruiken om gevoelige gegevens uit te lezen en bepaalde gegevens te wijzigen of te verwijderen.
+
+De kwetsbaarheid met kenmerk CVE-2026-127529 heeft een CVSS-score van 8.2 en bevindt zich in Oracle Customer Care. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om gevoelige gegevens uit te lezen en bepaalde gegevens te wijzigen. Hiervoor is gebruikersinteractie vereist.
+
+De kwetsbaarheden met kenmerk CVE-2026-127523 en CVE-2026-127533 hebben beide een CVSS-score van 8.1 en bevinden zich in Oracle Teleservice en Oracle Universal Work Queue. Een kwaadwillende met beperkte gebruikersrechten kan deze kwetsbaarheden op afstand misbruiken om gevoelige gegevens te lezen, te wijzigen of te verwijderen</description>
+      <guid isPermaLink="false">NCSC-2026-0575 [1.00]</guid>
+      <pubDate>Wed, 16 Dec 2026 13:59:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0574 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Communications</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0574</link>
+      <description>Oracle heeft 110 beveiligingspatches uitgebracht voor kwetsbaarheden in Oracle Communications, waarvan volgens Oracle 90 kwetsbaarheden zonder authenticatie op afstand via het netwerk kunnen worden misbruikt. De kwetsbaarheden bevinden zich onder meer in Oracle Communications Unified Assurance, EAGLE Application Processor, Operations Monitor, Performance Intelligence Center, Session Border Controller en ASAP. Van de 110 kwetsbaarheden hebben 18 een CVSS-score van 9.0 of hoger. Het betreft 15 verschillende CVE's, omdat één kwetsbaarheid meerdere producten treft. Alle 15 kunnen zonder authenticatie en gebruikersinteractie op afstand via het netwerk worden misbruikt. De Oracle-publicatie bevat geen specifieke informatie over waargenomen actief misbruik van deze kwetsbaarheden.
+
+De kwetsbaarheid met kenmerk CVE-2026-78662 heeft een CVSS-score van 10.0 en bevindt zich in de Golang Crypto-component van Oracle Communications Unified Assurance. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid via SSH misbruiken om ongeautoriseerd gevoelige gegevens te lezen, te wijzigen of te verwijderen en een gedeeltelijke Denial-of-Service (DoS) te veroorzaken. Volgens Oracle kunnen de gevolgen zich ook uitstrekken tot andere producten.
+
+De kwetsbaarheden met kenmerk CVE-2026-98432, CVE-2026-111497, CVE-2026-53914, CVE-2026-119618, CVE-2026-63073 en CVE-2026-28808 hebben alle zes een CVSS-score van 9.8. Deze kwetsbaarheden bevinden zich in verschillende componenten, waaronder de Linux-kernel, Brotli, JetBrains Kotlin, Apache HTTP Server, OpenSSL en Erlang/OTP. Volgens Oracle kan succesvol misbruik leiden tot volledige overname van de betreffende Oracle Communications-componenten.
+
+De kwetsbaarheid met kenmerk CVE-2026-44973 heeft een CVSS-score van 9.4 en bevindt zich in de go-billy-component van Oracle Communications Unified Assurance. Succesvol misbruik kan leiden tot ongeautoriseerde toegang tot gevoelige gegevens, het wijzigen of verwijderen van gegevens en een gedeeltelijke Denial-of-Service.
+
+De kwetsbaarheden met kenmerk CVE-2026-114820, CVE-2026-91403, CVE-2026-129483, CVE-2026-101590, CVE-2026-33186 en CVE-2026-75595 hebben alle zes een CVSS-score van 9.1. Succesvol misbruik kan leiden tot het ongeautoriseerd uitlezen, wijzigen of verwijderen van gevoelige gegevens.
+
+Ook de kwetsbaarheid met kenmerk CVE-2026-101356 heeft een CVSS-score van 9.1. Deze bevindt zich in de Apache Tomcat-component van Management Cloud Engine en kan leiden tot ongeautoriseerde toegang tot gevoelige gegevens en een volledige Denial-of-Service.
+
+</description>
+      <guid isPermaLink="false">NCSC-2026-0574 [1.00]</guid>
+      <pubDate>Wed, 16 Dec 2026 13:57:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0573 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hyperion</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0573</link>
+      <description>Oracle heeft 2 kwetsbaarheden verholpen in Oracle Hyperion. De kwetsbaarheden bevinden zich in Oracle Hyperion Calculation Manager en Oracle Hyperion Financial Data Quality Management, Enterprise Edition. Het gaat om Oracle Hyperion Calculation Manager 11.2.26 en Oracle Hyperion Financial Data Quality Management, Enterprise Edition 11.2.27. Van de 2 kwetsbaarheden hebben er 2 een CVSS-score van 8.0 of hoger, variërend van 8.8 tot 9.9. Geen van beide kan zonder authenticatie op afstand via het netwerk worden misbruikt.
+
+De kwetsbaarheid met kenmerk CVE-2026-127583 heeft een CVSS-score van 9.9 en bevindt zich in Rules van Oracle Hyperion Calculation Manager. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand via HTTP misbruiken om Oracle Hyperion Calculation Manager over te nemen. 
+
+De kwetsbaarheid met kenmerk CVE-2026-127582 heeft een CVSS-score van 8.8 en bevindt zich in Security van Oracle Hyperion Financial Data Quality Management, Enterprise Edition. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op afstand via HTTP misbruiken om Oracle Hyperion Financial Data Quality Management, Enterprise Edition over te nemen.</description>
+      <guid isPermaLink="false">NCSC-2026-0573 [1.00]</guid>
+      <pubDate>Wed, 16 Dec 2026 13:57:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>NCSC-2026-0572 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Commerce</title>
+      <link>https://advisories.ncsc.nl/advisory?id=NCSC-2026-0572</link>
+      <description>Oracle heeft drie kwetsbaarheden verholpen in Oracle Commerce Guided Search en Oracle Commerce Experience Manager, waarvan er twee zonder authenticatie op afstand via het netwerk kunnen worden misbruikt. De kwetsbaarheden treffen versie 11.4.0. Twee kwetsbaarheden hebben een hoge ernstscore, met CVSS-scores van 8.1 en 7.5. De derde kwetsbaarheid heeft een CVSS-score van 6.5.
+
+De kwetsbaarheid met kenmerk CVE-2026-114938 heeft een CVSS-score van 8.1 en bevindt zich in het Content Acquisition System. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid onder specifieke omstandigheden op afstand via HTTP misbruiken om de getroffen Oracle Commerce-componenten over te nemen. Volgens Oracle kan succesvol misbruik de vertrouwelijkheid, integriteit en beschikbaarheid van deze componenten ernstig aantasten.
+
+De kwetsbaarheid met kenmerk CVE-2026-127517 heeft een CVSS-score van 7.5 en bevindt zich in Experience Manager. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTP misbruiken om ongeautoriseerde toegang te verkrijgen tot gevoelige gegevens.
+
+De kwetsbaarheid met kenmerk CVE-2026-127518 heeft een CVSS-score van 6.5 en bevindt zich eveneens in Experience Manager. Voor succesvol misbruik zijn beperkte gebruikersrechten vereist. Een kwaadwillende kan de kwetsbaarheid op afstand via HTTP misbruiken om ongeautoriseerde toegang te verkrijgen tot gevoelige gegevens.
+
+De beveiligingsupdate voor CVE-2026-114938 verhelpt daarnaast ook CVE-2026-91403 met de CVSS-score 9.1, in Oracle Communications Network Analytics Data Director.</description>
+      <guid isPermaLink="false">NCSC-2026-0572 [1.00]</guid>
+      <pubDate>Wed, 16 Dec 2026 13:55:45 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

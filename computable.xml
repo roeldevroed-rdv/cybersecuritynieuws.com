@@ -1,0 +1,868 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	 xmlns:media="http://search.yahoo.com/mrss/" >
+
+<channel>
+	<title>Computable.nl</title>
+	<atom:link href="https://www.computable.nl/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.computable.nl</link>
+	<description>Computable.nl is het platform voor ict-professionals, met ondermeer dagelijks ict-nieuws, tienduizenden ict-achtergrondartikelen en expert-opinies.</description>
+	<lastBuildDate>Sat, 19 Dec 2026 13:20:10 +0000</lastBuildDate>
+	<language>nl-NL</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://www.computable.nl/wp-content/uploads/2023/06/cropped-favicon-55x55.png</url>
+	<title>Computable.nl</title>
+	<link>https://www.computable.nl</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Overheden gaan deals sluiten om digitalisering te versnellen</title>
+		<link>https://www.computable.nl/2026/12/18/overheden-gaan-deals-sluiten-om-digitalisering-te-versnellen/</link>
+					<comments>https://www.computable.nl/2026/12/18/overheden-gaan-deals-sluiten-om-digitalisering-te-versnellen/#respond</comments>
+		
+		<dc:creator><![CDATA[Alfred Monterie]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 17:17:03 +0000</pubDate>
+				<category><![CDATA[Cloud & Infrastructure]]></category>
+		<category><![CDATA[IT Governance & Control]]></category>
+		<category><![CDATA[IT Strategy & Governance]]></category>
+		<category><![CDATA[Overheid]]></category>
+		<category><![CDATA[Security & Risk]]></category>
+		<category><![CDATA[Cybersecurity]]></category>
+		<category><![CDATA[Digitaliseringsstrategie]]></category>
+		<category><![CDATA[NDS]]></category>
+		<category><![CDATA[Soc]]></category>
+		<category><![CDATA[soevereiniteit]]></category>
+		<category><![CDATA[Sovereign cloud]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=466984</guid>
+
+					<description><![CDATA[Verschillende overheidsorganisaties gaan meer samenwerken bij de digitalisering. Rijksoverheid, gemeenten, provincies, waterschappen en publieke dienstverleners moeten anders opereren. Ze dienen onderling harde samenwerkingsafspraken te maken. Zo blijkt uit een besluit van de ministerraad.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><strong>Verschillende overheidsorganisaties gaan meer samenwerken bij de digitalisering. Rijksoverheid, gemeenten, provincies, waterschappen en publieke dienstverleners moeten anders opereren. Ze dienen onderling harde samenwerkingsafspraken te maken. Zo blijkt uit een besluit van de ministerraad. In deze deals leggen overheden en publieke dienstverleners vast wat zij samen willen bereiken, hoe zij dat financieren, hoe zij de markt daarbij betrekken en wie waarvoor verantwoordelijk is.</strong></p>
+
+
+
+<p class="wp-block-paragraph">Daarmee wil de overheid voorkomen dat verschillende organisaties hetzelfde werk doen of afzonderlijk vergelijkbare systemen aanschaffen. <a href="https://www.tweedekamer.nl/downloads/document?id=2026D68035" data-type="link" data-id="https://www.tweedekamer.nl/downloads/document?id=2026D68035" target="_blank" rel="noopener">Doel</a> is de versnippering tegen te gaan en samen sneller resultaten te bereiken. Momenteel worden allerlei ambities uitgesproken zonder dat er veel concreets gebeurt.</p>
+
+
+
+<p class="wp-block-paragraph">De Nederlandse Digitalisering Strategie (NDS) bevat al plannen voor samenwerking. Nieuw is dat overheden deze ambities willen omzetten in concrete afspraken over financiering, verantwoordelijkheden en uitvoering. Betrokken instellingen moeten aangeven wat ze echt belangrijk vinden om nu te doen en hoe ze die prioriteiten denken te kunnen uitvoeren.</p>
+
+
+
+<h5 class="wp-block-heading">Soevereine overheidscloud</h5>
+
+
+
+<p class="wp-block-paragraph">Besloten is voorrang te geven aan de totstandkoming van een soevereine overheidscloud, het breder gebruiken van ai en versterking van de digitale weerbaarheid door te starten met een Federatief Security Operations Center (soc)-stelsel. Dat betekent dat verschillende beveiligingscentra informatie over cyberdreigingen kunnen uitwisselen en hun aanpak op elkaar afstemmen.</p>
+
+
+
+<p class="wp-block-paragraph">De eerste digitale deal, over de soevereine overheidscloud onder coördinatie van de Nederlandse Digitale Dienst, wordt in het tweede kwartaal van 2027 verwacht. Nathan Ducastel, NDS ambassadeur: ‘De digitale opgave waar overheden voor staan, zijn te groot om zelfstandig op te lossen. Daarom bundelen we onze krachten en werken we als één overheid samen.’</p>
+
+
+
+<h5 class="wp-block-heading">Te laat betrokken</h5>
+
+
+
+<p class="wp-block-paragraph">Ruud Alaerds, manager Dutch Cloud Community (|DCC),&nbsp; juicht het toe dat overheden niet langer ieder afzonderlijk digitale oplossingen ontwikkelen of inkopen, maar kennis, geld en mensen bundelen. Volgens hem is het belangrijk dat duidelijk wordt wat de overheid zelf doet, waarvoor zij marktpartijen inschakelt en wanneer dat gebeurt. Nu wordt het bedrijfsleven vaak te laat bij ontwikkelingen betrokken. Neem bijvoorbeeld de soevereine rijkscloud. Het proof-of-concept daarvoor kwam afgelopen augustus tot stand zonder enige bemoeienis van het bedrijfsleven, aldus Alaerds. Tot zijn verbazing was al een hele architectuur opgetuigd. Marktpartijen stonden buiten spel. </p>
+
+
+
+<p class="wp-block-paragraph">Ook constateert hij dat de overheveling van taken op digitaal gebied van Binnenlandse Zaken naar Economische Zaken nog altijd niet is uitgekristalliseerd. Daarom is bij de digitale deals die het kabinet aankondigt, belangrijk welke overheidsorganisatie bij grote projecten de uitvoering leidt zodat sneller resultaten vallen te bereiken.&nbsp;&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/18/overheden-gaan-deals-sluiten-om-digitalisering-te-versnellen/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2025/11/shutterstock_2482098467.jpg" medium="image" />	</item>
+		<item>
+		<title>Ai versnelt cyberdreiging, securityteams kunnen niet volgen</title>
+		<link>https://www.computable.nl/2026/12/18/ai-versnelt-cyberdreiging-securityteams-kunnen-niet-volgen/</link>
+					<comments>https://www.computable.nl/2026/12/18/ai-versnelt-cyberdreiging-securityteams-kunnen-niet-volgen/#respond</comments>
+		
+		<dc:creator><![CDATA[Cees Visser]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 14:00:00 +0000</pubDate>
+				<category><![CDATA[IT Strategy & Governance]]></category>
+		<category><![CDATA[AI & Automation]]></category>
+		<category><![CDATA[Cryptography & Quantum Security]]></category>
+		<category><![CDATA[Data & AI]]></category>
+		<category><![CDATA[Security & Risk]]></category>
+		<category><![CDATA[Security Operations]]></category>
+		<category><![CDATA[security operations center]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=466930</guid>
+
+					<description><![CDATA[Organisaties automatiseren steeds meer beveiligingstaken, maar slagen er niet in cyberincidenten sneller af te handelen. Tegelijkertijd leidt de opkomst van geavanceerde ai ertoe dat kwetsbaarheden sneller worden ontdekt en mogelijk uitgebuit.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><strong>Organisaties automatiseren steeds meer beveiligingstaken, maar slagen er niet in cyberincidenten sneller af te handelen. Tegelijkertijd leidt de opkomst van geavanceerde ai ertoe dat kwetsbaarheden sneller worden ontdekt en mogelijk uitgebuit. Twee recente onderzoeken van Sans Institute en Capgemini schetsen een cybersecuritysector die moeite heeft het tempo van de technologische ontwikkelingen bij te benen.</strong></p>
+
+
+
+<p class="wp-block-paragraph">Uit het jaarlijkse ‘<a href="https://www.sans.org/webcasts/sans-2025-detection-and-response-survey-webcast-forum" target="_blank" rel="noopener">Detection and Response</a>’-onderzoek van Sans blijkt dat het aandeel organisaties dat de respons op cyberdreigingen volledig heeft geautomatiseerd, is gestegen van dertien procent in 2025 naar 32 procent in 2026. Toch is de reactietijd op bevestigde incidenten verslechterd. Volgens Sans verschuift het knelpunt van een gebrek aan automatisering naar organisatorische processen, juridische vereisten en interne goedkeuringsprocedures. Ook het tekort aan gekwalificeerd beveiligingspersoneel eist zijn tol.</p>
+
+
+
+<h5 class="wp-block-heading">Frontier</h5>
+
+
+
+<p class="wp-block-paragraph">Een <a href="https://www.capgemini.com/insights/research-library/agentic-ai-in-cybersecurity/" target="_blank" rel="noopener">onderzoek</a> van het Capgemini Research Institute wijst op een aanvullende uitdaging: <em>frontier ai</em>, de meest geavanceerde ai die op een bepaald moment beschikbaar is, maakt het mogelijk kwetsbaarheden veel sneller op te sporen, maar organisaties hebben moeite die tijdwinst om te zetten in adequate beveiligingsmaatregelen. Zo vreest 82 procent van de ondervraagde Nederlandse cybersecuritybestuurders dat het beheer en verhelpen van kwetsbaarheden onbeheersbaar wordt. Slechts een kwart zegt kritieke kwetsbaarheden binnen 24 uur te kunnen verhelpen.</p>
+
+
+
+<p class="wp-block-paragraph">Tegelijkertijd ziet 85 procent van de Nederlandse organisaties mogelijkheden om met geavanceerde ai sneller op cyberincidenten te reageren. Bijna zestig procent wil ai-agents op grote schaal inzetten bij de bestrijding van cyberdreigingen.</p>
+
+
+
+<h5 class="wp-block-heading">Noodzakelijk</h5>
+
+
+
+<p class="wp-block-paragraph">Capgemini waarschuwt wel voor te veel vertrouwen in autonome systemen. Menselijk toezicht blijft noodzakelijk om fouten en ongewenste acties te voorkomen. Ook de kosten, technische complexiteit en beschikbaarheid van deskundig personeel vormen obstakels.</p>
+
+
+
+<p class="wp-block-paragraph">De onderzoeken wijzen daarmee op een groeiende kloof tussen de snelheid waarmee cyberdreigingen zich ontwikkelen en het vermogen van organisaties om daarop te reageren. Meer automatisering alleen is niet voldoende: ook besluitvorming, personele capaciteit en toezicht moeten mee veranderen.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/18/ai-versnelt-cyberdreiging-securityteams-kunnen-niet-volgen/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2026/12/shutterstock_4210175381-Andrey_Popov-16x9-1.jpg" medium="image" />	</item>
+		<item>
+		<title>Kort: Cyberaanvallen raken TU Delft en bouwbedrijf, Clevr in Amerikaanse handen (en meer)</title>
+		<link>https://www.computable.nl/2026/12/18/kort-cyberaanvallen-raken-tu-delft-en-bouwbedrijf-clevr-in-amerikaanse-handen-en-meer/</link>
+					<comments>https://www.computable.nl/2026/12/18/kort-cyberaanvallen-raken-tu-delft-en-bouwbedrijf-clevr-in-amerikaanse-handen-en-meer/#respond</comments>
+		
+		<dc:creator><![CDATA[Cees Visser]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
+				<category><![CDATA[IT Strategy & Governance]]></category>
+		<category><![CDATA[AI & Automation]]></category>
+		<category><![CDATA[Cloud & Infrastructure]]></category>
+		<category><![CDATA[IT Industry news]]></category>
+		<category><![CDATA[Onderwijs]]></category>
+		<category><![CDATA[Security & Risk]]></category>
+		<category><![CDATA[Security Operations]]></category>
+		<category><![CDATA[6G]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Cyberaanval]]></category>
+		<category><![CDATA[Hack]]></category>
+		<category><![CDATA[Investering]]></category>
+		<category><![CDATA[Kort]]></category>
+		<category><![CDATA[Overname]]></category>
+		<category><![CDATA[startup]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=466915</guid>
+
+					<description><![CDATA[TU Delft slachtoffer van vermoedelijke staatshack (ook bouwbedrijf getroffen), Amerikaanse investeerder wil Clevr uitbouwen tot Europese marktleider, Accenture en Volkswagen bundelen krachten, VodafoneZiggo onderzoekt bereik nieuwe frequentieband, en Nederlandse ai-startup haalt 4,5 miljoen euro op.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><strong>In dit nieuwsoverzicht: TU Delft slachtoffer van vermoedelijke staatshack (ook bouwbedrijf getroffen), Amerikaanse investeerder wil Clevr uitbouwen tot Europese marktleider, Accenture en Volkswagen bundelen krachten rond ai-ontwikkeling, VodafoneZiggo onderzoekt bereik nieuwe frequentieband voor 6G, en Nederlandse ai-startup haalt 4,5 miljoen euro op.</strong></p>
+
+
+
+<h5 class="wp-block-heading">Cyberaanvallen treffen universiteit en bouwbedrijf</h5>
+
+
+
+<p class="wp-block-paragraph">De TU Delft en bouwbedrijf <a href="https://www.dekuiperinfrabouw.nl/" target="_blank" rel="noopener">De Kuiper Infrabouw</a> zijn recent slachtoffer geworden van cyberaanvallen. Bij de universiteit maakten vermoedelijk statelijke hackers onderzoeksgegevens <a href="https://www.tudelft.nl/2026/tu-delft/cybersecurity-incident-bij-tu-delft" target="_blank" rel="noopener">buit</a>. De bouwer wist na enkele dagen van herstelwerkzaamheden de eigen systemen weer veilig in gebruik te nemen.</p>
+
+
+
+<p class="wp-block-paragraph">De TU Delft maakte de hack, die in oktober plaatsvond, om veiligheidsredenen pas deze week bekend. Om verdere schade te voorkomen, werden servers, accounts en laboratoria tijdelijk afgesloten. De universiteit vermoedt op basis van de werkwijze dat een statelijke actor achter de aanval zit. De Kuiper Infrabouw werd op 10 december getroffen. Forensisch onderzoek wees op misbruik van een eenmalige kwetsbaarheid, die inmiddels is verholpen.</p>
+
+
+
+<p class="wp-block-paragraph">De incidenten onderstrepen dat geen enkele organisatie buiten schot blijft. Cyberveiligheidsexperts waarschuwen bovendien voor een toename van aanvallen, mede door de inzet van ai.</p>
+
+
+
+<h5 class="wp-block-heading">Amerikaanse investeerder Carlyle neemt Amersfoorts Clevr over</h5>
+
+
+
+<p class="wp-block-paragraph">De Amerikaanse investeringsmaatschappij Carlyle <a href="https://www.clevr.com/news/carlyle-announces-acquisition-of-clevr" target="_blank" rel="noopener">neemt</a> het Nederlandse technologiebedrijf Clevr over van investeerder Volpi Capital. Clevr, gevestigd in Amersfoort, is gespecialiseerd in industriële automatisering en ai-toepassingen op basis van Siemens-software. </p>
+
+
+
+<p class="wp-block-paragraph">Clevr telt ruim tweehonderd medewerkers, verspreid over zes vestigingen. Het bedrijf ondersteunt onder meer de luchtvaart-, maritieme en energiesector bij het digitaliseren en automatiseren van ontwerp-, engineering- en productieprocessen.</p>
+
+
+
+<p class="wp-block-paragraph">Carlyle wil de Europese activiteiten uitbreiden, onder meer via strategische overnames. Daarmee wil de investeerder Clevr uitbouwen tot een toonaangevende Europese speler in industriële automatisering. De transactie, waarvan de financiële details niet bekend zijn gemaakt, wordt naar verwachting begin 2027 afgerond, na goedkeuring door toezichthouders. Clevr groeide de afgelopen jaren mede door overnames. Zo nam het bedrijf in 2021 Mendix-partner <a href="https://www.computable.nl/2021/08/17/mendix-partner-clevr-neemt-digitread-over/?utm_source=chatgpt.com">Digitread </a>over.</p>
+
+
+
+<h5 class="wp-block-heading">Accenture neemt meerderheidsbelang in Duitse automotive-ontwikkelaar IAV</h5>
+
+
+
+<p class="wp-block-paragraph"><a href="https://www.accenture.com/en?country=NL" target="_blank" rel="noopener">Accenture</a> neemt een belang van zeventig procent in het Duitse technologiebedrijf IAV. Samen met Volkswagen Group, dat de overige dertig procent behoudt, richt de ict-dienstverlener een joint venture op. Die moet de inzet van ai en software bij de ontwikkeling van voertuigen en andere complexe producten versnellen.</p>
+
+
+
+<p class="wp-block-paragraph">IAV brengt ruim veertig jaar ervaring in voertuigontwikkeling in. Accenture voegt expertise op het gebied van ai, data en softwareontwikkeling toe. De samenwerking richt zich aanvankelijk op de auto-industrie, maar moet ook klanten in de luchtvaart, energiesector, industrie en defensie bedienen.</p>
+
+
+
+<p class="wp-block-paragraph">Volkswagen blijft klant van IAV, maar verkleint zijn belang om zich sterker op de eigen kernactiviteiten te concentreren. De overname moet nog worden goedgekeurd door toezichthouders.</p>
+
+
+
+<h5 class="wp-block-heading">VodafoneZiggo test 6GHz-band op bestaande zendmast</h5>
+
+
+
+<p class="wp-block-paragraph"><a href="https://www.vodafoneziggo.nl./" target="_blank" rel="noopener">VodafoneZiggo</a> heeft in Breda een nieuwe stap gezet richting 6G. Samen met Ericsson testte de telecomaanbieder als eerste in Nederland de zogeheten Upper 6GHz-band op een bestaande zendmast in een operationeel mobiel netwerk. De proef moet uitwijzen of deze frequentieruimte extra capaciteit kan opleveren zonder uitbreiding van het aantal masten.</p>
+
+
+
+<p class="wp-block-paragraph">Tijdens praktijktests werd een downloadsnelheid van maximaal 860 Mbit/s gehaald. Het bereik bleek vergelijkbaar met dat van de bestaande 3,5GHz-band. Ericsson gebruikte daarvoor een prototype met extra antenne-elementen en <em>beamforming</em>, waarmee radiosignalen gericht naar gebruikers worden gestuurd.</p>
+
+
+
+<p class="wp-block-paragraph">De frequentieband (6425-7125 MHz) geldt als een mogelijke bouwsteen voor 6G, dat rond 2030 wordt verwacht. Over de toekomstige verdeling van de frequentieruimte moeten Nederland en Europa nog besluiten.</p>
+
+
+
+<h5 class="wp-block-heading">Oaasis haalt miljoenen op voor internationale uitrol ai-planning</h5>
+
+
+
+<p class="wp-block-paragraph">De Nederlandse startup <a href="https://oaasis.ai/" target="_blank" rel="noopener">Oaasis</a> heeft 4,5 miljoen euro opgehaald bij investeerder HGT Invest. Het Amstelveense bedrijf wil met het kapitaal zijn software voor supply chain-planning verder ontwikkelen en de activiteiten uitbreiden naar Europa en de VS.</p>
+
+
+
+<p class="wp-block-paragraph">Oaasis ontwikkelt ai-software die bedrijven helpt vraagvoorspelling, inkoop, productie en voorraadbeheer op elkaar af te stemmen. Het platform combineert ai met mathematische optimalisatie om rekening te houden met beperkingen als productiecapaciteit, opslagruimte en houdbaarheid van producten. De startup, opgericht in 2024, heeft 25 medewerkers en klanten als E-Luscious, Marcel’s Green Soap en het Duitse Lemonaid. Met de nieuwe investering komt het totaal opgehaalde kapitaal op 7,4 miljoen euro. Ook wil Oaasis de inzet van agentic ai in zijn platform uitbreiden.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/18/kort-cyberaanvallen-raken-tu-delft-en-bouwbedrijf-clevr-in-amerikaanse-handen-en-meer/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2026/10/shutterstock_2729037847.jpg" medium="image" />	</item>
+		<item>
+		<title>8Vance vordert 29 miljoen van UWV</title>
+		<link>https://www.computable.nl/2026/12/17/8vance-vordert-29-miljoen-van-uwv/</link>
+					<comments>https://www.computable.nl/2026/12/17/8vance-vordert-29-miljoen-van-uwv/#respond</comments>
+		
+		<dc:creator><![CDATA[Rik Sanders]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 16:04:51 +0000</pubDate>
+				<category><![CDATA[Overheid]]></category>
+		<category><![CDATA[IT Industry news]]></category>
+		<category><![CDATA[IT Leadership]]></category>
+		<category><![CDATA[IT Strategy & Governance]]></category>
+		<category><![CDATA[Leadership & organisation]]></category>
+		<category><![CDATA[Rechtszaak]]></category>
+		<category><![CDATA[Schadeclaim]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=466882</guid>
+
+					<description><![CDATA[Softwarebedrijf 8Vance verlangt een afkoopsom van 29 miljoen euro van UWV, dat in oktober besloot de ontwikkeling van de Bemiddelingsservice (BMS) stop te zetten. Tijdens een kort geding in Amsterdam probeerde het bedrijf de rechter ervan te overtuigen dat UWV zijn besluit moet heroverwegen.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><strong>Softwarebedrijf 8Vance verlangt een afkoopsom van 29 miljoen euro van UWV, dat in oktober besloot de ontwikkeling van de Bemiddelingsservice (BMS) stop te zetten. Volgens 8Vance heeft de uitkeringsinstantie daarbij &#8216;dubbelspel&#8217; gespeeld door achter de schermen op beëindiging aan te sturen, terwijl gezamenlijk nog volop werd gewerkt aan de ingebruikname. Tijdens een kort geding in Amsterdam probeerde het bedrijf de rechter ervan te overtuigen dat UWV zijn besluit moet heroverwegen.</strong></p>
+
+
+
+<p class="wp-block-paragraph">De rechtszaak op 16 december bij de rechtbank in Amsterdam draait om het besluit van UWV om op 13 oktober de stekker uit BMS te trekken. Deze applicatie, waarmee werkzoekenden op basis van vaardigheden aan vacatures kunnen worden gekoppeld, zou op 23 november gefaseerd in gebruik worden genomen.</p>
+
+
+
+<p class="wp-block-paragraph">Volgens 8Vance kwam het stopbesluit als een donderslag bij heldere hemel. Het bedrijf heeft ruim drie jaar gewerkt aan software die specifiek voor UWV is ontwikkeld. Daardoor is het sterk afhankelijk geworden van deze opdrachtgever en heeft het geen kans gehad om andere klanten te werven. Ook zegt het Venlose bedrijf het geld nodig te hebben om de UWV-app om te bouwen tot een oplossing waarmee het de markt op kan. Krijgt de software-ontwikkelaar, waar zo&#8217;n vijftig mensen werken, geen adequate vergoeding dan ligt een faillissement op de loer. De advocaat van 8Vance vergeleek de situatie met een projectontwikkelaar die een rechtbank bouwt, waarna de overheid vlak voor de oplevering besluit het gebouw niet te betrekken.</p>
+
+
+
+<h5 class="wp-block-heading">Dubbelspel</h5>
+
+
+
+<p class="wp-block-paragraph">De beschuldiging van dubbelspel hangt vooral samen met de gang van zaken rond de besluitvorming. Volgens 8Vance stuurde UWV bestuurlijk al maanden aan op beëindiging, terwijl de gezamenlijke projectorganisatie doorging met de voorbereidingen voor de livegang. De advocaat wees erop dat de stuurgroep op 21 september nog besloot om op 23 november live te gaan. Zelfs op 12 oktober, één dag voor het stopbesluit, werd volgens de projectverslagen nog gewerkt aan de laatste tests.</p>
+
+
+
+<p class="wp-block-paragraph">Ook verwijt 8Vance UWV dat het bedrijf niet serieus is betrokken bij de besluitvorming. De leverancier had naar eigen zeggen belangrijke informatie kunnen aandragen over de technische voortgang en de resultaten van de pilots.</p>
+
+
+
+<p class="wp-block-paragraph">UWV bestrijdt dat sprake was van dubbelspel. Volgens de uitkeringsinstantie moet onderscheid worden gemaakt tussen de dagelijkse projectuitvoering en de bestuurlijke afweging over de toekomst van BMS. Zolang geen stopbesluit was genomen, werkte de projectorganisatie vanzelfsprekend door. Maar uiteindelijk maakt de raad van bestuur een bredere afweging. Daarbij ging het om de maatschappelijke waarde van de software en de verantwoorde besteding van publieke middelen, aldus de raadsman.</p>
+
+
+
+<h5 class="wp-block-heading">Quickscan Deloitte</h5>
+
+
+
+<p class="wp-block-paragraph">Een belangrijk twistpunt is de quickscan die Deloitte in opdracht van UWV uitvoerde. Volgens 8Vance is het advies gebaseerd op achterhaalde informatie, namelijk gebaseerd op een pilot van afgelopen februari. Het bedrijf verwijst naar een passage waarin Deloitte aangeeft de actuele toestand van het doorontwikkelde systeem gedurende ongeveer vijf maanden niet te hebben gezien of beoordeeld.</p>
+
+
+
+<p class="wp-block-paragraph">De quickscan werd grotendeels in juni uitgevoerd en het rapport draagt volgens 8Vance de datum 15 juli. In de besluitvormingsstukken wordt ook 14 augustus genoemd. UWV verklaarde tijdens de zitting dat er slechts één rapport bestaat.</p>
+
+
+
+<p class="wp-block-paragraph">8Vance stelt dat de resultaten van vervolgpilots op 30 juni en 14 juli en de daaropvolgende verbeteringen onvoldoende zijn meegewogen. Bovendien vindt 8Vance dat Deloitte onvoldoende hoor en wederhoor heeft toegepast. Een projectleider van het bedrijf werd slechts twintig minuten geïnterviewd, zonder te weten waarvoor het gesprek diende.</p>
+
+
+
+<p class="wp-block-paragraph">UWV verdedigt het onderzoek. De raadsman van de uitvoeringsorganisatie wijst erop dat Deloitte uitgebreide documentatie heeft bestudeerd en meer dan twintig interviews met betrokkenen hield. De quickscan bevestigde volgens UWV de twijfels over de haalbaarheid en maatschappelijke meerwaarde van BMS. Bovendien speelde niet alleen de resultaten van de quickscan mee in het besluit om te stoppen, ook het eerdere, zeer kritische onderzoek van AcICT en een interne risico-analyse zijn daarin meegenomen.</p>
+
+
+
+<h5 class="wp-block-heading">Nog 261 problemen</h5>
+
+
+
+<p class="wp-block-paragraph">Volgens UWV waren de risico&#8217;s bij beëindiging nog aanzienlijk. Er stonden 261 problemen (issuess, bevindingen) open, waaronder acht blokkerende kwesties en 41 risico&#8217;s met een hoge prioriteit. 8Vance betwist dit overigens. Het aantal bevindingen heeft volgens directeur Han Stoffels betrekking op de totale applicatie en niet alleen het 8Vance-deel. Daarnaast stelt hij dat er tijdens de opleverfase van het 8Vance-deel uiteindelijk nog slechts één blokkerende bevinding openstond en dat deze in de oktoberrelease was opgelost.<br><br>Een belangrijk knelpunt volgens de uitvoeringsorganisatie was de uitlegbaarheid van de matches tussen werkzoekenden en vacatures. UWV-adviseurs moeten kunnen begrijpen waarom de software een bepaalde werkzoekende aan een vacature koppelt. Dat is volgens UWV ook noodzakelijk vanwege de Europese ai-verordening. Bovendien betrof de geplande livegang slechts Friesland, één van de twintig rayons. De verdere uitrol en een tweede projectfase moesten nog volgen.</p>
+
+
+
+<p class="wp-block-paragraph">UWV heeft inmiddels ruim vijftig miljoen euro in BMS geïnvesteerd. Verder investeren in een project waarvan de maatschappelijke opbrengst onzeker blijft, acht de instantie onverantwoord, aldus haar advocaat.</p>
+
+
+
+<h5 class="wp-block-heading">Verschil van miljoenen</h5>
+
+
+
+<p class="wp-block-paragraph">UWV erkent dat het stoppen met BMS een grote domper is voor 8Vance en is ook bereid tot een financiële tegemoetkoming. Maar beide partijen liggen op dit vlak mijlenver uit elkaar. 8Vance becijfert (na een voorlopige berekening van een registeraccountant) de benodigde afkoopsom op 29 miljoen euro. Daarvan heeft 18,5 miljoen betrekking op instandhoudingskosten, drie miljoen op reorganisatiekosten en 7,5 miljoen op vennootschapsbelasting.</p>
+
+
+
+<p class="wp-block-paragraph">Volgens 8Vance kwam UWV aanvankelijk met een aanbod van enkele tonnen, gebaseerd op een opzegtermijn van twee maanden. Tijdens de zitting noemde het bedrijf bedragen van vijf en zes ton. UWV bevestigde dat later een hoger bedrag is besproken, maar noemde geen exacte som.</p>
+
+
+
+<p class="wp-block-paragraph">Het verschil zit vooral in de contractinterpretatie. 8Vance stelt dat de overeenkomst in beginsel veertien jaar loopt en dat bij beëindiging rekening moet worden gehouden met de gedane investeringen. Volgens het UWV gaat het in deze periode steeds om contractverlengingen en beschouwt de organisatie maart 2028 als einddatum en de resterende contractvergoeding als bovengrens. Overigens is de overeenkomst met 8Vance nog niet opgezegd; UWV wil dat officieel pas doen als er overeenstemming is bereikt met 8Vance over de afhandeling ervan.</p>
+
+
+
+<p class="wp-block-paragraph">UWV betwist bovendien dat de berekening van 8Vance uitsluitend betrekking heeft op investeringen. Volgens de instantie gaat het grotendeels om toekomstige kosten om het bedrijf overeind te houden.</p>
+
+
+
+<h5 class="wp-block-heading">Winstwaarschuwing</h5>
+
+
+
+<p class="wp-block-paragraph">De voorzieningenrechter probeerde tijdens de zitting de partijen richting overleg, mediation of bindend advies te bewegen. Hij maakte duidelijk dat <a href="https://www.computable.nl/2026/12/15/8vance-sleept-uwv-voor-de-rechter/" data-type="link" data-id="https://www.computable.nl/2026/12/15/8vance-sleept-uwv-voor-de-rechter/">een kort geding</a> weinig ruimte biedt om een ingewikkelde schadeberekening te beoordelen. Daarvoor is een bodemprocedure geschikter.</p>
+
+
+
+<p class="wp-block-paragraph">Ook plaatste hij vraagtekens bij de gevorderde heroverweging. Zelfs wanneer 8Vance gelijk krijgt, kan UWV volgens hem opnieuw besluiten te stoppen, maar dan met een andere motivering. 8Vance erkende dat hervatting van BMS weinig waarschijnlijk is. Het bedrijf hoopt vooral dat een rechterlijk oordeel UWV ertoe beweegt serieus te onderhandelen over een oplossing waarmee de onderneming en haar circa vijftig medewerkers verder kunnen. Volgens directeur Stoffels zijn dit soort gesprekken tot nu toe niet gevoerd.</p>
+
+
+
+<p class="wp-block-paragraph">Aan het einde van de zitting waarschuwde de rechter nadrukkelijk voor te hoge verwachtingen. &#8216;Ik moet die winstwaarschuwing wel even geven&#8217;, zei hij. Hij benadrukte dat de zaak &#8216;geen gelopen race&#8217; is, ondanks de sympathie die hij voor de positie van 8Vance voelt.</p>
+
+
+
+<p class="wp-block-paragraph">De uitspraak wordt uiterlijk 8 januari 2027 verwacht.</p>
+
+
+
+<p class="wp-block-paragraph">[Update: Dit artikel is op 19-12-2026 wat aangevuld.]</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/17/8vance-vordert-29-miljoen-van-uwv/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2025/12/shutterstock_1832655130.jpg" medium="image" />	</item>
+		<item>
+		<title>Douane onderzoekt alternatief voor Microsoft-cloud</title>
+		<link>https://www.computable.nl/2026/12/17/douane-onderzoekt-alternatief-voor-microsoft-cloud/</link>
+					<comments>https://www.computable.nl/2026/12/17/douane-onderzoekt-alternatief-voor-microsoft-cloud/#respond</comments>
+		
+		<dc:creator><![CDATA[Pim van der Beek]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 14:26:00 +0000</pubDate>
+				<category><![CDATA[Data & AI]]></category>
+		<category><![CDATA[Cloud & Infrastructure]]></category>
+		<category><![CDATA[Data & AI Governance]]></category>
+		<category><![CDATA[Data Governance]]></category>
+		<category><![CDATA[Datacenter & Infrastructure]]></category>
+		<category><![CDATA[Overheid]]></category>
+		<category><![CDATA[Storage]]></category>
+		<category><![CDATA[autonomie]]></category>
+		<category><![CDATA[Azure]]></category>
+		<category><![CDATA[Cloud]]></category>
+		<category><![CDATA[soevereiniteit]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=466843</guid>
+
+					<description><![CDATA[De Douane gaat versneld onderzoeken hoe zij de afhankelijkheid van Microsoft Azure kan beperken. Ook een terugkeer naar eigen datacenters behoort tot de mogelijkheden. De overheidsdienst erkent dat digitale autonomie bij de keuze voor de Amerikaanse clouddienst in 2022 een minder grote rol speelde.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><strong>De Nederlandse Douane gaat versneld onderzoeken hoe zij de afhankelijkheid van Microsoft Azure kan beperken. Ook een terugkeer naar eigen datacenters behoort tot de mogelijkheden. De overheidsdienst erkent dat digitale autonomie bij de keuze voor de Amerikaanse clouddienst in 2022 een minder grote rol speelde dan tegenwoordig. Met de kennis van nu zou die afweging anders uitvallen.</strong></p>
+
+
+
+<p class="wp-block-paragraph">Dat blijkt uit een reactie van de Douane op vragen van Computable. De overheidsdienst is vrijwel klaar met de migratie van zijn datawarehouse van een eigen Teradata-omgeving naar clouddienst Microsoft Azure. Het gaat om een omvangrijke hoeveelheid gegevens over internationale goederenstromen.</p>
+
+
+
+<p class="wp-block-paragraph">De voorbereidingen voor de migratie begonnen in 2022, toen besloten werd om de ict-omgeving van de Belastingdienst en de Douane van elkaar los te koppelen. Destijds koos de Douane voor Azure vanwege de schaalbaarheid, opslagcapaciteit en mogelijkheden voor geavanceerde data-analyses. Die zijn volgens de organisatie noodzakelijk om de groeiende hoeveelheid goederenstromen en bijbehorende gegevens te verwerken. Kostenbesparing was geen doel van de migratie.</p>
+
+
+
+<h5 class="wp-block-heading">Europese alternatieven buiten beeld</h5>
+
+
+
+<p class="wp-block-paragraph">Opvallend is dat Europese alternatieven destijds geen specifieke aandacht kregen in het aanbestedingstraject. Volgens de Douane speelde digitale autonomie in 2022 een minder prominente rol in de besluitvorming dan tegenwoordig. &#8216;Er was destijds daarom geen specifieke aandacht voor Europese alternatieven in het aanbestedingstraject. Dat zou op dit moment anders zijn.&#8217;</p>
+
+
+
+<p class="wp-block-paragraph">De organisatie erkent dat de internationale discussie over dataopslag en afhankelijkheid van Amerikaanse technologiebedrijven inmiddels is veranderd. &#8216;Digitale autonomie is daarmee een steeds belangrijker onderwerp voor de Douane&#8217;, aldus de overheidsdienst.</p>
+
+
+
+<p class="wp-block-paragraph">Daarmee bevindt de Douane zich in een lastige positie. De migratie naar Azure is nagenoeg afgerond, terwijl de organisatie tegelijkertijd constateert dat de uitgangspunten waarop de keuze destijds werd gebaseerd, zijn veranderd.</p>
+
+
+
+<h5 class="wp-block-heading">Terugkeer naar eigen infrastructuur onderzocht</h5>
+
+
+
+<p class="wp-block-paragraph">Vanaf januari 2027 start de Douane daarom een versneld onderzoek naar maatregelen om de risico&#8217;s rond de opslag van goederengegevens te beperken. &#8216;Daarbij wordt ook gekeken of er nog on-premise mogelijkheden zijn&#8217;, schrijft de organisatie.</p>
+
+
+
+<p class="wp-block-paragraph">Welke maatregelen concreet worden overwogen en of een gedeeltelijk of volledig vertrek uit de Microsoft-cloud realistisch is, maakt de Douane niet duidelijk.</p>
+
+
+
+<p class="wp-block-paragraph">Ook de aanwezigheid van persoonsgegevens in het datawarehouse wordt opnieuw onderzocht. Bij de oorspronkelijke migratie heeft de Douane gecontroleerd of persoonsgegevens onderdeel uitmaakten van de over te zetten goederengegevens. Dat bleek volgens de organisatie niet het geval. Het nieuwe onderzoek moet hierover zekerheid bieden.</p>
+
+
+
+<p class="wp-block-paragraph">De Douane zegt de Tweede Kamer te informeren over de vervolgstappen.</p>
+
+
+
+<h5 class="wp-block-heading">1,4 miljard aangifteregels</h5>
+
+
+
+<p class="wp-block-paragraph">De omvang van de gegevensverwerking maakt de keuze voor een cloudplatform relevant. Jaarlijks verwerkt de Douane meer dan 1,4 miljard aangifteregels over goederen. Daar komt intensief berichtenverkeer over statuswijzigingen bij. De hoeveelheid gegevens groeit ieder jaar.</p>
+
+
+
+<p class="wp-block-paragraph">De primaire dataopslag bedraagt momenteel ongeveer 50 terabyte. Het gaat daarmee niet alleen om de opslag van grote hoeveelheden gegevens, maar ook om de infrastructuur die nodig is om deze te analyseren en de controle op internationale goederenstromen te ondersteunen.</p>
+
+
+
+<h5 class="wp-block-heading">Europees datawarehouse als alternatief</h5>
+
+
+
+<p class="wp-block-paragraph">Op langere termijn verwacht de Douane minder afhankelijk te worden van de huidige infrastructuur. De organisatie wil aansluiten op een gezamenlijk autonoom Europees datawarehouse voor douaneautoriteiten.</p>
+
+
+
+<p class="wp-block-paragraph">&#8216;Dit Europese traject start volgens de <a href="https://www.consilium.europa.eu/en/policies/modernising-the-eu-customs-union/" target="_blank" rel="noopener">aankondiging</a> in 2028, vanaf 2034 moet alle data onder het Europese Data Warehouse vallen&#8217;, aldus de Douane. Dat betekent dat de Nederlandse Douane voorlopig aangewezen blijft op haar huidige infrastructuur, tenzij het aangekondigde onderzoek tot andere keuzes leidt. De kwestie illustreert een breder dilemma voor overheidsorganisaties: investeringen in Amerikaanse cloudtechnologie die enkele jaren geleden vooral vanuit functionaliteit en schaalbaarheid werden beoordeeld, worden inmiddels ook langs de meetlat van digitale autonomie gelegd.</p>
+
+
+
+<h5 class="wp-block-heading">&#8216;Vertrek uit Azure-cloud is haalbaar&#8217;</h5>
+
+
+
+<p class="wp-block-paragraph">Internetdeskundige Bert Hubert begrijpt de oorspronkelijke keuze van de Douane voor Microsoft Azure. ‘Het was toen een normale stap om in de public cloud te gaan. Dat deed iedereen en als je het niet deed werd je als ouderwets bestempeld.’ Inmiddels wegen de risico’s van Amerikaanse afhankelijkheid zwaarder. Hij wijst erop dat Amerikaanse autoriteiten inzicht kunnen krijgen in Nederlandse goederenstromen. ‘Dan moet je straks gaan uitleggen waarom een bepaald pakket naar China ging.’ Volgens Hubert kunnen Amerikaanse autoriteiten via de Cloud Act en andere wetten toegang krijgen tot gegevens bij Amerikaanse cloudleveranciers. Hij verwijst ook naar de recente Amerikaanse exportbeperkingen voor ASML (Match-act red.) Met toegang tot douanedata kunnen de VS nagaan welke Nederlandse bedrijven handelen met in hun ogen ongewenste landen of partijen.</p>
+
+
+
+<p class="wp-block-paragraph">Een terugkeer naar eigen infrastructuur acht Hubert haalbaar. Anders dan bij bijvoorbeeld Microsoft 365, waarvan een vertrek veel medewerkers raakt, kan het Teradata-datawarehouse buiten Azure draaien zonder grote gevolgen voor gebruikers. Ook een doorlopend Microsoft-contract mag geen belemmering zijn. ‘Het argument dat je een contract moét uitdienen, is heel Nederlands en een excuus om niks te doen.’</p>
+
+
+
+<p class="wp-block-paragraph">Wachten op het Europese datawarehouse vanaf 2034 biedt volgens hem geen zekerheid. ‘Europa is ook niet heilig, dan loop je het risico dat je toch weer bij Azure uitkomt.’ Volgens Hubert illustreert de situatie bij de Douane de situatie op meer plekken binnen het Rijk. Het ontbreekt aan eenduidig rijksbeleid, waardoor overheidsorganisaties zelf hun digitale afhankelijkheden en risico’s moeten beoordelen.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/17/douane-onderzoekt-alternatief-voor-microsoft-cloud/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2026/10/azure1.png" medium="image" />	</item>
+		<item>
+		<title>Eurofiber samen met Axians in intelligent netwerkbeheer</title>
+		<link>https://www.computable.nl/2026/12/17/eurofiber-samen-met-axians-in-intelligent-netwerkbeheer/</link>
+					<comments>https://www.computable.nl/2026/12/17/eurofiber-samen-met-axians-in-intelligent-netwerkbeheer/#respond</comments>
+		
+		<dc:creator><![CDATA[Alfred Monterie]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+				<category><![CDATA[Cloud & Infrastructure]]></category>
+		<category><![CDATA[Data & AI]]></category>
+		<category><![CDATA[Data Infrastructure]]></category>
+		<category><![CDATA[Networking & Connectivity]]></category>
+		<category><![CDATA[Netwerkbeheer]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=466768</guid>
+
+					<description><![CDATA[Eurofiber en Axians bundelen hun krachten voor een nieuwe, intelligente netwerkdienst. Ze gaan samenwerken bij het aanbieden van Managed SD-WAN. Met deze dienst kunnen bedrijven hun vestigingen, datacenters en cloudomgevingen veilig met elkaar verbinden.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><strong>Eurofiber en Axians bundelen hun krachten voor een nieuwe, intelligente netwerkdienst. Ze gaan samenwerken bij het aanbieden van Managed SD-WAN. Met deze dienst kunnen bedrijven hun vestigingen, datacenters en cloudomgevingen veilig met elkaar verbinden.<br></strong><br>De dienst komt in het tweede kwartaal van 2027 beschikbaar in Nederland. Managed SD-WAN maakt het mogelijk om verschillende netwerkverbindingen centraal te beheren. Bedrijven kunnen per vestiging bepalen welk dataverkeer via het openbare internet loopt en welke gegevens via een afgeschermde verbinding worden verstuurd.<br><br>Phaedra Kortekaas, algemeen directeur bij Eurofiber: ‘Een sterk digitaal netwerk draait vandaag om meer dan betrouwbare verbindingen alleen. Organisaties willen zelf kunnen bepalen hoe ze hun netwerk inrichten, met de flexibiliteit om mee te bewegen met veranderende behoeften en verschillen tussen vestigingen.’<br><br>De technologie geeft belangrijke toepassingen voorrang op het netwerk. Als een verbinding uitvalt of minder goed werkt, kan het systeem automatisch overschakelen naar een andere verbinding. Zo moet worden voorkomen dat bedrijfsprocessen worden verstoord.<br><br>Eurofiber levert de glasvezelverbindingen, waaronder verbindingen met datacenters en cloudomgevingen. Het bedrijf blijft ook het aanspreekpunt voor klanten. Axians verzorgt de inrichting en het beheer van de SD-WAN-dienst. </p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/17/eurofiber-samen-met-axians-in-intelligent-netwerkbeheer/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2025/11/shutterstock_2262919261.jpg" medium="image" />	</item>
+		<item>
+		<title>Kort: Fiscus blijft maar kiezen voor Amerikaanse cloud en AP ziet forse groei datalekken</title>
+		<link>https://www.computable.nl/2026/12/17/kort-fiscus-blijft-maar-kiezen-voor-amerikaanse-cloud-en-ap-ziet-forse-groei-datalekken/</link>
+					<comments>https://www.computable.nl/2026/12/17/kort-fiscus-blijft-maar-kiezen-voor-amerikaanse-cloud-en-ap-ziet-forse-groei-datalekken/#respond</comments>
+		
+		<dc:creator><![CDATA[Rik Sanders]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 11:00:00 +0000</pubDate>
+				<category><![CDATA[Overheid]]></category>
+		<category><![CDATA[Cloud & Infrastructure]]></category>
+		<category><![CDATA[Financiële dienstverlening]]></category>
+		<category><![CDATA[IT Industry news]]></category>
+		<category><![CDATA[IT Strategy & Governance]]></category>
+		<category><![CDATA[Security & Risk]]></category>
+		<category><![CDATA[Aanbesteding]]></category>
+		<category><![CDATA[Cloud]]></category>
+		<category><![CDATA[Cyberaanval]]></category>
+		<category><![CDATA[Datalek]]></category>
+		<category><![CDATA[Fintech]]></category>
+		<category><![CDATA[Investering]]></category>
+		<category><![CDATA[Overname]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=466804</guid>
+
+					<description><![CDATA[In dit nieuwsoverzicht: Belastingdienst zet omstreden cloudaanbesteding door, GoDutch haalt twaalf miljoen euro groeigeld op, MGF stapt in Innvolve, CGI biedt 1,1 miljard euro op Aubay en AP waarschuwt voor explosieve groei datalekken.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><strong>In dit nieuwsoverzicht: Belastingdienst zet omstreden cloudaanbesteding door, GoDutch haalt twaalf miljoen euro groeigeld op, MGF stapt in Innvolve, CGI biedt 1,1 miljard euro op Aubay en AP waarschuwt voor explosieve groei datalekken.</strong></p>
+
+
+
+<h5 class="wp-block-heading">Belastingdienst zet aanbesteding cloudplatform Belastingtelefoon door</h5>
+
+
+
+<p class="wp-block-paragraph">De Belastingdienst zet de eerder opgeschorte aanbesteding voor een nieuw cloudplatform voor de Belastingtelefoon ongewijzigd voort. Dat <a href="https://www.ziptone.nl/lopende-aanbesteding-ccaas-platform-belastingtelefoon-wordt-voortgezet/" data-type="link" data-id="https://www.ziptone.nl/lopende-aanbesteding-ccaas-platform-belastingtelefoon-wordt-voortgezet/" target="_blank" rel="noopener">meldt</a> Ziptone, vakmedium over klantcontact en cx, op basis van een Kamerbrief van staatssecretaris Eelco Eerenberg.</p>
+
+
+
+<p class="wp-block-paragraph">De aanbesteding, met een contractwaarde van ruim 21,8 miljoen euro voor de realisatiefase, leverde drie aanbieders op die allemaal het Amerikaanse Genesys gebruiken. De Tweede Kamer uitte zorgen over digitale soevereiniteit.</p>
+
+
+
+<p class="wp-block-paragraph">Volgens Eerenberg brengt aanpassing van de aanbesteding de continuïteit van de dienstverlening in gevaar. De Belastingdienst neemt aanvullende beveiligingsmaatregelen, waaronder dubbele versleuteling van gegevens. Tegelijkertijd begint de dienst in 2027 met de voorbereiding van een meer soevereine oplossing.</p>
+
+
+
+<h5 class="wp-block-heading">GoDutch haalt 12 miljoen op voor Europese uitbreiding</h5>
+
+
+
+<p class="wp-block-paragraph">Het Amsterdamse fintechbedrijf GoDutch heeft tijdens een Series A-financieringsronde ruim twaalf miljoen euro opgehaald. Het geld wordt gebruikt voor de bouw van een eigen betaalinfrastructuur, uitbreiding naar Duitsland en Spanje en de ontwikkeling van nieuwe producten. Ook werkt GoDutch aan een vergunning van De Nederlandsche Bank.</p>
+
+
+
+<p class="wp-block-paragraph">Nieuwe investeerders zijn het Amerikaanse FJ Labs en Swan Capital. Via crowdfundingplatform Dutch Dragons brachten circa 1.700 beleggers binnen 24 uur vijf miljoen euro bijeen.</p>
+
+
+
+<p class="wp-block-paragraph">GoDutch, opgericht in 2024 door Thomas Vles, combineert zakelijke betaalrekeningen met financiële software en ai-agents voor administratieve taken. Het platform telt inmiddels dertigduizend gebruikers, die jaarlijks ruim 3,5 miljard euro aan betalingen verrichten. In 2025 kreeg het bedrijf al 1,2 miljoen <a href="https://www.computable.nl/2025/05/14/kort-overnames-channable-en-ic-automatisering-groeikapitaal-bash-en-godutch/" data-type="link" data-id="https://www.computable.nl/2025/05/14/kort-overnames-channable-en-ic-automatisering-groeikapitaal-bash-en-godutch/">groeigeld</a> van investeerders.</p>
+
+
+
+<h5 class="wp-block-heading">MGF stapt in it-dienstverlener Innvolve</h5>
+
+
+
+<p class="wp-block-paragraph">Freek Voogt draagt na ruim twaalf jaar zijn aandelenbelang in <a href="https://www.innvolve.nl/" data-type="link" data-id="https://www.innvolve.nl/" target="_blank" rel="noopener">it-dienstverlener</a> Innvolve uit Vught over aan MGF. Dit is een investeringsfonds gespecialiseerd in Management buy-outs. De dagelijkse leiding van Innvolve blijft in handen van Roel Rens, ondersteund door het bestaande managementteam.</p>
+
+
+
+<p class="wp-block-paragraph">Met MGF als nieuwe aandeelhouder wil Innvolve zijn groeiplannen richting 2030 voortzetten. Innvolve bestaat ruim twintig jaar en richt zich op security en compliance, werkplekken, cloud, data en ai. Het bedrijf levert zowel projectdiensten als beheer en consultancy.</p>
+
+
+
+<h5 class="wp-block-heading">CGI wil Aubay overnemen voor 1,1 miljard euro</h5>
+
+
+
+<p class="wp-block-paragraph">De Canadese it-dienstverlener CGI wil zijn Franse branchegenoot Aubay overnemen. Het bedrijf biedt 80 euro per aandeel, wat neerkomt op een overnamebedrag van 1,1 miljard euro, aldus <a href="https://www.reuters.com/business/aubay-cgi-propose-merger-through-1-billion-tender-offer-aubay-shares-2026-12-17/" data-type="link" data-id="https://www.reuters.com/business/aubay-cgi-propose-merger-through-1-billion-tender-offer-aubay-shares-2026-12-17/" target="_blank" rel="noopener">persbureau Reuters</a>. Het bestuur van Aubay staat in beginsel positief tegenover het bod.</p>
+
+
+
+<p class="wp-block-paragraph">Aubay, gevestigd in Boulogne-Billancourt, telt ruim 9.500 medewerkers in zeven Europese landen. Naast Frankrijk zijn dat België, Luxemburg, Groot-Brittannië, Spanje en Portugal. De beursgenoteerde ict-dienstverlener richt zich op consultancy, softwareontwikkeling en digitale transformatie, vooral voor grote organisaties. Vorig jaar draaide het bedrijf een omzet van 601,6 miljoen euro.</p>
+
+
+
+<h5 class="wp-block-heading">AP slaat alarm over explosieve groei datalekken door cyberaanvallen</h5>
+
+
+
+<p class="wp-block-paragraph">Het aantal datalekken door cyberaanvallen <a href="https://www.autoriteitpersoonsgegevens.nl/actueel/ap-veel-meer-datalekken-door-cyberaanvallen" data-type="link" data-id="https://www.autoriteitpersoonsgegevens.nl/actueel/ap-veel-meer-datalekken-door-cyberaanvallen" target="_blank" rel="noopener">stijgt fors</a>. De Autoriteit Persoonsgegevens (AP) registreerde vorig jaar bijna 2.500 van dergelijke incidenten, tegenover meer dan 500 in één week onlangs. Volgens de toezichthouder zijn er aanwijzingen dat aanvallers steeds vaker ai inzetten.</p>
+
+
+
+<p class="wp-block-paragraph">Bij een recente aanval met ai-agents werden gegevens van bijna drie miljoen mensen ingezien en gestolen. Deze deels zelfstandig opererende programma&#8217;s stellen criminelen in staat sneller en grootschaliger toe te slaan.</p>
+
+
+
+<p class="wp-block-paragraph">De AP roept organisaties op hun beveiliging aan te scherpen. De toezichthouder adviseert onder meer dataminimalisatie, actuele softwareoverzichten, digitale lokmiddelen zoals canary tokens en noodplannen om systemen snel offline te halen.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/17/kort-fiscus-blijft-maar-kiezen-voor-amerikaanse-cloud-en-ap-ziet-forse-groei-datalekken/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2026/06/0526-10-1920x1080-2.png" medium="image" />	</item>
+		<item>
+		<title>Bij Jumbo werken IT-specialisten aan slimme boodschappen én bescherming van privacy</title>
+		<link>https://www.computable.nl/2026/12/17/bij-jumbo-werken-it-specialisten-aan-slimme-boodschappen-en-bescherming-van-privacy/</link>
+					<comments>https://www.computable.nl/2026/12/17/bij-jumbo-werken-it-specialisten-aan-slimme-boodschappen-en-bescherming-van-privacy/#respond</comments>
+		
+		<dc:creator><![CDATA[Externe bijdrage]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 10:52:55 +0000</pubDate>
+				<category><![CDATA[Carrière]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=466786</guid>
+
+					<description><![CDATA[Wat als een supermarkt niet alleen begrijpt welke boodschappen je zoekt, maar ook wat je graag eet? Bij Jumbo werken honderden IT-specialisten aan digitale oplossingen die het dagelijks leven van miljoenen mensen gemakkelijker maken.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><strong>Wat als een supermarkt niet alleen begrijpt welke boodschappen je zoekt, maar ook wat je graag eet? Bij Jumbo werken honderden IT-specialisten aan digitale oplossingen die het dagelijks leven van miljoenen mensen gemakkelijker maken. AI, machine learning en software engineering spelen daarbij een steeds grotere rol. Maar minstens zo belangrijk is een ander uitgangspunt: de persoonlijke gegevens van klanten moeten altijd goed beschermd blijven.</strong></p>
+
+
+
+<p class="wp-block-paragraph">Wie aan Jumbo denkt, denkt meteen aan supermarkten en boodschappen. Achter de schermen bevindt zich echter een omvangrijke IT-organisatie met meer dan 500 medewerkers. Zij werken onder andere aan alles wat klanten online zien en gebruiken om gemakkelijk boodschappen te doen, van de website tot de app. Een van hen is Ingrid Almeida, Engineering Manager bij Jumbo. Zij geeft leiding aan twee teams die ervoor zorgen dat klanten gemakkelijk producten kunnen vinden en hun bestelling kunnen afronden.</p>
+
+
+
+<p class="wp-block-paragraph">Almeida begon bijna vijf jaar geleden als junior engineer bij Jumbo, nadat ze een programmeeropleiding had gevolgd. Inmiddels stuurt ze zelf ontwikkelteams aan. Haar verhaal laat zien hoe medewerkers bij Jumbo zich verder kunnen ontwikkelen en de ruimte krijgen om nieuwe ideeën in te brengen.</p>
+
+
+
+<h5 class="wp-block-heading"><strong>Van boodschappenlijstje naar persoonlijke suggesties</strong></h5>
+
+
+
+<p class="wp-block-paragraph">Een belangrijk technologisch vraagstuk is hoe Jumbo het online boodschappen doen persoonlijker en eenvoudiger kan maken. Traditioneel zoeken klanten naar afzonderlijke producten, zoals rijst, brood of eieren. Maar wat als iemand simpelweg aangeeft boodschappen voor het ontbijt te willen doen?</p>
+
+
+
+<p class="wp-block-paragraph">Met AI en machine learning onderzoekt Jumbo hoe het bestaande informatie over eerdere aankopen kan gebruiken om relevantere zoekresultaten en suggesties te bieden. Wie doorgaans biologische producten koopt, zou bijvoorbeeld bij een zoekopdracht naar rijst eerst biologische varianten kunnen zien.</p>
+
+
+
+<p class="wp-block-paragraph">Het gaat daarbij niet om het verzamelen van zoveel mogelijk nieuwe klantgegevens, benadrukt Almeida. “Het draait juist om het slim en verstandig benutten van informatie die al beschikbaar is.”</p>
+
+
+
+<h5 class="wp-block-heading"><strong>Privacy als ontwerpprincipe</strong></h5>
+
+
+
+<p class="wp-block-paragraph">Die ontwikkeling brengt een belangrijke verantwoordelijkheid met zich mee. Personalisatie mag namelijk niet ten koste gaan van de privacy van klanten. Daarom kijkt Jumbo nadrukkelijk naar oplossingen waarbij klantgegevens zoveel mogelijk binnen de eigen IT-infrastructuur blijven.</p>
+
+
+
+<p class="wp-block-paragraph">Zo onderzoekt het bedrijf samenwerking met technologieleveranciers die hun algoritmen binnen de Jumbo-omgeving kunnen laten draaien, zonder dat daarvoor klantgegevens naar externe systemen hoeven te worden verplaatst. Ook worden leveranciers met regelmaat op beveiliging en naleving van privacyregels beoordeeld.</p>
+
+
+
+<p class="wp-block-paragraph">Volgens Almeida hebben persoonlijke gegevens in dit verband maar één doel: het klanten zo gemakkelijk mogelijk maken om hun dagelijkse boodschappen te doen, of dat nu online is of in de winkel.</p>
+
+
+
+<h5 class="wp-block-heading"><strong>Meer dan alleen programmeren</strong></h5>
+
+
+
+<p class="wp-block-paragraph">Voor IT-specialisten levert dit een interessante combinatie van uitdagingen op. Binnen een landschap van microservices werken verschillende engineeringteams samen aan zoektechnologie, personalisatie, bestelprocessen en de achterliggende architectuur. Daarbij moeten functionaliteit, betrouwbaarheid, beveiliging en privacy voortdurend met elkaar in balans worden gebracht.</p>
+
+
+
+<p class="wp-block-paragraph">Jumbo zoekt daarom niet uitsluitend programmeurs die een specifieke programmeertaal beheersen. Minstens zo belangrijk zijn analytisch vermogen, creativiteit, samenwerking en de bereidheid om nieuwe technologie te verkennen. “We zoeken mensen die enthousiast worden van het oplossen van technische problemen en die willen blijven leren”, vertelt Almeida. Binnen de teams is er veel ruimte om ideeën uit te proberen en vaak kunnen engineers al snel zien wat het effect daarvan is voor klanten.</p>
+
+
+
+<p class="wp-block-paragraph">Medewerkers kunnen bovendien doorgroeien naar andere teams en technische disciplines. Dat maakt Jumbo tot een werkomgeving waar IT-specialisten zich breed kunnen ontwikkelen.</p>
+
+
+
+<p class="wp-block-paragraph">De aantrekkingskracht zit daarmee niet alleen in de technologie zelf. Engineers werken dagelijks samen met product owners, designers en collega’s uit de winkels en de operatie. Samen ontwikkelen zij toepassingen die direct invloed hebben op hoe mensen hun dagelijkse boodschappen doen. En juist de combinatie van AI, gebruiksgemak en zorgvuldige omgang met persoonsgegevens maakt dat technisch én maatschappelijk relevant.</p>
+
+
+
+<div class="wp-block-buttons is-layout-flex wp-block-buttons-is-layout-flex">
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://www.jumbo.com/" target="_blank" rel="noopener">Jumbo</a></div>
+</div>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/17/bij-jumbo-werken-it-specialisten-aan-slimme-boodschappen-en-bescherming-van-privacy/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2026/12/IngridCostaAlmeida19-scaled.jpg" medium="image" />	</item>
+		<item>
+		<title>Rijksoverheid niet klaar voor grote cyberaanval</title>
+		<link>https://www.computable.nl/2026/12/17/rijksoverheid-niet-klaar-voor-grote-cyberaanval/</link>
+					<comments>https://www.computable.nl/2026/12/17/rijksoverheid-niet-klaar-voor-grote-cyberaanval/#respond</comments>
+		
+		<dc:creator><![CDATA[Alfred Monterie]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 10:14:00 +0000</pubDate>
+				<category><![CDATA[Security & Risk]]></category>
+		<category><![CDATA[Threat Detection]]></category>
+		<category><![CDATA[Cyberaanval]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=466732</guid>
+
+					<description><![CDATA[De Tweede Kamer maakt zich grote zorgen over de gevolgen die een massale cyberaanval op Nederland kan hebben. Vooral Pro, D66, Volt en BBB vrezen dat de overheid onvoldoende voorbereid is op ai-gestuurde dreigingen, waarbij kwetsbaarheden op grote schaal worden bereikt.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><strong>De Tweede Kamer maakt zich grote zorgen over de gevolgen die een massale cyberaanval op Nederland kan hebben. Vooral Pro, D66, Volt en BBB vrezen dat de overheid onvoldoende voorbereid is op ai-gestuurde dreigingen, waarbij kwetsbaarheden op grote schaal worden bereikt. Dit bleek woensdag tijdens het commissiedebat in de Tweede Kamer over de gevolgen van ai voor het concurrentievermogen en de nationale veiligheid. </strong></p>
+
+
+
+<p class="wp-block-paragraph">De Kamer vreest een grote cyberaanval op Nederland. De vraag is niet of zo’n massale aanval Nederland treft, maar wanneer. Diverse overheidsinstanties in de VS, Australië, Zuid-Korea, Spanje, Oekraïne en Zuid-Afrika hebben al met zo’n soort aanval te maken gehad.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Hoewel het volgens de Kamer vijf voor twaalf is, kon staatssecretaris Willemijn Aerdts (Digitale Economie en Soevereiniteit) geen antwoord geven op de vraag van BBB-kamerlid Henk Vermeer hoe de ministeries ervoor staan. Ze verwees bij diverse vragen naar minister David van Weel (Justitie en Veiligheid), de coördinerend bewindsman voor crisisbeheersing. Bij ai-incidenten is deze minister verantwoordelijk. Maar Van Weel was afwezig tijdens het debat.&nbsp;</p>
+
+
+
+<h5 class="wp-block-heading">Regie bij overheid ontbreekt</h5>
+
+
+
+<p class="wp-block-paragraph">Laurens Dassen (Volt) vindt dat raar. En de hele Tweede Kamer ziet hierin ook een teken dat regie en sturing volledig ontbreken. Een digitaal Pearl Harbour ligt op de loer, zonder dat er een concreet plan is om zo’n crisis te bezweren. Een duidelijke aanpak is er niet. Nog steeds is er sprake van een enorme versnippering waarbij verschillende ministeries elkaar voor de voeten lopen. Aerdts wijst in dit verband echter op de sectorale verantwoordelijkheid en samenwerking binnen het kabinet.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Barbara Kathmann (Pro) mist bij het kabinet ten enen male een gevoel van urgentie, hoewel het dreigingsbeeld volgens haar ‘knalrood’ is. Nu er geen minister van Digitale Zaken is, moeten er voor energie en digitalisering regeringscommissarissen komen. Die kunnen op korte termijn de regie pakken. Voor de zomer van 2027 moet dit zijn geregeld, vindt Pro. Minister Heleen Herbert (EZK) zei dat de bestaande structuur met staatssecretarissen en een taskforce voldoende is.</p>
+
+
+
+<h5 class="wp-block-heading">Pro wil Amerikaanse aanpak</h5>
+
+
+
+<p class="wp-block-paragraph">Hoewel Pro de VS zeer zelden als voorbeeld noemt, pleit deze partij nu voor een Amerikaanse aanpak voor ‘acute cyberveiligheid’. Met een decreet voor alle overheidsinstellingen dwingen de Amerikanen dit af. Volgens Kathmann moet er heel snel een 180-dagenplan komen om kwetsbaarheden bij overheden op te sporen en te dichten. Ze zei dat zo snel mogelijk digitale zandzakken worden gelegd voordat het te laat is.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Ook wordt het tijd om een ‘war room’ in te richten, van waaruit alle dreigingen worden bijgehouden.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Verder wil Pro cyber-capaciteit bij het bedrijfsleven vrij maken. Security-experts kunnen dan in crisissituaties als reservisten de overheid versterken. Een nieuw op te richten <a href="https://eur04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.computable.nl%2F2026%2F12%2F16%2Fnederlands-ai-veiligheidsinstituut-broodnodig%2F&amp;data=05%7C02%7Credactie%40computable.nl%7C02bed94b8d584a5c6ab608df5bb03fe1%7C444e0d0f87a74f26a0a94111f24cf350%7C0%7C0%7C639330484701395252%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=zMzLf8k45ycyx6HMzuekxME%2BGwYhrzDL%2BplO0E1wflI%3D&amp;reserved=0">ai-impact- en </a><a href="https://www.computable.nl/2026/12/16/nederlands-ai-veiligheidsinstituut-broodnodig/">veiligheidsinstituut</a> (NL-Aisi) moet direct onder de minister-president komen. D66 en Volt benadrukken de noodzaak van concrete plannen hiervoor, voldoende middelen en snelle uitvoering. </p>
+
+
+
+<h5 class="wp-block-heading">Kamer hekelt gebrek aan concrete maatregelen</h5>
+
+
+
+<p class="wp-block-paragraph">Het eerste grote ai-debat uit de Nederlandse parlementaire geschiedenis bracht weinig van de kant van de regering. Tot ergernis van Pro en ook andere fracties stelt het kabinet alleen verkenningen, onderzoeken, inventarisaties en stapels rapporten in het vooruitzicht zonder tot concrete acties te komen.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/17/rijksoverheid-niet-klaar-voor-grote-cyberaanval/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<media:content url="https://www.computable.nl/wp-content/uploads/2026/03/shutterstock_1050436496.jpg" medium="image" />	</item>
+		<item>
+		<title>Computable geeft startsein voor Computable Awards 2027</title>
+		<link>https://www.computable.nl/2026/12/17/computable-geeft-startsein-voor-computable-awards-2027/</link>
+					<comments>https://www.computable.nl/2026/12/17/computable-geeft-startsein-voor-computable-awards-2027/#respond</comments>
+		
+		<dc:creator><![CDATA[Redactie Computable]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+				<category><![CDATA[Carrière]]></category>
+		<category><![CDATA[Computable Awards]]></category>
+		<guid isPermaLink="false">https://www.computable.nl/?p=465295</guid>
+
+					<description><![CDATA[De winnaars van de vorige editie staan ons nog helder voor de geest, maar inmiddels richt Computable de blik op 2027. Organisaties, teams en professionals kunnen weer kandidaten, projecten en oplossingen voordragen voor de prestigieuze Nederlandse ict-prijzen.]]></description>
+										<content:encoded><![CDATA[
+<h3 class="wp-block-heading"><strong>Draag nu jouw kandidaten aan</strong></h3>
+
+
+
+<p class="wp-block-paragraph"><strong>De winnaars van de vorige editie staan ons nog helder voor de geest, maar inmiddels richt Computable de blik op 2027. Organisaties, teams en professionals kunnen weer kandidaten, projecten en oplossingen voordragen voor de prestigieuze Nederlandse ict-prijzen. Ook in 2027 worden de Computable Awards uitgereikt in zeventien categorieën.</strong></p>
+
+
+
+<h5 class="wp-block-heading"><strong>Iedere geaccepteerde inzending krijgt een publicatie</strong></h5>
+
+
+
+<p class="wp-block-paragraph">Ale geaccepteerde inzendingen krijgen automatisch een publicatie op Computable.nl. Ook wie uiteindelijk geen nominatie of award in de wacht sleept, is daarmee verzekerd van redactionele zichtbaarheid op het grootste ict-platform van Nederland.</p>
+
+
+
+<p class="wp-block-paragraph">Voor organisaties en professionals biedt dit een mooie gelegenheid om hun projecten, oplossingen en visies onder de aandacht te brengen van een breed en relevant publiek van ict-beslissers, specialisten en managers. De Computable Awards vormen daarmee niet alleen een competitie, maar bieden de hele sector ook een podium om innovaties, kennis en prestaties zichtbaar te maken.</p>
+
+
+
+<h5 class="wp-block-heading"><strong>Kandidaten voordragen</strong></h5>
+
+
+
+<p class="wp-block-paragraph">Voor alle zeventien categorieën kunnen vanaf nu <a href="https://www.computable.nl/inschrijven-voor-de-computable-awards/">kandidaten worden voorgedragen</a>. Er geldt geen maximum voor het aantal verschillende inzendingen per organisatie of persoon. Wel raadt Computable af om dezelfde voordracht meerdere keren in te dienen. In dat geval bepaalt het juryteam van de Computable Awards 2027 in welke categorie een eventuele nominatie het beste tot zijn recht komt.</p>
+
+
+
+<div class="wp-block-buttons is-layout-flex wp-block-buttons-is-layout-flex">
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://www.computable.nl/inschrijven-voor-de-computable-awards/">Dien hier je case in!</a></div>
+</div>
+
+
+
+<h5 class="wp-block-heading">Planning Computable Awards 2027</h5>
+
+
+
+<p class="wp-block-paragraph">Aan de uitreiking van de Computable Awards gaat een uitgebreid traject vooraf. Na de inzendperiode volgen de beoordeling door de jury, de bekendmaking van de genomineerden en de stemperiode. Het traject wordt op 9 november 2027 afgesloten met de feestelijke uitreiking van de Computable Awards in Utrecht.</p>
+
+
+
+<p class="wp-block-paragraph">Dit zijn de belangrijkste data:</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td><strong>Onderdeel</strong></td><td><strong>Datum</strong></td></tr><tr><td>Start aanmeldingen</td><td>17 december 2026</td></tr><tr><td>Sluiting aanmeldmodule</td><td>Nacht van 14 op 15 maart 2027 (00.00 uur)</td></tr><tr><td>Bekendmaking genomineerden</td><td>5 t/m 28 mei</td></tr><tr><td>Start stemperiode</td><td>31 mei</td></tr><tr><td>Sluiting stemperiode</td><td>Nacht van 26 op 27 september (00.00 uur)</td></tr><tr><td>Uitreiking Computable Awards 2027</td><td>9 november</td></tr></tbody></table></figure>
+
+
+
+<figure class="wp-block-video"><video height="1080" style="aspect-ratio: 1920 / 1080;" width="1920" controls src="https://www.computable.nl/wp-content/uploads/2026/12/awardinzenden.mp4"></video></figure>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.computable.nl/2026/12/17/computable-geeft-startsein-voor-computable-awards-2027/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		<enclosure url="https://www.computable.nl/wp-content/uploads/2026/12/awardinzenden.mp4" length="12323156" type="video/mp4" />
+
+		<media:content url="https://www.computable.nl/wp-content/uploads/2026/11/20261117-Computable-Awards-by-MichielTon-LR143.jpg" medium="image" /><media:content url="https://www.computable.nl/wp-content/uploads/2026/12/awardinzenden.mp4" medium="video" width="1920" height="1080">
+			<media:player url="https://www.computable.nl/wp-content/uploads/2026/12/awardinzenden.mp4" />
+			<media:title type="plain">Computable geeft startsein voor Computable Awards 2027 - Computable.nl</media:title>
+			<media:description type="html"><![CDATA[De winnaars van de vorige editie staan ons nog helder voor de geest, maar inmiddels richt Computable de blik op 2027. Organisaties, teams en professionals kunnen weer kandidaten, projecten en oplossingen voordragen voor de prestigieuze Nederlandse ict-prijzen.]]></media:description>
+			<media:thumbnail url="https://www.computable.nl/wp-content/uploads/2026/11/20261117-Computable-Awards-by-MichielTon-LR143.jpg" />
+			<media:rating scheme="urn:simple">nonadult</media:rating>
+		</media:content>
+	</item>
+	</channel>
+</rss>
