@@ -9,16 +9,21 @@ import tools.nieuwsreel as nr
 S = Path(sys.argv[1]); clip = S / "clip.mp4"; out = Path(sys.argv[2]); tiktok = "--tiktok" in sys.argv
 T = S / "tmp"; T.mkdir(exist_ok=True)
 W, H, SR = 1080, 1920, 48000
-CLIP = 15.0; END_A = 3.6; END_B = 4.4; DUR = CLIP + END_A + END_B
+SEGS = [(12.3, 14.0), (0.6, 2.2), (3.8, 5.6), (6.25, 7.2), (7.6, 11.6)]  # koude opening: eerst het drama
+CLIP = round(sum(b - a for a, b in SEGS), 2); END_A = 3.2; END_B = 4.0; DUR = CLIP + END_A + END_B
+_fc = ";".join(f"[0:v]trim={a}:{b},setpts=PTS-STARTPTS[s{i}]" for i, (a, b) in enumerate(SEGS)) + ";" + "".join(f"[s{i}]" for i in range(len(SEGS))) + f"concat=n={len(SEGS)}:v=1:a=0[v]"
+subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(S / "clip.mp4"), "-filter_complex", _fc, "-map", "[v]", "-c:v", "libx264", "-crf", "16", "-preset", "fast", str(T / "recut.mp4")], check=True)
+clip = T / "recut.mp4"
 BLUE = (10, 126, 232); DARK = (6, 22, 48)
 F = lambda n, s: ImageFont.truetype(f"/home/user/cybersecuritynieuws.com/assets/fonts/{n}", s)
 HANDLE = "@cybersecuritynieuws.com" if tiktok else "@cybersecuritynieuws"
 
 # --- captions (wit op blauw, kernwoorden geel)
-CAPS = [(0.3, 3.75, "Lekker *chillen*\nop de bank"),
-        (3.75, 6.25, "\"Uw bankgegevens moeten\n*vandaag* worden bijgewerkt\""),
-        (6.25, 8.6, "Even inloggen,\ncode invullen... *klaar*"),
-        (8.6, 15.0, "Rekening *leeg*.\nAlles kwijt."),]
+CAPS = [(0.0, 1.7, "Rekening *leeg*.\nDoor één klik."),
+        (1.7, 3.3, "*10 minuten* eerder..."),
+        (3.3, 5.1, "\"Uw bankgegevens moeten\n*vandaag* worden bijgewerkt\""),
+        (5.1, 6.6, "Even inloggen,\ncode invullen... *klaar*"),
+        (6.6, CLIP, "Zijn geld is *weg*.\nAlles kwijt.")]
 for i, (_, _, t) in enumerate(CAPS):
     nr.subtitle_png(t, T / f"cap{i}.png", big=True)
 
@@ -82,18 +87,23 @@ def tone(f, d, dec=6, wave_="sin"):
     x = np.sin(2 * np.pi * f * t) if wave_ == "sin" else np.sign(np.sin(2 * np.pi * f * t))
     return x * np.exp(-t * dec) * np.minimum(1, t / 0.005)
 t = 0.0; k = 0
-put(tone(1318.5, 0.25, 9), 3.8, 0.3); put(tone(1760.0, 0.4, 7), 3.95, 0.3)  # notificatie
-put(tone(2600, 0.03, 90), 6.3, 0.25)  # tik op scherm
-for j in range(6): put(tone(2200, 0.02, 120), 6.6 + j * 0.16, 0.12)  # typen
-put(tone(2600, 0.03, 90), 7.8, 0.25)
+put(nr._boom(1.0) if hasattr(nr, "_boom") else tone(50, 1.0, 4), 0.0, 0.7)  # klap bij de opening
+for j in range(4): put(tone(58, 0.16, 14), 0.25 + j * 0.42, 0.55); put(tone(58, 0.16, 14), 0.41 + j * 0.42, 0.35)
+n = int(0.45 * SR); tt = np.arange(n) / SR  # 'terugspoelen' naar 10 minuten eerder
+put(np.sin(2 * np.pi * (300 * tt + 1400 * tt ** 2)) * np.minimum(1, tt / 0.05) * np.exp(-tt * 2), 1.5, 0.25)
+put(tone(1318.5, 0.25, 9), 3.35, 0.3); put(tone(1760.0, 0.4, 7), 3.5, 0.3)  # notificatie
+for j in range(5): put(tone(2200, 0.02, 120), 5.15 + j * 0.16, 0.14)  # typen
+put(tone(2600, 0.03, 90), 6.0, 0.25)
 n = int(1.4 * SR); tt = np.arange(n) / SR  # onheilspellende val
-put(np.sin(2 * np.pi * (180 * tt - 50 * tt ** 2)) * np.exp(-tt * 1.2), 8.5, 0.5)
-for j in range(14):  # hartslag
-    put(tone(58, 0.16, 14), 9.0 + j * 0.42, 0.55); put(tone(58, 0.16, 14), 9.16 + j * 0.42, 0.35)
+put(np.sin(2 * np.pi * (180 * tt - 50 * tt ** 2)) * np.exp(-tt * 1.2), 6.55, 0.5)
+for j in range(8):  # hartslag
+    put(tone(58, 0.16, 14), 6.9 + j * 0.42, 0.55); put(tone(58, 0.16, 14), 7.06 + j * 0.42, 0.35)
 put(nr._boom(1.0) if hasattr(nr, "_boom") else tone(50, 1.0, 4), CLIP, 0.5)  # eindkaart A
 buf = buf[: int(DUR * SR)]
-_m = subprocess.run(["ffmpeg", "-v", "error", "-ss", "13.5", "-t", str(DUR), "-i", str(Path(__file__).parent / "muziek.mp3"), "-ac", "1", "-ar", str(SR), "-f", "s16le", "-"], capture_output=True, check=True).stdout
-mus = np.frombuffer(_m, "<i2") / 32768.0
+def _mus(start, lengte):
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(start), "-t", str(lengte), "-i", str(Path(__file__).parent / "muziek.mp3"), "-ac", "1", "-ar", str(SR), "-f", "s16le", "-"], capture_output=True, check=True).stdout
+    return np.frombuffer(raw, "<i2") / 32768.0
+mus = np.concatenate([_mus(24.0, 1.7), _mus(22.0 - (6.6 - 1.7), DUR)])
 mus = np.pad(mus, (0, max(0, len(buf) - len(mus))))[: len(buf)]
 buf = buf / max(1e-9, np.max(np.abs(buf))) * 0.6 + mus / max(1e-9, np.max(np.abs(mus))) * 0.55
 buf = buf / np.max(np.abs(buf)) * 0.85
