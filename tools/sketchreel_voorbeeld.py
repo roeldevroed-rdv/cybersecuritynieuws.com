@@ -39,7 +39,7 @@ def emoji_mov(ch, path, secs, size=230):
             fr.alpha_composite(e, ((C - e.width) // 2, (C - e.height) // 2))
         p.stdin.write(fr.tobytes())
     p.stdin.close(); p.wait()
-EMO = [("🎁", 0.6, 2.2, 760, 300), ("😎", 4.4, 2.0, 120, 330), ("❌", 7.6, 2.0, 760, 300), ("😱", 10.3, 2.4, 110, 300)]
+EMO = []  # eigenaar 19 dec 2026: geen emoji/smileys meer in sketch-reels
 for i, (ch, _, d, _, _) in enumerate(EMO):
     emoji_mov(ch, T / f"emo{i}.mov", d)
 
