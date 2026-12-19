@@ -49,7 +49,15 @@
     "PostNL België"
   ],
   "image_query": "parcel delivery boxes",
-  "image": null,
+  "image": {
+    "id": 1665471,
+    "file": "bpost-gehackt-webshops-kunnen-geen-verzendlabels-maken.jpg",
+    "alt": "Bpost gehackt: webshops in België kunnen geen verzendlabels maken",
+    "credit": "FrancisRomeo",
+    "credit_url": "https://pixabay.com/users/FrancisRomeo-1845256/",
+    "page_url": "https://pixabay.com/photos/pallet-goods-cargo-transport-wood-1665471/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
