@@ -74,17 +74,35 @@ def _wrap(d, tekst, font, maxw):
     return regels
 
 
-def _logo(im: Image.Image, y: int = 190, breedte: int = 500):
-    """Logo op een donkerblauw label: de blauwe delen van het logo verdwijnen anders in het verloop."""
-    lg = Image.open(ROOT / "assets" / "logo-origineel.png").convert("RGBA")
-    lg = lg.crop(lg.getbbox())
+def logo_wit() -> Image.Image:
+    """Eenkleurige variant van het logo voor op het blauwe verloop: schild wit met uitgespaard slot,
+    tekst wit en '.com' lichtblauw. Geen vlak eromheen (eigenaar 19 dec 2026)."""
+    import numpy as np
+    a = np.array(Image.open(ROOT / "assets" / "logo-origineel.png").convert("RGBA")).astype(int)
+    r, g, b, al = a[..., 0], a[..., 1], a[..., 2], a[..., 3]
+    blauw = (b > 200) & (r < 80)
+    wit = (r > 200) & (g > 200) & (b > 200)
+    out = np.zeros_like(a)
+    icoon = np.zeros(al.shape, bool); icoon[:, :330] = True  # schild + slot staan links van x=330
+    out[..., :3] = 255
+    out[..., 3] = np.where(icoon, al, 0)                               # schild + slot -> wit
+    out[..., 3] = np.where(~icoon & wit, al, out[..., 3])              # woordmerk -> wit
+    lb = ~icoon & blauw                                                # '.com' -> lichtblauw
+    for j, v in enumerate(LICHTBLAUW): out[..., j] = np.where(lb, v, out[..., j])
+    out[..., 3] = np.where(lb, al, out[..., 3])
+    im = Image.fromarray(out.clip(0, 255).astype("uint8"), "RGBA")
+    # strak sleutelgat uitsparen (het origineel heeft een zacht verloop dat wit-op-wit niet werkt)
+    gat = Image.new("L", im.size, 0); gd = ImageDraw.Draw(gat)
+    gd.ellipse([152, 250, 178, 276], fill=255); gd.polygon([(158, 268), (172, 268), (176, 302), (154, 302)], fill=255)
+    im.putalpha(Image.fromarray(np.minimum(np.array(im.getchannel("A")), 255 - np.array(gat))))
+    return im.crop(im.getbbox())
+
+
+def _logo(im: Image.Image, y: int = 210, breedte: int = 520):
+    lg = logo_wit()
     lg = lg.resize((breedte, int(lg.height * breedte / lg.width)), Image.LANCZOS)
-    px, py = 46, 30
-    vlak = Image.new("RGBA", (breedte + 2 * px, lg.height + 2 * py))
-    ImageDraw.Draw(vlak).rounded_rectangle([0, 0, vlak.width - 1, vlak.height - 1], 34, fill=(6, 22, 48, 235))
-    vlak.alpha_composite(lg, (px, py))
-    im.alpha_composite(vlak, ((W - vlak.width) // 2, y))
-    return y + vlak.height
+    im.alpha_composite(lg, ((W - breedte) // 2, y))
+    return y + lg.height
 
 
 def _label(d, y, tekst, waarschuwing=False):
