@@ -60,7 +60,15 @@
     "beleggingsfraude wat te doen"
   ],
   "image_query": "stock market chart phone",
-  "image": null,
+  "image": {
+    "id": 6368031,
+    "file": "beleggingsfraude-herkennen.jpg",
+    "alt": "Beleggingsfraude herkennen: nepadvertenties, crypto en bellers met 'gegarandeerd rendement'",
+    "credit": "sergeitokmakov",
+    "credit_url": "https://pixabay.com/users/sergeitokmakov-3426571/",
+    "page_url": "https://pixabay.com/photos/stock-market-chart-smartphone-6368031/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
