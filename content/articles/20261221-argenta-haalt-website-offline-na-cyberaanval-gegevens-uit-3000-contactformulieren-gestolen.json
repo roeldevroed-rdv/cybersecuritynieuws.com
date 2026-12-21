@@ -1,0 +1,68 @@
+{
+  "id": "20261221-argenta-haalt-website-offline-na-cyberaanval-gegevens-uit-3000-contactformulieren-gestolen",
+  "slug": "argenta-haalt-website-offline-na-cyberaanval-gegevens-uit-3000-contactformulieren-gestolen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Argenta haalt website offline na cyberaanval: gegevens uit 3.000 contactformulieren gestolen",
+  "tldr": "De Belgische bank Argenta heeft haar website uit voorzorg offline gehaald na een cyberaanval. Aanvallers kregen toegang tot de informatie uit zo'n drieduizend contactformulieren die via de website waren ingevuld. Internetbankieren en de app werken wel, en volgens Argenta zijn er geen gegevens uit interne systemen gestolen. De bank waarschuwt dat de buitgemaakte gegevens wel bruikbaar zijn voor gerichte phishing.",
+  "meta_description": "Argenta haalt argenta.be offline na een cyberaanval: gegevens uit 3.000 contactformulieren gestolen. Internetbankieren werkt. Zo herken je nepberichten.",
+  "body": "De Belgische bank **Argenta** heeft haar website uit voorzorg offline gehaald na een cyberaanval. Aanvallers kregen toegang tot de informatie uit ongeveer **drieduizend contactformulieren** die klanten en anderen via argenta.be hadden ingevuld. Dat meldt [Security.NL](https://www.security.nl/posting/966786/Belgische+bank+Argenta+haalt+website+offline+wegens+cyberaanval) op basis van De Morgen. **Internetbankieren en de Argenta-app werken gewoon.**\n\nVolgens een woordvoerder ontdekte de bank vrijdag dat er een probleem was, waarna de nodige maatregelen zijn genomen. Op argenta.be staat de melding 'Website niet beschikbaar'. Argenta hoopt dat de site maandagavond weer online is. Hoe de aanvallers bij de gegevens konden, heeft de bank niet bekendgemaakt.\n\n## Welke gegevens zijn gestolen?\n\nHet gaat om de informatie die mensen in een contactformulier op de website hebben ingevuld. Welke velden dat precies zijn, zegt Argenta niet, maar in zo'n formulier staan doorgaans je **naam, e-mailadres, telefoonnummer** en de vraag die je aan de bank stelde. Volgens Argenta zijn er **geen gegevens uit interne systemen** of uit de omgeving van internetbankieren en de app ingezien of gestolen.\n\nDe bank noemt de buitgemaakte gegevens zelf beperkt, maar waarschuwt dat ze wel kunnen worden gebruikt voor **gerichte phishingaanvallen**.\n\n## Waarom is dit toch gevaarlijk?\n\nWie een contactformulier invult, verwacht een reactie van de bank. Dat maakt het voor oplichters makkelijk: ze kunnen een mail of sms sturen die verwijst naar jouw eigen vraag, of je bellen als 'medewerker van Argenta' die 'opvolging geeft aan je bericht'. Omdat ze je naam en je vraag kennen, klinkt dat heel geloofwaardig.\n\nDe klassieke vervolgstap: je moet 'even inloggen' via een link, je kaartlezer of itsme gebruiken om 'je account te beveiligen', of een app installeren. Precies zo werkt de truc met de [nepbankmedewerker aan de telefoon](/artikel/nep-bankmedewerker-telefoonfraude/). Argenta zal je nooit vragen om codes, je kaartlezer of je pincode door te geven.\n\nHet is de tweede aanval op een Belgische bekende naam in korte tijd: vorige week werd ook [Bpost gehackt](/artikel/bpost-gehackt-webshops-kunnen-geen-verzendlabels-maken/), en bij [FOD Financiën](/artikel/hack-bij-fod-financien-gegevens-van-600000-belgen-gestolen/) werden eerder gegevens van 600.000 Belgen gestolen.\n\n## Wat moet je doen als Argenta-klant?\n\nHeb je ooit een contactformulier op argenta.be ingevuld, wees dan de komende tijd extra alert op berichten en telefoontjes 'van Argenta'. Twijfel je, hang dan op en bel zelf de bank via het nummer dat je kent. Verdachte berichten kun je doorsturen naar verdacht@safeonweb.be. Lees ook [hoe je een nepmail van je bank herkent](/artikel/nepmail-bank-herkennen/).",
+  "actions": [
+    "Klik niet op links in mails of sms'jes 'van Argenta' die verwijzen naar je contactformulier of vraag.",
+    "Geef nooit codes van je kaartlezer, itsme-bevestigingen of je pincode door aan iemand die belt of mailt.",
+    "Twijfel je over een telefoontje? Hang op en bel zelf Argenta via het nummer op je bankkaart of in de app.",
+    "Stuur verdachte berichten door naar verdacht@safeonweb.be.",
+    "Bankier gewoon via de app of internetbankieren; die zijn niet getroffen."
+  ],
+  "faq": [
+    {
+      "q": "Kan ik nog internetbankieren bij Argenta?",
+      "a": "Ja. Alleen de website argenta.be is offline gehaald. Internetbankieren en de app werken volgens de bank gewoon."
+    },
+    {
+      "q": "Welke gegevens zijn gestolen bij Argenta?",
+      "a": "De informatie uit ongeveer drieduizend contactformulieren die via de website waren ingevuld. Volgens Argenta zijn er geen gegevens uit interne systemen of uit internetbankieren gestolen."
+    },
+    {
+      "q": "Hoe herken ik een nepbericht van Argenta?",
+      "a": "Wees wantrouwig bij elk bericht met een link om in te loggen of je account te 'beveiligen', en bij bellers die om codes vragen. Argenta vraagt nooit om je pincode, kaartlezercodes of itsme-bevestiging door te geven."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Argenta cyberaanval",
+    "Argenta datalek",
+    "argenta.be offline",
+    "Argenta phishing",
+    "Belgische bank gehackt"
+  ],
+  "image_query": "online banking laptop",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Belgische bank Argenta haalt website offline wegens cyberaanval",
+      "url": "https://www.security.nl/posting/966786/Belgische+bank+Argenta+haalt+website+offline+wegens+cyberaanval"
+    }
+  ],
+  "published": "2026-12-21T08:24:55+00:00",
+  "model": "redactie"
+}
