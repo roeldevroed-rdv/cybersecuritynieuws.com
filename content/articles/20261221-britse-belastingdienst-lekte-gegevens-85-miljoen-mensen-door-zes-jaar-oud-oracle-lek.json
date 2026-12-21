@@ -1,0 +1,81 @@
+{
+  "id": "20261221-britse-belastingdienst-lekte-gegevens-85-miljoen-mensen-door-zes-jaar-oud-oracle-lek",
+  "slug": "britse-belastingdienst-lekte-gegevens-85-miljoen-mensen-door-zes-jaar-oud-oracle-lek",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Britse belastingdienst lekte gegevens van 8,5 miljoen mensen door zes jaar oud Oracle-lek",
+  "tldr": "De Britse belastingdienst HMRC lekte de gegevens van 8,5 miljoen mensen omdat het bewust een patch voor een bekend lek in Oracle WebLogic Server niet installeerde. Een aanvaller kwam in 2023 binnen via CVE-2017-10271 en werd pas maanden later ontdekt. Gedupeerden werden niet geïnformeerd. Privacytoezichthouder ICO gaf een berisping, maar geen boete.",
+  "meta_description": "De Britse fiscus HMRC lekte data van 8,5 miljoen mensen via een niet-gepatcht Oracle WebLogic-lek uit 2017. Wat er misging en wat organisaties ervan leren.",
+  "body": "De Britse belastingdienst **HMRC** heeft de persoonsgegevens van **8,5 miljoen mensen** gelekt omdat de organisatie bewust een beveiligingsupdate voor een bekend lek in **Oracle WebLogic Server** niet installeerde. Dat blijkt uit een besluit van de Britse privacytoezichthouder ICO, meldt [Security.NL](https://www.security.nl/posting/966852/Britse+fiscus+lekte+data+8%2C5+miljoen+mensen+door+niet+installeren+Oracle-patch). HMRC kreeg een berisping, maar geen boete.\n\n## Wat ging er mis?\n\nHet gaat om **CVE-2017-10271**, een lek waarmee een aanvaller zonder in te loggen een WebLogic-server op afstand kan overnemen. Oracle bracht er in oktober 2017 een patch voor uit. In maart 2023 werd HMRC door een externe partij gewezen op het feit dat die patch al bijna zes jaar ontbrak. In plaats van te patchen, besloot de belastingdienst het risico te accepteren, omdat er een migratie gepland stond.\n\nOp 1 september 2023 kwam een aanvaller via precies dat lek binnen op de WebLogic-server voor zakelijke applicaties. Via een tweede ongepatcht Oracle-lek, **CVE-2020-2555**, probeerde hij zich verder door het netwerk te bewegen. Ook daarvoor bestond al sinds januari 2020 een patch, en het Amerikaanse CISA waarschuwde in 2021 al voor misbruik.\n\nHMRC merkte de inbraak zelf niet op. Pas na een waarschuwing van het Britse NCSC in januari 2024 vond de belastingdienst bewijs dat gegevens van 8,5 miljoen mensen waren buitgemaakt, vooral namen, adressen en het moment waarop mensen contact hadden opgenomen. Gedupeerden werden niet ingelicht, omdat dat volgens HMRC 'weinig waarde' zou hebben.\n\n## Waarom kreeg HMRC geen boete?\n\nDe ICO concludeert dat HMRC de privacywet heeft overtreden. Toch legde de toezichthouder geen boete op, onder meer vanwege de aard van de gegevens, het ontbreken van aanwijzingen voor schade bij burgers en de 'technical debt' waar de belastingdienst mee worstelt.\n\n## Wat kunnen organisaties hiervan leren?\n\nDit incident laat zien hoe gevaarlijk 'we patchen na de migratie' kan zijn. Migraties lopen vaak uit, terwijl oude lekken in Oracle WebLogic al jaren actief worden misbruikt. Ook deze maand nog bracht Oracle [ruim 600 patches uit](/artikel/oracle-dicht-ruim-600-lekken-kritieke-fouten-in-database-server-en-weblogic/) voor onder meer WebLogic. Organisaties die een update bewust uitstellen, moeten het systeem in elk geval afschermen van internet en extra monitoren.",
+  "actions": [
+    "Controleer of al je Oracle WebLogic-servers de beveiligingsupdates voor CVE-2017-10271 en CVE-2020-2555 hebben.",
+    "Stel patches niet uit tot na een geplande migratie; scherm kwetsbare systemen anders af van internet.",
+    "Leg geaccepteerde risico's vast met een einddatum en evalueer ze regelmatig.",
+    "Monitor servers met bekende lekken extra op verdachte activiteit.",
+    "Informeer gedupeerden bij een datalek, zodat ze alert kunnen zijn op phishing."
+  ],
+  "faq": [
+    {
+      "q": "Hoe kwamen de hackers binnen bij de Britse belastingdienst?",
+      "a": "Via CVE-2017-10271, een lek in Oracle WebLogic Server waarvoor al sinds oktober 2017 een patch bestond. HMRC had die patch bewust niet geïnstalleerd vanwege een geplande migratie."
+    },
+    {
+      "q": "Welke gegevens zijn gestolen?",
+      "a": "Volgens Security.NL vooral namen, adresgegevens en het moment waarop mensen contact hadden opgenomen met HMRC, van in totaal 8,5 miljoen mensen."
+    },
+    {
+      "q": "Heeft HMRC een boete gekregen?",
+      "a": "Nee. De ICO stelde vast dat de privacywet is overtreden, maar gaf alleen een berisping."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Europa"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "HMRC datalek",
+    "Britse belastingdienst hack",
+    "CVE-2017-10271",
+    "Oracle WebLogic lek",
+    "patch uitstellen risico"
+  ],
+  "image_query": "server room data center",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": true,
+  "cves": [
+    "CVE-2017-10271",
+    "CVE-2020-2555"
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2017-10271",
+      "product": "Oracle WebLogic Server"
+    },
+    {
+      "cve": "CVE-2020-2555",
+      "product": "Oracle Multiple Products"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Britse fiscus lekte data 8,5 miljoen mensen door niet installeren Oracle-patch",
+      "url": "https://www.security.nl/posting/966852/Britse+fiscus+lekte+data+8%2C5+miljoen+mensen+door+niet+installeren+Oracle-patch"
+    }
+  ],
+  "published": "2026-12-21T14:25:22+00:00",
+  "model": "redactie"
+}

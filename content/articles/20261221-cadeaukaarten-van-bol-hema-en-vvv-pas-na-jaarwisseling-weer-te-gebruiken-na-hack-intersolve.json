@@ -1,0 +1,79 @@
+{
+  "id": "20261221-cadeaukaarten-van-bol-hema-en-vvv-pas-na-jaarwisseling-weer-te-gebruiken-na-hack-intersolve",
+  "slug": "cadeaukaarten-van-bol-hema-en-vvv-pas-na-jaarwisseling-weer-te-gebruiken-na-hack-intersolve",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Cadeaukaarten van bol, HEMA en VVV pas na de jaarwisseling weer te gebruiken na hack bij Intersolve",
+  "tldr": "Cadeaukaarten van ruim achthonderd merken, waaronder bol, HEMA, Rituals en de VVV, zijn door de hack bij Intersolve waarschijnlijk pas na de jaarwisseling weer te verzilveren. Dat meldt Intersolve zelf. Het platform ligt sinds 2 december plat. De tegoeden op de kaarten zijn volgens het bedrijf veilig. Let op berichten die beloven je tegoed 'via een link' terug te zetten: dat is oplichting.",
+  "meta_description": "Cadeaukaarten van bol, HEMA en VVV pas na de jaarwisseling weer bruikbaar na hack bij Intersolve. Je tegoed is veilig. Pas op voor nepberichten met links.",
+  "body": "Wie met de kerst een cadeaukaart van **bol, HEMA, Rituals, de VVV** of een van de andere ruim achthonderd aangesloten merken krijgt, moet geduld hebben: de kaarten zijn door de hack bij **Intersolve** waarschijnlijk pas **na de jaarwisseling** weer te gebruiken. Dat meldt Intersolve, het bedrijf achter het cadeaukaartenplatform, zelf, schrijven de [NOS](https://nos.nl/l/2644895), [NU.nl](https://www.nu.nl/economie/6420604/cadeaukaarten-zijn-waarschijnlijk-pas-na-jaarwisseling-weer-te-verzilveren-na-hack.html) en [Security.NL](https://www.security.nl/posting/966847/Cadeaukaarten+als+gevolg+van+hack+pas+in+2027+weer+te+gebruiken).\n\n\"Wij realiseren ons dat dit bijzonder teleurstellend is, juist in deze periode van het jaar\", schrijft Intersolve. Het platform ligt sinds **2 december** plat. Ook het kopen van nieuwe kaarten is niet mogelijk.\n\n## Is mijn tegoed nog veilig?\n\nVolgens Intersolve wel. Het bedrijf zegt dat de **tegoeden veilig zijn gesteld** door het platform preventief buiten werking te stellen en opnieuw op te bouwen. Het nieuwe platform gaat pas open \"wanneer dit veilig en verantwoord kan\". Je hoeft dus niets te doen om je tegoed te behouden: bewaar je kaart en je bon.\n\n## Waarom duurt het herstel zo lang?\n\nIntersolve moet niet alleen de eigen systemen herstellen, maar ook alle cadeaukaartprogramma's van de aangesloten merken opnieuw aansluiten en zorgen dat de kaarten weer veilig te gebruiken zijn. Daar zijn volgens het bedrijf veel partijen bij betrokken. Hoe de aanvallers binnenkwamen, is nog altijd niet bekendgemaakt.\n\nDe impact is groot: volgens de NOS loopt **80 procent van de cadeaukaarten in Nederland** via Intersolve, en verwerkt het bedrijf jaarlijks 3,3 miljard euro aan transacties. Eerder meldden we al dat de kaarten [ook in het laatste weekend voor kerst onbruikbaar bleven](/artikel/cadeaukaarten-van-bol-hema-en-rituals-blijven-tot-het-weekend-onbruikbaar-na-hack-intersolve/).\n\n## Waar moet je op letten?\n\nZo'n langdurige storing is een kans voor oplichters. Verwacht berichten die beloven je tegoed 'terug te zetten', 'te verlengen' of 'om te zetten', met een link waar je je kaartnummer, pincode of betaalgegevens moet invullen. Doe dat niet: wacht op informatie via de officiële website van de winkel of van Intersolve. Lees ook onze gids over [oplichting met cadeaukaarten](/artikel/oplichting-cadeaukaart/) en [hoe je sms-phishing herkent](/artikel/sms-phishing-smishing/).",
+  "actions": [
+    "Bewaar je cadeaukaart en de aankoopbon; volgens Intersolve is je tegoed veilig.",
+    "Vul nooit je kaartnummer of pincode in via een link in een mail, sms of appje over je tegoed.",
+    "Check updates alleen via de officiële website van de winkel of van Intersolve.",
+    "Geef je een cadeaukaart met kerst? Zeg erbij dat hij pas na de jaarwisseling werkt.",
+    "Krijg je een verdacht bericht? Meld het bij de Fraudehelpdesk."
+  ],
+  "faq": [
+    {
+      "q": "Wanneer kan ik mijn cadeaukaart weer gebruiken?",
+      "a": "Volgens Intersolve hoogstwaarschijnlijk pas na de jaarwisseling. Een precieze datum is niet gegeven."
+    },
+    {
+      "q": "Is het tegoed op mijn cadeaukaart verloren?",
+      "a": "Nee. Intersolve zegt dat de tegoeden veilig zijn gesteld door het platform buiten werking te stellen en opnieuw op te bouwen."
+    },
+    {
+      "q": "Welke cadeaukaarten zijn getroffen?",
+      "a": "Kaarten van ruim achthonderd merken die Intersolve gebruiken, waaronder bol, HEMA, Rituals en de VVV. Volgens de NOS gaat het om 80 procent van de cadeaukaarten in Nederland."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [
+      "Retail"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Intersolve hack",
+    "cadeaukaart werkt niet",
+    "bol cadeaukaart hack",
+    "HEMA cadeaukaart",
+    "VVV cadeaukaart jaarwisseling"
+  ],
+  "image_query": "gift card shopping",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NOS",
+      "title": "Cadeaukaarten pas na jaarwisseling weer te gebruiken",
+      "url": "https://nos.nl/l/2644895"
+    },
+    {
+      "name": "NU.nl",
+      "title": "Cadeaukaarten zijn waarschijnlijk pas na jaarwisseling weer te verzilveren na hack",
+      "url": "https://www.nu.nl/economie/6420604/cadeaukaarten-zijn-waarschijnlijk-pas-na-jaarwisseling-weer-te-verzilveren-na-hack.html"
+    },
+    {
+      "name": "Security.NL",
+      "title": "Cadeaukaarten als gevolg van hack pas in 2027 weer te gebruiken",
+      "url": "https://www.security.nl/posting/966847/Cadeaukaarten+als+gevolg+van+hack+pas+in+2027+weer+te+gebruiken"
+    }
+  ],
+  "published": "2026-12-21T14:25:22+00:00",
+  "model": "redactie"
+}
