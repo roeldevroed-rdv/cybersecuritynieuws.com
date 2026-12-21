@@ -620,7 +620,7 @@ def logos_frames(spec: dict, secs: float, ats: list[float]):
     n_it = len(items)
     cols = int(spec.get("cols", min(4, max(1, n_it))))
     gap = 22
-    cw = min(400, (W - 60 - (cols - 1) * gap) // cols)
+    cw = min(400, (W - 140 - (cols - 1) * gap) // cols)
     ch = int(cw * 0.6)
     y0 = int(spec.get("y", 1080 - ch - 60))  # onder het gezicht, boven de ondertitels
     cards = []
@@ -672,7 +672,7 @@ def logos_frames(spec: dict, secs: float, ats: list[float]):
             r_, k_ = divmod(j, cols)
             in_row = min(cols, n_it - r_ * cols)
             row_w = in_row * cw + (in_row - 1) * gap
-            cx = (W - row_w) // 2 + k_ * (cw + gap) + cw // 2 + 20
+            cx = (W - row_w) // 2 + k_ * (cw + gap) + cw // 2
             cy = y0 + r_ * (ch + gap) + ch // 2 + 20
             img.alpha_composite(c, (cx - c.width // 2, cy - c.height // 2))
         yield img.tobytes()

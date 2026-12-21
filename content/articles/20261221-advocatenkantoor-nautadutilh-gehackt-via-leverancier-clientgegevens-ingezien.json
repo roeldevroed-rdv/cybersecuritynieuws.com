@@ -1,0 +1,70 @@
+{
+  "id": "20261221-advocatenkantoor-nautadutilh-gehackt-via-leverancier-clientgegevens-ingezien",
+  "slug": "advocatenkantoor-nautadutilh-gehackt-via-leverancier-clientgegevens-ingezien",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Advocatenkantoor NautaDutilh gehackt via leverancier: e-mails en cliëntgegevens ingezien",
+  "tldr": "Aanvallers kregen toegang tot de Microsoft 365-omgeving van advocatenkantoor NautaDutilh via een cloudplatform van een externe leverancier. Ze konden mailboxen van medewerkers en gegevens van cliënten inzien. Hoe groot het lek is, is nog niet duidelijk. NautaDutilh waarschuwt cliënten voor verdachte mails en telefoontjes.",
+  "meta_description": "NautaDutilh gehackt via een leverancier: aanvallers zagen mailboxen en cliëntgegevens in de Microsoft 365-omgeving. Pas op voor nepmails uit naam van het kantoor.",
+  "body": "Het Nederlands-Belgische advocatenkantoor **NautaDutilh** is getroffen door een inbraak in zijn **Microsoft 365-omgeving**. Daarbij zijn ook gegevens van cliënten ingezien, schrijft het kantoor in een bericht aan getroffen cliënten, [meldt Security.NL](https://www.security.nl/posting/966880/).\n\n## Hoe kwamen de aanvallers binnen?\n\nVolgens NautaDutilh begon het incident in een IT-omgeving van een **externe leverancier**. Het eigen Security Operations Center ontdekte op 14 december dat een onbevoegde toegang had gekregen tot een cloudplatform dat die leverancier voor het kantoor beheert. Dat platform was gekoppeld aan Microsoft 365, zodat documenten konden worden gescand en per e-mail verstuurd. Via die koppeling kwamen de aanvallers in delen van de Microsoft 365-omgeving terecht.\n\n## Welke gegevens zijn ingezien?\n\nUit voorlopig onderzoek blijkt dat de aanvallers toegang hadden tot bepaalde **mailboxen van medewerkers** en andere opgeslagen gegevens, waaronder gegevens van cliënten. De volledige omvang is nog niet bekend. Het datalek is gemeld bij meerdere Europese privacytoezichthouders, waaronder de Autoriteit Persoonsgegevens.\n\n## Wat moeten cliënten doen?\n\nNautaDutilh raadt cliënten aan alert te zijn op onverwachte of verdachte e-mails en telefoontjes die van het kantoor lijken te komen of die verwijzen naar eerdere correspondentie. Met gestolen e-mails kunnen oplichters heel geloofwaardige berichten maken, bijvoorbeeld een 'gewijzigd rekeningnummer' voor een factuur. Dat heet [CEO-fraude of factuurfraude](/artikel/ceo-fraude-factuurfraude-herkennen/).\n\n## Wat leren organisaties hiervan?\n\nKoppelingen van externe diensten met Microsoft 365, zoals scan- en mailplatformen, geven vaak brede toegang. Steeds meer datalekken lopen via leveranciers, zoals eerder bij [VodafoneZiggo via FrontWave](/artikel/datalek-vodafoneziggo-gegevens-148000-klanten-en-medewerkers-via-leverancier-frontwave/).",
+  "actions": [
+    "Cliënt van NautaDutilh? Wees alert op mails of telefoontjes die naar eerdere correspondentie verwijzen.",
+    "Betaal nooit naar een 'nieuw' rekeningnummer zonder telefonisch te controleren via een nummer dat je zelf opzoekt.",
+    "IT-beheerders: controleer welke externe apps en koppelingen toegang hebben tot Microsoft 365 en beperk hun rechten.",
+    "Vraag leveranciers die met je cloudomgeving koppelen naar hun beveiliging en meldplicht."
+  ],
+  "faq": [
+    {
+      "q": "Wanneer werd de inbraak ontdekt?",
+      "a": "Op 14 december 2026 meldde het eigen Security Operations Center van NautaDutilh dat een onbevoegde toegang had tot een cloudplatform van een leverancier."
+    },
+    {
+      "q": "Welke gegevens zijn gelekt?",
+      "a": "Aanvallers konden bepaalde mailboxen van medewerkers en andere gegevens inzien, waaronder cliëntgegevens. De precieze omvang wordt nog onderzocht."
+    },
+    {
+      "q": "Is het datalek gemeld?",
+      "a": "Ja, bij meerdere Europese privacytoezichthouders, waaronder de Autoriteit Persoonsgegevens."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "België"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft"
+    ]
+  },
+  "keywords": [
+    "NautaDutilh hack",
+    "NautaDutilh datalek",
+    "Microsoft 365 inbraak leverancier",
+    "advocatenkantoor gehackt",
+    "datalek via leverancier"
+  ],
+  "image_query": "law office documents",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Advocatenkantoor NautaDutilh meldt inbraak op Microsoft 365-omgeving",
+      "url": "https://www.security.nl/posting/966880/"
+    }
+  ],
+  "published": "2026-12-21T16:33:26+00:00",
+  "model": "redactie"
+}

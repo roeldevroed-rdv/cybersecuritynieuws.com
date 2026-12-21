@@ -1,0 +1,73 @@
+{
+  "id": "20261221-shinyhunters-verdachte-pepijn-van-der-s-moordopdracht-google-onderzoeker-ziggo-modems",
+  "slug": "shinyhunters-verdachte-pepijn-van-der-s-moordopdracht-google-onderzoeker-ziggo-modems",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "ShinyHunters-verdachte gaf moordopdracht tegen Google-onderzoeker en zou achter aanval op Ziggo-modems zitten",
+  "tldr": "Een van de twee moordopdrachten waarvan de 24-jarige Nederlandse hacker Pepijn van der S. wordt verdacht, was gericht tegen een onderzoeker die tot deze maand voor Google werkte en hackersgroepen zoals ShinyHunters onderzocht. Dat maakte het OM bekend bij de rechtbank in Rotterdam. Hij wordt er ook van verdacht betrokken te zijn bij de cyberaanval op zakelijke modems van Ziggo.",
+  "meta_description": "ShinyHunters-verdachte Pepijn van der S. gaf volgens het OM een moordopdracht tegen een Google-onderzoeker en zou betrokken zijn bij de aanval op Ziggo-modems.",
+  "body": "De 24-jarige Nederlandse hacker die in september werd opgepakt in het onderzoek naar de criminele hackersgroep **ShinyHunters**, gaf volgens het Openbaar Ministerie een moordopdracht tegen een onderzoeker van **Google**. Dat maakte het OM maandag bekend tijdens een zitting bij de rechtbank in Rotterdam, [meldt de NOS](https://nos.nl/l/2644903).\n\n## Wie was het doelwit?\n\nDe onderzoeker werkte tot deze maand bij Google en deed daar onderzoek naar criminele hackersgroepen, waaronder ShinyHunters. De tweede moordopdracht was volgens het OM gericht tegen iemand die zelf bij ShinyHunters betrokken zou zijn en op dit moment in Frankrijk vastzit. De politie vond na de arrestatie informatie over beide opdrachten op de laptop van verdachte Pepijn van der S. Of er daadwerkelijk iets is gebeurd, is niet bekend. Zijn advocaat sprak volgens de NOS van een 'onzingesprek'.\n\n## Wat heeft dit met Ziggo te maken?\n\nVolgens [NU.nl](https://www.nu.nl/misdaad/6420595/shinyhunters-verdachte-zou-ook-betrokken-zijn-bij-cyberaanval-op-ziggo-modems.html) wordt Van der S. er ook van verdacht betrokken te zijn bij de **cyberaanval op zakelijke modems van Ziggo**. Bij die aanval eind augustus werden de modems van 11.000 zakelijke klanten op afstand onbruikbaar gemaakt, waarna Ziggo ze moest vervangen. [Wij schreven eerder over die aanval](/artikel/storing-ziggo-modems-zakelijke-klanten-bleek-cyberaanval/).\n\n## En de Odido-hack?\n\nShinyHunters is in Nederland vooral bekend van de diefstal van gegevens van ruim zes miljoen klanten van Odido. Van der S. is volgens de NOS **niet** aangehouden voor die hack. Hij werd in september opgepakt en zit sindsdien vast; de rechtbank in Rotterdam verlengde toen zijn voorarrest.\n\n## Wat betekent dit voor jou?\n\nDe zaak laat zien hoe ver criminele hackersgroepen gaan, maar de gestolen gegevens van eerdere hacks blijven intussen in omloop. Oplichters gebruiken zulke gegevens voor geloofwaardige phishing, bijvoorbeeld uit naam van je provider. Lees in onze gids hoe je [checkt of je gegevens zijn gelekt](/artikel/wachtwoord-gelekt-checken/) en wat je doet [na een datalek](/artikel/datalek-wat-nu/).",
+  "actions": [
+    "Klant bij Ziggo of Odido? Wees extra alert op mails, sms'jes en telefoontjes die van je provider lijken te komen.",
+    "Klik niet op links in onverwachte berichten; log zelf in via de app of website.",
+    "Check op Have I Been Pwned of je e-mailadres in een datalek voorkomt.",
+    "Gebruik voor elke dienst een ander wachtwoord en zet tweestapsverificatie aan."
+  ],
+  "faq": [
+    {
+      "q": "Wie is Pepijn van der S.?",
+      "a": "Een 24-jarige Nederlandse hacker die in september werd opgepakt in het politieonderzoek naar ShinyHunters. Hij wordt ook verdacht van het uitlokken van twee moorden in het buitenland."
+    },
+    {
+      "q": "Zit hij achter de hack bij Odido?",
+      "a": "Daarvoor is hij volgens de NOS niet aangehouden. ShinyHunters wordt wel in verband gebracht met die hack."
+    },
+    {
+      "q": "Was de aanval op de Ziggo-modems een hack?",
+      "a": "Ja. Ziggo maakte eerder bekend dat de storing bij 11.000 zakelijke modems door een cyberaanval kwam. Van der S. wordt ervan verdacht daarbij betrokken te zijn."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [
+      "Telecom"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "ShinyHunters verdachte",
+    "Pepijn van der S.",
+    "moordopdracht Google onderzoeker",
+    "Ziggo modems hack",
+    "ShinyHunters Nederland"
+  ],
+  "image_query": "courthouse justice",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NOS",
+      "title": "Moordopdracht van Nederlandse hacker (24) was gericht op Google-onderzoeker",
+      "url": "https://nos.nl/l/2644903"
+    },
+    {
+      "name": "NU.nl",
+      "title": "ShinyHunters-verdachte zou ook betrokken zijn bij cyberaanval op Ziggo-modems",
+      "url": "https://www.nu.nl/misdaad/6420595/shinyhunters-verdachte-zou-ook-betrokken-zijn-bij-cyberaanval-op-ziggo-modems.html"
+    }
+  ],
+  "published": "2026-12-21T16:33:26+00:00",
+  "model": "redactie"
+}
