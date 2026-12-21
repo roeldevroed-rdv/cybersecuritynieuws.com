@@ -58,7 +58,15 @@
     "giftcard fraude"
   ],
   "image_query": "gift card shopping",
-  "image": null,
+  "image": {
+    "id": 1921658,
+    "file": "oplichting-cadeaukaart.jpg",
+    "alt": "Oplichting met cadeaukaarten: waarom niemand je vraagt te betalen met een giftcard",
+    "credit": "AS_Photography",
+    "credit_url": "https://pixabay.com/users/AS_Photography-1546875/",
+    "page_url": "https://pixabay.com/photos/holiday-shopping-smartphone-1921658/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

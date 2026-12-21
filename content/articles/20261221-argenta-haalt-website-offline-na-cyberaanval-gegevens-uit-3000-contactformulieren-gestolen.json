@@ -49,7 +49,15 @@
     "Belgische bank gehackt"
   ],
   "image_query": "online banking laptop",
-  "image": null,
+  "image": {
+    "id": 4334491,
+    "file": "argenta-haalt-website-offline-na-cyberaanval-gegevens-uit-3000-contactformulieren-gestolen.jpg",
+    "alt": "Argenta haalt website offline na cyberaanval: gegevens uit 3.000 contactformulieren gestolen",
+    "credit": "rupixen",
+    "credit_url": "https://pixabay.com/users/rupixen-11154019/",
+    "page_url": "https://pixabay.com/photos/payment-online-payment-card-payment-4334491/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
