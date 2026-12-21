@@ -3,29 +3,29 @@
   "slug": "datalek-sein-groter-hackers-stalen-ook-medische-gegevens-van-patienten",
   "type": "nieuws",
   "topic_id": null,
-  "title": "Datalek SEIN groter: hackers stalen ook medische gegevens van patiënten",
-  "tldr": "Bij de hack op epilepsie- en slaapcentrum SEIN zijn toch ook medische gegevens van patiënten en bewoners gekopieerd, waaronder medicatieoverzichten, diagnoses en opname- en ontslagdata. Eerder meldde SEIN alleen persoonsgegevens zoals naam, adres en burgerservicenummer. Getroffenen moeten extra alert zijn op oplichting en chantage.",
-  "meta_description": "Bij de hack op epilepsiecentrum SEIN zijn toch medische gegevens gestolen, zoals medicatie en diagnoses. Zo herken je oplichting die deze gegevens gebruikt.",
-  "body": "Het datalek bij SEIN, het Nederlandse expertisecentrum voor epilepsie en slaapgeneeskunde, is groter dan eerst gemeld. Uit forensisch onderzoek blijkt dat aanvallers naast persoonsgegevens ook medische gegevens van patiënten en bewoners hebben gekopieerd, meldden [Security.NL](https://www.security.nl/posting/965729/Datalek+epilepsiecentrum+SEIN+raakt+ook+medische+gegevens+pati%C3%ABnten) en [Tweakers](https://tweakers.net/nieuws/255590/hackers-stelen-toch-medische-gegevens-bij-epilepsie-en-slaapcentrum-sein.html). Het gaat onder meer om medicatieoverzichten, opname- en ontslagdata, gestelde diagnoses en aangevraagde onderzoeken.\n\n## Wat was er eerder bekend?\n\nVorige week maakte SEIN bekend dat een dataplatform van een leverancier was gehackt. Daarbij waren namen, adressen, telefoonnummers, e-mailadressen en burgerservicenummers van patiënten en bewoners ingezien en gekopieerd. Medische gegevens waren toen voor zover bekend niet buitgemaakt, schreven we in ons [eerste bericht](/artikel/hackers-stelen-patientgegevens-van-epilepsie-en-slaapcentrum-sein/). Dat blijkt nu dus wel het geval.\n\nSEIN erkent dat dit gevoelig is: alleen al het feit dat iemand met SEIN in verband wordt gebracht, zegt iets over zijn of haar gezondheid. \"Wij begrijpen dat dit tot zorgen kan leiden en nemen deze zorgen zeer serieus maar kunnen deze zorgen niet wegnemen\", schrijft het expertisecentrum. Hoe de aanvallers binnenkwamen en hoeveel mensen precies zijn getroffen, is niet bekendgemaakt.\n\n## Waar moeten getroffenen op letten?\n\nMet een combinatie van naam, adres, burgerservicenummer en medische gegevens kunnen oplichters overtuigende berichten maken. Denk aan een mail of telefoontje van een zogenaamde zorgverlener, verzekeraar of apotheek die je gegevens 'wil controleren', of aan pogingen tot chantage met de medische informatie. Ga daar niet op in: bel zelf het officiële nummer van de organisatie als je twijfelt, en betaal nooit geld aan iemand die dreigt gegevens openbaar te maken. Doe bij chantage aangifte bij de politie.\n\nVerdachte berichten kun je melden bij de Fraudehelpdesk. Hoe je phishing herkent, lees je in onze gids over [nepmail van je bank herkennen](/artikel/nepmail-bank-herkennen/), en wat je doet als iemand zich aan de telefoon voordoet als medewerker van een organisatie, staat in onze gids over [telefoonfraude](/artikel/nep-bankmedewerker-telefoonfraude/).\n\n**Update 15 december:** SEIN gaat ervan uit dat het datalek alle huidige en oud-patiënten treft, zo'n 49.000 mensen, meldt de [NOS](https://nos.nl/l/2644004). Of dat echt zo is, moet uit het onderzoek blijken. Patiënten zijn op de hoogte gebracht. De hackers kwamen binnen via een extern dataplatform; de behandelomgeving met de patiëntendossiers is volgens SEIN niet geraakt, waardoor de zorg doorgaat. SEIN heeft een extern onderzoek gestart en wil daarna aangifte doen.",
+  "title": "Datalek SEIN: medische gegevens gestolen, mogelijk 49.000 (oud-)patiënten getroffen",
+  "tldr": "Bij de hack op een dataplatform van een leverancier van SEIN zijn persoonsgegevens én medische gegevens gekopieerd, waaronder burgerservicenummers, diagnoses en medicatieoverzichten. SEIN gaat ervan uit dat alle huidige en oud-patiënten zijn getroffen, zo'n 49.000 mensen. Wees alert op oplichting en chantage.",
+  "meta_description": "Bij het datalek van epilepsiecentrum SEIN zijn ook medische gegevens gestolen, mogelijk van 49.000 (oud-)patiënten. Lees wat er is gelekt en wat je moet doen.",
+  "body": "Het datalek bij SEIN, het Nederlandse expertisecentrum voor epilepsie en slaapgeneeskunde, is groter dan eerst gemeld. Uit forensisch onderzoek blijkt dat aanvallers ook **medische gegevens** van patiënten en bewoners hebben gekopieerd, meldden [Security.NL](https://www.security.nl/posting/965729/Datalek+epilepsiecentrum+SEIN+raakt+ook+medische+gegevens+pati%C3%ABnten) en [Tweakers](https://tweakers.net/nieuws/255590/hackers-stelen-toch-medische-gegevens-bij-epilepsie-en-slaapcentrum-sein.html). Volgens de [NOS](https://nos.nl/l/2644004) gaat SEIN uit van ongeveer **49.000 getroffenen**: alle huidige en oud-patiënten. Of dat aantal klopt, moet uit het onderzoek blijken.\n\n## Welke gegevens zijn gestolen bij SEIN?\n\n- **Persoonsgegevens:** namen, adressen, telefoonnummers, e-mailadressen en burgerservicenummers (BSN).\n- **Medische gegevens:** onder meer medicatieoverzichten, diagnoses, opname- en ontslagdata en aangevraagde onderzoeken.\n\nSEIN erkent dat dit gevoelig is: alleen al het feit dat iemand met SEIN in verband wordt gebracht, zegt iets over zijn of haar gezondheid.\n\n## Hoe kwamen de hackers binnen?\n\nDe aanvallers kwamen binnen via een extern dataplatform van een leverancier. Hoe ze daar toegang kregen, is niet bekendgemaakt. De behandelomgeving met de patiëntendossiers is volgens SEIN niet geraakt, waardoor de zorg doorgaat. SEIN laat extern onderzoek doen en wil daarna aangifte doen.\n\n## Wat kunnen criminelen met deze gegevens?\n\nMet je naam, adres en BSN kunnen criminelen zich als jou voordoen, bijvoorbeeld om een lening aan te vragen. Met medische gegevens erbij worden [phishingberichten](/artikel/wat-is-phishing/) extra geloofwaardig. Denk aan een telefoontje van een zogenaamde zorgverlener, verzekeraar of apotheek die je gegevens 'wil controleren'. Ook chantage met de medische informatie is mogelijk.\n\nHoe je zo'n beller herkent, lees je in onze gids over [telefoonfraude](/artikel/nep-bankmedewerker-telefoonfraude/). Welke stappen je na een datalek kunt zetten, staat in [mijn gegevens zitten in een datalek: wat nu?](/artikel/datalek-wat-nu/).\n\n## Tijdlijn van het datalek\n\n- **9 december:** [Tweakers](https://tweakers.net/nieuws/255444/hackers-stelen-patientengegevens-van-epilepsie-en-slaapcentrum-sein.html) meldt het datalek. Medische gegevens lijken dan niet gestolen.\n- **14 december:** uit onderzoek blijkt dat er toch medische gegevens zijn gekopieerd.\n- **15 december:** SEIN gaat uit van zo'n 49.000 getroffenen.",
   "actions": [
-    "Ben je patiënt of bewoner van SEIN? Lees de informatie die SEIN je stuurt en bewaar die.",
-    "Wees extra alert op mails, sms'jes en telefoontjes die je burgerservicenummer of medische gegevens noemen.",
-    "Geef nooit gegevens of codes door aan iemand die je zelf niet hebt gebeld; bel bij twijfel het officiële nummer.",
+    "Ben je patiënt of bewoner van SEIN, of was je dat? Lees de informatie die SEIN je stuurt en bewaar die.",
+    "Wees extra alert op mails, sms'jes en telefoontjes waarin je burgerservicenummer of medische gegevens worden genoemd.",
+    "Geef geen gegevens of codes aan iemand die jou belt; bel bij twijfel zelf het officiële nummer.",
     "Betaal nooit bij chantage en doe aangifte bij de politie.",
-    "Meld verdachte berichten bij de Fraudehelpdesk."
+    "Vermoed je misbruik van je BSN? Neem contact op met het Centraal Meldpunt Identiteitsfraude. Meld verdachte berichten bij de Fraudehelpdesk."
   ],
   "faq": [
     {
-      "q": "Welke medische gegevens zijn gestolen bij SEIN?",
-      "a": "Volgens SEIN gaat het onder meer om medicatieoverzichten, opname- en ontslagdata, gestelde diagnoses en aangevraagde onderzoeken."
+      "q": "Zijn mijn medische gegevens gestolen bij SEIN?",
+      "a": "Dat is mogelijk. SEIN gaat ervan uit dat alle huidige en oud-patiënten zijn getroffen, zo'n 49.000 mensen. Het onderzoek moet uitwijzen of dat klopt."
     },
     {
       "q": "Hoe weet ik of ik getroffen ben?",
-      "a": "SEIN informeert patiënten en bewoners zelf. Ben je onder behandeling of was je dat, lees dan de berichten van SEIN goed en neem bij vragen contact op via de officiële website of het bekende telefoonnummer."
+      "a": "SEIN heeft patiënten op de hoogte gebracht. Twijfel je, neem dan contact op met SEIN via het nummer op de officiële website."
     },
     {
-      "q": "Hoe kwamen de hackers binnen?",
-      "a": "Dat is niet bekendgemaakt. Wel is bekend dat het ging om een dataplatform van een leverancier van SEIN."
+      "q": "Gaat mijn behandeling bij SEIN door?",
+      "a": "Ja. Volgens SEIN is de behandelomgeving met de patiëntendossiers niet geraakt en gaat de zorg door."
     }
   ],
   "category": "datalekken",
@@ -52,7 +52,7 @@
   "image": {
     "id": 1748153,
     "file": "datalek-sein-groter-hackers-stalen-ook-medische-gegevens-van-patienten.jpg",
-    "alt": "Datalek SEIN groter: hackers stalen ook medische gegevens van patiënten",
+    "alt": "Datalek SEIN: medische gegevens gestolen, mogelijk 49.000 (oud-)patiënten getroffen",
     "credit": "fradellafra",
     "credit_url": "https://pixabay.com/users/fradellafra-2541818/",
     "page_url": "https://pixabay.com/photos/lost-place-horror-abandoned-building-1748153/",
@@ -79,10 +79,15 @@
       "name": "NOS",
       "title": "Medische gegevens van tienduizenden epilepsiepatiënten gestolen",
       "url": "https://nos.nl/l/2644004"
+    },
+    {
+      "name": "Tweakers",
+      "title": "Hackers stelen patiëntengegevens van epilepsie- en slaapcentrum SEIN",
+      "url": "https://tweakers.net/nieuws/255444/hackers-stelen-patientengegevens-van-epilepsie-en-slaapcentrum-sein.html"
     }
   ],
   "published": "2026-12-14T14:24:53+00:00",
   "model": "redactie",
-  "updated": "2026-12-15T19:35:00+01:00",
-  "update_note": "SEIN gaat uit van 49.000 getroffen (oud-)patiënten."
+  "updated": "2026-12-21T21:52:16+01:00",
+  "update_note": "Onze twee berichten over dit datalek zijn samengevoegd, met een overzicht van de gestolen gegevens en een tijdlijn."
 }

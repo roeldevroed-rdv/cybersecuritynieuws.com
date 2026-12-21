@@ -358,6 +358,20 @@ def build(config: dict) -> None:
                            f'<link rel="canonical" href="{config["site"]["url"]}{a["url"]}"><meta name="robots" content="noindex">'
                            f'<meta http-equiv="refresh" content="0; url={a["url"]}"></head>'
                            f'<body><p>Dit interview is verhuisd: <a href="{a["url"]}">ga verder</a>.</p></body></html>', encoding="utf-8")
+    # Samengevoegde artikelen: oude URL stuurt door naar het artikel dat blijft. Bewust zonder noindex:
+    # Google behandelt een directe meta refresh als permanente doorverwijzing.
+    urls_by_slug = {a["slug"]: a["url"] for a in arts}
+    for old, new in (config.get("article_redirects") or {}).items():
+        if new not in urls_by_slug or old in urls_by_slug:
+            print(f"Doorverwijzing overgeslagen: {old} -> {new}")
+            continue
+        target = urls_by_slug[new]
+        out = DIST / "artikel" / old / "index.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(f'<!doctype html><html lang="nl"><head><meta charset="utf-8"><title>Doorverwijzing</title>'
+                       f'<link rel="canonical" href="{config["site"]["url"]}{target}">'
+                       f'<meta http-equiv="refresh" content="0; url={target}"></head>'
+                       f'<body><p>Dit artikel is samengevoegd met een nieuwer bericht: <a href="{target}">ga verder</a>.</p></body></html>', encoding="utf-8")
     # Bevestigingspagina's nieuwsbrief (Brevo dubbele opt-in); niet in sitemap
     site.page("/nieuwsbrief/bijna-klaar/", "nieuwsbrief_status.html", stap="bijna", kop="Bijna klaar: bevestig je aanmelding",
               intro="We hebben je een mail gestuurd. Klik op de link daarin om je aanmelding te bevestigen.")

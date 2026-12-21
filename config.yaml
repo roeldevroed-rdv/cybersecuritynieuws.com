@@ -70,6 +70,10 @@ categories:
   markt: "Markt & bedrijven"
 # Oude rubrieken (samengevoegd 25 nov 2026) -> nieuwe; /thema/<oud>/ wordt doorgestuurd.
 category_redirects: { cyberaanvallen: aanvallen, malware: aanvallen, privacy: overheid, uitgelegd: gidsen }
+# Samengevoegde artikelen: oude slug -> slug van het artikel dat blijft; de oude URL wordt doorgestuurd.
+article_redirects:
+  hackers-stelen-patientgegevens-van-epilepsie-en-slaapcentrum-sein: datalek-sein-groter-hackers-stalen-ook-medische-gegevens-van-patienten
+  cadeaukaarten-van-bol-hema-en-rituals-blijven-tot-het-weekend-onbruikbaar-na-hack-intersolve: cadeaukaarten-van-bol-hema-en-vvv-pas-na-jaarwisseling-weer-te-gebruiken-na-hack-intersolve
 
 # Labels (meerdere per artikel). De AI kiest alleen uit deze lijsten.
 labels:
