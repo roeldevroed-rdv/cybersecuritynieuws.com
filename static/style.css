@@ -618,3 +618,13 @@ main { padding: 24px 0 64px; min-height: 60vh; }
 .hub-intro__gidsen li { margin: 0 0 8px; }
 .hub-intro__gidsen a { font-weight: 600; }
 @media (max-width: 760px) { .hub-intro { grid-template-columns: 1fr; padding: 16px; } }
+
+/* Meer over dit onderwerp (artikelen over hetzelfde bedrijf/lek) */
+.topic-more { margin: 32px 0 20px; padding: 18px 20px; border: 1px solid var(--line, #e3e8ef); border-left: 4px solid var(--accent, #0a8dff); border-radius: 10px; }
+.topic-more h2 { font-size: 1.05rem; margin: 0 0 10px; }
+.topic-more__list { list-style: none; margin: 0; padding: 0; }
+.topic-more__list li { padding: 7px 0; border-top: 1px solid var(--line, #e3e8ef); line-height: 1.4; }
+.topic-more__list li:first-child { border-top: 0; }
+.topic-more__list a { font-weight: 600; text-decoration: none; }
+.topic-more__list a:hover { text-decoration: underline; }
+.topic-more__list time { display: block; margin-top: 2px; }

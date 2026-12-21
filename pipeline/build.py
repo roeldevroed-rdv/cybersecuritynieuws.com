@@ -5,7 +5,7 @@ import json
 import math
 import re
 import shutil
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import datetime, timezone, timedelta
 from email.utils import format_datetime
 from pathlib import Path
@@ -128,6 +128,54 @@ def clean_links(a: dict, valid_urls: set[str], trusted: set[str]) -> None:
 
     a["html"] = LINK_RE.sub(fix, a["html"])
     a["link_stats"] = stats
+
+
+TOPIC_GENERIC = {"nederland", "nederlandse", "nederlanders", "belgië", "belgische", "belgen", "europa", "europese", "eu",
+                 "amerikaanse", "britse", "duitse", "franse", "ai", "mfa", "wat", "zo", "hoe", "waarom", "let", "pas", "top",
+                 "nieuwe", "update", "windows", "google", "microsoft", "apple", "android", "ios", "iphone", "iphones", "cisa",
+                 "ncsc", "fbi", "politie", "kifid", "cyberaanval", "datalek", "hack", "lek", "ransomware", "phishing", "malware",
+                 "kritiek", "kritieke", "actief", "nep", "echt", "gids", "klanten", "websites", "verdachte", "code", "codes"}
+
+
+def topic_entities(a: dict) -> set[str]:
+    """Namen (bedrijven, producten, lekken) uit de titel + CVE-nummers: daarmee herkennen we artikelen over hetzelfde onderwerp."""
+    kw = " ".join(a.get("keywords", [])).lower()
+    out = set()
+    for i, w in enumerate(re.findall(r"[\wÀ-ÿ][\wÀ-ÿ.\-']*", a["title"])):
+        for part in re.split(r"[-']", w.strip(".-'")):
+            part = part.strip(".")
+            lp = part.lower()
+            if len(part) < 3 or lp in TOPIC_GENERIC or lp.isdigit():
+                continue
+            if not any(c.isupper() for c in part):
+                continue
+            if i == 0 and lp not in kw:
+                continue
+            out.add(lp)
+    out |= {c.lower() for c in a.get("cves", [])[:3]}
+    return out
+
+
+def topic_links(arts: list[dict], max_df: int = 10, n: int = 5) -> dict:
+    """Per artikel: andere artikelen met een gedeelde, onderscheidende naam of CVE (blok 'Meer over dit onderwerp')."""
+    ents = {id(a): topic_entities(a) for a in arts}
+    df = Counter(e for s in ents.values() for e in s)
+    out = {}
+    for a in arts:
+        mine = {e for e in ents[id(a)] if df[e] <= max_df}
+        if not mine:
+            out[id(a)] = []
+            continue
+        cand = []
+        for b in arts:
+            if b is a or b.get("example"):
+                continue
+            shared = mine & ents[id(b)]
+            if shared:
+                cand.append((len(shared), b["dt"], b))
+        cand.sort(key=lambda x: (x[0], x[1]), reverse=True)
+        out[id(a)] = [b for _, _, b in cand[:n]]
+    return out
 
 
 def relatedness(a: dict, b: dict) -> float:
@@ -305,9 +353,13 @@ def build(config: dict) -> None:
     if len(rest) > 10:
         site.listing("/nieuws/", "Al het nieuws", arts)
 
+    topics = topic_links(arts)
     for a in arts:
-        related = sorted((b for b in arts if b is not a), key=lambda b: (relatedness(a, b), b["dt"]), reverse=True)[:4]
-        site.page(a["url"], "article.html", a=a, related=related)
+        topic = sorted(topics[id(a)], key=lambda b: b["dt"], reverse=True)
+        seen = {id(b) for b in topic}
+        related = sorted((b for b in arts if b is not a and id(b) not in seen),
+                         key=lambda b: (relatedness(a, b), b["dt"]), reverse=True)[:4]
+        site.page(a["url"], "article.html", a=a, related=related, topic=topic)
 
     # Introteksten voor overzichtspagina's (content/intros.yaml): maakt van lijsten echte onderwerppagina's
     intros_file = ROOT / "content" / "intros.yaml"

@@ -157,6 +157,15 @@
     </section>
     {% endif %}
 
+    {% if topic %}
+    <section class="topic-more" aria-labelledby="topic-h">
+      <h2 id="topic-h">Meer over dit onderwerp</h2>
+      <ul class="topic-more__list">
+        {% for t in topic %}<li><a href="{{ t.url }}">{{ t.title }}</a> <time class="small muted" datetime="{{ t.published }}">{{ t.dt|nl_date }}</time></li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endif %}
     {% if a.sources %}
     <p class="sources-line">Bronnen: {% for s in a.sources %}<a href="{{ s.url }}" rel="noopener nofollow" target="_blank">{{ s.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}{% if a.example %} (fictief){% endif %}</p>
     {% endif %}
