@@ -47,7 +47,15 @@
     "datalekken 2026 Nederland"
   ],
   "image_query": "police cybercrime",
-  "image": null,
+  "image": {
+    "id": 2556091,
+    "file": "politie-ga-ervan-uit-dat-je-persoonlijke-gegevens-worden-misbruikt.jpg",
+    "alt": "Politie: 'Ga ervan uit dat je persoonlijke gegevens worden misbruikt'",
+    "credit": "Alexas_Fotos",
+    "credit_url": "https://pixabay.com/users/Alexas_Fotos-686414/",
+    "page_url": "https://pixabay.com/photos/internet-crime-cyber-criminal-2556091/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
