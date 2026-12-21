@@ -47,7 +47,15 @@
     "MFA omzeilen phishing"
   ],
   "image_query": "password security laptop",
-  "image": null,
+  "image": {
+    "id": 3323683,
+    "file": "lastpass-waarschuwt-voor-phishing-op-hoofdwachtwoord-en-mfa-codes.jpg",
+    "alt": "LastPass waarschuwt voor nepbeveiligingsmeldingen die je hoofdwachtwoord en MFA-code stelen",
+    "credit": "padrinan",
+    "credit_url": "https://pixabay.com/users/padrinan-1694659/",
+    "page_url": "https://pixabay.com/photos/technology-number-keyboard-computer-3323683/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

@@ -48,7 +48,15 @@
     "crypto phishing"
   ],
   "image_query": "cryptocurrency smartphone",
-  "image": null,
+  "image": {
+    "id": 6531134,
+    "file": "coinbase-klanten-identiteitsgegevens-gestolen-bij-hack-au10tix.jpg",
+    "alt": "Identiteitsgegevens van Coinbase-klanten gestolen bij hack van verificatiebedrijf AU10TIX",
+    "credit": "sergeitokmakov",
+    "credit_url": "https://pixabay.com/users/sergeitokmakov-3426571/",
+    "page_url": "https://pixabay.com/photos/trading-blockchain-cryptocurrency-6531134/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
