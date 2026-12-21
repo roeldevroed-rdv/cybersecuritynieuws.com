@@ -1,0 +1,66 @@
+{
+  "id": "20261221-lastpass-waarschuwt-voor-phishing-op-hoofdwachtwoord-en-mfa-codes",
+  "slug": "lastpass-waarschuwt-voor-phishing-op-hoofdwachtwoord-en-mfa-codes",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "LastPass waarschuwt voor nepbeveiligingsmeldingen die je hoofdwachtwoord en MFA-code stelen",
+  "tldr": "Gebruikers van wachtwoordmanager LastPass krijgen sinds 16 december nepmails die eruitzien als echte beveiligingsmeldingen. Een nagemaakte inlogpagina steelt het hoofdwachtwoord en de MFA-code en stuurt ze direct door naar de echte dienst. LastPass adviseert nooit via zo'n link in te loggen.",
+  "meta_description": "LastPass waarschuwt voor phishingmails die lijken op beveiligingsmeldingen en je hoofdwachtwoord en MFA-code stelen. Zo herken je de nepmail en bescherm je je kluis.",
+  "body": "Gebruikers van wachtwoordmanager **LastPass** zijn doelwit van een nieuwe phishingcampagne. Oplichters sturen mails die eruitzien als echte beveiligingsmeldingen, met als doel het **hoofdwachtwoord** en de **MFA-code** te stelen. Dat meldt LastPass in een waarschuwing, [schrijft BleepingComputer](https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/).\n\n## Hoe ziet de nepmail eruit?\n\nDe campagne, die LastPass LimoLane noemt, begon op 16 december. De mails gaan over een gewijzigd wachtwoord, een herstelverzoek, uitgeschakelde tweestapsverificatie, een verzoek voor noodtoegang of onbevoegde toegang tot je kluis. Ze worden verstuurd vanaf **gehackte, echte e-mailaccounts**. Daardoor komen ze makkelijker langs spamfilters.\n\nWie op de link klikt, ziet eerst een nep-'Cloudflare-controle' en daarna een overtuigende LastPass-inlogpagina, met je e-mailadres al ingevuld. Het adres lijkt op dat van LastPass, maar is het niet.\n\n## Waarom is dit zo gevaarlijk?\n\nDe phishingkit stuurt je hoofdwachtwoord en eenmalige code **direct door** naar de echte LastPass-dienst. Zo kunnen de aanvallers meteen inloggen, ondanks tweestapsverificatie. Met het hoofdwachtwoord hebben ze toegang tot je hele kluis en kunnen ze je zelfs buitensluiten. Of er al accounts zijn overgenomen, heeft LastPass niet bevestigd.\n\n## Wat raadt LastPass aan?\n\nKlik nooit op links in onverwachte beveiligingsmeldingen, maar open zelf de app of website. Gebruik waar mogelijk **phishingbestendige inlogmethoden** zoals een passkey of een FIDO2-beveiligingssleutel: die werken niet op een nepsite. Heb je je gegevens toch ingevuld? Wijzig dan vanaf een ander apparaat je hoofdwachtwoord, beëindig alle actieve sessies en controleer je MFA-instellingen.\n\nOok andere wachtwoordmanagers liggen onder vuur; eerder deze week ging het om [een lek in de extensie van 1Password](/artikel/lek-in-1password-extensie-kon-e-mailadressen-en-kaartgegevens-lekken-aan-websites/). Lees in onze gids hoe je [een nepmail herkent](/artikel/nepmail-bank-herkennen/): dezelfde signalen gelden voor meldingen van andere diensten.",
+  "actions": [
+    "Klik niet op links in mails over je LastPass-account; open zelf de app of typ het adres in.",
+    "Zet een passkey of FIDO2-beveiligingssleutel aan als tweede stap; die werkt niet op een nepsite.",
+    "Ingetrapt? Wijzig vanaf een ander apparaat je hoofdwachtwoord, beëindig alle sessies en controleer je MFA-instellingen.",
+    "Wijzig daarna ook de wachtwoorden van je belangrijkste accounts in je kluis, zoals e-mail en bank."
+  ],
+  "faq": [
+    {
+      "q": "Hoe herken ik de nepmail van LastPass?",
+      "a": "Hij gaat over een beveiligingsprobleem met je account en bevat een inloglink. De mail komt vaak van een echt, gehackt e-mailadres, dus let vooral op de link: het webadres is niet dat van LastPass."
+    },
+    {
+      "q": "Beschermt tweestapsverificatie mij niet?",
+      "a": "Niet tegen deze aanval: de nepsite stuurt je eenmalige code direct door. Een passkey of beveiligingssleutel werkt wel, omdat die alleen op de echte site werkt."
+    },
+    {
+      "q": "Zijn er al accounts gehackt?",
+      "a": "LastPass heeft niet bevestigd of de campagne accounts heeft overgenomen."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "LastPass phishing",
+    "LastPass nepmail",
+    "hoofdwachtwoord gestolen",
+    "wachtwoordmanager phishing",
+    "MFA omzeilen phishing"
+  ],
+  "image_query": "password security laptop",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "LastPass warns of new phishing attacks targeting master passwords",
+      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"
+    }
+  ],
+  "published": "2026-12-21T20:07:39+00:00",
+  "model": "redactie"
+}

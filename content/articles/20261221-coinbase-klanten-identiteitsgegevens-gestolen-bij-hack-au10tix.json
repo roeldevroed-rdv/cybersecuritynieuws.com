@@ -1,0 +1,67 @@
+{
+  "id": "20261221-coinbase-klanten-identiteitsgegevens-gestolen-bij-hack-au10tix",
+  "slug": "coinbase-klanten-identiteitsgegevens-gestolen-bij-hack-au10tix",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Identiteitsgegevens van Coinbase-klanten gestolen bij hack van verificatiebedrijf AU10TIX",
+  "tldr": "Hackers stalen bij identiteitsverificatiebedrijf AU10TIX gegevens van klanten van cryptobeurs Coinbase: namen, ID-nummers, geboortedata en links naar foto's van identiteitsbewijzen. Coinbase zelf is niet gehackt. Het bedrijf waarschuwt dat de gegevens gebruikt kunnen worden voor identiteitsfraude en geloofwaardige phishing.",
+  "meta_description": "Bij een hack van AU10TIX zijn ID-gegevens van Coinbase-klanten gestolen: namen, ID-nummers, geboortedata en ID-foto's. Pas op voor phishing en identiteitsfraude.",
+  "body": "Klanten van cryptobeurs **Coinbase** moeten opletten. Aanvallers stalen hun identiteitsgegevens bij **AU10TIX**, het bedrijf dat voor Coinbase identiteitsbewijzen controleert. Dat meldt Coinbase in brieven aan getroffen klanten, [schrijft BleepingComputer](https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/).\n\n## Wat is er gebeurd?\n\nOp 25 november ontdekte AU10TIX dat een onbevoegde een lek in een van zijn systemen had misbruikt. Daarmee kreeg de aanvaller toegang tot verificatiegegevens van meerdere klanten van AU10TIX, waaronder Coinbase. Volgens Coinbase vond de inbraak volledig plaats op systemen van AU10TIX en zijn de eigen systemen van Coinbase niet geraakt.\n\n## Welke gegevens zijn gestolen?\n\nHet gaat om **namen** en gegevens van **identiteitsbewijzen**, zoals ID-nummers en geboortedata, plus **links naar foto's van identiteitsbewijzen** en selfies die klanten gebruikten om zich te verifiëren. Volgens Coinbase zitten er geen wachtwoorden, bankrekeningnummers of creditcardgegevens bij, en geen gegevens waarmee iemand direct kan inloggen. Hoeveel klanten zijn getroffen, maakte Coinbase niet bekend. Uit een melding in de Amerikaanse staat Texas blijkt dat het daar om 17.382 mensen gaat. Of er ook Nederlanders of Belgen tussen zitten, is niet bekend.\n\n## Wat is het risico?\n\nCoinbase is niet op de hoogte van misbruik, maar waarschuwt dat de gegevens gebruikt kunnen worden om **accounts op jouw naam te openen** of om nepmails, telefoontjes en berichten geloofwaardiger te maken. Oplichters doen zich bij cryptoklanten graag voor als de beurs zelf. Het lijkt op het [lek met identiteitsbewijzen bij Booking.com](/artikel/veilige-kopie-identiteitsbewijs/): steeds vaker gaat het mis bij de externe partij die je ID controleert.\n\nLees in onze gids [wat je doet bij identiteitsfraude](/artikel/identiteitsfraude-wat-te-doen/) en hoe je [beleggingsfraude en cryptozwendel herkent](/artikel/beleggingsfraude-herkennen/).",
+  "actions": [
+    "Coinbase-klant? Wees extra alert op mails, sms'jes en telefoontjes die van Coinbase lijken te komen.",
+    "Coinbase vraagt je nooit om crypto over te maken naar een 'veilige' wallet; dat is altijd oplichting.",
+    "Zet tweestapsverificatie met een app, passkey of beveiligingssleutel aan op je Coinbase-account.",
+    "Houd je bankrekening en BKR-registratie in de gaten op accounts of leningen die je niet zelf hebt aangevraagd."
+  ],
+  "faq": [
+    {
+      "q": "Is Coinbase zelf gehackt?",
+      "a": "Nee. Volgens Coinbase vond de inbraak plaats bij AU10TIX, het bedrijf dat identiteitsbewijzen controleert. De systemen van Coinbase zijn niet geraakt."
+    },
+    {
+      "q": "Kan iemand met deze gegevens inloggen op mijn account?",
+      "a": "Volgens Coinbase niet direct: er zijn geen wachtwoorden of inloggegevens gestolen. De gegevens zijn wel bruikbaar voor identiteitsfraude en geloofwaardige phishing."
+    },
+    {
+      "q": "Hoeveel mensen zijn getroffen?",
+      "a": "Dat heeft Coinbase niet bekendgemaakt. Alleen in Texas gaat het om 17.382 mensen."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Coinbase datalek",
+    "AU10TIX hack",
+    "Coinbase identiteitsbewijs",
+    "KYC datalek",
+    "crypto phishing"
+  ],
+  "image_query": "cryptocurrency smartphone",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/"
+    }
+  ],
+  "published": "2026-12-21T20:07:39+00:00",
+  "model": "redactie"
+}
