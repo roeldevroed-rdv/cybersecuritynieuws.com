@@ -51,7 +51,15 @@
     "datalek via leverancier"
   ],
   "image_query": "law office documents",
-  "image": null,
+  "image": {
+    "id": 2762638,
+    "file": "advocatenkantoor-nautadutilh-gehackt-via-leverancier-clientgegevens-ingezien.jpg",
+    "alt": "Advocatenkantoor NautaDutilh gehackt via leverancier: e-mails en cliëntgegevens ingezien",
+    "credit": "BunteAufnahmen",
+    "credit_url": "https://pixabay.com/users/BunteAufnahmen-6345617/",
+    "page_url": "https://pixabay.com/photos/act-attorney-justice-lawyer-note-2762638/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

@@ -49,7 +49,15 @@
     "ShinyHunters Nederland"
   ],
   "image_query": "courthouse justice",
-  "image": null,
+  "image": {
+    "id": 677940,
+    "file": "shinyhunters-verdachte-pepijn-van-der-s-moordopdracht-google-onderzoeker-ziggo-modems.jpg",
+    "alt": "ShinyHunters-verdachte gaf moordopdracht tegen Google-onderzoeker en zou achter aanval op Ziggo-modems zitten",
+    "credit": "AJEL",
+    "credit_url": "https://pixabay.com/users/AJEL-676477/",
+    "page_url": "https://pixabay.com/photos/jurisdiction-lady-justice-justice-677940/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
