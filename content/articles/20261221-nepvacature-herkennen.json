@@ -56,7 +56,15 @@
     "nep sollicitatie"
   ],
   "image_query": "job interview laptop desk",
-  "image": null,
+  "image": {
+    "id": 5817031,
+    "file": "nepvacature-herkennen.jpg",
+    "alt": "Nepvacature herkennen: zo werkt vacaturefraude en taakfraude",
+    "credit": "Tumisu",
+    "credit_url": "https://pixabay.com/users/Tumisu-148124/",
+    "page_url": "https://pixabay.com/photos/meeting-conference-laptop-interview-5817031/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

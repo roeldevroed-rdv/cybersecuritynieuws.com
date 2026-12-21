@@ -49,7 +49,15 @@
     "datalek reisbranche"
   ],
   "image_query": "high speed train station",
-  "image": null,
+  "image": {
+    "id": 5237269,
+    "file": "eurostar-getroffen-door-cyberaanval-boekingsgegevens-reizigers-mogelijk-gelekt.jpg",
+    "alt": "Eurostar getroffen door cyberaanval: boekingsgegevens van reizigers mogelijk gelekt",
+    "credit": "ArminEP",
+    "credit_url": "https://pixabay.com/users/ArminEP-8300920/",
+    "page_url": "https://pixabay.com/photos/shinkansen-bullet-train-5237269/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
