@@ -52,7 +52,15 @@
     "programmeertest malware"
   ],
   "image_query": "programmer laptop code dark",
-  "image": null,
+  "image": {
+    "id": 2434271,
+    "file": "fbi-noord-koreaanse-hackers-lokken-programmeurs-met-nepsollicitaties-en-besmette-programmeertests.jpg",
+    "alt": "FBI: Noord-Koreaanse hackers lokken programmeurs met nepsollicitaties en besmette programmeertests",
+    "credit": "MianShahzadRaza",
+    "credit_url": "https://pixabay.com/users/MianShahzadRaza-1991967/",
+    "page_url": "https://pixabay.com/photos/code-programming-coding-web-2434271/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
