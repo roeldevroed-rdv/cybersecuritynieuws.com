@@ -1,0 +1,66 @@
+{
+  "id": "20261221-politie-ga-ervan-uit-dat-je-persoonlijke-gegevens-worden-misbruikt",
+  "slug": "politie-ga-ervan-uit-dat-je-persoonlijke-gegevens-worden-misbruikt",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Politie: 'Ga ervan uit dat je persoonlijke gegevens worden misbruikt'",
+  "tldr": "De politie roept Nederlanders op ervan uit te gaan dat hun persoonlijke gegevens al in handen van criminelen zijn. 'Digitaal wantrouwen is het nieuwe normaal', zegt Stan Duijf van de Landelijke Eenheid. Na een jaar met grote hacks, zoals bij Odido, wil de politie dat burgers en bedrijven alerter worden.",
+  "meta_description": "Politie: ga ervan uit dat je persoonlijke gegevens worden misbruikt. Na hacks bij onder meer Odido is digitaal wantrouwen het nieuwe normaal. Dit kun je zelf doen.",
+  "body": "Ga ervan uit dat criminelen jouw persoonlijke gegevens al hebben. Dat is de boodschap van de **politie** na een jaar vol grote hacks en datalekken, [meldt Security.NL](https://www.security.nl/posting/966910/). \"Het internet is niet meer veilig, dus ga ervan uit dat jouw gegevens op straat liggen. Digitaal wantrouwen is het nieuwe normaal\", zegt Stan Duijf, hoofd operatiën van de Eenheid Landelijke Opsporing en Interventies.\n\n## Waarom zegt de politie dit nu?\n\nVolgens de politie zijn de gevolgen van cybercrime inmiddels dagelijks zichtbaar. Dit jaar werden veel bedrijven gehackt, vielen systemen uit en werden gegevens van miljoenen Nederlanders gestolen. Alleen al bij **Odido** ging het om ruim zes miljoen mensen. Daarna volgden onder meer [Tommy](/artikel/hack-bij-tommy-booking-gegevens-van-81000-kampeerders-buitgemaakt/), [VodafoneZiggo](/artikel/datalek-vodafoneziggo-gegevens-148000-klanten-en-medewerkers-via-leverancier-frontwave/) en Intersolve.\n\nCybercrime is volgens Duijf uitgegroeid tot een professioneel ecosysteem waarin criminelen wereldwijd samenwerken en elkaars diensten inkopen. \"Het gaat niet om één individuele hacker achter een laptop. Ze maken onderdeel uit van een netwerk.\"\n\n## Wat vraagt de politie van bedrijven?\n\nAlleen politiewerk is niet genoeg, zegt Duijf. Bedrijven die gegevens van Nederlanders bewaren, hebben volgens hem de plicht die met de hoogste standaarden te beveiligen. Ook roept hij bedrijven op altijd **aangifte** te doen van een cyberaanval en niet te onderhandelen met criminelen.\n\n## Wat betekent 'digitaal wantrouwen' voor jou?\n\nGestolen gegevens zoals je naam, adres, telefoonnummer en klantnummer maken nepberichten heel geloofwaardig. Een mail of sms die je naam noemt of verwijst naar een echte bestelling, is dus geen bewijs dat hij echt is. Behandel elk onverwacht verzoek om te betalen, in te loggen of gegevens te bevestigen als verdacht, en controleer het via een kanaal dat je zelf kiest. In ons overzicht van de [top 10 oplichtingstrucs van 2026](/artikel/oplichtingstrucs-2026/) zie je welke trucs criminelen het vaakst gebruiken, en in onze gids lees je [wat je doet na een datalek](/artikel/datalek-wat-nu/).",
+  "actions": [
+    "Ga ervan uit dat oplichters je naam, adres en telefoonnummer kennen; een persoonlijk bericht is geen bewijs dat het echt is.",
+    "Klik niet op links in onverwachte mails of sms'jes, maar open zelf de app of website.",
+    "Bel bij twijfel zelf het nummer dat je kent, nooit het nummer uit het bericht.",
+    "Gebruik overal een ander wachtwoord, zet tweestapsverificatie aan en check of je in een datalek voorkomt."
+  ],
+  "faq": [
+    {
+      "q": "Wat bedoelt de politie met 'digitaal wantrouwen'?",
+      "a": "Dat je er standaard van uitgaat dat je gegevens bij criminelen kunnen liggen, en daarom elk onverwacht verzoek om geld of gegevens eerst zelf controleert."
+    },
+    {
+      "q": "Waarom waarschuwt de politie juist nu?",
+      "a": "Volgens de politie stapelen de hacks zich op: dit jaar werden gegevens van miljoenen Nederlanders gestolen, onder meer bij Odido."
+    },
+    {
+      "q": "Wat moeten bedrijven doen?",
+      "a": "Gegevens van klanten zo goed mogelijk beveiligen, altijd aangifte doen van een cyberaanval en niet onderhandelen met criminelen."
+    }
+  ],
+  "category": "overheid",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "politie persoonlijke gegevens misbruikt",
+    "digitaal wantrouwen",
+    "gegevens op straat",
+    "politie waarschuwing cybercrime",
+    "datalekken 2026 Nederland"
+  ],
+  "image_query": "police cybercrime",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Politie: 'Ga ervan uit dat je persoonlijke gegevens worden misbruikt'",
+      "url": "https://www.security.nl/posting/966910/"
+    }
+  ],
+  "published": "2026-12-21T20:24:16+00:00",
+  "model": "redactie"
+}
