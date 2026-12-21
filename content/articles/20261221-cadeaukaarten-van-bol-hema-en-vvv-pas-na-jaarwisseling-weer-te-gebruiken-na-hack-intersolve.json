@@ -50,7 +50,15 @@
     "VVV cadeaukaart jaarwisseling"
   ],
   "image_query": "gift card shopping",
-  "image": null,
+  "image": {
+    "id": 1293077,
+    "file": "cadeaukaarten-van-bol-hema-en-vvv-pas-na-jaarwisseling-weer-te-gebruiken-na-hack-intersolve.jpg",
+    "alt": "Cadeaukaarten van bol, HEMA en VVV pas na de jaarwisseling weer te gebruiken na hack bij Intersolve",
+    "credit": "KRiemer",
+    "credit_url": "https://pixabay.com/users/KRiemer-932379/",
+    "page_url": "https://pixabay.com/photos/apple-gift-cards-coupons-1293077/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

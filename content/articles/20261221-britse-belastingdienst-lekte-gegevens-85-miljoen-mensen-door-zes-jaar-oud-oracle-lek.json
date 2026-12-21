@@ -50,7 +50,15 @@
     "patch uitstellen risico"
   ],
   "image_query": "server room data center",
-  "image": null,
+  "image": {
+    "id": 2850276,
+    "file": "britse-belastingdienst-lekte-gegevens-85-miljoen-mensen-door-zes-jaar-oud-oracle-lek.jpg",
+    "alt": "Britse belastingdienst lekte gegevens van 8,5 miljoen mensen door zes jaar oud Oracle-lek",
+    "credit": "geralt",
+    "credit_url": "https://pixabay.com/users/geralt-9301/",
+    "page_url": "https://pixabay.com/photos/blockchain-people-shaking-hands-2850276/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
