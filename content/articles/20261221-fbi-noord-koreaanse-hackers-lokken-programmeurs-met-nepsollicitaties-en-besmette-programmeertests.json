@@ -1,0 +1,71 @@
+{
+  "id": "20261221-fbi-noord-koreaanse-hackers-lokken-programmeurs-met-nepsollicitaties-en-besmette-programmeertests",
+  "slug": "fbi-noord-koreaanse-hackers-lokken-programmeurs-met-nepsollicitaties-en-besmette-programmeertests",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "FBI: Noord-Koreaanse hackers lokken programmeurs met nepsollicitaties en besmette programmeertests",
+  "tldr": "De FBI waarschuwt dat programmeurs bij crypto- en blockchainbedrijven worden benaderd voor nepsollicitaties door een fictief bedrijf van de Noord-Koreaanse groep TraderTraitor. Als 'programmeertest' moeten ze een repository klonen en draaien, maar daarin zit malware. Zo stelen de aanvallers inloggegevens en uiteindelijk cryptovaluta. De infrastructuur is in oktober offline gehaald, maar de aanvallen gaan door.",
+  "meta_description": "FBI waarschuwt: Noord-Koreaanse hackers benaderen programmeurs met nepvacatures en een besmette programmeertest. Zo werkt de truc en zo bescherm je je.",
+  "body": "De Amerikaanse opsporingsdienst **FBI** waarschuwt dat programmeurs bij crypto- en blockchainbedrijven het doelwit zijn van **nepsollicitaties**. Achter het zogenaamde bedrijf zit volgens de FBI de Noord-Koreaanse hackersgroep **TraderTraitor**, die het voorzien heeft op cryptovaluta. Dat meldt [Security.NL](https://www.security.nl/posting/966793/FBI%3A+programmeurs+cryptobedrijven+doelwit+van+nepsollicitaties). De infrastructuur achter de campagne is in oktober offline gehaald, maar de aanvallen gaan nog steeds door.\n\n## Hoe werkt de aanval?\n\nEen zogenaamde recruiter benadert het doelwit, vaak een programmeur. Daarnaast plaatste het fictieve bedrijf vacatures op verschillende platforms. Wie reageert, krijgt als onderdeel van de sollicitatie een **programmeertest**: hij moet een repository van het 'bedrijf' klonen en lokaal draaien.\n\nIn die repository zit **malware**. Zodra de programmeur de code uitvoert, krijgen de aanvallers toegang tot zijn systeem. Daarna stelen ze inloggegevens, verhogen ze hun rechten en proberen ze via het netwerk van de werkgever cryptovaluta te stelen. Volgens de FBI vinden zulke aanvallen al sinds 2023 plaats.\n\n## Welke bedrijven werden al getroffen?\n\nNepsollicitaties speelden volgens Security.NL een rol bij aanvallen op cryptobeurs Binance en op wachtwoordmanager 1Password. 1Password maakte vorige week bekend dat [een nepsollicitatie de oorzaak was van de hack](/artikel/1password-gehackt-klantgegevens-gestolen-kluizen-veilig/) waarbij klantgegevens werden gestolen. De truc is dus niet beperkt tot kleine cryptobedrijven: ook goed beveiligde techbedrijven komen via één medewerker binnen.\n\n## Waarom werkt dit zo goed?\n\nEen programmeertest is voor ontwikkelaars heel normaal, en wie solliciteert wil een goede indruk maken. Een repository klonen en `npm install` of een script draaien voelt als routine. Juist daardoor gaat het mis: code van een onbekende partij uitvoeren op je werklaptop geeft die partij net zoveel toegang als jijzelf hebt.\n\nDezelfde aanpak zien we ook bij gewone consumenten, alleen dan met een ander lokmiddel: een 'baan' waarvoor je een app moet installeren of je identiteitsbewijs moet sturen. Lees meer in onze gids over [nepvacatures herkennen](/artikel/nepvacature-herkennen/). De FBI roept bedrijven op hun personeel te waarschuwen voor ongevraagde benaderingen door recruiters.",
+  "actions": [
+    "Voer nooit code of programmeertests van een onbekende 'werkgever' uit op je werklaptop; gebruik hooguit een geïsoleerde virtuele machine zonder toegang tot je accounts.",
+    "Wees wantrouwig bij ongevraagde benaderingen door recruiters, zeker als er snel een test met een repository volgt.",
+    "Controleer of het bedrijf en de recruiter echt bestaan via de officiële website en een onafhankelijke bron.",
+    "Organisaties: waarschuw ontwikkelaars voor deze truc en beperk wat een gecompromitteerde laptop kan bereiken.",
+    "Iets verdachts uitgevoerd? Meld het direct bij je IT- of securityteam en wijzig je wachtwoorden vanaf een ander apparaat."
+  ],
+  "faq": [
+    {
+      "q": "Wie zit er achter deze nepsollicitaties?",
+      "a": "Volgens de FBI de Noord-Koreaanse hackersgroep TraderTraitor, die via een fictief bedrijf vacatures plaatste en programmeurs benaderde om cryptovaluta te stelen."
+    },
+    {
+      "q": "Hoe raakt een computer besmet bij zo'n sollicitatie?",
+      "a": "De sollicitant moet als programmeertest een repository klonen en lokaal draaien. Daarin zit malware die de aanvallers toegang geeft tot het systeem."
+    },
+    {
+      "q": "Gaan deze aanvallen nog door?",
+      "a": "Ja. De FBI heeft de infrastructuur in oktober offline gehaald, maar meldt dat de aanvallen doorgaan."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": [
+      "Crypto"
+    ]
+  },
+  "keywords": [
+    "TraderTraitor",
+    "nepsollicitatie malware",
+    "Noord-Korea hackers programmeurs",
+    "FBI waarschuwing nepvacature",
+    "programmeertest malware"
+  ],
+  "image_query": "programmer laptop code dark",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "FBI: programmeurs cryptobedrijven doelwit van nepsollicitaties",
+      "url": "https://www.security.nl/posting/966793/FBI%3A+programmeurs+cryptobedrijven+doelwit+van+nepsollicitaties"
+    }
+  ],
+  "published": "2026-12-21T10:25:01+00:00",
+  "model": "redactie"
+}
