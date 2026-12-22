@@ -51,7 +51,15 @@
     "dxgibudget.exe"
   ],
   "image_query": "programmer laptop code dark",
-  "image": null,
+  "image": {
+    "id": 4904884,
+    "file": "vercel-verwijdert-9100-kwaadaardige-ai-skills-die-wachtwoorden-stelen.jpg",
+    "alt": "Vercel verwijdert 9.100 kwaadaardige AI-skills die wachtwoorden en cryptowallets stalen",
+    "credit": "This_is_Engineering",
+    "credit_url": "https://pixabay.com/users/This_is_Engineering-11384528/",
+    "page_url": "https://pixabay.com/photos/engineer-engineering-computer-4904884/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
