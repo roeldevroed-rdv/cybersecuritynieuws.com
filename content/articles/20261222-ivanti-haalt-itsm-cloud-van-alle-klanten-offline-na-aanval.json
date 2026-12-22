@@ -51,7 +51,15 @@
     "tokens vervangen"
   ],
   "image_query": "server room network cables",
-  "image": null,
+  "image": {
+    "id": 4814456,
+    "file": "ivanti-haalt-itsm-cloud-van-alle-klanten-offline-na-aanval.jpg",
+    "alt": "Ivanti haalt ITSM-cloud van alle klanten offline na aanval: wijzig sleutels en tokens",
+    "credit": "Lucent_Designs_dinoson20",
+    "credit_url": "https://pixabay.com/users/Lucent_Designs_dinoson20-1455439/",
+    "page_url": "https://pixabay.com/photos/fiber-cable-wire-connection-4814456/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
