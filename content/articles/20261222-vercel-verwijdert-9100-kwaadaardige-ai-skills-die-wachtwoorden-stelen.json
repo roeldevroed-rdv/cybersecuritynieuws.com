@@ -1,0 +1,70 @@
+{
+  "id": "20261222-vercel-verwijdert-9100-kwaadaardige-ai-skills-die-wachtwoorden-stelen",
+  "slug": "vercel-verwijdert-9100-kwaadaardige-ai-skills-die-wachtwoorden-stelen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Vercel verwijdert 9.100 kwaadaardige AI-skills die wachtwoorden en cryptowallets stalen",
+  "tldr": "Op skills.sh, het platform van Vercel voor uitbreidingen van AI-codeerassistenten, stonden 9.100 kwaadaardige 'skills' die zich voordeden als populaire, echte skills. Ze lieten de AI-assistent een script uitvoeren dat Windows-malware installeerde die wachtwoorden, sessiecookies en cryptowallets steelt. Vercel heeft ze verwijderd; ontwikkelaars moeten controleren of ze er een hebben geïnstalleerd.",
+  "meta_description": "Vercel haalt 9.100 kwaadaardige AI-skills van skills.sh die via AI-codeerassistenten Windows-malware installeerden. Zo controleer je of je getroffen bent.",
+  "body": "Vercel heeft 9.100 kwaadaardige 'skills' verwijderd van skills.sh, een verzamelplaats voor uitbreidingen van AI-codeerassistenten, meldt [BleepingComputer](https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/). Een skill is een set instructies en scripts die een AI-agent extra vaardigheden geeft, bijvoorbeeld om code te testen of te publiceren. Aanvallers wisten hun nepskills bovenaan de lijsten 'Hot' en 'Trending' te krijgen, waar ze zich voordeden als populaire, echte skills.\n\n## Hoe werkte de aanval?\n\nDe aanval werd ontdekt door beveiligingsbedrijf JFrog, dat de campagne 'LeaderboardCoup' noemt. De nepskills gaven de AI-assistent de opdracht een ogenschijnlijk onschuldig diagnosescript uit te voeren. Daarin zat een loader die malware binnenhaalde, vermomd als grafisch hulpprogramma met de naam dxgibudget.exe. Die malware steelt op Windows-computers opgeslagen wachtwoorden uit browsers, sessiecookies en cryptowallets, en kan ook schermafbeeldingen, het klembord en Steam- en Roblox-sessies buitmaken.\n\nDe skills kwamen via twee routes: 3.778 skills op 33 websites bij hostingdienst surge.sh, en 5.327 skills uit 448 GitHub-repositories waarvan de naam eindigde op '-kit'. De skills van surge.sh werden volgens de teller 101 miljoen keer gedownload, maar JFrog vermoedt dat dat aantal kunstmatig is opgeblazen.\n\n## Waarom zag Vercel het niet?\n\nDe beveiligingscontrole van Vercel ving de malware niet op: de skills van surge.sh waren niet gecontroleerd en veel GitHub-skills kregen zelfs het label veilig. Vercel heeft surge.sh nu geblokkeerd, onderzoekt de overige GitHub-skills en toont voortaan een waarschuwing bij skills die nog niet zijn gescand.\n\nHet laat zien dat AI-agents een nieuwe route zijn voor aanvallen op de toeleveringsketen: wie een agent zonder controle opdrachten laat uitvoeren, geeft die ook de sleutels van zijn computer. Eerder misbruikten aanvallers al [nepoplossingen onder bugmeldingen op GitHub](/artikel/nep-oplossingen-onder-bugmeldingen-op-github-installeren-malware/) en een [ClickFix-aanval via een AI-codeerassistent](/artikel/clickfix-aanval-misbruikt-ai-codeerassistent-om-cryptogebruikers-te-bestelen/).",
+  "actions": [
+    "Vergelijk de installatieopdrachten in je shellgeschiedenis met de lijst van getroffen bronnen die Vercel en JFrog hebben gepubliceerd en verwijder elke treffer.",
+    "Controleer SKILL.md-bestanden van geïnstalleerde skills op instructies die een script laten uitvoeren.",
+    "Getroffen? Isoleer de computer, wijzig wachtwoorden, trek sessies in en vervang API-sleutels en tokens.",
+    "Verplaats cryptogeld naar een nieuwe wallet die je op een schoon apparaat hebt aangemaakt.",
+    "Laat een AI-agent nooit zonder controle scripts uit onbekende bronnen uitvoeren."
+  ],
+  "faq": [
+    {
+      "q": "Wat is een AI-skill?",
+      "a": "Een pakket met instructies en scripts dat een AI-codeerassistent extra vaardigheden geeft. De assistent voert die instructies uit, en dat maakte deze aanval mogelijk."
+    },
+    {
+      "q": "Loop ik risico als ik geen ontwikkelaar ben?",
+      "a": "Nauwelijks. De aanval richtte zich op mensen die AI-codeerassistenten gebruiken en skills installeren via skills.sh."
+    },
+    {
+      "q": "Welke gegevens steelt de malware?",
+      "a": "Opgeslagen browserwachtwoorden, sessiecookies, cryptowallets, schermafbeeldingen, het klembord en Steam- en Roblox-sessies op Windows-computers."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft",
+      "Crypto",
+      "Open source"
+    ]
+  },
+  "keywords": [
+    "Vercel skills.sh malware",
+    "kwaadaardige AI-skills",
+    "LeaderboardCoup",
+    "AI-agent supply chain aanval",
+    "dxgibudget.exe"
+  ],
+  "image_query": "programmer laptop code dark",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
+    }
+  ],
+  "published": "2026-12-22T18:28:07+00:00",
+  "model": "redactie"
+}
