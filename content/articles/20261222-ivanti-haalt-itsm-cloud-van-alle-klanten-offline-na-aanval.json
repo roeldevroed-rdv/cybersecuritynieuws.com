@@ -1,0 +1,75 @@
+{
+  "id": "20261222-ivanti-haalt-itsm-cloud-van-alle-klanten-offline-na-aanval",
+  "slug": "ivanti-haalt-itsm-cloud-van-alle-klanten-offline-na-aanval",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Ivanti haalt ITSM-cloud van alle klanten offline na aanval: wijzig sleutels en tokens",
+  "tldr": "Ivanti heeft zijn cloudomgeving voor IT Service Management (ITSM) voor alle klanten offline gehaald na verdachte activiteit sinds 17 december. Bij een handvol klanten zijn mogelijk gegevens geraakt en bij een beperkt aantal zijn inloggegevens buitgemaakt. Ivanti adviseert klanten dringend alle sleutels, tokens en wachtwoorden van gekoppelde diensten te vervangen.",
+  "meta_description": "Ivanti haalt ITSM-cloud offline na geautomatiseerde aanval met gestolen inloggegevens. Wat er bekend is en waarom klanten nu sleutels en tokens moeten vervangen.",
+  "body": "Ivanti heeft de cloudomgeving van zijn IT Service Management-software (ITSM) voor alle klanten offline gehaald vanwege een beveiligingsincident, meldt [Security.NL](https://www.security.nl/posting/967023/Ivanti+haalt+ITSM-cloudomgeving+wegens+security-incident+offline). Organisaties gebruiken Ivanti ITSM om hun IT te beheren, storingsmeldingen af te handelen en gebruikers te ondersteunen. In zo'n systeem zitten vaak koppelingen met veel andere diensten, zoals Microsoft 365.\n\n## Wat is er gebeurd?\n\nIvanti zag op 17 december verdachte activiteit in ITSM-cloudomgevingen. Op zondag 20 december volgde verdachte activiteit in andere omgevingen, waarna het bedrijf besloot de dienst voor alle klanten stil te leggen. Volgens Ivanti gaat het om een geautomatiseerde aanval waarbij legitieme functies werden misbruikt. Het bedrijf heeft geen aanwijzingen dat er een onbekend lek (zero-day) is gebruikt, maar het onderzoek loopt nog.\n\nIvanti weet van een 'handvol klanten' van wie de gegevens mogelijk zijn geraakt. Bij een beperkt aantal klanten zijn inloggegevens buitgemaakt. Volgens [SecurityWeek](https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/) gebruikte de aanvaller die gegevens om klantomgevingen aan te vallen, en lukte dat in minstens één geval. SecurityWeek spreekt van een aanval met hulp van AI; Ivanti zelf noemt geen details over de aanvaller.\n\n## Wat moeten klanten doen?\n\nIvanti geeft klanten het dringende advies om alle sleutels, tokens, wachtwoorden en andere geheimen te vervangen van diensten en accounts die aan ITSM gekoppeld zijn. Ook heeft het bedrijf een lijst met IP-adressen gedeeld waarvandaan de aanvallen kwamen.\n\nDit past in een reeks aanvallen via leveranciers en cloudplatforms. Eerder deze maand bleek [HashiCorp gehackt via GitHub-sleutels](/artikel/hashicorp-gehackt-via-github-sleutels-voor-ondertekenen-van-terraform-en-vault-gestolen/), en ook het advocatenkantoor [NautaDutilh werd via een leverancier getroffen](/artikel/advocatenkantoor-nautadutilh-gehackt-via-leverancier-clientgegevens-ingezien/).",
+  "actions": [
+    "Gebruik je Ivanti ITSM in de cloud? Vervang direct alle sleutels, tokens, wachtwoorden en andere geheimen van gekoppelde diensten.",
+    "Controleer de aanmeldlogboeken van gekoppelde diensten, zoals Microsoft 365, op verdachte aanmeldingen sinds 17 december.",
+    "Blokkeer de IP-adressen die Ivanti heeft gedeeld en zoek in je logboeken naar verkeer van die adressen.",
+    "Volg de berichten van Ivanti: het onderzoek loopt nog."
+  ],
+  "faq": [
+    {
+      "q": "Is er een lek in Ivanti ITSM misbruikt?",
+      "a": "Volgens Ivanti zijn er geen aanwijzingen voor een zero-day. Het zou gaan om een geautomatiseerde aanval die legitieme functies misbruikte. Het onderzoek loopt nog."
+    },
+    {
+      "q": "Wanneer is Ivanti ITSM weer beschikbaar?",
+      "a": "Dat heeft Ivanti nog niet gemeld. De cloudomgeving is voor alle klanten offline gehaald."
+    },
+    {
+      "q": "Geldt dit ook voor Ivanti ITSM op eigen servers?",
+      "a": "Het incident gaat over de cloudomgeving van Ivanti ITSM. Over installaties op eigen servers heeft Ivanti niets gemeld."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": [
+      "Cloud",
+      "Microsoft"
+    ]
+  },
+  "keywords": [
+    "Ivanti ITSM",
+    "Ivanti hack",
+    "Ivanti cloud offline",
+    "ITSM aanval",
+    "tokens vervangen"
+  ],
+  "image_query": "server room network cables",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Ivanti haalt ITSM-cloudomgeving wegens security-incident offline",
+      "url": "https://www.security.nl/posting/967023/Ivanti+haalt+ITSM-cloudomgeving+wegens+security-incident+offline"
+    },
+    {
+      "name": "SecurityWeek",
+      "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+      "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/"
+    }
+  ],
+  "published": "2026-12-22T12:48:53+00:00",
+  "model": "redactie"
+}
