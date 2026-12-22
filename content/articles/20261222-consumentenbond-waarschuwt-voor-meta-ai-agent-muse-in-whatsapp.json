@@ -46,7 +46,15 @@
     "WhatsApp AI-agent"
   ],
   "image_query": "smartphone chat app privacy",
-  "image": null,
+  "image": {
+    "id": 292993,
+    "file": "consumentenbond-waarschuwt-voor-meta-ai-agent-muse-in-whatsapp.jpg",
+    "alt": "Consumentenbond waarschuwt voor Meta's AI-agent Muse in WhatsApp: 'Niet gebruiken'",
+    "credit": "LoboStudioHamburg",
+    "credit_url": "https://pixabay.com/users/LoboStudioHamburg-13838/",
+    "page_url": "https://pixabay.com/photos/twitter-facebook-together-292993/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
