@@ -1,0 +1,77 @@
+{
+  "id": "20261222-arctic-wolf-neemt-rad-security-over-voor-controle-op-ai-agents",
+  "slug": "arctic-wolf-neemt-rad-security-over-voor-controle-op-ai-agents",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Arctic Wolf neemt RAD Security over voor meer controle op AI-tools en AI-agents",
+  "tldr": "Securitybedrijf Arctic Wolf heeft een overeenkomst getekend om RAD Security over te nemen. Daarmee krijgt Arctic Wolf de technologie AgentKeeper, die het gebruik van AI-tools en AI-agents in organisaties in kaart brengt en beveiligt. De overname moet in januari 2027 rond zijn; het bedrag is niet bekendgemaakt.",
+  "meta_description": "Arctic Wolf koopt RAD Security en diens AgentKeeper om AI-tools en AI-agents in bedrijven te beveiligen. Wat de overname inhoudt en wanneer die rond is.",
+  "body": "Arctic Wolf, bekend van managed detection and response (MDR), heeft een definitieve overeenkomst getekend om RAD Security over te nemen. Dat maakte het bedrijf op 21 december bekend in een [blog](https://arcticwolf.com/resources/blog/helping-organizations-adopt-ai-with-confidence/). De overname moet in januari 2027 worden afgerond. Over het bedrag zeggen beide partijen niets, meldt ook [Dutch IT Channel](https://www.dutchitchannel.nl/news/768100/arctic-wolf-neemt-rad-security-over-voor-meer-grip-op-ai-agents).\n\n## Wat brengt RAD Security mee?\n\nRAD Security maakt AgentKeeper, software die in kaart brengt welke AI-tools, AI-agents en geautomatiseerde AI-workflows binnen een organisatie worden gebruikt. Vervolgens kun je daar regels voor instellen en ze beveiligen. Volgens Arctic Wolf moet de technologie onder meer datalekken, prompt-injectie-aanvallen en schadelijke acties van AI-agents tegenhouden voordat er schade ontstaat. De oprichters van RAD Security, Brooke Motta en Jimmy Mesta, stappen over naar Arctic Wolf, schrijft [The Stack](https://www.thestack.technology/arctic-wolf-snaps-up-rad-security-eyes-ai-usage-control/).\n\nArctic Wolf wil AgentKeeper na de overname onderbrengen in zijn Aurora-platform, als nieuwe vierde productlijn. Wanneer klanten ermee aan de slag kunnen, is nog niet bekend.\n\n## Waarom deze overname?\n\nArctic Wolf zegt dat organisaties AI sneller invoeren dan ze het kunnen beveiligen. Medewerkers gebruiken AI-assistenten en agents die zelfstandig acties uitvoeren in e-mail, documenten en systemen, vaak zonder dat de IT-afdeling precies weet welke. Dat maakt ze een nieuw doelwit: via een verborgen instructie in een document of webpagina kan een aanvaller een AI-agent laten doen wat hij wil. Ook het NCSC ziet dat [aanvallers steeds vaker AI-tools inzetten](/artikel/ncsc-kantelpunt-cybersecurity-ai-vindt-lekken-misbruik-binnen-twee-dagen/).\n\nMeer over het bedrijf lees je in ons profiel [Arctic Wolf: wie zijn ze en wat doen ze?](/artikel/arctic-wolf-wie-zijn-ze-en-wat-doen-ze/)",
+  "actions": [
+    "Breng in kaart welke AI-tools en AI-agents medewerkers in je organisatie gebruiken.",
+    "Leg vast welke gegevens wel en niet in AI-tools mogen worden ingevoerd.",
+    "Geef AI-agents alleen de rechten die ze echt nodig hebben, zeker bij toegang tot e-mail en bestanden."
+  ],
+  "faq": [
+    {
+      "q": "Wanneer is de overname rond?",
+      "a": "Arctic Wolf verwacht de overname in januari 2027 af te ronden."
+    },
+    {
+      "q": "Wat kost de overname?",
+      "a": "Het bedrag is niet bekendgemaakt."
+    },
+    {
+      "q": "Wat doet AgentKeeper?",
+      "a": "Het brengt AI-tools, AI-agents en AI-workflows in een organisatie in kaart, legt er regels voor vast en moet datalekken, prompt-injectie en schadelijke acties tegenhouden."
+    }
+  ],
+  "category": "markt",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Arctic Wolf RAD Security",
+    "Arctic Wolf overname",
+    "AgentKeeper",
+    "AI-agents beveiligen"
+  ],
+  "image_query": "artificial intelligence network security",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Arctic Wolf",
+      "title": "Helping Organizations Adopt AI With Confidence",
+      "url": "https://arcticwolf.com/resources/blog/helping-organizations-adopt-ai-with-confidence/"
+    },
+    {
+      "name": "Dutch IT Channel",
+      "title": "Arctic Wolf neemt RAD Security over voor meer grip op AI-agents",
+      "url": "https://www.dutchitchannel.nl/news/768100/arctic-wolf-neemt-rad-security-over-voor-meer-grip-op-ai-agents"
+    },
+    {
+      "name": "The Stack",
+      "title": "Arctic Wolf snaps up RAD Security",
+      "url": "https://www.thestack.technology/arctic-wolf-snaps-up-rad-security-eyes-ai-usage-control/"
+    }
+  ],
+  "published": "2026-12-22T09:52:51+00:00",
+  "model": "redactie"
+}
