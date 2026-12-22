@@ -65,7 +65,12 @@
   "cves": [
     "CVE-2026-138442"
   ],
-  "kev": [],
+  "kev": [
+    {
+      "cve": "CVE-2026-138442",
+      "product": "ServiceNow AI Platform"
+    }
+  ],
   "sources": [
     {
       "name": "The Hacker News",
@@ -76,8 +81,15 @@
       "name": "SecurityOnline",
       "title": "ServiceNow Dec 2026 Fixes 3 Flaws, RCE CVE-2026-138442",
       "url": "https://securityonline.info/servicenow-sandbox-escape-cve-2026-138442/"
+    },
+    {
+      "name": "CISA",
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
     }
   ],
   "published": "2026-12-18T06:25:28+00:00",
-  "model": "redactie"
+  "model": "redactie",
+  "updated": "2026-12-22T22:35:00+00:00",
+  "update_note": "Het Amerikaanse CISA heeft het lek op 22 december toegevoegd aan de lijst van actief misbruikte kwetsbaarheden (KEV). Daarmee is het misbruik bevestigd."
 }

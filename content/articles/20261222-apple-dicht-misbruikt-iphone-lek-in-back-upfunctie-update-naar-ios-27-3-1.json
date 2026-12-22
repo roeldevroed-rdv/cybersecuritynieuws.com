@@ -66,7 +66,12 @@
   "cves": [
     "CVE-2026-145459"
   ],
-  "kev": [],
+  "kev": [
+    {
+      "cve": "CVE-2026-145459",
+      "product": "Apple iOS and iPadOS"
+    }
+  ],
   "sources": [
     {
       "name": "The Hacker News",
@@ -82,6 +87,11 @@
       "name": "Security.NL",
       "title": "Apple dicht lek ingezet bij 'zeer geraffineerde' aanval tegen iPhone-gebruikers",
       "url": "https://www.security.nl/posting/966988/Apple+dicht+lek+ingezet+bij+%27zeer+geraffineerde%27+aanval+tegen+iPhone-gebruikers"
+    },
+    {
+      "name": "CISA",
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
     }
   ],
   "published": "2026-12-22T06:26:38+00:00",
@@ -89,6 +99,6 @@
   "ig_title": "Update je iPhone: Apple dicht misbruikt lek",
   "ig_highlight": "Update je iPhone",
   "instagram": true,
-  "updated": "2026-12-22T10:40:00+00:00",
-  "update_note": "Apple bevestigt nu dat het bekend is met misbruik. Het lek werd gemeld door Citizen Lab. Ook macOS en oudere iOS-versies kregen een update voor het certificaatlek."
+  "updated": "2026-12-22T22:35:00+00:00",
+  "update_note": "Het Amerikaanse CISA heeft het lek op 22 december toegevoegd aan de lijst van actief misbruikte kwetsbaarheden (KEV). Daarmee is het misbruik bevestigd."
 }
