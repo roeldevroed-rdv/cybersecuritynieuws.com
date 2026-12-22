@@ -16,6 +16,14 @@
   ],
   "faq": [
     {
+      "q": "Hoe weet ik of mijn e-mailadres betrokken is bij een datalek?",
+      "a": "Vul je e-mailadres in op Have I Been Pwned of op Check je hack van de politie. Je ziet dan in welke bekende datalekken je adres voorkomt."
+    },
+    {
+      "q": "Is mijn telefoonnummer gelekt?",
+      "a": "Have I Been Pwned zoekt ook op telefoonnummer bij sommige grote lekken. Krijg je ineens veel nep-sms'jes of WhatsApp-berichten van onbekenden, dan is de kans groot dat je nummer in een datalek staat."
+    },
+    {
       "q": "Is Have I Been Pwned veilig om te gebruiken?",
       "a": "Ja. De site bestaat sinds 2013, wordt door veel overheden en bedrijven gebruikt en slaat zoekopdrachten volgens de makers niet op. Bij de wachtwoordcheck verlaat je echte wachtwoord je apparaat niet."
     },
@@ -104,5 +112,7 @@
     }
   ],
   "published": "2026-12-12T06:25:10+00:00",
-  "model": "redactie"
+  "model": "redactie",
+  "updated": "2026-12-22T13:30:00+00:00",
+  "update_note": "Veelgestelde vragen toegevoegd over gelekte e-mailadressen en telefoonnummers."
 }

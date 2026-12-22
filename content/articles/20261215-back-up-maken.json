@@ -16,6 +16,10 @@
   ],
   "faq": [
     {
+      "q": "Hoe maak ik een goede back-up?",
+      "a": "Volg de 3-2-1-regel: drie kopieën van je bestanden, op twee soorten opslag (bijvoorbeeld je computer en een externe schijf), waarvan één buiten je huis of in de cloud. Zet automatische back-ups aan en controleer af en toe of terugzetten werkt."
+    },
+    {
       "q": "Hoe vaak moet ik een back-up maken?",
       "a": "Op je telefoon zet je de automatische dagelijkse back-up aan. Voor je computer is één keer per maand naar een externe schijf een goed minimum; vaker als je veel nieuwe bestanden maakt."
     },
@@ -97,5 +101,7 @@
     }
   ],
   "published": "2026-12-15T08:25:10+00:00",
-  "model": "redactie"
+  "model": "redactie",
+  "updated": "2026-12-22T13:30:00+00:00",
+  "update_note": "Veelgestelde vraag toegevoegd: hoe maak ik een goede back-up?"
 }

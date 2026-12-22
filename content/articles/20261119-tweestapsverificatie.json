@@ -17,6 +17,14 @@
   ],
   "faq": [
     {
+      "q": "Kun je gehackt worden met tweestapsverificatie?",
+      "a": "Het risico is veel kleiner, maar niet nul. Oplichters proberen je de code te laten afgeven via een nepsite of een telefoontje. Geef je code nooit aan iemand anders. Een passkey of beveiligingssleutel is het moeilijkst te omzeilen."
+    },
+    {
+      "q": "Welke vorm van tweestapsverificatie is het beste?",
+      "a": "Een passkey of fysieke beveiligingssleutel is het veiligst, daarna een authenticator-app. Een code via sms is beter dan niets, maar het minst sterk."
+    },
+    {
       "q": "Wat is het verschil tussen 2FA en MFA?",
       "a": "2FA betekent twee factoren, MFA betekent meerdere factoren. In de praktijk worden de termen door elkaar gebruikt voor hetzelfde: inloggen met meer dan alleen een wachtwoord."
     },
@@ -71,5 +79,7 @@
   "kev": [],
   "sources": [],
   "published": "2026-11-19T12:59:22+00:00",
-  "model": "redactie (Claude)"
+  "model": "redactie (Claude)",
+  "updated": "2026-12-22T13:30:00+00:00",
+  "update_note": "Veelgestelde vragen toegevoegd over de veiligheid van tweestapsverificatie."
 }
