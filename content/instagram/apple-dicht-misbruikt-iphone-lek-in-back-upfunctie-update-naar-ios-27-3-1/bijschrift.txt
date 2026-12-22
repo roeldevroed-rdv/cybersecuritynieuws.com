@@ -1,0 +1,12 @@
+Apple dicht misbruikt iPhone-lek in back-upfunctie: update naar iOS 27.3.1
+
+Apple heeft iOS en iPadOS 27.3.1 uitgebracht om een lek in de back-upfunctie MobileBackup te dichten (CVE-2026-145459). Volgens Apple is het lek mogelijk misbruikt bij een zeer geavanceerde aanval op specifieke personen. Update je iPhone en iPad zo snel mogelijk.
+
+Wat moet je doen?
+- Ga op je iPhone of iPad naar Instellingen > Algemeen > Software-update en installeer iOS of iPadOS 27.3.1.
+- Zit je nog op iOS 26? Stap dan over naar iOS 27.3.1, want voor iOS 26 is er geen aparte update.
+- Zet automatische updates aan, zodat je toestel nieuwe beveiligingsupdates zelf installeert.
+
+Lees het hele artikel via de link in onze bio (cybersecuritynieuws.com).
+
+#cybersecurity #cyberveiligheid #onlineveiligheid #beveiligingsupdate #updaten #iOS2731 #CVE2026145459 #iPhonelek
