@@ -52,7 +52,15 @@
     "router lek root"
   ],
   "image_query": "wifi router lights",
-  "image": null,
+  "image": {
+    "id": 5436144,
+    "file": "kritiek-lek-in-openwrt-routers-al-sinds-2013-update-naar-25-12-7.jpg",
+    "alt": "Kritiek lek in OpenWrt-routers zat er al sinds 2013: update naar 25.12.7",
+    "credit": "USA-Reiseblogger",
+    "credit_url": "https://pixabay.com/users/USA-Reiseblogger-328188/",
+    "page_url": "https://pixabay.com/photos/modem-antenna-wire-cable-router-5436144/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,

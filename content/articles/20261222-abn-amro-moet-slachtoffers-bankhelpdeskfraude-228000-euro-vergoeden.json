@@ -50,7 +50,15 @@
     "Spaargeldslot"
   ],
   "image_query": "bank card phone call",
-  "image": null,
+  "image": {
+    "id": 1520400,
+    "file": "abn-amro-moet-slachtoffers-bankhelpdeskfraude-228000-euro-vergoeden.jpg",
+    "alt": "ABN AMRO moet slachtoffers van bankhelpdeskfraude 228.000 euro vergoeden: bank hief blokkade ten onrechte op",
+    "credit": "stevepb",
+    "credit_url": "https://pixabay.com/users/stevepb-282134/",
+    "page_url": "https://pixabay.com/photos/credit-card-master-card-visa-card-1520400/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
