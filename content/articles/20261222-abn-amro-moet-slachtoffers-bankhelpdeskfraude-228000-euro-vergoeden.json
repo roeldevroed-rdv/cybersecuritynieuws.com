@@ -1,0 +1,79 @@
+{
+  "id": "20261222-abn-amro-moet-slachtoffers-bankhelpdeskfraude-228000-euro-vergoeden",
+  "slug": "abn-amro-moet-slachtoffers-bankhelpdeskfraude-228000-euro-vergoeden",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "ABN AMRO moet slachtoffers van bankhelpdeskfraude 228.000 euro vergoeden: bank hief blokkade ten onrechte op",
+  "tldr": "ABN AMRO moet twee stellen die slachtoffer werden van bankhelpdeskfraude samen 228.000 euro betalen, oordeelt de Commissie van Beroep van Kifid. De bank blokkeerde hun rekeningen omdat ze fraude vermoedde, maar hief de blokkade toch op. Daarmee schond ABN AMRO volgens Kifid haar zorgplicht.",
+  "meta_description": "Kifid: ABN AMRO moet slachtoffers van bankhelpdeskfraude 228.000 euro vergoeden, omdat de bank een blokkade ophief terwijl ze fraude vermoedde.",
+  "body": "ABN AMRO moet klanten die slachtoffer werden van bankhelpdeskfraude in totaal 228.000 euro vergoeden. Dat heeft de Commissie van Beroep van het financiële klachteninstituut Kifid beslist in twee zaken, meldt [Security.NL](https://www.security.nl/posting/967087/ABN+Amro+moet+fraudeslachtoffers+228.000+euro+betalen%3A+%27Zorgplicht+geschonden%27). Eerder kreeg de bank nog gelijk van de Geschillencommissie van Kifid, maar in hoger beroep winnen de klanten.\n\n## Wat gebeurde er?\n\nIn de [eerste zaak](https://www.kifid.nl/media/caspatw3/uitspraak-2026-0065.pdf) werd een stel eind 2024 gebeld door een oplichter die zich voordeed als bankmedewerker. Op zijn aanwijzing zetten ze het Spaargeldslot uit en installeerden ze AnyDesk, een programma om op afstand mee te kijken, en de app van cryptoplatform MEXC. ABN AMRO hield een overboeking van 20.000 euro tegen, blokkeerde de rekeningen en waarschuwde het stel twee keer voor bankhelpdeskfraude. Toch hief de bank de blokkade op toen de klanten erom vroegen. Daarna verdween 109.000 euro naar het cryptoplatform.\n\nUit geluidsopnames blijkt dat de bankmedewerkers zelf dachten dat het om fraude ging. 'Wij denken dat u echt onder invloed staat van oplichters', zei een medewerker. Volgens Kifid had de bank daarom de blokkade moeten laten staan.\n\nDe [tweede zaak](https://www.kifid.nl/media/rtzmw5vc/uitspraak-2026-0066.pdf) is vrijwel hetzelfde. Ook daar blokkeerde de bank een rekening en hief ze die op, terwijl de zorgen niet waren weggenomen. Daarna werd in elf overboekingen van 10.000 euro samen 110.000 euro overgemaakt naar een rekening op Malta die dezelfde dag was geopend. 'De bank had de consumenten in bescherming moeten nemen tegen hun lichtvaardigheid', oordeelt Kifid.\n\n## Wat betekent dit voor jou?\n\nDe uitspraak is belangrijk: een bank die fraude vermoedt, moet een blokkade niet zomaar opheffen omdat de klant daarom vraagt. Volgens Security.NL krijgen slachtoffers van bankhelpdeskfraude in meer dan de helft van de gevallen hun schade niet vergoed. Wie het niet eens is met zijn bank, kan naar Kifid of de rechter.\n\nDe belangrijkste les blijft: een echte bankmedewerker vraagt nooit om software als AnyDesk te installeren, je Spaargeldslot uit te zetten of geld 'veilig' te stellen. Lees hoe je een [nepbankmedewerker herkent](/artikel/nep-bankmedewerker-telefoonfraude/) en of je na oplichting [je geld terug kunt krijgen](/artikel/opgelicht-geld-terug/). Eerder oordeelde Kifid ook over een [bunq-klant die 81.000 euro kwijtraakte](/artikel/bunq-klant-verliest-81000-euro-aan-bankhelpdeskfraude-kifid-behandelt-klacht-niet/).",
+  "actions": [
+    "Hang direct op als een 'bankmedewerker' vraagt om software te installeren, je Spaargeldslot uit te zetten of geld over te maken.",
+    "Bel zelf je bank via het nummer op je bankpas of in de app.",
+    "Waarschuwt je bank voor fraude? Neem dat serieus en vraag niet om een blokkade op te heffen.",
+    "Opgelicht en vergoedt je bank niets? Dien een klacht in bij Kifid."
+  ],
+  "faq": [
+    {
+      "q": "Waarom moet ABN AMRO de schade vergoeden?",
+      "a": "Omdat de bank volgens Kifid wist of sterk vermoedde dat de klanten werden opgelicht, maar toch de blokkade van hun rekening ophief. Daarmee schond de bank haar zorgplicht."
+    },
+    {
+      "q": "Krijg ik na bankhelpdeskfraude altijd mijn geld terug?",
+      "a": "Nee. Volgens Security.NL krijgen slachtoffers in meer dan de helft van de gevallen de schade niet vergoed. Het hangt af van wat de bank wist en deed. Je kunt bezwaar maken via Kifid of de rechter."
+    },
+    {
+      "q": "Wat is het Spaargeldslot?",
+      "a": "Een instelling van ABN AMRO waarmee je geld op je spaarrekening extra beschermt tegen snelle overboekingen. Oplichters laten slachtoffers dit slot vaak eerst uitzetten."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": [
+      "Crypto"
+    ]
+  },
+  "keywords": [
+    "ABN AMRO Kifid",
+    "bankhelpdeskfraude vergoeding",
+    "Kifid uitspraak zorgplicht",
+    "ABN AMRO fraude vergoeden",
+    "Spaargeldslot"
+  ],
+  "image_query": "bank card phone call",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "ABN Amro moet fraudeslachtoffers 228.000 euro betalen: 'Zorgplicht geschonden'",
+      "url": "https://www.security.nl/posting/967087/ABN+Amro+moet+fraudeslachtoffers+228.000+euro+betalen%3A+%27Zorgplicht+geschonden%27"
+    },
+    {
+      "name": "Kifid",
+      "title": "Uitspraak 2026-0065",
+      "url": "https://www.kifid.nl/media/caspatw3/uitspraak-2026-0065.pdf"
+    },
+    {
+      "name": "Kifid",
+      "title": "Uitspraak 2026-0066",
+      "url": "https://www.kifid.nl/media/rtzmw5vc/uitspraak-2026-0066.pdf"
+    }
+  ],
+  "published": "2026-12-22T16:24:49+00:00",
+  "model": "redactie"
+}

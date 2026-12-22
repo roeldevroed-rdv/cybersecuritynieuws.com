@@ -1,0 +1,86 @@
+{
+  "id": "20261222-kritiek-lek-in-openwrt-routers-al-sinds-2013-update-naar-25-12-7",
+  "slug": "kritiek-lek-in-openwrt-routers-al-sinds-2013-update-naar-25-12-7",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Kritiek lek in OpenWrt-routers zat er al sinds 2013: update naar 25.12.7",
+  "tldr": "In OpenWrt, de populaire opensource-software voor routers, zat sinds 2013 een kritiek lek waarmee iemand die de webinterface kan bereiken zonder inloggen de volledige controle over de router krijgt. Het lek heeft een score van 9,8. Update naar OpenWrt 25.12.7 en zorg dat de webinterface alleen vanaf je eigen netwerk bereikbaar is.",
+  "meta_description": "Kritiek lek (score 9,8) in OpenWrt laat aanvallers zonder inloggen de router overnemen via de webinterface. Update naar 25.12.7 en scherm de beheerpagina af.",
+  "body": "OpenWrt heeft een kritiek lek gedicht waarmee een aanvaller zonder in te loggen een router volledig kan overnemen, meldt [Security.NL](https://www.security.nl/posting/967093/OpenWrt-routers+via+kritiek+beveiligingslek+volledig+over+te+nemen). OpenWrt is opensource-software op basis van Linux die op meer dan 2.400 routermodellen te installeren is. Veel technische thuisgebruikers en kleine bedrijven vervangen er de standaardsoftware van hun router mee.\n\n## Wat doet het lek?\n\nHet lek zit in uhttpd, de webserver achter LuCI, de beheerpagina van OpenWrt. Wie de webinterface kan bereiken, kan zonder wachtwoord opdrachten als root uitvoeren, de hoogste rechten op het apparaat. Daarmee krijgt een aanvaller volledige controle over de router en kan hij bijvoorbeeld al het netwerkverkeer meelezen of omleiden. Het lek zit volgens het [beveiligingsadvies](https://github.com/openwrt/uhttpd/security/advisories/GHSA-788h-w5m4-j5xv) al sinds 2013 in de code en raakt alle versies met het onderdeel uhttpd-mod-ubus. Het krijgt een score van 9,8 op 10. Een CVE-nummer is er nog niet.\n\n## Loop ik risico?\n\nDe standaardfirewall van OpenWrt blokkeert de beheerpagina vanaf internet. Wie die instelling niet heeft aangepast, loopt vooral risico vanaf het eigen netwerk, bijvoorbeeld via een besmet apparaat of een gastnetwerk zonder afscherming. Wie de beheerpagina wel open op internet heeft gezet, loopt direct risico. Er zijn geen meldingen van misbruik.\n\nOpenWrt adviseert te updaten naar [versie 25.12.7](https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000092.html), die ook een aantal andere beveiligingsproblemen verhelpt. Kan dat niet meteen, geef dan alleen vertrouwde netwerken toegang tot de webinterface. Controleer na de update ook of je beheerwachtwoord sterk en uniek is, en zet onderdelen uit die je niet gebruikt, zoals beheer op afstand. Routers zijn een geliefd doelwit: een overgenomen router wordt vaak ingezet in botnets voor aanvallen op anderen, zonder dat de eigenaar het merkt. Meer tips staan in onze gids [wifi-router beveiligen in 5 stappen](/artikel/wifi-router-beveiligen/).",
+  "actions": [
+    "Gebruik je OpenWrt? Update naar versie 25.12.7.",
+    "Controleer dat de beheerpagina (LuCI) niet vanaf internet bereikbaar is.",
+    "Geef gastnetwerken en slimme apparaten geen toegang tot de beheerpagina van je router.",
+    "Gebruik je de standaardsoftware van je provider of fabrikant? Dan raakt dit lek je niet, maar installeer ook daar updates."
+  ],
+  "faq": [
+    {
+      "q": "Heb ik OpenWrt op mijn router?",
+      "a": "Waarschijnlijk niet, tenzij je het zelf hebt geïnstalleerd of een router hebt die er standaard mee werkt. Routers van providers gebruiken meestal eigen software."
+    },
+    {
+      "q": "Wordt het lek al misbruikt?",
+      "a": "Daar zijn geen meldingen van. Omdat de details nu openbaar zijn, is snel updaten verstandig."
+    },
+    {
+      "q": "Welke versie dicht het lek?",
+      "a": "OpenWrt 25.12.7."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Open source",
+      "Linux",
+      "Firewalls & VPN"
+    ]
+  },
+  "keywords": [
+    "OpenWrt lek",
+    "OpenWrt 25.12.7",
+    "uhttpd kwetsbaarheid",
+    "LuCI lek",
+    "router lek root"
+  ],
+  "image_query": "wifi router lights",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "OpenWrt-routers via kritiek beveiligingslek volledig over te nemen",
+      "url": "https://www.security.nl/posting/967093/OpenWrt-routers+via+kritiek+beveiligingslek+volledig+over+te+nemen"
+    },
+    {
+      "name": "OpenWrt",
+      "title": "uhttpd security advisory GHSA-788h-w5m4-j5xv",
+      "url": "https://github.com/openwrt/uhttpd/security/advisories/GHSA-788h-w5m4-j5xv"
+    },
+    {
+      "name": "OpenWrt",
+      "title": "OpenWrt 25.12.7 announcement",
+      "url": "https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000092.html"
+    },
+    {
+      "name": "The Hacker News",
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw",
+      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+    }
+  ],
+  "published": "2026-12-22T16:24:49+00:00",
+  "model": "redactie"
+}
