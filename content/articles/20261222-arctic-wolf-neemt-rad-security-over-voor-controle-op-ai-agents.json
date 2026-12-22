@@ -48,7 +48,15 @@
     "AI-agents beveiligen"
   ],
   "image_query": "artificial intelligence network security",
-  "image": null,
+  "image": {
+    "id": 7737009,
+    "file": "arctic-wolf-neemt-rad-security-over-voor-controle-op-ai-agents.jpg",
+    "alt": "Arctic Wolf neemt RAD Security over voor meer controle op AI-tools en AI-agents",
+    "credit": "Alexandra_Koch",
+    "credit_url": "https://pixabay.com/users/Alexandra_Koch-621802/",
+    "page_url": "https://pixabay.com/photos/ai-generated-chatgpt-laptop-ai-7737009/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
