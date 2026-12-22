@@ -1,0 +1,74 @@
+{
+  "id": "20261222-apple-dicht-misbruikt-iphone-lek-in-back-upfunctie-update-naar-ios-27-3-1",
+  "slug": "apple-dicht-misbruikt-iphone-lek-in-back-upfunctie-update-naar-ios-27-3-1",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Apple dicht misbruikt iPhone-lek in back-upfunctie: update naar iOS 27.3.1",
+  "tldr": "Apple heeft iOS en iPadOS 27.3.1 uitgebracht om een lek in de back-upfunctie MobileBackup te dichten (CVE-2026-145459). Volgens Apple is het lek mogelijk misbruikt bij een zeer geavanceerde aanval op specifieke personen. Update je iPhone en iPad zo snel mogelijk.",
+  "meta_description": "Apple dicht met iOS 27.3.1 een mogelijk misbruikt lek in MobileBackup (CVE-2026-145459). Wat het lek doet, wie risico loopt en hoe je je iPhone bijwerkt.",
+  "body": "Apple heeft op maandag 21 december iOS 27.3.1 en iPadOS 27.3.1 uitgebracht. De update dicht een kwetsbaarheid in MobileBackup, het onderdeel dat back-ups van je iPhone of iPad verwerkt. Volgens Apple is het lek mogelijk misbruikt in 'een extreem geavanceerde aanval' op specifieke personen met een iOS-versie van vóór 27.3, meldt [The Hacker News](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html).\n\n## Wat doet het lek?\n\nHet lek heeft nummer CVE-2026-145459. Een aanvaller kan een speciaal gemaakte SQLite-database laten verwerken, het databaseformaat dat apps en back-ups gebruiken. Daarmee kan hij code uitvoeren op het toestel. Apple heeft het probleem opgelost door te beperken in welke mappen zulke databases tijdens een back-up worden verwerkt. In de Amerikaanse kwetsbaarheidsdatabase krijgt het lek een score van 7,0 op 10.\n\nApple deelt zoals gebruikelijk geen details over de aanvallen of over wie erachter zit. De omschrijving 'zeer geavanceerd' en 'specifieke personen' gebruikt Apple meestal bij spyware die op journalisten, activisten of politici wordt ingezet. Een week geleden bracht Apple nog [iOS 27.3 uit met honderden beveiligingsfixes](/artikel/apple-dicht-honderden-lekken-in-iphone-en-mac-update-naar-ios-27-3/).\n\n## Loop ik risico?\n\nVoor de meeste mensen is het risico klein: het gaat om gerichte aanvallen. Toch is updaten verstandig. Zodra een lek bekend en gedicht is, kunnen andere aanvallers de patch bestuderen en het lek ook gaan gebruiken. Volgens berichtgeving over de update komt er dit keer geen aparte update voor iOS 26. Wie nog op iOS 26 zit, moet dus naar iOS 27.3.1 om deze oplossing te krijgen.\n\nDezelfde update dicht ook een WebKit-lek waardoor je IP-adres via Private Relay zichtbaar kon worden, en een fout in de certificaatcontrole. Eerder deze week bleek nog dat [besmette websites iPhones probeerden te infecteren](/artikel/besmette-volvo-websites-probeerden-iphones-met-malware-te-infecteren/): bijwerken is de beste bescherming. Lees ook hoe je [een nieuwe telefoon veilig instelt](/artikel/nieuwe-telefoon-veilig-instellen/), inclusief automatische updates.",
+  "actions": [
+    "Ga op je iPhone of iPad naar Instellingen > Algemeen > Software-update en installeer iOS of iPadOS 27.3.1.",
+    "Zit je nog op iOS 26? Stap dan over naar iOS 27.3.1, want voor iOS 26 is er geen aparte update.",
+    "Zet automatische updates aan, zodat je toestel nieuwe beveiligingsupdates zelf installeert.",
+    "Werk ook de toestellen van je huisgenoten en (groot)ouders bij."
+  ],
+  "faq": [
+    {
+      "q": "Welke iOS-versie dicht het lek?",
+      "a": "iOS 27.3.1 en iPadOS 27.3.1, uitgebracht op 21 december 2026."
+    },
+    {
+      "q": "Is het lek al misbruikt?",
+      "a": "Volgens Apple is het mogelijk misbruikt bij een zeer geavanceerde aanval op specifieke personen. Details deelt Apple niet."
+    },
+    {
+      "q": "Moet ik als gewone gebruiker ook updaten?",
+      "a": "Ja. Het risico is klein, maar zodra een lek bekend is, kunnen ook andere aanvallers het proberen te misbruiken."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": [
+      "Apple"
+    ]
+  },
+  "keywords": [
+    "iOS 27.3.1",
+    "CVE-2026-145459",
+    "iPhone lek",
+    "MobileBackup",
+    "Apple zero-day",
+    "iPhone updaten"
+  ],
+  "image_query": "smartphone update screen",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": true,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-145459"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Hacker News",
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+    }
+  ],
+  "published": "2026-12-22T06:26:38+00:00",
+  "model": "redactie",
+  "ig_title": "Update je iPhone: Apple dicht misbruikt lek",
+  "ig_highlight": "Update je iPhone",
+  "instagram": true
+}
