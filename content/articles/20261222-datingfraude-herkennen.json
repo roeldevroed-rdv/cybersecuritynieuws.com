@@ -58,7 +58,15 @@
     "nepprofiel datingapp"
   ],
   "image_query": "smartphone dating app heart",
-  "image": null,
+  "image": {
+    "id": 7647811,
+    "file": "datingfraude-herkennen.jpg",
+    "alt": "Datingfraude herkennen: zo werkt een romance scam en zo bescherm je jezelf",
+    "credit": "Alexandra_Koch",
+    "credit_url": "https://pixabay.com/users/Alexandra_Koch-621802/",
+    "page_url": "https://pixabay.com/photos/social-media-applications-apps-7647811/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

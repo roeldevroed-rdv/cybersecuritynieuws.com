@@ -48,7 +48,15 @@
     "gezondheidsgegevens gelekt"
   ],
   "image_query": "healthy food smartphone app",
-  "image": null,
+  "image": {
+    "id": 410311,
+    "file": "datalek-bij-calorie-app-yazio-gegevens-van-26-5-miljoen-gebruikers.jpg",
+    "alt": "Datalek bij calorie-app Yazio: gegevens van 26,5 miljoen gebruikers buitgemaakt",
+    "credit": "JESHOOTS-com",
+    "credit_url": "https://pixabay.com/users/JESHOOTS-com-264599/",
+    "page_url": "https://pixabay.com/photos/iphone-hand-screen-smartphone-apps-410311/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

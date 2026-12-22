@@ -50,7 +50,15 @@
     "iPhone updaten"
   ],
   "image_query": "smartphone update screen",
-  "image": null,
+  "image": {
+    "id": 5219535,
+    "file": "apple-dicht-misbruikt-iphone-lek-in-back-upfunctie-update-naar-ios-27-3-1.jpg",
+    "alt": "Apple dicht misbruikt iPhone-lek in back-upfunctie: update naar iOS 27.3.1",
+    "credit": "viarami",
+    "credit_url": "https://pixabay.com/users/viarami-13458823/",
+    "page_url": "https://pixabay.com/photos/mockup-screen-smartphone-website-5219535/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": true,
   "patch_available": true,
