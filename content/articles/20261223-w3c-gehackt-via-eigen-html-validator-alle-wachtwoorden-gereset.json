@@ -48,7 +48,15 @@
     "HTML-validator hack"
   ],
   "image_query": "web code server",
-  "image": null,
+  "image": {
+    "id": 6945888,
+    "file": "w3c-gehackt-via-eigen-html-validator-alle-wachtwoorden-gereset.jpg",
+    "alt": "W3C gehackt via eigen HTML-validator: alle accountwachtwoorden gereset",
+    "credit": "PixxlTeufel",
+    "credit_url": "https://pixabay.com/users/PixxlTeufel-117549/",
+    "page_url": "https://pixabay.com/photos/network-computer-data-digital-6945888/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": true,
   "patch_available": false,
