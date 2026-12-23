@@ -1,0 +1,73 @@
+{
+  "id": "20261223-hackers-stelen-creditcardgegevens-via-gehackte-scripts-op-webwinkels-digicert-en-barnes-noble",
+  "slug": "hackers-stelen-creditcardgegevens-via-gehackte-scripts-op-webwinkels-digicert-en-barnes-noble",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Hackers stelen creditcardgegevens via gehackte scripts op webwinkels van DigiCert en Barnes & Noble",
+  "tldr": "Een criminele groep, QuickFetch genoemd, plaatst ongemerkt code op betaalpagina's van grote webwinkels door scripts van externe leveranciers te hacken. Zo werden creditcardgegevens gestolen bij DigiCert en waren onder meer de sites van Barnes & Noble getroffen. Klanten merken er niets van; webwinkels moeten controleren welke externe scripts ze laden.",
+  "meta_description": "Hackers stelen creditcardgegevens via gehackte scripts van leveranciers op webwinkels zoals DigiCert en Barnes & Noble. Zo bescherm je je als klant.",
+  "body": "Een criminele groep die onderzoekers QuickFetch noemen, heeft scripts van externe leveranciers gehackt en zo code op webwinkels geplaatst die creditcardgegevens steelt. Dat meldt [BleepingComputer](https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/) op basis van onderzoek van het Nederlandse webwinkelbeveiligingsbedrijf Sansec. Getroffen zijn onder meer certificaatleverancier DigiCert en de websites van Barnes & Noble.\n\n## Hoe werkt deze aanval?\n\nVeel webwinkels laden stukjes JavaScript van andere bedrijven, bijvoorbeeld voor vertalingen of privacymeldingen. QuickFetch past zulke scripts aan bij de bron. Elke webwinkel die het script laadt, draait dan ongemerkt de kwaadaardige code mee. Zo'n aanval via een leverancier heet een supply-chain-aanval.\n\nOp 21 december waren twee scripts van privacysoftwarebedrijf Clarip besmet. Die werden geladen door Barnes & Noble, SparkNotes, Paper Source, Music & Arts en Musician's Friend. De scripts zijn dezelfde dag opgeschoond. Op 22 december vond Sansec een zogeheten skimmer in de winkelwagen van DigiCert, binnengekomen via de vertaaldienst OneLink van TransPerfect. Die skimmer stal creditcardnummers, vervaldata, CVC-codes, namen, adressen, telefoonnummers en e-mailadressen.\n\nVolgens Sansec is QuickFetch sinds minstens juni actief. De groep begon bij 72 kleine webwinkels en richt zich sinds oktober op leveranciers. Eerdere doelwitten zijn onder meer Fandango, Gap, Lowe's en Spectrum. Alleen Fandango heeft bevestigd dat klanten getroffen zijn; bij de andere bedrijven is niet bevestigd dat er gegevens zijn gestolen.\n\n## Wat betekent dit voor jou?\n\nAls klant zie je niets: de betaalpagina werkt gewoon en het adres in je browser klopt. Controleer daarom je bank- en creditcardafschriften en meld onbekende afschrijvingen direct bij je bank. Een virtuele creditcard of een betaalmethode als iDEAL, waarbij je geen kaartnummer invult, verkleint het risico. Lees ook hoe je een [nepwebshop herkent](/artikel/nepwebshop-herkennen/), en hoe een eerder [lek bij leverancier Yotpo](/artikel/ikea-patagonia-en-andere-webwinkels-waarschuwen-klanten-na-hack-bij-yotpo/) klanten van IKEA en Patagonia raakte.\n\nHeb je een webwinkel, kijk dan welke externe scripts op je betaalpagina draaien en of je die echt nodig hebt. Met een Content Security Policy en Subresource Integrity kun je beperken welke code mag laden en controleren of een script is aangepast.",
+  "actions": [
+    "Controleer je bank- en creditcardafschriften op onbekende betalingen.",
+    "Meld een verdachte afschrijving direct bij je bank of creditcardmaatschappij.",
+    "Gebruik bij voorkeur iDEAL of een virtuele creditcard bij online aankopen.",
+    "Webwinkel? Beperk externe scripts op je betaalpagina en gebruik CSP en Subresource Integrity.",
+    "Laat je webwinkel regelmatig scannen op kwaadaardige code."
+  ],
+  "faq": [
+    {
+      "q": "Wat is een skimmer op een webwinkel?",
+      "a": "Verborgen code op een betaalpagina die ingevulde kaartgegevens kopieert en naar criminelen stuurt, terwijl de betaling gewoon doorgaat."
+    },
+    {
+      "q": "Zijn Nederlandse webwinkels ook getroffen?",
+      "a": "Dat is niet gemeld. De bekende slachtoffers zijn vooral Amerikaanse bedrijven, maar dezelfde aanpak werkt bij elke webwinkel die externe scripts laadt."
+    },
+    {
+      "q": "Ben ik veilig als ik met iDEAL betaal?",
+      "a": "Bij iDEAL vul je geen kaartgegevens in op de webwinkel, dus een creditcardskimmer kan die niet stelen. Blijf wel alert op nep-betaalpagina's."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [
+      "Retail"
+    ],
+    "technologie": [
+      "Browsers"
+    ]
+  },
+  "keywords": [
+    "creditcard skimmer",
+    "webwinkel gehackt",
+    "supply-chain-aanval",
+    "DigiCert",
+    "Barnes & Noble",
+    "QuickFetch",
+    "Sansec"
+  ],
+  "image_query": "online shopping credit card",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+    }
+  ],
+  "published": "2026-12-23T18:24:53+00:00",
+  "model": "redactie"
+}
