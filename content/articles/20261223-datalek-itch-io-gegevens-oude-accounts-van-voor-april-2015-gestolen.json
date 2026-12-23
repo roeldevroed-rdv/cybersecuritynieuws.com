@@ -1,0 +1,66 @@
+{
+  "id": "20261223-datalek-itch-io-gegevens-oude-accounts-van-voor-april-2015-gestolen",
+  "slug": "datalek-itch-io-gegevens-oude-accounts-van-voor-april-2015-gestolen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalek bij gamewinkel itch.io: gegevens van accounts van vóór april 2015 gestolen",
+  "tldr": "Bij de populaire indiegamewinkel itch.io hebben hackers een oude database gestolen met gegevens van accounts die vóór april 2015 zijn aangemaakt, waaronder e-mailadressen en zwak versleutelde wachtwoorden. Ook stalen ze broncode van een oude server. Had je toen al een account, verander dan je wachtwoord, ook op andere sites waar je hetzelfde gebruikt.",
+  "meta_description": "Datalek bij itch.io: hackers stalen gegevens van accounts van vóór april 2015, met e-mailadressen en zwak versleutelde wachtwoorden. Wijzig je wachtwoord nu.",
+  "body": "De populaire indiegamewinkel itch.io heeft een datalek gemeld, schrijft [BleepingComputer](https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/). Hackers stalen een kopie van een oude database met gegevens van accounts die vóór april 2015 zijn aangemaakt, en broncode van de website van een oudere server. itch.io is een van de grootste websites voor onafhankelijke games, met tientallen miljoenen bezoeken per maand.\n\n## Welke gegevens zijn gestolen?\n\nDe oude database bevat onder meer gebruikersnamen, e-mailadressen en gehashte wachtwoorden, plus aankoopgeschiedenis van mensen die zonder account kochten. Volgens oprichter Leaf Corcoran kan de kopie ook IP-adressen, namen, adressen en gedeeltelijke betaalkaartnummers bevatten. Van verkopers kunnen verkoop- en uitbetalingsgegevens, PayPal-e-mailadressen en bij een klein deel de banknaam en de laatste vier cijfers van het rekeningnummer zijn buitgemaakt. Ook API-sleutels en gamecodes, zoals Steam-sleutels, zaten erin.\n\nWachtwoorden waren versleuteld met bcrypt, maar volgens Corcoran met een lagere sterkte dan nu wordt aangeraden. Een vastberaden aanvaller kan ze daardoor mogelijk kraken, vooral korte en veelgebruikte wachtwoorden.\n\n## Is ook mijn huidige account getroffen?\n\nVolgens itch.io zijn gegevens van na april 2015 niet gestolen en is er geen bewijs dat de aanvallers in de huidige systemen zaten. Wel gebruikten ze oude toegangsgegevens om bij een beperkt aantal accounts profiel- en verdiengegevens te bekijken, kwamen ze via oude verificatielinks in tien accounts zonder iets te wijzigen, en claimden ze 575 oude aankopen. itch.io heeft die claims teruggedraaid en getroffen ontwikkelaars ingelicht.\n\nGebruik je je wachtwoord van toen nog ergens anders? Dan is dat het grootste risico: criminelen proberen gelekte combinaties van e-mailadres en wachtwoord ook bij andere diensten. Check in onze gids [of je wachtwoord of e-mailadres gelekt is](/artikel/wachtwoord-gelekt-checken/) en gebruik een [wachtwoordmanager](/artikel/wachtwoordmanager/) of een [passkey](/artikel/wat-is-een-passkey/).",
+  "actions": [
+    "Had je vóór april 2015 een account bij itch.io? Wijzig je wachtwoord.",
+    "Gebruik je dat oude wachtwoord nog ergens anders? Wijzig het daar ook.",
+    "Zet tweestapsverificatie aan waar dat kan.",
+    "Verkoper op itch.io? Vervang je API-sleutels en controleer je uitbetalingsgegevens.",
+    "Wees alert op phishingmails die over itch.io of je games gaan."
+  ],
+  "faq": [
+    {
+      "q": "Ben ik getroffen door het datalek bij itch.io?",
+      "a": "Vooral als je vóór april 2015 een account aanmaakte of toen zonder account iets kocht. Gegevens van na april 2015 zijn volgens itch.io niet gestolen."
+    },
+    {
+      "q": "Zijn mijn wachtwoorden in leesbare vorm gelekt?",
+      "a": "Nee, ze waren gehasht met bcrypt, maar met een lagere sterkte dan nu gebruikelijk. Korte of veelgebruikte wachtwoorden kunnen mogelijk worden gekraakt."
+    },
+    {
+      "q": "Zijn er betaalgegevens gelekt?",
+      "a": "Mogelijk namen, adressen en gedeeltelijke betaalkaartnummers, en bij een klein deel van de verkopers de banknaam en de laatste vier cijfers van het rekeningnummer."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "itch.io datalek",
+    "itch.io hack",
+    "itch.io wachtwoord",
+    "gaming datalek",
+    "itch.io gegevens gestolen"
+  ],
+  "image_query": "video game controller",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Game marketplace itch.io discloses data breach affecting early users",
+      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+    }
+  ],
+  "published": "2026-12-23T14:24:31+00:00",
+  "model": "redactie"
+}
