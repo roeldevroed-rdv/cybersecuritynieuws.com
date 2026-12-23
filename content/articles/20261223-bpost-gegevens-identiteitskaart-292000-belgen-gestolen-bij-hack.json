@@ -48,7 +48,15 @@
     "identiteitskaartgegevens gestolen"
   ],
   "image_query": "mailbox letters envelope",
-  "image": null,
+  "image": {
+    "id": 6929302,
+    "file": "bpost-gegevens-identiteitskaart-292000-belgen-gestolen-bij-hack.jpg",
+    "alt": "Hack bij bpost: gegevens van identiteitskaarten van 292.000 Belgen gestolen",
+    "credit": "Tumisu",
+    "credit_url": "https://pixabay.com/users/Tumisu-148124/",
+    "page_url": "https://pixabay.com/photos/letter-mail-contact-communication-6929302/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

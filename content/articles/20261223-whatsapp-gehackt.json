@@ -59,7 +59,15 @@
     "WhatsApp terugkrijgen"
   ],
   "image_query": "smartphone chat app hand",
-  "image": null,
+  "image": {
+    "id": 571961,
+    "file": "whatsapp-gehackt.jpg",
+    "alt": "WhatsApp gehackt? Zo krijg je je account terug en voorkom je het",
+    "credit": "Edar",
+    "credit_url": "https://pixabay.com/users/Edar-609103/",
+    "page_url": "https://pixabay.com/photos/smartphone-mobile-phone-571961/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,

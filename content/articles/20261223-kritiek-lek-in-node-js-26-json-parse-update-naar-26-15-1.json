@@ -50,7 +50,15 @@
     "Node.js update"
   ],
   "image_query": "server code terminal",
-  "image": null,
+  "image": {
+    "id": 1873854,
+    "file": "kritiek-lek-in-node-js-26-json-parse-update-naar-26-15-1.jpg",
+    "alt": "Kritiek lek in Node.js 26 laat aanvallers apps platleggen via JSON: update naar 26.15.1",
+    "credit": "Boskampi",
+    "credit_url": "https://pixabay.com/users/Boskampi-3788146/",
+    "page_url": "https://pixabay.com/photos/programming-html-css-javascript-1873854/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,
