@@ -1,0 +1,98 @@
+{
+  "id": "20261223-whatsapp-gehackt",
+  "slug": "whatsapp-gehackt",
+  "type": "gids",
+  "topic_id": null,
+  "title": "WhatsApp gehackt? Zo krijg je je account terug en voorkom je het",
+  "tldr": "Is je WhatsApp gehackt, installeer de app dan opnieuw en log in met je eigen nummer: de sms-code logt de oplichter uit. Waarschuw direct je contacten. Vraagt WhatsApp om een onbekende pincode, wacht dan tot een week. Voorkom het met tweestapsverificatie en geef nooit een verificatiecode door.",
+  "meta_description": "WhatsApp gehackt? Zo krijg je je account terug, wat je doet als er geld is overgemaakt en hoe je met tweestapsverificatie voorkomt dat het opnieuw gebeurt.",
+  "body": "Is je WhatsApp gehackt, dan krijg je je account meestal zelf terug: verwijder WhatsApp, installeer het opnieuw en log in met je eigen telefoonnummer. De sms-code die je dan krijgt, logt de oplichter automatisch uit. Waarschuw daarna direct je contacten, want oplichters gebruiken een overgenomen account om je vrienden en familie om geld te vragen.\n\nIn deze gids lees je hoe je merkt dat je WhatsApp is overgenomen, hoe je je account terugkrijgt, wat je doet als dat niet lukt en hoe je voorkomt dat het (opnieuw) gebeurt.\n\n## Hoe weet je of je WhatsApp gehackt is?\n\nEen overgenomen account herken je meestal aan een van deze signalen:\n\n- **Je bent ineens uitgelogd.** WhatsApp meldt dat je telefoonnummer niet meer op deze telefoon is geregistreerd.\n- **Je krijgt een verificatiecode die je niet hebt aangevraagd.** Iemand probeert dan je nummer op een ander toestel te registreren. Zo'n code alleen betekent nog niet dat je account al is overgenomen, zolang je hem niet doorgeeft.\n- **Vrienden krijgen berichten van jou die je niet hebt gestuurd**, vaak met een verzoek om snel geld over te maken.\n- **Je ziet onbekende apparaten** onder Instellingen, Gekoppelde apparaten.\n\n## Hoe nemen oplichters je WhatsApp over?\n\nBijna altijd door je de verificatiecode van WhatsApp te laten afgeven. Bekende trucs:\n\n1. **De 'per ongeluk verstuurde' code.** Een bekende of een koper op Marktplaats appt dat hij per ongeluk een code naar jouw nummer heeft gestuurd en vraagt of je die wilt doorsturen. Die code is de sleutel tot jouw account.\n2. **Een stemoproep of wedstrijd.** Je krijgt een appje van een vriend met de vraag op iemand te stemmen. Daarvoor moet je een code invullen, die in werkelijkheid je WhatsApp-code is. Het account van die vriend is dan vaak zelf al overgenomen.\n3. **Je voicemail.** Kun je de sms niet ontvangen, dan kan WhatsApp de code inspreken op je voicemail. Is die niet met een pincode beveiligd, dan kunnen criminelen hem soms afluisteren.\n4. **Een nepwebsite of nepmedewerker.** Iemand die zich voordoet als WhatsApp-medewerker of helpdesk vraagt om de code of laat je inloggen op een nagemaakte website.\n\nHet principe is steeds hetzelfde: **wie je verificatiecode heeft, kan je account overnemen**. WhatsApp zelf vraagt nooit om die code.\n\n## Hoe krijg je je WhatsApp-account terug?\n\nVolg deze stappen zo snel mogelijk:\n\n1. **Verwijder WhatsApp** van je telefoon en installeer het opnieuw via de App Store of Google Play.\n2. **Log in met je eigen telefoonnummer** en vul de verificatiecode in die je per sms krijgt. Andere apparaten die je account gebruiken, worden dan automatisch uitgelogd.\n3. **Waarschuw je contacten** via een ander kanaal, bijvoorbeeld bellen, sms of sociale media: \"Mijn WhatsApp is gehackt. Maak geen geld over als 'ik' daarom vraag.\"\n4. **Controleer Gekoppelde apparaten** en log alle apparaten uit die je niet herkent.\n5. **Zet direct tweestapsverificatie aan** (zie hieronder), zodat het niet nog eens kan gebeuren.\n\n### Wat als je om een pincode wordt gevraagd?\n\nHeeft de oplichter zelf tweestapsverificatie aangezet, dan vraagt WhatsApp na het inloggen om een pincode die jij niet kent. Je kunt dan niet meteen terug. Wacht af: na verloop van tijd, tot een week, kun je je account weer zonder die pincode registreren. Tijdens die wachttijd kan de oplichter je account ook niet meer gebruiken zodra jij opnieuw hebt ingelogd met je sms-code. Lukt het herstellen niet, neem dan contact op met WhatsApp via de app of de helppagina van WhatsApp.\n\n## Wat moet je doen als er geld is overgemaakt?\n\nHeeft een vriend of familielid al geld overgemaakt aan de oplichter, handel dan snel:\n\n- **Bel direct de bank** van degene die heeft betaald. Soms kan de bank de betaling nog tegenhouden.\n- **Doe aangifte bij de politie.** In Nederland kan dat via 0900-8844 of op het politiebureau; de politie heeft een speciaal invulformulier voor aangifte van een overgenomen WhatsApp-account. In België doe je aangifte bij de lokale politie.\n- **Meld de oplichting** bij de Fraudehelpdesk (088 786 73 72) in Nederland, of stuur verdachte berichten door naar suspicious@safeonweb.be in België.\n\nLees meer over de bekendste vorm van deze fraude in onze gids over [WhatsApp-fraude met 'Hoi mam, nieuw nummer'](/artikel/whatsapp-fraude-hoi-mam/) en wat je kunt doen als je [opgelicht bent en je geld terug wilt](/artikel/opgelicht-geld-terug/).\n\n## Hoe voorkom je dat je WhatsApp wordt gehackt?\n\nMet een paar instellingen maak je het oplichters bijna onmogelijk:\n\n1. **Zet tweestapsverificatie aan.** Ga naar Instellingen, Account, Verificatie in twee stappen en kies een pincode van zes cijfers die je nergens anders gebruikt. Vul ook een e-mailadres in, zodat je de pincode kunt herstellen. Meer uitleg staat in onze gids over [tweestapsverificatie](/artikel/tweestapsverificatie/).\n2. **Voeg een passkey toe** via Instellingen, Account, Passkeys. Dan log je in met je vingerafdruk of gezicht in plaats van alleen een sms-code.\n3. **Geef nooit een verificatiecode door**, aan niemand, ook niet aan een bekende.\n4. **Beveilig je voicemail met een pincode.** Bij de meeste providers stel je die in via je account of door je voicemail te bellen.\n5. **Controleer regelmatig Gekoppelde apparaten** en verwijder wat je niet kent.\n\nTweestapsverificatie is de belangrijkste stap: zelfs als iemand je sms-code heeft, komt hij zonder je pincode niet binnen.\n\n## Wat als je Instagram of Facebook ook is overgenomen?\n\nOplichters die je WhatsApp hebben, proberen soms ook andere accounts. Gebruik je overal hetzelfde wachtwoord, verander dat dan direct. Hoe je een gehackt Instagram- of Facebook-account terugkrijgt, lees je in onze [gids over gehackte sociale media](/artikel/instagram-facebook-account-gehackt/). Een [wachtwoordmanager](/artikel/wachtwoordmanager/) helpt om voor elk account een ander wachtwoord te gebruiken.",
+  "actions": [
+    "Installeer WhatsApp opnieuw en log in met je eigen telefoonnummer.",
+    "Waarschuw je contacten via een ander kanaal dat je account is overgenomen.",
+    "Zet tweestapsverificatie en een passkey aan in WhatsApp.",
+    "Is er geld overgemaakt? Bel de bank en doe aangifte bij de politie.",
+    "Geef nooit een verificatiecode door, aan niemand."
+  ],
+  "faq": [
+    {
+      "q": "Hoe weet ik of mijn WhatsApp gehackt is?",
+      "a": "Je bent ineens uitgelogd, je krijgt een code die je niet hebt aangevraagd, contacten krijgen berichten die jij niet hebt gestuurd of je ziet onbekende apparaten bij Gekoppelde apparaten."
+    },
+    {
+      "q": "Kan iemand mijn WhatsApp hacken met alleen mijn telefoonnummer?",
+      "a": "Niet zonder de verificatiecode die naar jouw telefoon wordt gestuurd. Daarom proberen oplichters je die code te laten doorgeven. Met tweestapsverificatie is ook de code alleen niet genoeg."
+    },
+    {
+      "q": "Hoe lang duurt het om een gehackt WhatsApp-account terug te krijgen?",
+      "a": "Meestal direct: opnieuw installeren en inloggen met je sms-code. Heeft de oplichter een pincode ingesteld, dan kan het tot een week duren voordat je zonder die pincode kunt registreren."
+    },
+    {
+      "q": "Moet ik aangifte doen als mijn WhatsApp is overgenomen?",
+      "a": "Is er met je account geld afhandig gemaakt, doe dan aangifte bij de politie (in Nederland via 0900-8844 of op het bureau). Meld het ook bij de Fraudehelpdesk."
+    },
+    {
+      "q": "Vraagt WhatsApp ooit om mijn verificatiecode?",
+      "a": "Nee. Iedereen die om je code vraagt, ook een bekende, wil je account overnemen."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": [
+      "Android",
+      "Apple"
+    ]
+  },
+  "keywords": [
+    "WhatsApp gehackt",
+    "WhatsApp account overgenomen",
+    "WhatsApp verificatiecode",
+    "WhatsApp tweestapsverificatie",
+    "WhatsApp terugkrijgen"
+  ],
+  "image_query": "smartphone chat app hand",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Welingelichte Kringen",
+      "title": "Fraudehelpdesk ziet meer gekaapte WhatsApp-accounts",
+      "url": "https://www.welingelichtekringen.nl/tech/whatsapp-code-account-overgenomen-voicemail"
+    },
+    {
+      "name": "Politie",
+      "title": "Invulformulier aangifte overgenomen WhatsApp-account",
+      "url": "https://politie.nl/binaries/content/assets/politie/onderwerpen/whatsapp-account-overgenomen-gehackt/%E2%80%8B%E2%80%8Binvulformulier-bij-aangifte-doen-als-uw-whatsapp-account-is-overgenomen-gehackt.pdf"
+    },
+    {
+      "name": "WhatsApp",
+      "title": "Een gehackt account herstellen",
+      "url": "https://faq.whatsapp.com/1131652977717250/?locale=nl_NL"
+    },
+    {
+      "name": "Consumentenbond",
+      "title": "WhatsApp-fraude",
+      "url": "https://www.consumentenbond.nl/veilig-internetten/whatsapp-fraude"
+    },
+    {
+      "name": "KPN",
+      "title": "Je WhatsApp is overgenomen: wat nu?",
+      "url": "https://www.kpn.com/zakelijk/blog/je-whatsapp-is-overgenomen-wat-nu.htm"
+    }
+  ],
+  "published": "2026-12-23T06:26:20+00:00",
+  "model": "redactie"
+}

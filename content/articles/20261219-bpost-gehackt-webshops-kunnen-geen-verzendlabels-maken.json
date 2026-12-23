@@ -79,5 +79,7 @@
   "published": "2026-12-19T18:28:22+00:00",
   "model": "redactie",
   "linkedin_tekst": "Bpost is gehackt, vlak voor de feestdagen.\n\nOnbevoegden kregen toegang tot platforms van het Belgische postbedrijf. Veel webshops kunnen daardoor geen verzendlabels maken, en bestellingen in België lopen vertraging op. Of er persoonsgegevens zijn gestolen, wordt nog onderzocht.\n\nAlle details:",
-  "linkedin": true
+  "linkedin": true,
+  "updated": "2026-12-23T06:45:00+00:00",
+  "update_note": "Bpost heeft bevestigd dat bij de hack identiteitskaartgegevens van 292.000 Sign4Me-gebruikers en ongeveer 100.000 zakelijke contactgegevens zijn gestolen. Lees het [vervolgbericht](/artikel/bpost-gegevens-identiteitskaart-292000-belgen-gestolen-bij-hack/)."
 }

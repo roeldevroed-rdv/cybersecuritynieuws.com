@@ -1,0 +1,71 @@
+{
+  "id": "20261223-kritiek-lek-in-node-js-26-json-parse-update-naar-26-15-1",
+  "slug": "kritiek-lek-in-node-js-26-json-parse-update-naar-26-15-1",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Kritiek lek in Node.js 26 laat aanvallers apps platleggen via JSON: update naar 26.15.1",
+  "tldr": "Een kritiek lek in JSON.parse() van Node.js 26 (CVE-2026-143945, score 9,8) laat iedereen die JSON naar een app kan sturen die app laten crashen, en onder specifieke omstandigheden code uitvoeren. Er is openbare aanvalscode om apps te laten crashen. Update naar Node.js 26.15.1, herstart alle processen en bouw containers opnieuw.",
+  "meta_description": "Kritiek lek CVE-2026-143945 in Node.js 26 laat apps crashen via één JSON-verzoek en soms code uitvoeren. Update naar 26.15.1 en bouw containers opnieuw.",
+  "body": "In Node.js 26 zit een kritiek lek in de functie JSON.parse(), waarmee aanvallers zonder in te loggen een applicatie kunnen laten crashen en onder bepaalde omstandigheden code op de server kunnen uitvoeren. Dat schrijft [Microsoft](https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/), dat het lek analyseerde. Node.js is een veelgebruikte omgeving om webapplicaties en API's in JavaScript te draaien.\n\n## Wat doet het lek?\n\nHet lek, CVE-2026-143945, werd op 17 december door het Node.js-project bekendgemaakt en krijgt een score van 9,8 op 10. Het zit in de JSON-parser van V8, de JavaScript-motor van Node.js 26. Stuurt een aanvaller een bepaald diep genest, ongeldig JSON-document, dan geeft JSON.parse() netjes een foutmelding, maar het geheugen van het proces is daarna beschadigd. Het afvangen van de fout helpt niet, en ook de ingebouwde JSON-verwerking van webframeworks niet.\n\nVoor het laten crashen van een app is openbare aanvalscode beschikbaar: één verzoek is genoeg, ook als de app achter een reverse proxy zoals nginx staat. Het uitvoeren van code is lastiger. De aanval die aan Node.js werd gemeld, werkte alleen bij een specifieke Node.js-versie, als de app de JSON terugstuurt in het antwoord en als er geen reverse proxy voor de app staat. Andere manieren om code uit te voeren zijn volgens Microsoft niet uitgesloten.\n\n## Wordt het lek misbruikt?\n\nMicrosoft en het Node.js-project hebben nog geen misbruik gezien. Microsoft verwacht dat aanvallen om apps plat te leggen de grootste dreiging op korte termijn zijn. Organisaties met Node.js-apps die vanaf internet JSON accepteren, zonder inloggen, moeten volgens Microsoft voorrang geven aan de update.\n\nUpdaten is de enige oplossing: Node.js 26.15.1 of nieuwer, en voor alfaversies van Node.js 27 versie 27.0.0-alpha.0.4.0 of nieuwer. Herstart daarna elk Node.js-proces en bouw containers opnieuw die een kwetsbaar basisimage gebruiken. Eerder deze maand werd ook het [Brotli-lek Node2Shell actief misbruikt](/artikel/actief-misbruikt-brotli-lek-node2shell-ook-in-industriele-software-schneider-electric/).",
+  "actions": [
+    "Controleer welke versie van Node.js je applicaties en containers gebruiken (node --version).",
+    "Update Node.js 26 naar 26.15.1 of nieuwer en Node.js 27-alfaversies naar 27.0.0-alpha.0.4.0 of nieuwer.",
+    "Herstart alle Node.js-processen en bouw containers met een kwetsbaar basisimage opnieuw.",
+    "Geef voorrang aan apps die vanaf internet JSON accepteren zonder inloggen."
+  ],
+  "faq": [
+    {
+      "q": "Welke versies van Node.js zijn kwetsbaar?",
+      "a": "Node.js 26 tot versie 26.15.1 en alfaversies van Node.js 27 van voor 27.0.0-alpha.0.4.0."
+    },
+    {
+      "q": "Helpt een reverse proxy zoals nginx?",
+      "a": "Gedeeltelijk. Bij tests hield nginx de gemelde aanval om code uit te voeren tegen, maar apps achter nginx kunnen nog steeds crashen. Updaten is de enige oplossing."
+    },
+    {
+      "q": "Wordt het lek al misbruikt?",
+      "a": "Volgens Microsoft en het Node.js-project nog niet, maar er is openbare code om apps te laten crashen."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": [
+      "Open source",
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Node.js lek",
+    "CVE-2026-143945",
+    "Node.js 26.15.1",
+    "JSON.parse kwetsbaarheid",
+    "Node.js update"
+  ],
+  "image_query": "server code terminal",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-143945"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Microsoft Security",
+      "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/"
+    }
+  ],
+  "published": "2026-12-23T06:26:20+00:00",
+  "model": "redactie"
+}
