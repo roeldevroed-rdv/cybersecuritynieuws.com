@@ -47,7 +47,15 @@
     "itch.io gegevens gestolen"
   ],
   "image_query": "video game controller",
-  "image": null,
+  "image": {
+    "id": 2326616,
+    "file": "datalek-itch-io-gegevens-oude-accounts-van-voor-april-2015-gestolen.jpg",
+    "alt": "Datalek bij gamewinkel itch.io: gegevens van accounts van vóór april 2015 gestolen",
+    "credit": "InspiredImages",
+    "credit_url": "https://pixabay.com/users/InspiredImages-57296/",
+    "page_url": "https://pixabay.com/photos/ps4-playstation-playstation-4-2326616/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
