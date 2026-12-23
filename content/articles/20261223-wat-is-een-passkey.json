@@ -1,0 +1,90 @@
+{
+  "id": "20261223-wat-is-een-passkey",
+  "slug": "wat-is-een-passkey",
+  "type": "gids",
+  "topic_id": null,
+  "title": "Wat is een passkey en hoe stel je het in? Inloggen zonder wachtwoord",
+  "tldr": "Een passkey laat je inloggen met je vingerafdruk, gezicht of pincode in plaats van een wachtwoord. Hij is veiliger, omdat hij niet kan lekken en niet werkt op nepsites. Je maakt er een aan in de beveiligingsinstellingen van je account; via iCloud of Google gaat hij mee naar een nieuwe telefoon.",
+  "meta_description": "Wat is een passkey en hoe werkt het? Uitleg in gewone taal: waarom het veiliger is dan een wachtwoord en hoe je een passkey instelt bij Google en Apple.",
+  "body": "Een passkey is een manier om in te loggen zonder wachtwoord. In plaats van een wachtwoord te typen, bevestig je met je vingerafdruk, gezicht of de pincode van je telefoon of computer, net zoals je je telefoon ontgrendelt. Passkeys zijn veiliger dan wachtwoorden, omdat ze niet kunnen worden geraden, gelekt of via een nepsite worden afgetroggeld.\n\nSteeds meer diensten bieden passkeys aan, waaronder Google, Apple, Microsoft, WhatsApp en veel webwinkels. In deze gids lees je wat een passkey is, hoe het werkt, hoe je er een aanmaakt en waar je op moet letten.\n\n## Wat is een passkey?\n\nEen passkey is een digitale sleutel die bestaat uit twee delen. Het ene deel, de geheime sleutel, blijft op jouw apparaat of in je wachtwoordmanager. Het andere deel, de openbare sleutel, staat bij de website of app. Bij het inloggen controleert de dienst of beide delen bij elkaar passen. Je bevestigt dat met je vingerafdruk, gezicht of pincode.\n\nGoogle noemt een passkey in het Nederlands een **toegangssleutel**. Het is hetzelfde.\n\n## Hoe werkt een passkey?\n\nMaak je een passkey aan, dan maakt je apparaat een sleutelpaar. De openbare sleutel gaat naar de dienst, de geheime sleutel blijft bij jou. Wil je inloggen, dan stuurt de dienst een soort puzzel die alleen met jouw geheime sleutel op te lossen is. Je apparaat lost die op nadat jij je vingerafdruk, gezicht of pincode hebt gebruikt.\n\nJe vingerafdruk of gezichtsscan gaat daarbij nooit naar de website: die blijft op je eigen apparaat. En de geheime sleutel verlaat je apparaat of wachtwoordmanager ook niet.\n\n## Waarom is een passkey veiliger dan een wachtwoord?\n\n1. **Phishing werkt niet.** Een passkey is gekoppeld aan de echte website. Op een nagemaakte site, zoals een nepsite van je bank, werkt hij gewoon niet. Je kunt hem dus niet per ongeluk aan oplichters geven.\n2. **Niets te lekken.** Bij een datalek bij een webwinkel ligt alleen de openbare sleutel op straat, en daar kan een crimineel niets mee. Lees meer over [gelekte wachtwoorden](/artikel/wachtwoord-gelekt-checken/).\n3. **Niet te raden of te hergebruiken.** Elke passkey is uniek per dienst. Het probleem van overal hetzelfde wachtwoord verdwijnt.\n4. **Geen codes meer overtypen.** Een passkey combineert iets wat je hebt (je apparaat) met iets wat je bent of weet (vingerafdruk, gezicht of pincode). Daarmee is het al een vorm van [tweestapsverificatie](/artikel/tweestapsverificatie/).\n\nRecente aanvallen laten zien waarom dat belangrijk is: bij de [phishingaanval op LastPass-gebruikers](/artikel/lastpass-waarschuwt-voor-phishing-op-hoofdwachtwoord-en-mfa-codes/) stuurde een nepsite zowel wachtwoorden als MFA-codes direct door naar de echte dienst. Met een passkey was dat niet gelukt.\n\n## Hoe maak je een passkey aan?\n\nDe stappen verschillen per dienst, maar het principe is steeds hetzelfde: ga naar de beveiligingsinstellingen van je account en kies voor het aanmaken van een passkey of toegangssleutel. Enkele voorbeelden:\n\n1. **Google:** ga naar je Google-account, kies Beveiliging en zoek naar Toegangssleutels. Volg de stappen en bevestig met je vingerafdruk, gezicht of schermvergrendeling.\n2. **Apple (iPhone, iPad, Mac):** passkeys worden bewaard in de iCloud-sleutelhanger, die je vindt in de app Wachtwoorden. Zorg dat de iCloud-sleutelhanger aan staat. Maak je bij een website of app een passkey aan, dan wordt die automatisch daar opgeslagen.\n3. **Microsoft:** ga naar de beveiligingsinstellingen van je Microsoft-account en kies voor inloggen met een passkey. Nieuwe Microsoft-accounts worden standaard zonder wachtwoord aangemaakt.\n4. **WhatsApp:** ga naar Instellingen, Account, Passkeys. Lees ook onze gids over een [gehackt WhatsApp-account](/artikel/whatsapp-gehackt/).\n\nVeel webwinkels en andere diensten bieden na het inloggen zelf aan om een passkey te maken. Zeg dan gewoon ja.\n\n## Wat als je je telefoon kwijtraakt?\n\nDat is de meest gestelde vraag, en het antwoord geeft gerust. Passkeys in de iCloud-sleutelhanger, Google Wachtwoordmanager of een losse [wachtwoordmanager](/artikel/wachtwoordmanager/) worden versleuteld gesynchroniseerd. Krijg je een nieuwe telefoon en log je in op je Apple- of Google-account, dan zijn je passkeys er weer.\n\nToch een paar tips:\n\n- **Houd je wachtwoord als reserve** waar de dienst dat toestaat, en gebruik daarvoor een sterk, uniek wachtwoord.\n- **Zorg dat je hoofdaccount goed beveiligd is.** Je Apple- of Google-account is de sleutel tot al je passkeys. Zet daar tweestapsverificatie aan.\n- **Raak je je telefoon kwijt**, blokkeer hem dan op afstand via Zoek mijn iPhone of Zoek mijn apparaat. Zonder je vingerafdruk, gezicht of pincode kan een dief je passkeys niet gebruiken.\n\n## Welke diensten ondersteunen passkeys?\n\nHet aantal groeit snel. Naast Google, Apple, Microsoft en WhatsApp bieden onder meer veel sociale netwerken, webwinkels en wachtwoordmanagers passkeys aan. Op de website van een dienst staat het meestal bij de beveiligingsinstellingen, onder een naam als passkey, toegangssleutel of inloggen zonder wachtwoord. Zie je die optie niet, dan ondersteunt de dienst het nog niet.\n\nBewaar je passkeys liefst op één plek, bijvoorbeeld in de iCloud-sleutelhanger, Google Wachtwoordmanager of een wachtwoordmanager die op al je apparaten werkt. Dan hoef je niet te zoeken op welk apparaat welke sleutel staat.\n\n## Kan een passkey worden gehackt?\n\nEen passkey zelf is heel moeilijk te stelen. Het zwakke punt is het account waarin je passkeys staan, en je apparaat. Wie je ontgrendelde telefoon in handen krijgt, of het wachtwoord van je Apple- of Google-account, kan er misschien bij. Daarom: vergrendel je telefoon altijd met een pincode of biometrie, en beveilig je hoofdaccount goed.\n\n## Moet je je wachtwoorden nu helemaal opgeven?\n\nNog niet. Lang niet alle websites ondersteunen passkeys, en vaak blijft het wachtwoord als reserve bestaan. Het beste advies: maak een passkey aan waar het kan, te beginnen bij je belangrijkste accounts (e-mail, Apple of Google, sociale media en webwinkels), en gebruik een wachtwoordmanager voor de rest. Zo ben je voorbereid op een toekomst zonder wachtwoorden en ben je nu al een stuk beter beschermd tegen [phishing](/artikel/wat-is-phishing/).",
+  "actions": [
+    "Maak een passkey aan voor je belangrijkste accounts: e-mail, Apple of Google en sociale media.",
+    "Zet tweestapsverificatie aan op je Apple- of Google-account, waar je passkeys in staan.",
+    "Gebruik een wachtwoordmanager voor diensten die nog geen passkey ondersteunen.",
+    "Raak je je telefoon kwijt? Blokkeer hem op afstand."
+  ],
+  "faq": [
+    {
+      "q": "Wat is een passkey?",
+      "a": "Een digitale sleutel waarmee je inlogt met je vingerafdruk, gezicht of pincode in plaats van een wachtwoord. Het geheime deel blijft op je apparaat, het openbare deel staat bij de website."
+    },
+    {
+      "q": "Is een passkey veiliger dan een wachtwoord?",
+      "a": "Ja. Een passkey kan niet worden geraden of gelekt en werkt niet op een nepsite, waardoor phishing geen kans heeft."
+    },
+    {
+      "q": "Wat gebeurt er met mijn passkeys als ik mijn telefoon kwijtraak?",
+      "a": "Passkeys in de iCloud-sleutelhanger, Google Wachtwoordmanager of een wachtwoordmanager worden gesynchroniseerd. Op een nieuwe telefoon log je in op je account en zijn ze er weer."
+    },
+    {
+      "q": "Gaat mijn vingerafdruk naar de website?",
+      "a": "Nee. Je vingerafdruk of gezichtsscan blijft op je eigen apparaat en ontgrendelt alleen de sleutel."
+    },
+    {
+      "q": "Wat is een toegangssleutel bij Google?",
+      "a": "Dat is de Nederlandse naam die Google gebruikt voor een passkey."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": [
+      "Apple",
+      "Google",
+      "Microsoft",
+      "Android"
+    ]
+  },
+  "keywords": [
+    "wat is een passkey",
+    "passkey instellen",
+    "toegangssleutel Google",
+    "inloggen zonder wachtwoord",
+    "passkey veilig"
+  ],
+  "image_query": "fingerprint phone unlock",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Microsoft",
+      "title": "Wat is een passkey?",
+      "url": "https://www.microsoft.com/nl-nl/security/business/security-101/what-is-passkey"
+    },
+    {
+      "name": "Malwarebytes",
+      "title": "Passkeys uitgelegd",
+      "url": "https://www.malwarebytes.com/nl/cybersecurity/basics/passkey"
+    },
+    {
+      "name": "Consumentenbond",
+      "title": "Inloggen bij Google zonder wachtwoord",
+      "url": "https://www.consumentenbond.nl/digitaalgids/digitaalgids-uitgelicht/inloggen-bij-google-zonder-wachtwoord"
+    }
+  ],
+  "published": "2026-12-23T10:25:36+00:00",
+  "model": "redactie"
+}

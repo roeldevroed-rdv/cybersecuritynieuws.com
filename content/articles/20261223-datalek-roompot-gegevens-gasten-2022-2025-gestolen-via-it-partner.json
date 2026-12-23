@@ -1,0 +1,77 @@
+{
+  "id": "20261223-datalek-roompot-gegevens-gasten-2022-2025-gestolen-via-it-partner",
+  "slug": "datalek-roompot-gegevens-gasten-2022-2025-gestolen-via-it-partner",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalek bij Roompot: gegevens van gasten uit 2022 tot 2025 gestolen via IT-partner",
+  "tldr": "Bij vakantieparkbeheerder Roompot zijn persoonsgegevens van gasten gestolen die tussen oktober 2022 en januari 2025 in een Roompot-park verbleven. Aanvallers hackten een IT-partner en kopieerden bestanden uit oude boekingssystemen. Het gaat onder meer om naam, adres, geboortedatum, e-mailadres, telefoonnummer en verblijfsgegevens. Roompot waarschuwt voor nepberichten over terugbetalingen.",
+  "meta_description": "Datalek bij Roompot: naam, adres, geboortedatum en verblijfsgegevens van gasten uit 2022-2025 gestolen via een IT-partner. Pas op voor nepberichten.",
+  "body": "Vakantieparkbeheerder Roompot waarschuwt gasten voor een datalek waarbij hun persoonsgegevens zijn gestolen, meldt [Security.NL](https://www.security.nl/posting/967183/Roompot+getroffen+door+datalek%3A+%27Persoonlijke+gegevens+gasten+gestolen%27). Volgens de [verklaring van Landal](https://news.landal.com/informatie-over-een-data-incident-bij-roompot-nu-onderdeel-van-landal), waar Roompot inmiddels onderdeel van is, hackten aanvallers begin december een van de IT-partners van Roompot en stalen ze bestanden uit oudere boekingssystemen.\n\n## Welke gegevens zijn gestolen?\n\nHet gaat om gasten die tussen oktober 2022 en januari 2025 in een Roompot-park verbleven, en om een aantal eigenaren van Roompot-vakantiehuizen. Buitgemaakt zijn:\n\n- naam en huisadres;\n- geboortedatum;\n- e-mailadres en telefoonnummer;\n- gegevens over het verblijf, zoals het park, de data en het aantal en de leeftijdsgroep van de personen in het reisgezelschap.\n\nGegevens van Landal-gasten zijn volgens het bedrijf niet gestolen. Hoeveel gasten getroffen zijn en hoe de IT-partner werd gehackt, heeft Roompot niet bekendgemaakt. Het datalek is gemeld bij de Autoriteit Persoonsgegevens. Het is opnieuw een datalek via een leverancier: steeds vaker breken aanvallers in bij een IT-partner in plaats van bij het bedrijf zelf.\n\n## Waar moet je op letten?\n\nDe combinatie van contactgegevens en details van je verblijf is ideaal voor overtuigende phishing. Roompot waarschuwt dat criminelen e-mails, sms'jes of WhatsApp-berichten kunnen sturen die van Roompot of Landal lijken te komen. Daarin kan je verblijf worden genoemd, een terugbetaling worden aangeboden of worden gevraagd om te betalen of gegevens te bevestigen. Roompot zegt nooit via WhatsApp of sms om betaling te vragen en nooit via WhatsApp of een link in een sms contact op te nemen over een terugbetaling. 'Twijfel je? Klik dan niet en bel ons', aldus het bedrijf.\n\nHet is niet de eerste keer dit jaar dat vakantiegasten zo worden getroffen. Eerder deze maand werden bij een [hack bij campingboekingssysteem Tommy](/artikel/hack-bij-tommy-booking-gegevens-van-81000-kampeerders-buitgemaakt/) gegevens van 81.000 kampeerders buitgemaakt, waarna gasten valse betaalverzoeken kregen. Lees ook [wat je doet na een datalek](/artikel/datalek-wat-nu/) en hoe je [sms-phishing herkent](/artikel/sms-phishing-smishing/).",
+  "actions": [
+    "Verbleef je tussen oktober 2022 en januari 2025 in een Roompot-park? Wees extra alert op berichten over je verblijf of een terugbetaling.",
+    "Betaal nooit via een link in een sms of WhatsApp-bericht dat van Roompot of Landal lijkt te komen.",
+    "Twijfel je? Klik niet en bel Roompot zelf via het nummer op de officiële website.",
+    "Meld verdachte berichten bij de Fraudehelpdesk."
+  ],
+  "faq": [
+    {
+      "q": "Ben ik getroffen door het datalek bij Roompot?",
+      "a": "Mogelijk, als je tussen oktober 2022 en januari 2025 in een Roompot-park verbleef. Ook een aantal eigenaren van Roompot-vakantiehuizen is getroffen. Landal-gasten niet."
+    },
+    {
+      "q": "Zijn er betaalgegevens gestolen?",
+      "a": "Roompot noemt naam, adres, geboortedatum, e-mailadres, telefoonnummer en verblijfsgegevens. Betaalgegevens worden niet genoemd."
+    },
+    {
+      "q": "Stuurt Roompot berichten over terugbetalingen?",
+      "a": "Roompot zegt nooit via WhatsApp of een link in een sms contact op te nemen over een terugbetaling, en nooit via WhatsApp of sms om betaling te vragen."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Retail"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Roompot datalek",
+    "Roompot hack",
+    "Landal datalek",
+    "Roompot gegevens gestolen",
+    "Roompot phishing"
+  ],
+  "image_query": "holiday park cottages forest",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Roompot getroffen door datalek: 'Persoonlijke gegevens gasten gestolen'",
+      "url": "https://www.security.nl/posting/967183/Roompot+getroffen+door+datalek%3A+%27Persoonlijke+gegevens+gasten+gestolen%27"
+    },
+    {
+      "name": "Landal",
+      "title": "Informatie over een data-incident bij Roompot, nu onderdeel van Landal",
+      "url": "https://news.landal.com/informatie-over-een-data-incident-bij-roompot-nu-onderdeel-van-landal"
+    }
+  ],
+  "published": "2026-12-23T10:25:36+00:00",
+  "model": "redactie",
+  "ig_title": "Datalek bij Roompot",
+  "ig_highlight": "Roompot",
+  "linkedin_tekst": "Op vakantie geweest bij Roompot tussen 2022 en 2025? Dan liggen je naam, adres en verblijfsgegevens mogelijk bij criminelen.\n\nAanvallers hackten een IT-partner van Roompot en stalen bestanden uit oude boekingssystemen. Roompot waarschuwt voor nepberichten over terugbetalingen. Alle details:",
+  "linkedin": true,
+  "instagram": true
+}
