@@ -54,7 +54,15 @@
     "Sansec"
   ],
   "image_query": "online shopping credit card",
-  "image": null,
+  "image": {
+    "id": 5463567,
+    "file": "hackers-stelen-creditcardgegevens-via-gehackte-scripts-op-webwinkels-digicert-en-barnes-noble.jpg",
+    "alt": "Hackers stelen creditcardgegevens via gehackte scripts op webwinkels van DigiCert en Barnes & Noble",
+    "credit": "JoshuaWoroniecki",
+    "credit_url": "https://pixabay.com/users/JoshuaWoroniecki-12734309/",
+    "page_url": "https://pixabay.com/photos/cyber-monday-purchase-online-5463567/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
