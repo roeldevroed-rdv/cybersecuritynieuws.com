@@ -48,7 +48,15 @@
     "Roompot phishing"
   ],
   "image_query": "holiday park cottages forest",
-  "image": null,
+  "image": {
+    "id": 3427393,
+    "file": "datalek-roompot-gegevens-gasten-2022-2025-gestolen-via-it-partner.jpg",
+    "alt": "Datalek bij Roompot: gegevens van gasten uit 2022 tot 2025 gestolen via IT-partner",
+    "credit": "MabelAmber",
+    "credit_url": "https://pixabay.com/users/MabelAmber-1377835/",
+    "page_url": "https://pixabay.com/photos/cabin-wood-wooden-cabin-cottage-3427393/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

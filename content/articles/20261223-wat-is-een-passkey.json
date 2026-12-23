@@ -61,7 +61,15 @@
     "passkey veilig"
   ],
   "image_query": "fingerprint phone unlock",
-  "image": null,
+  "image": {
+    "id": 4562985,
+    "file": "wat-is-een-passkey.jpg",
+    "alt": "Wat is een passkey en hoe stel je het in? Inloggen zonder wachtwoord",
+    "credit": "geralt",
+    "credit_url": "https://pixabay.com/users/geralt-9301/",
+    "page_url": "https://pixabay.com/photos/smartphone-finger-fingerprint-4562985/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
