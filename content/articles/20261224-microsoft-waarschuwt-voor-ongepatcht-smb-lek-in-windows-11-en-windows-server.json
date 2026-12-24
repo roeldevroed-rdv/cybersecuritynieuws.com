@@ -50,7 +50,15 @@
     "AES-GMAC"
   ],
   "image_query": "network server",
-  "image": null,
+  "image": {
+    "id": 3297900,
+    "file": "microsoft-waarschuwt-voor-ongepatcht-smb-lek-in-windows-11-en-windows-server.jpg",
+    "alt": "Microsoft waarschuwt voor ongepatcht SMB-lek in Windows 11 en Windows Server",
+    "credit": "lrobertson",
+    "credit_url": "https://pixabay.com/users/lrobertson-4015653/",
+    "page_url": "https://pixabay.com/photos/switch-technology-industry-server-3297900/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": true,
   "patch_available": false,
