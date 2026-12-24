@@ -48,7 +48,15 @@
     "MongoDB update"
   ],
   "image_query": "server database",
-  "image": null,
+  "image": {
+    "id": 4373407,
+    "file": "kritiek-lek-mongodb-ops-manager-laat-aanvallers-beheerderswachtwoord-resetten.jpg",
+    "alt": "Kritiek lek in MongoDB Ops Manager laat aanvallers het beheerderswachtwoord resetten",
+    "credit": "Tumisu",
+    "credit_url": "https://pixabay.com/users/Tumisu-148124/",
+    "page_url": "https://pixabay.com/photos/cloud-computing-technology-network-4373407/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,

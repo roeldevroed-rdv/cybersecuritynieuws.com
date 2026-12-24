@@ -47,7 +47,15 @@
     "Have I Been Pwned"
   ],
   "image_query": "power tools",
-  "image": null,
+  "image": {
+    "id": 8028375,
+    "file": "datalek-stanley-black-decker-gegevens-46-miljoen-klanten-online-gezet.jpg",
+    "alt": "Datalek bij Stanley Black & Decker: gegevens van 4,6 miljoen klanten online gezet",
+    "credit": "neelam279",
+    "credit_url": "https://pixabay.com/users/neelam279-9820894/",
+    "page_url": "https://pixabay.com/photos/cutting-granite-stones-bending-work-8028375/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
