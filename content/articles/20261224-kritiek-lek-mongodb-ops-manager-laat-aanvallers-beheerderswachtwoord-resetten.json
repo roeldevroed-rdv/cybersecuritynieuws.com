@@ -1,0 +1,74 @@
+{
+  "id": "20261224-kritiek-lek-mongodb-ops-manager-laat-aanvallers-beheerderswachtwoord-resetten",
+  "slug": "kritiek-lek-mongodb-ops-manager-laat-aanvallers-beheerderswachtwoord-resetten",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Kritiek lek in MongoDB Ops Manager laat aanvallers het beheerderswachtwoord resetten",
+  "tldr": "Een kritiek lek in MongoDB Ops Manager (CVE-2026-155101) laat aanvallers zonder inloggegevens het wachtwoord van elke lokale gebruiker resetten, ook van de Global Owner. Dat werkt als zelfregistratie aanstaat, wat standaard zo is. Update naar Ops Manager 8.0.29 of 9.0.3, of zet zelfregistratie uit.",
+  "meta_description": "Kritiek lek in MongoDB Ops Manager (CVE-2026-155101): aanvallers resetten het beheerderswachtwoord. Update naar 8.0.29 of 9.0.3 of zet zelfregistratie uit.",
+  "body": "MongoDB waarschuwt voor een kritiek lek in Ops Manager, het platform waarmee organisaties hun eigen MongoDB-databases installeren, bewaken, back-uppen en opschalen. Via het lek, CVE-2026-155101, kan een aanvaller zonder inloggegevens het wachtwoord van elke lokale gebruiker overschrijven, inclusief de Global Owner met volledige beheerrechten. Dat meldt [BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/) op basis van [de waarschuwing van MongoDB](https://www.mongodb.com/resources/products/alerts).\n\n## Hoe werkt de aanval?\n\nHet probleem zit in hoe de wachtwoordreset omgaat met hoofdletters en kleine letters in Unicode. Een aanvaller registreert een account waarvan de gebruikersnaam op die van een bestaande beheerder lijkt, op het verschil in hoofd- en kleine letters na. Met de resetcode van dat eigen account kan hij vervolgens het wachtwoord van het echte account overschrijven.\n\nDat lukt alleen als zelfregistratie aanstaat, maar dat is de standaardinstelling. Met een overgenomen Global Owner-account heeft de aanvaller volledige controle over de beheeromgeving: hij kan gegevens van alle organisaties en projecten inzien en wijzigen, en de echte beheerders buitensluiten.\n\n## Welke versies zijn kwetsbaar?\n\nKwetsbaar zijn Ops Manager 8.0.0 tot en met 8.0.28 en 9.0.0 tot en met 9.0.2. MongoDB heeft het lek gedicht in versie 8.0.29 en 9.0.3. Volgens BleepingComputer wordt het lek nog niet actief misbruikt. Wel zijn MongoDB-servers eerder het doelwit geweest van geautomatiseerde afpersingsaanvallen, en werd een jaar geleden het lek MongoBleed (CVE-2025-14847) misbruikt om gegevens te stelen.\n\nHet gaat om software die bedrijven zelf beheren, niet om de clouddienst MongoDB Atlas. Voor thuisgebruikers is er geen actie nodig. Volgens BleepingComputer telt zoekmachine Shodan ruim 157.000 MongoDB-servers die vanaf internet bereikbaar zijn; hoeveel daarvan Ops Manager draaien, is niet bekend. Organisaties die Ops Manager gebruiken, doen er goed aan snel te updaten: een overgenomen beheeromgeving geeft toegang tot alle databases die erachter zitten. Lees ook waarom [ransomwarebendes](/artikel/wat-is-ransomware/) juist op dit soort beheersystemen mikken.",
+  "actions": [
+    "Update MongoDB Ops Manager naar 8.0.29 of 9.0.3.",
+    "Kun je niet direct updaten? Zet zelfregistratie uit met mms.user.invitationOnly=true in het configuratiebestand.",
+    "Maak de beheerconsole alleen bereikbaar via VPN of het interne netwerk.",
+    "Controleer de logs op nieuwe accounts die op bestaande beheerders lijken en op onverwachte wachtwoordresets."
+  ],
+  "faq": [
+    {
+      "q": "Wat is CVE-2026-155101?",
+      "a": "Een kritiek lek in MongoDB Ops Manager waarmee een aanvaller zonder inloggegevens het wachtwoord van elke lokale gebruiker kan resetten, ook van de Global Owner."
+    },
+    {
+      "q": "Welke versie van Ops Manager moet ik installeren?",
+      "a": "Versie 8.0.29 of 9.0.3. Kwetsbaar zijn 8.0.0 tot en met 8.0.28 en 9.0.0 tot en met 9.0.2."
+    },
+    {
+      "q": "Wordt het lek al misbruikt?",
+      "a": "Volgens BleepingComputer nog niet, maar MongoDB-servers zijn eerder vaak aangevallen."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "MongoDB Ops Manager lek",
+    "CVE-2026-155101",
+    "MongoDB kwetsbaarheid",
+    "MongoDB update"
+  ],
+  "image_query": "server database",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-155101"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+    },
+    {
+      "name": "MongoDB",
+      "title": "Security alerts",
+      "url": "https://www.mongodb.com/resources/products/alerts"
+    }
+  ],
+  "published": "2026-12-24T10:25:28+00:00",
+  "model": "redactie"
+}

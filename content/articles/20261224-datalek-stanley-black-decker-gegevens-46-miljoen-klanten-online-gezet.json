@@ -1,0 +1,71 @@
+{
+  "id": "20261224-datalek-stanley-black-decker-gegevens-46-miljoen-klanten-online-gezet",
+  "slug": "datalek-stanley-black-decker-gegevens-46-miljoen-klanten-online-gezet",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalek bij Stanley Black & Decker: gegevens van 4,6 miljoen klanten online gezet",
+  "tldr": "Criminelen hebben gegevens van 4,6 miljoen klanten van Stanley Black & Decker, het moederbedrijf van DeWalt, Black+Decker en Craftsman, online gezet. Het gaat om namen, telefoonnummers, adressen en aankoopinformatie. De e-mailadressen staan nu in Have I Been Pwned, zodat je kunt checken of jij erbij zit.",
+  "meta_description": "Datalek Stanley Black & Decker (DeWalt, Black+Decker): gegevens van 4,6 miljoen klanten online. Check in Have I Been Pwned of je erbij zit en let op phishing.",
+  "body": "Persoonsgegevens van 4,6 miljoen klanten van gereedschapsfabrikant Stanley Black & Decker zijn op internet gezet, meldt [Security.NL](https://www.security.nl/posting/967343/Data+4%2C6+miljoen+klanten+Stanley+Black+%26+Decker+gelekt+op+internet). Stanley Black & Decker is het moederbedrijf van onder meer DeWalt, Black+Decker en Craftsman. De gegevens zijn gestolen door een ransomwaregroep die zich Redwire noemt.\n\n## Welke gegevens zijn gelekt?\n\nHet gaat om namen, e-mailadressen, telefoonnummers, adresgegevens en informatie over productaankopen. De gegevens zouden afkomstig zijn uit Zendesk, het klantenserviceplatform dat Stanley Black & Decker gebruikt. Dat is niet bevestigd door het bedrijf zelf. Slachtoffers kregen daarna e-mails die van de criminelen zouden komen, met een link naar de gestolen en gepubliceerde gegevens.\n\nDe 4,6 miljoen e-mailadressen zijn toegevoegd aan [Have I Been Pwned](https://haveibeenpwned.com/Breach/StanleyBlackAndDecker). Volgens die dienst stond 71 procent van de adressen al in een eerder datalek. Hoeveel Nederlandse of Belgische klanten erbij zitten, is niet bekend. Het is opnieuw een datalek via een klantenserviceplatform: eerder dit jaar zagen we vaker dat criminelen niet het bedrijf zelf aanvallen, maar een systeem van een leverancier waar klantgegevens in staan.\n\n## Wat betekent dit voor jou?\n\nHeb je ooit gereedschap van DeWalt, Black+Decker of Stanley geregistreerd of contact gehad met de klantenservice, check dan of je e-mailadres erbij zit. Wachtwoorden zitten voor zover bekend niet in de gelekte gegevens. Het grootste risico is phishing: criminelen weten welk product je hebt gekocht en kunnen je benaderen met een nepmail over garantie, een terugroepactie of een 'cadeau' voor geregistreerde klanten.\n\nKlik niet op links in zulke berichten en open ook niet de link naar de gestolen gegevens die sommige slachtoffers kregen: dat kan een val zijn. Krijg je een mail over je gereedschap en twijfel je? Ga dan zelf naar de officiële website van het merk in plaats van op een link te klikken. Lees in onze gids [hoe je checkt of je gegevens gelekt zijn](/artikel/wachtwoord-gelekt-checken/), [wat je doet na een datalek](/artikel/datalek-wat-nu/) en hoe je [phishing herkent](/artikel/wat-is-phishing/).",
+  "actions": [
+    "Check op Have I Been Pwned of je e-mailadres in het datalek zit.",
+    "Wees alert op mails over garantie, terugroepacties of cadeaus voor DeWalt-, Stanley- of Black+Decker-producten.",
+    "Klik niet op links in onverwachte berichten en open de link naar 'gelekte gegevens' niet.",
+    "Gebruik je ergens hetzelfde wachtwoord? Verander het en zet tweestapsverificatie aan."
+  ],
+  "faq": [
+    {
+      "q": "Welke merken horen bij Stanley Black & Decker?",
+      "a": "Onder meer DeWalt, Black+Decker, Stanley en Craftsman."
+    },
+    {
+      "q": "Hoe weet ik of mijn gegevens zijn gelekt?",
+      "a": "Vul je e-mailadres in op Have I Been Pwned. Daar staan de 4,6 miljoen gelekte adressen in."
+    },
+    {
+      "q": "Zijn er wachtwoorden gelekt?",
+      "a": "Voor zover bekend niet. Het gaat om namen, contactgegevens, adressen en aankoopinformatie."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Retail"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "datalek Stanley Black & Decker",
+    "DeWalt datalek",
+    "Black+Decker datalek",
+    "Have I Been Pwned"
+  ],
+  "image_query": "power tools",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Data 4,6 miljoen klanten Stanley Black & Decker gelekt op internet",
+      "url": "https://www.security.nl/posting/967343/Data+4%2C6+miljoen+klanten+Stanley+Black+%26+Decker+gelekt+op+internet"
+    },
+    {
+      "name": "Have I Been Pwned",
+      "title": "Stanley Black & Decker",
+      "url": "https://haveibeenpwned.com/Breach/StanleyBlackAndDecker"
+    }
+  ],
+  "published": "2026-12-24T10:25:28+00:00",
+  "model": "redactie"
+}
