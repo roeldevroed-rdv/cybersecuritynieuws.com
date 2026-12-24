@@ -49,7 +49,15 @@
     "Samsung mail datalek"
   ],
   "image_query": "smartphone",
-  "image": null,
+  "image": {
+    "id": 1869510,
+    "file": "samsung-waarschuwt-voor-datalek-bij-preorders-galaxy-s25.jpg",
+    "alt": "Samsung waarschuwt Nederlandse klanten voor datalek bij pre-orders van Galaxy S25",
+    "credit": "Pexels",
+    "credit_url": "https://pixabay.com/users/Pexels-2286921/",
+    "page_url": "https://pixabay.com/photos/phone-android-apps-world-map-1869510/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
