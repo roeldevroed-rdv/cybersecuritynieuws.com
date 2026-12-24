@@ -1,0 +1,81 @@
+{
+  "id": "20261224-samsung-waarschuwt-voor-datalek-bij-preorders-galaxy-s25",
+  "slug": "samsung-waarschuwt-voor-datalek-bij-preorders-galaxy-s25",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Samsung waarschuwt Nederlandse klanten voor datalek bij pre-orders van Galaxy S25",
+  "tldr": "Samsung Electronics Benelux mailt klanten die bijna twee jaar geleden een Galaxy S25 vooruitbestelden: door een hack bij een externe dienstverlener zijn mogelijk naam, e-mailadres, adres en betaalmethode gelekt, plus welke telefoon ze kochten en inruilden. Betaalgegevens zijn volgens Samsung niet buitgemaakt. Let op nepberichten over je bestelling of inruil.",
+  "meta_description": "Samsung mailt klanten over een datalek bij pre-orders van de Galaxy S25: naam, adres en gekochte telefoon mogelijk gelekt. Zo herken je nepberichten erover.",
+  "body": "Samsung Electronics Benelux waarschuwt Nederlandse klanten voor een mogelijk datalek, melden [Tweakers](https://tweakers.net/nieuws/255916/data-preorders-galaxy-s25-liggen-op-straat-na-hack-it-dienstverlener-samsung.html) en [Telecompaper](https://www.telecompaper.com/nieuws/samsung-waarschuwt-voor-datalek-bij-preorders-van-s25--1592870). Het bedrijf mailde klanten die bijna twee jaar geleden een Galaxy S25 vooruitbestelden. De gegevens zijn vermoedelijk buitgemaakt bij een hack bij een externe dienstverlener van Samsung.\n\n## Welke gegevens zijn mogelijk gelekt?\n\nVolgens de mail gaat het om naam, e-mailadres, huisadres en de gekozen betaalmethode. Ook is te zien welke telefoon iemand kocht en welk toestel hij of zij inruilde. Betaalgegevens, zoals rekening- of creditcardnummers, zijn volgens Samsung niet buitgemaakt. Om welke dienstverlener het gaat en hoeveel klanten getroffen zijn, is niet bekendgemaakt.\n\nTechsite [GadgetGear](https://www.gadgetgear.nl/2026/12/analyse-moest-samsung-jouw-inruil-van-toen-nog-bewaren/) vraagt zich af waarom een dienstverlener deze gegevens bijna twee jaar na de pre-orderactie nog bewaarde. Of Samsung daarmee regels heeft overtreden, is niet duidelijk. Dit datalek staat los van het eerdere lek bij reparateur Servilux uit 2023, waarbij ook Samsung-klanten werden getroffen.\n\n## Waar moet je op letten?\n\nMet een naam, adres en de wetenschap welke telefoon je kocht, kunnen oplichters overtuigende nepberichten maken, bijvoorbeeld over je garantie, een inruilpremie, een terugbetaling of een 'probleem met je bestelling'. Klik niet op links in zulke berichten, maar ga zelf naar de website of app van Samsung. Samsung vraagt je niet via een link om betaalgegevens opnieuw in te voeren. Wees ook alert op telefoontjes: oplichters die weten welk toestel je hebt, doen zich makkelijk voor als klantenservice of als koeriersdienst.\n\nJe kunt Samsung vragen welke gegevens het nog van je bewaart en om gegevens te verwijderen die niet meer nodig zijn. Vraag dan ook of dat bij de dienstverleners gebeurt. Lees verder [wat je doet na een datalek](/artikel/datalek-wat-nu/), hoe je [phishing herkent](/artikel/wat-is-phishing/) en wat je doet als je [toch op een phishinglink hebt geklikt](/artikel/phishinglink-geklikt-wat-nu/).",
+  "actions": [
+    "Heb je een Galaxy S25 vooruitbesteld? Check je mail op een bericht van Samsung over het datalek.",
+    "Klik niet op links in berichten over je bestelling, garantie, inruil of terugbetaling; ga zelf naar de site of app van Samsung.",
+    "Vul nooit betaalgegevens in via een link in een onverwacht bericht.",
+    "Vraag Samsung eventueel welke gegevens het nog bewaart en laat overbodige gegevens verwijderen."
+  ],
+  "faq": [
+    {
+      "q": "Welke gegevens zijn gelekt bij Samsung?",
+      "a": "Mogelijk naam, e-mailadres, huisadres, betaalmethode en welke telefoon iemand kocht en inruilde. Betaalgegevens zijn volgens Samsung niet buitgemaakt."
+    },
+    {
+      "q": "Wie zijn getroffen?",
+      "a": "Klanten in Nederland die bijna twee jaar geleden een Galaxy S25 vooruitbestelden. Hoeveel het er zijn, is niet bekend."
+    },
+    {
+      "q": "Hoe is het datalek ontstaan?",
+      "a": "Vermoedelijk door een hack bij een externe dienstverlener van Samsung. Welke dienstverlener het is, is niet bekendgemaakt."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Retail"
+    ],
+    "technologie": [
+      "Android"
+    ]
+  },
+  "keywords": [
+    "Samsung datalek",
+    "Galaxy S25 preorder datalek",
+    "Samsung Benelux datalek",
+    "Samsung mail datalek"
+  ],
+  "image_query": "smartphone",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Tweakers",
+      "title": "Data preorders Galaxy S25 liggen op straat na hack IT-dienstverlener Samsung",
+      "url": "https://tweakers.net/nieuws/255916/data-preorders-galaxy-s25-liggen-op-straat-na-hack-it-dienstverlener-samsung.html"
+    },
+    {
+      "name": "Telecompaper",
+      "title": "Samsung waarschuwt voor datalek bij preorders van S25",
+      "url": "https://www.telecompaper.com/nieuws/samsung-waarschuwt-voor-datalek-bij-preorders-van-s25--1592870"
+    },
+    {
+      "name": "GadgetGear",
+      "title": "Analyse hack: Moest Samsung informatie over jouw S25 inruil bewaren?",
+      "url": "https://www.gadgetgear.nl/2026/12/analyse-moest-samsung-jouw-inruil-van-toen-nog-bewaren/"
+    }
+  ],
+  "published": "2026-12-24T16:24:22+00:00",
+  "model": "redactie",
+  "ig_title": "Datalek bij Samsung",
+  "ig_highlight": "Galaxy S25",
+  "instagram": true
+}
