@@ -1,0 +1,76 @@
+{
+  "id": "20261224-microsoft-waarschuwt-voor-ongepatcht-smb-lek-in-windows-11-en-windows-server",
+  "slug": "microsoft-waarschuwt-voor-ongepatcht-smb-lek-in-windows-11-en-windows-server",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Microsoft waarschuwt voor ongepatcht SMB-lek in Windows 11 en Windows Server",
+  "tldr": "Een lek in SMB-signing in Windows 11 en Windows Server 2022 en 2025 (CVE-2026-126983) laat een aanvaller die netwerkverkeer kan onderscheppen bestanden lezen, wijzigen of verwijderen. Er is nog geen patch en nog geen misbruik, maar de details staan al online. Microsoft noemt tijdelijke maatregelen, zoals SMB-versleuteling.",
+  "meta_description": "Ongepatcht SMB-lek in Windows 11 en Server 2022/2025 (CVE-2026-126983): bestanden lezen of wijzigen via onderschept verkeer. Dit zijn de tijdelijke maatregelen.",
+  "body": "Microsoft waarschuwt voor een lek in de SMB-implementatie van Windows waarvoor nog geen beveiligingsupdate is, meldt [Security.NL](https://www.security.nl/posting/967360/Microsoft+waarschuwt+voor+Windows+SMB-lek%2C+werkt+aan+beveiligingsupdate). Het gaat om CVE-2026-126983 in Windows 11 en Windows Server 2022 en 2025. Microsoft beschrijft het probleem in [advisory ADV260003](https://msrc.microsoft.com/update-guide/vulnerability/ADV260003) en werkt aan een patch, maar wanneer die verschijnt is nog niet bekend.\n\n## Wat kan een aanvaller met dit lek?\n\nSMB (Server Message Block) is het protocol waarmee Windows bestanden en printers via het netwerk deelt. SMB-signing moet voorkomen dat iemand dat verkeer onderweg aanpast. Door het lek kan een aanvaller zonder inloggegevens alle bestanden lezen, aanpassen of verwijderen waar een ingelogde gebruiker toegang toe heeft.\n\nDaar zijn wel voorwaarden aan verbonden. De aanvaller moet het SMB-verkeer kunnen onderscheppen, bijvoorbeeld met een man-in-the-middle-aanval op het netwerk. En het probleem speelt alleen bij SMB-sessies die het AES-GMAC-algoritme voor signing gebruiken. Binnen die sessie kan de aanvaller dan verzoeken en antwoorden vervalsen.\n\nVolgens Microsoft is het lek nog niet misbruikt, maar staan de details al op internet. Dat maakt de kans groter dat aanvallers er snel mee aan de slag gaan. Microsoft heeft geen tijdlijn gegeven voor de update en het is niet bekend of oudere Windows-versies ook kwetsbaar zijn.\n\n## Welke tijdelijke maatregelen zijn er?\n\nMicrosoft noemt drie mitigaties tot de update er is:\n\n- SMB-versleuteling gebruiken;\n- AES-GMAC uitschakelen als signing-algoritme;\n- SMB Multichannel uitschakelen.\n\nElke maatregel kost volgens Microsoft prestaties of functionaliteit, dus test eerst wat het effect is in je eigen omgeving. Voor thuisgebruikers is het risico klein: de aanvaller moet al op hetzelfde netwerk zitten of het verkeer kunnen omleiden. Voor bedrijfsnetwerken met bestandsservers is het verstandig om de mitigaties te overwegen en de update te installeren zodra die uitkomt. Eerder deze maand verscheen het [recordgrote Patch Tuesday-pakket](/artikel/patch-tuesday-december-microsoft-dicht-recordaantal-van-ruim-1500-lekken/); dit lek zit daar nog niet bij.",
+  "actions": [
+    "Lees advisory ADV260003 van Microsoft en controleer of je servers en clients AES-GMAC-signing gebruiken.",
+    "Overweeg SMB-versleuteling, AES-GMAC uitschakelen of SMB Multichannel uitzetten; test eerst de gevolgen.",
+    "Beperk SMB-verkeer tot vertrouwde netwerksegmenten en zet SMB nooit open naar internet.",
+    "Installeer de update zodra Microsoft die uitbrengt."
+  ],
+  "faq": [
+    {
+      "q": "Wat is CVE-2026-126983?",
+      "a": "Een lek in SMB-signing met AES-GMAC in Windows 11 en Windows Server 2022 en 2025. Een aanvaller die SMB-verkeer kan onderscheppen, kan bestanden lezen, wijzigen of verwijderen."
+    },
+    {
+      "q": "Is er al een patch?",
+      "a": "Nee. Microsoft werkt eraan, maar heeft nog geen datum genoemd. Wel zijn er tijdelijke maatregelen."
+    },
+    {
+      "q": "Wordt het lek al misbruikt?",
+      "a": "Volgens Microsoft nog niet, maar de details staan al op internet."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "MKB",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft"
+    ]
+  },
+  "keywords": [
+    "SMB lek Windows",
+    "CVE-2026-126983",
+    "ADV260003",
+    "Windows Server SMB signing",
+    "AES-GMAC"
+  ],
+  "image_query": "network server",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": true,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-126983"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Microsoft waarschuwt voor Windows SMB-lek, werkt aan beveiligingsupdate",
+      "url": "https://www.security.nl/posting/967360/Microsoft+waarschuwt+voor+Windows+SMB-lek%2C+werkt+aan+beveiligingsupdate"
+    },
+    {
+      "name": "Microsoft",
+      "title": "ADV260003",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003"
+    }
+  ],
+  "published": "2026-12-24T12:24:22+00:00",
+  "model": "redactie"
+}
