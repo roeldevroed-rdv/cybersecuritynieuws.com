@@ -49,7 +49,15 @@
     "Albert Heijn cadeaukaart"
   ],
   "image_query": "gift card",
-  "image": null,
+  "image": {
+    "id": 6727181,
+    "file": "cadeaukaarten-bol-hema-albert-heijn-langer-geldig-na-hack-intersolve.jpg",
+    "alt": "Cadeaukaarten van bol, HEMA en Albert Heijn blijven langer geldig na hack bij Intersolve",
+    "credit": "Ri_Ya",
+    "credit_url": "https://pixabay.com/users/Ri_Ya-12911237/",
+    "page_url": "https://pixabay.com/photos/thank-you-thank-you-card-greeting-6727181/",
+    "provider": "Pixabay"
+  },
   "severity": "laag",
   "zero_day": false,
   "patch_available": false,

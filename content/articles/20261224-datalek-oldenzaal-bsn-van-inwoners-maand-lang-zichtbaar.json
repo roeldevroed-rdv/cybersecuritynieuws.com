@@ -49,7 +49,15 @@
     "burgerservicenummer datalek"
   ],
   "image_query": "city hall netherlands",
-  "image": null,
+  "image": {
+    "id": 2251327,
+    "file": "datalek-oldenzaal-bsn-van-inwoners-maand-lang-zichtbaar.jpg",
+    "alt": "Datalek bij gemeente Oldenzaal: BSN van inwoners een maand lang zichtbaar voor anderen",
+    "credit": "michaelmep",
+    "credit_url": "https://pixabay.com/users/michaelmep-3162049/",
+    "page_url": "https://pixabay.com/photos/rotterdam-town-house-town-hall-dome-2251327/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
