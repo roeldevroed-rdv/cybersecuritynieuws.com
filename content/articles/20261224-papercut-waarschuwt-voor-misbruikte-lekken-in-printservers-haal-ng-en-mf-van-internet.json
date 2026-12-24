@@ -1,0 +1,70 @@
+{
+  "id": "20261224-papercut-waarschuwt-voor-misbruikte-lekken-in-printservers-haal-ng-en-mf-van-internet",
+  "slug": "papercut-waarschuwt-voor-misbruikte-lekken-in-printservers-haal-ng-en-mf-van-internet",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "PaperCut waarschuwt voor misbruikte lekken in printservers: haal NG en MF van internet",
+  "tldr": "Aanvallers misbruiken lekken in internetgerichte PaperCut NG- en MF-printservers, volgens PaperCut met hulp van AI. Updates naar 26.0.8 en 25.0.15 komen op 28 december. Tot die tijd adviseert PaperCut om de servers van internet af te halen en te controleren op sporen van een inbraak.",
+  "meta_description": "PaperCut NG en MF aangevallen via ongepatchte lekken. Updates komen 28 december; haal de printservers tot dan van internet en zoek naar sporen van inbraak.",
+  "body": "Aanvallers misbruiken lekken in PaperCut NG en PaperCut MF, printbeheersoftware die veel wordt gebruikt op scholen, bij gemeenten en in het bedrijfsleven. Dat meldt [BleepingComputer](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/) op basis van een waarschuwing die PaperCut op 24 december publiceerde. Volgens PaperCut gaat het om gerichte aanvallen op servers die vanaf internet bereikbaar zijn, waarbij aanvallers met AI-hulpmiddelen ingewikkelde ketens van kwetsbaarheden misbruiken.\n\n## Wanneer komt er een update?\n\nPaperCut brengt op 28 december om 23:00 UTC de versies 26.0.8 en 25.0.15 uit, die de misbruikte lekken dichten. De recente versies 26.0.7 en 25.0.14 zijn in elk geval kwetsbaar. Versie 24 en ouder krijgen geen oplossing: wie die nog gebruikt, moet zo snel mogelijk overstappen op een nieuwere versie. De updates zijn te installeren via de functie 'check for upgrades' in de software.\n\nPaperCut heeft geen technische details en geen CVE-nummers gedeeld. Het bedrijf kondigt de update vooraf aan, omdat aanvallers patches volgens PaperCut binnen 24 tot 48 uur na verschijnen analyseren en er aanvallen mee bouwen. Beheerders moeten dus klaarstaan om direct te updaten. Volgens PaperCut is het de tweede golf aanvallen met AI-hulp op zijn klanten in korte tijd. De lekken werden onder meer gemeld door AI-bedrijf Anthropic.\n\n## Wat moet je nu doen?\n\nTot de update er is, adviseert PaperCut om PaperCut NG- en MF-servers volledig af te sluiten van internet, ook al kan dat tijdens de feestdagen het werk verstoren. Controleer daarnaast op sporen van een inbraak, zoals onbekende beheerdersaccounts, onverwachte wijzigingen in rechten of instellingen, onbekende pluginbestanden, ontbrekende of aangepaste logbestanden, onverklaarbare herstarts en verdachte uitgaande verbindingen. Bij een vermoedelijke inbraak moet de server volgens PaperCut volledig opnieuw worden opgebouwd vanuit een schone back-up.\n\nPaperCut Hive, Pocket, Mobility Print en Print Deploy zijn niet getroffen. Printservers zijn een geliefd doelwit omdat ze vaak brede rechten in het netwerk hebben; eerder gebruikten [ransomwarebendes](/artikel/wat-is-ransomware/) lekken in PaperCut om binnen te komen. Ook bij [Ivanti](/artikel/ivanti-haalt-itsm-cloud-van-alle-klanten-offline-na-aanval/) speelde onlangs een aanval waarbij AI een rol zou hebben gespeeld.",
+  "actions": [
+    "Sluit PaperCut NG- en MF-servers af van internet tot de update er is.",
+    "Controleer op onbekende beheerdersaccounts, gewijzigde rechten, onbekende plugins en verdachte uitgaande verbindingen.",
+    "Installeer op of na 28 december direct versie 26.0.8 of 25.0.15 via 'check for upgrades'.",
+    "Gebruik je versie 24 of ouder? Plan een upgrade naar een ondersteunde versie.",
+    "Vermoed je een inbraak? Bouw de server opnieuw op vanuit een schone back-up."
+  ],
+  "faq": [
+    {
+      "q": "Welke versies van PaperCut zijn kwetsbaar?",
+      "a": "In elk geval 26.0.7 en 25.0.14 van PaperCut NG en MF. Versie 24 en ouder krijgen geen oplossing."
+    },
+    {
+      "q": "Wanneer komt de update?",
+      "a": "Op 28 december om 23:00 UTC brengt PaperCut versie 26.0.8 en 25.0.15 uit."
+    },
+    {
+      "q": "Zijn PaperCut Hive en Mobility Print ook getroffen?",
+      "a": "Nee. Volgens PaperCut zijn Hive, Pocket, Mobility Print en Print Deploy niet getroffen."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "MKB",
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Onderwijs",
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "PaperCut lek",
+    "PaperCut NG MF zero-day",
+    "PaperCut update 26.0.8",
+    "printserver aanval"
+  ],
+  "image_query": "office printer",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": true,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+    }
+  ],
+  "published": "2026-12-24T14:24:21+00:00",
+  "model": "redactie"
+}
