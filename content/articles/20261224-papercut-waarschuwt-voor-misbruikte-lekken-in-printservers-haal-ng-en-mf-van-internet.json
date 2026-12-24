@@ -51,7 +51,15 @@
     "printserver aanval"
   ],
   "image_query": "office printer",
-  "image": null,
+  "image": {
+    "id": 933098,
+    "file": "papercut-waarschuwt-voor-misbruikte-lekken-in-printservers-haal-ng-en-mf-van-internet.jpg",
+    "alt": "PaperCut waarschuwt voor misbruikte lekken in printservers: haal NG en MF van internet",
+    "credit": "tookapic",
+    "credit_url": "https://pixabay.com/users/tookapic-1386459/",
+    "page_url": "https://pixabay.com/photos/printer-ink-toner-technology-print-933098/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": true,
   "patch_available": false,
