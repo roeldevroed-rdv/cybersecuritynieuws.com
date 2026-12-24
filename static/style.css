@@ -628,3 +628,7 @@ main { padding: 24px 0 64px; min-height: 60vh; }
 .topic-more__list a { font-weight: 600; text-decoration: none; }
 .topic-more__list a:hover { text-decoration: underline; }
 .topic-more__list time { display: block; margin-top: 2px; }
+
+/* Laatste updates op de voorpagina */
+.panel--updates .update-note { display: block; color: var(--muted, #5b6472); margin-top: 2px; line-height: 1.35; }
+.panel--updates .update-note::before { content: "Update: "; font-weight: 600; color: var(--accent, #0a8dff); }

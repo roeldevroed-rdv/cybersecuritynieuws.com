@@ -1,0 +1,73 @@
+{
+  "id": "20261224-datalek-oldenzaal-bsn-van-inwoners-maand-lang-zichtbaar",
+  "slug": "datalek-oldenzaal-bsn-van-inwoners-maand-lang-zichtbaar",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalek bij gemeente Oldenzaal: BSN van inwoners een maand lang zichtbaar voor anderen",
+  "tldr": "Bij de gemeente Oldenzaal waren namen, geslacht, geboortedata en burgerservicenummers (BSN) van inwoners een maand lang zichtbaar voor anderen door een fout bij het aanpassen van een digitaal systeem. Volgens de gemeente zijn er geen aanwijzingen voor misbruik, maar dat is niet uit te sluiten. Een nieuw BSN aanvragen is niet nodig; wees wel alert op misbruik.",
+  "meta_description": "Datalek bij gemeente Oldenzaal: naam, geboortedatum en BSN van inwoners waren een maand zichtbaar. Een nieuw BSN is niet nodig. Hierop moet je letten.",
+  "body": "Bij de gemeente Oldenzaal waren persoonsgegevens van inwoners een maand lang zichtbaar voor anderen, meldt [Security.NL](https://www.security.nl/posting/967315/Datalek+Oldenzaal+raakt+burgerservicenummers+duizenden+inwoners) op basis van een [bericht van de gemeente](https://www.oldenzaal.nl/gemeente-oldenzaal-waarschuwt-inwoners-na-datalek). Het gaat om namen, geslacht, geboortedata en burgerservicenummers (BSN). Volgens Security.NL gaat het om duizenden inwoners.\n\n## Hoe kon dit gebeuren?\n\nHet datalek ontstond door 'een fout bij het aanpassen van een digitaal systeem'. Meer details heeft de gemeente niet gegeven. Het gaat dus, voor zover bekend, niet om een hack: de gegevens stonden door een interne fout open voor mensen die er geen toegang toe hadden. Wie de gegevens heeft kunnen zien en of iemand ze heeft opgeslagen, is niet bekendgemaakt. Na de ontdekking is de toegang tot de gegevens afgesloten. Het lek is gemeld bij de Autoriteit Persoonsgegevens en de gemeente onderzoekt hoe ze herhaling kan voorkomen.\n\n'We hebben op dit moment geen aanwijzingen dat iemand de gegevens heeft misbruikt. We kunnen dit helaas niet helemaal uitsluiten', aldus de gemeente.\n\n## Moet ik een nieuw BSN aanvragen?\n\nNee. Volgens de gemeente hoeven getroffen inwoners geen nieuw burgerservicenummer aan te vragen. Wel is het belangrijk alert te blijven op misbruik. Met een naam, geboortedatum en BSN kunnen oplichters overtuigender phishing sturen, bijvoorbeeld een mail of sms die van de gemeente, de Belastingdienst of je zorgverzekeraar lijkt te komen. In zeldzame gevallen worden zulke gegevens gebruikt voor identiteitsfraude, bijvoorbeeld om een abonnement of lening op iemands naam af te sluiten.\n\nLet daarom extra op berichten die je naam, geboortedatum of BSN noemen om betrouwbaar over te komen. Een overheidsinstantie vraagt nooit via een link in een mail of sms om je BSN of bankgegevens. Twijfel je over een bericht van de gemeente, bel dan zelf het algemene nummer van de gemeente.\n\nLees in onze gids [wat je doet na een datalek](/artikel/datalek-wat-nu/), hoe je een [nepmail van de Belastingdienst herkent](/artikel/nepmail-belastingdienst-herkennen/) en wat je kunt doen bij [identiteitsfraude](/artikel/identiteitsfraude-wat-te-doen/).",
+  "actions": [
+    "Woon je in Oldenzaal? Lees de brief of mail van de gemeente over het datalek.",
+    "Een nieuw BSN aanvragen is niet nodig.",
+    "Wees extra alert op mails, sms'jes en telefoontjes die je BSN of persoonsgegevens noemen.",
+    "Geef je BSN nooit door via een link of aan iemand die je onverwacht belt.",
+    "Merk je misbruik van je gegevens, neem dan contact op met de gemeente en het Centraal Meldpunt Identiteitsfraude."
+  ],
+  "faq": [
+    {
+      "q": "Welke gegevens waren zichtbaar bij het datalek in Oldenzaal?",
+      "a": "Namen, geslacht, geboortedata en burgerservicenummers (BSN) van inwoners, een maand lang."
+    },
+    {
+      "q": "Moet ik een nieuw BSN aanvragen?",
+      "a": "Nee, volgens de gemeente is dat niet nodig. Blijf wel alert op mogelijk misbruik van je gegevens."
+    },
+    {
+      "q": "Zijn de gegevens misbruikt?",
+      "a": "De gemeente heeft daar geen aanwijzingen voor, maar kan het niet helemaal uitsluiten."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "datalek Oldenzaal",
+    "gemeente Oldenzaal BSN",
+    "BSN gelekt",
+    "datalek gemeente",
+    "burgerservicenummer datalek"
+  ],
+  "image_query": "city hall netherlands",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Datalek Oldenzaal raakt burgerservicenummers duizenden inwoners",
+      "url": "https://www.security.nl/posting/967315/Datalek+Oldenzaal+raakt+burgerservicenummers+duizenden+inwoners"
+    },
+    {
+      "name": "Gemeente Oldenzaal",
+      "title": "Gemeente Oldenzaal waarschuwt inwoners na datalek",
+      "url": "https://www.oldenzaal.nl/gemeente-oldenzaal-waarschuwt-inwoners-na-datalek"
+    }
+  ],
+  "published": "2026-12-24T08:25:17+00:00",
+  "model": "redactie"
+}

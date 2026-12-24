@@ -110,6 +110,17 @@
         {% endif %}
       </section>
 
+      {% if updates %}
+      <section class="panel panel--updates" aria-labelledby="upd-h">
+        <h2 class="panel__title" id="upd-h">Laatste updates</h2>
+        <ul class="plain-list">
+          {% for a in updates %}
+          <li><a href="{{ a.url }}">{{ a.title }}</a><span class="small update-note">{{ a.update_note }}</span><time data-ago class="small muted" datetime="{{ a.updated }}">{{ a.updated_dt|ago }}</time></li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% endif %}
+
       {% if true %}
       <section class="panel panel--newsletter" aria-labelledby="nb-h">
         <h2 class="panel__title" id="nb-h">Elke maand in je inbox</h2>

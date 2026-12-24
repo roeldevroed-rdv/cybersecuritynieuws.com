@@ -348,8 +348,13 @@ def build(config: dict) -> None:
     shown = {id(a) for a in items} | {id(hero)}
     nl = [a for a in arts if {"Nederland", "België"} & set(a["labels"].get("regio", [])) and id(a) not in shown]
     exploited_home = [a for a in exploited if id(a) not in shown] or exploited
+    # Recent bijgewerkte berichten (vervolgnieuws dat als update in een bestaand artikel staat)
+    grens = datetime.now(timezone.utc) - timedelta(days=7)
+    updates = sorted((a for a in arts if a.get("updated_dt") and a["updated_dt"] > grens
+                      and a["updated_dt"] - a["dt"] > timedelta(hours=2) and a.get("update_note")),
+                     key=lambda a: a["updated_dt"], reverse=True)[:5]
     site.page("/", "home.html", hero=hero, items=items, nl_items=nl[:5], exploited=exploited_home[:5],
-              more=len(rest) > 10)
+              more=len(rest) > 10, updates=updates)
     if len(rest) > 10:
         site.listing("/nieuws/", "Al het nieuws", arts)
 

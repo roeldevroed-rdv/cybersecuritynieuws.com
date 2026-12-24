@@ -1,0 +1,78 @@
+{
+  "id": "20261224-cadeaukaarten-bol-hema-albert-heijn-langer-geldig-na-hack-intersolve",
+  "slug": "cadeaukaarten-bol-hema-albert-heijn-langer-geldig-na-hack-intersolve",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Cadeaukaarten van bol, HEMA en Albert Heijn blijven langer geldig na hack bij Intersolve",
+  "tldr": "Bol, HEMA en Albert Heijn verlengen de geldigheid van cadeaukaarten die klanten door de hack bij Intersolve niet konden gebruiken. Cadeaukaarten van Rituals en de VVV hebben geen vervaldatum. Je hoeft er zelf niets voor te doen: een bericht dat vraagt om je tegoed via een link te verlengen, is oplichting.",
+  "meta_description": "Cadeaukaart van bol, HEMA of Albert Heijn verlopen door de hack bij Intersolve? De geldigheid wordt verlengd. Je hoeft niets te doen; let op nepberichten.",
+  "body": "Bol, HEMA en Albert Heijn verlengen de geldigheid van hun cadeaukaarten die klanten niet konden verzilveren door de hack bij cadeaukaartenbedrijf Intersolve. Dat melden [Tweakers](https://tweakers.net/nieuws/255906/bol-hema-albert-heijn-verlengen-geldigheid-cadeaukaarten-na-hackaanval.html) en [NU.nl](https://www.nu.nl/economie/6420807/veel-cadeaukaarten-blijven-langer-geldig-na-hack-bij-intersolve.html). Het platform van Intersolve ligt sinds 2 december plat en het bedrijf verwacht pas na de jaarwisseling herstel.\n\n## Wat betekent dit voor jouw cadeaukaart?\n\nHeb je een cadeaukaart van bol, HEMA of Albert Heijn die in de afgelopen weken is verlopen of binnenkort verloopt, dan blijft je tegoed langer geldig. Albert Heijn verlengt de geldigheid volgens [de eigen cadeaukaartpagina](https://www.ah.nl/over-ah/winkelservices/cadeaukaarten) met minstens de periode waarin de kaarten niet te gebruiken waren. Cadeaukaarten van Rituals en de VVV hebben geen vervaldatum, dus daar verandert niets. Bewaar je kaart en eventueel het bonnetje in elk geval goed: zo kun je later aantonen hoeveel tegoed erop stond.\n\nIntersolve verwerkt volgens de NOS ongeveer 80 procent van de Nederlandse cadeaukaarten. Door de hack konden mensen hun kaarten de hele decembermaand niet gebruiken, juist in de drukste periode van het jaar. Ook nieuwe kaarten kopen lukt bij veel winkels nog niet.\n\nAlles over de storing, welke kaarten wel en niet werken en een tijdlijn lees je in ons [hoofdartikel over de hack bij Intersolve](/artikel/cadeaukaarten-van-bol-hema-en-vvv-pas-na-jaarwisseling-weer-te-gebruiken-na-hack-intersolve/).\n\n## Moet ik zelf iets doen?\n\nNee. Je hoeft je kaart niet te registreren en je hoeft nergens gegevens in te vullen. Krijg je toch een mail, sms of WhatsApp-bericht dat vraagt om via een link je tegoed te 'verlengen', 'veilig te stellen' of 'terug te zetten', dan is dat oplichting. Oplichters springen vaak in op nieuws dat veel mensen raakt, en een hack waar miljoenen cadeaukaarten bij betrokken zijn is daar een voorbeeld van. Ze doen zich dan voor als de winkel of als Intersolve en vragen om je kaartnummer, pincode of bankgegevens. Lees in onze gids hoe [oplichting met cadeaukaarten](/artikel/oplichting-cadeaukaart/) werkt en hoe je [sms-phishing herkent](/artikel/sms-phishing-smishing/).",
+  "actions": [
+    "Bewaar je cadeaukaart en het bonnetje, ook als de kaart verlopen lijkt.",
+    "Je hoeft niets te doen: de geldigheid wordt verlengd.",
+    "Klik niet op links in berichten over het verlengen of terugzetten van je tegoed.",
+    "Twijfel je? Kijk op de officiële website van de winkel."
+  ],
+  "faq": [
+    {
+      "q": "Is mijn verlopen cadeaukaart van bol of HEMA nog geldig?",
+      "a": "Ja, bol, HEMA en Albert Heijn verlengen de geldigheid van kaarten die door de hack bij Intersolve niet te gebruiken waren."
+    },
+    {
+      "q": "Moet ik mijn cadeaukaart registreren om de verlenging te krijgen?",
+      "a": "Nee. Je hoeft niets te doen. Een bericht dat vraagt om via een link je tegoed te verlengen, is oplichting."
+    },
+    {
+      "q": "Wanneer werken de cadeaukaarten weer?",
+      "a": "Intersolve verwacht pas na de jaarwisseling herstel van zijn platform."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Retail"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "cadeaukaart verlopen",
+    "cadeaukaart langer geldig",
+    "Intersolve hack",
+    "bol cadeaukaart",
+    "HEMA cadeaukaart",
+    "Albert Heijn cadeaukaart"
+  ],
+  "image_query": "gift card",
+  "image": null,
+  "severity": "laag",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Tweakers",
+      "title": "bol, HEMA, Albert Heijn verlengen geldigheid cadeaukaarten na hackaanval",
+      "url": "https://tweakers.net/nieuws/255906/bol-hema-albert-heijn-verlengen-geldigheid-cadeaukaarten-na-hackaanval.html"
+    },
+    {
+      "name": "NU.nl",
+      "title": "Veel cadeaukaarten blijven langer geldig na hack bij Intersolve",
+      "url": "https://www.nu.nl/economie/6420807/veel-cadeaukaarten-blijven-langer-geldig-na-hack-bij-intersolve.html"
+    },
+    {
+      "name": "Albert Heijn",
+      "title": "Cadeaukaarten",
+      "url": "https://www.ah.nl/over-ah/winkelservices/cadeaukaarten"
+    }
+  ],
+  "published": "2026-12-24T08:25:17+00:00",
+  "model": "redactie"
+}
