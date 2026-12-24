@@ -61,7 +61,15 @@
     "eerste telefoon kind"
   ],
   "image_query": "child tablet",
-  "image": null,
+  "image": {
+    "id": 7832777,
+    "file": "ouderlijk-toezicht-telefoon-kind.jpg",
+    "alt": "Ouderlijk toezicht instellen: zo maak je de telefoon of tablet van je kind veilig",
+    "credit": "Gpop_nl",
+    "credit_url": "https://pixabay.com/users/Gpop_nl-26469207/",
+    "page_url": "https://pixabay.com/photos/children-young-poverty-almajiri-7832777/",
+    "provider": "Pixabay"
+  },
   "severity": "laag",
   "zero_day": false,
   "patch_available": false,
