@@ -49,7 +49,15 @@
     "Serrala hack"
   ],
   "image_query": "insurance documents",
-  "image": null,
+  "image": {
+    "id": 491714,
+    "file": "datalek-serrala-betaalgegevens-achmea-menzis-dela-verzekerden.jpg",
+    "alt": "Datalek bij leverancier Serrala: betaalgegevens van 350.000 klanten Achmea, Menzis en DELA ingezien",
+    "credit": "blickpixel",
+    "credit_url": "https://pixabay.com/users/blickpixel-52945/",
+    "page_url": "https://pixabay.com/photos/health-card-health-wallet-491714/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
