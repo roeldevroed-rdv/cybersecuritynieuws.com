@@ -1,0 +1,82 @@
+{
+  "id": "20261225-backdoor-in-linux-pakket-anacron-van-debian-en-ubuntu-ontdekt",
+  "slug": "backdoor-in-linux-pakket-anacron-van-debian-en-ubuntu-ontdekt",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Backdoor in Linux-pakket anacron van Debian en Ubuntu ontdekt: zo controleer je je systemen",
+  "tldr": "Google heeft een backdoor ontdekt in anacron, een standaardonderdeel van Debian en Ubuntu. Versies 2.3-46 tot en met 2.3-53 kunnen een verborgen bestand met rootrechten uitvoeren. Debian stable en Ubuntu 26.04 LTS zijn niet getroffen; Debian testing, Kali en Ubuntu 26.10 wel. Debian heeft een gerepareerde versie.",
+  "meta_description": "Backdoor in anacron (Debian, Ubuntu 26.10, Kali): versies 2.3-46 t/m 2.3-53 voeren een verborgen bestand uit als root. Zo controleer en herstel je je systemen.",
+  "body": "Onderzoekers van Google hebben een backdoor ontdekt in anacron, een klein programma dat op Linux-systemen periodieke taken uitvoert en standaard meekomt met Debian en Ubuntu. Dat melden onder meer [The Hacker News](https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html) en [SecurityOnline](https://securityonline.info/anacron-backdoor-debian-ubuntu/). Google meldde het probleem op 23 en 24 december aan het beveiligingsteam van Debian en op de mailinglijst oss-security.\n\n## Wat doet de backdoor?\n\nDe kwaadaardige code zat sinds december 2025 in de broncode van anacron, in versies 2.3-46 tot en met 2.3-53. Als er in de map /tmp een bestand staat met een specifieke, verborgen vingerafdruk (SHA-256-hash), voert anacron een stukje code van 4 kilobyte uit met rootrechten, de hoogste rechten op het systeem. De bijbehorende logregels worden onderdrukt, zodat het niet opvalt.\n\nWie de backdoor erin heeft gezet en of hij al is misbruikt, is niet bekend. De zaak is gekoppeld aan CVE-2026-159651. Het lijkt op de eerdere backdoor in xz-utils uit 2024: ook toen werd kwaadaardige code ongemerkt in een veelgebruikt opensourceonderdeel gestopt.\n\n## Welke systemen zijn getroffen?\n\n- **Getroffen:** Debian testing, Kali Linux rolling (versie 2.3-53) en Ubuntu 26.10 (2.3-50ubuntu1).\n- **Niet getroffen:** Debian stable (2.3-43) en Ubuntu 26.04 LTS (2.3-45ubuntu1).\n\nDebian heeft de kwaadaardige code verwijderd en een gerepareerde versie (2.3-53.1) in unstable gezet. Voor Ubuntu was op 24 en 25 december nog geen gerepareerd pakket beschikbaar. Tot die tijd kun je anacron verwijderen; op de meeste systemen voert cron dezelfde taken uit.\n\nExtra opletten geldt voor Kali Linux, dat veel wordt gebruikt door beveiligingsonderzoekers en pentesters en vaak de nieuwste pakketversies draait.\n\nVoor gewone thuisgebruikers met Windows of macOS speelt dit niet. Het gaat om Linux-servers en -werkstations die een recente of testversie van Debian, Ubuntu of Kali draaien. Lees ook waarom [updates zo belangrijk zijn](/artikel/telefoon-computer-gehackt/) en hoe [ransomwarebendes](/artikel/wat-is-ransomware/) zulke zwakke plekken gebruiken.",
+  "actions": [
+    "Controleer de anacron-versie met: dpkg -l anacron.",
+    "Draai je versie 2.3-46 tot en met 2.3-53? Update naar de gerepareerde versie of verwijder anacron tot er een update is.",
+    "Controleer /tmp op onbekende bestanden en kijk of er verdachte processen met rootrechten draaien.",
+    "Volg de beveiligingsmeldingen van Debian en Ubuntu voor een gerepareerd pakket."
+  ],
+  "faq": [
+    {
+      "q": "Welke versies van anacron bevatten de backdoor?",
+      "a": "Versie 2.3-46 tot en met 2.3-53. Debian stable (2.3-43) en Ubuntu 26.04 LTS (2.3-45ubuntu1) zijn niet getroffen."
+    },
+    {
+      "q": "Is de backdoor al misbruikt?",
+      "a": "Dat is niet bekend. Ook is niet bekend wie de code heeft toegevoegd."
+    },
+    {
+      "q": "Wat moet ik doen als ik Ubuntu 26.10 gebruik?",
+      "a": "Er was op 25 december nog geen gerepareerd Ubuntu-pakket. Verwijder anacron tijdelijk of installeer de update zodra Ubuntu die uitbrengt."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "MKB",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": [
+      "Linux",
+      "Open source"
+    ]
+  },
+  "keywords": [
+    "anacron backdoor",
+    "CVE-2026-159651",
+    "Debian backdoor",
+    "Ubuntu 26.10 backdoor",
+    "Linux backdoor"
+  ],
+  "image_query": "linux server",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-159651"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Hacker News",
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+    },
+    {
+      "name": "SecurityOnline",
+      "title": "Anacron Backdoor in Debian and Ubuntu Can Run Code as Root",
+      "url": "https://securityonline.info/anacron-backdoor-debian-ubuntu/"
+    },
+    {
+      "name": "Ostorlab",
+      "title": "anacron Backdoor Runs a Hidden Payload as Root",
+      "url": "https://blog.ostorlab.co/anacron-backdoor-root-payload.html"
+    }
+  ],
+  "published": "2026-12-25T06:24:57+00:00",
+  "model": "redactie"
+}

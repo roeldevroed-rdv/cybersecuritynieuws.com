@@ -1,0 +1,91 @@
+{
+  "id": "20261225-slimme-apparaten-veilig-instellen",
+  "slug": "slimme-apparaten-veilig-instellen",
+  "type": "gids",
+  "topic_id": null,
+  "title": "Slimme apparaten veilig instellen: zo beveilig je camera, speaker en deurbel",
+  "tldr": "Vervang direct het standaardwachtwoord, zet automatische updates aan en gebruik tweestapsverificatie voor het app-account. Zet slimme apparaten liefst op een apart (gast)netwerk en kies bij aankoop een merk dat lang beveiligingsupdates belooft. Vanaf 11 december 2027 verplicht de EU fabrikanten tot veilige producten en gratis updates.",
+  "meta_description": "Slimme apparaten veilig instellen: vervang het standaardwachtwoord, zet updates aan en gebruik een apart netwerk. Zo beveilig je camera, speaker en deurbel.",
+  "body": "Een slim apparaat, zoals een camera, slimme speaker, deurbel, lamp of robotstofzuiger, stel je veilig in door **direct het standaardwachtwoord te vervangen**, **automatische updates aan te zetten** en **tweestapsverificatie** te gebruiken voor het account in de bijbehorende app. Zet het apparaat liefst op een apart (gast)netwerk, zodat een gehackt apparaat niet bij je laptop of telefoon kan. Kijk bij aankoop ook hoe lang de fabrikant beveiligingsupdates belooft.\n\n## Waarom zijn slimme apparaten een risico?\n\nSlimme apparaten zijn kleine computers die altijd verbonden zijn met je wifi en vaak met internet. Daardoor kunnen ze, net als een laptop, zwakke plekken hebben. Een onbeveiligde camera kan meekijken in je woonkamer, een gehackte slimme deurbel laat zien wanneer je niet thuis bent, en een kwetsbaar apparaat kan een opstapje zijn naar de rest van je thuisnetwerk. Aanvallers gebruiken gehackte apparaten ook massaal om websites plat te leggen, zonder dat de eigenaar het merkt.\n\nHet probleem is vaak niet het apparaat zelf, maar hoe het is ingesteld: een standaardwachtwoord dat nooit is veranderd, een app-account met een zwak wachtwoord of een apparaat dat al jaren geen update meer krijgt. Een standaardwachtwoord is bijna net zo onveilig als helemaal geen wachtwoord, omdat zulke wachtwoorden vaak online te vinden zijn.\n\n## Hoe stel je een nieuw slim apparaat veilig in?\n\nNeem bij het installeren meteen deze stappen:\n\n1. **Vervang het standaardwachtwoord** van het apparaat door een sterk, uniek wachtwoord. Gebruik voor elk apparaat een ander wachtwoord, zodat één gekraakt wachtwoord niet meteen toegang geeft tot alles. Een [wachtwoordmanager](/artikel/wachtwoordmanager/) helpt om ze te onthouden.\n2. **Beveilig het account in de app.** De app is vaak de sleutel tot het apparaat. Kies een sterk wachtwoord en zet [tweestapsverificatie](/artikel/tweestapsverificatie/) aan als dat kan.\n3. **Zet automatische updates aan** in de app of de instellingen van het apparaat. Geen automatische updates? Kijk dan regelmatig zelf in de app of er een update klaarstaat.\n4. **Loop de privacy-instellingen na.** Zet functies uit die je niet gebruikt, zoals een microfoon die altijd luistert, toegang op afstand of het delen van gegevens met de fabrikant.\n5. **Geef de app niet meer rechten dan nodig.** Een app voor een slimme lamp hoeft niet bij je contacten of foto's te kunnen.\n6. **Koppel alleen wat je echt gebruikt.** Elke koppeling met een andere dienst of assistent is een extra deur.\n\n## Welke apparaten verdienen extra aandacht?\n\nNiet elk slim apparaat is even gevoelig. Geef deze apparaten extra aandacht:\n\n- **Camera's en babyfoons**: ze kunnen beelden uit je huis laten zien. Zet ze nooit binnen in een slaapkamer of badkamer zonder goed wachtwoord en updates.\n- **Slimme deurbellen en sloten**: ze verraden wanneer je thuis bent en geven soms toegang tot je huis.\n- **Slimme speakers**: ze luisteren mee naar hun activeringswoord. Zet de microfoon uit als je hem niet gebruikt.\n- **Apparaten met je betaalgegevens**, zoals speakers waarmee je kunt bestellen: zet aankopen met je stem uit of beveilig ze met een code.\n\n## Waarom een apart netwerk voor slimme apparaten?\n\nMet een apart netwerk, bijvoorbeeld het gastnetwerk van je router, scheid je slimme apparaten van je computers en telefoons. Raakt een camera of slimme stekker gehackt, dan kan de aanvaller niet zomaar bij je laptop met bankgegevens en foto's. Veel moderne routers hebben een gastnetwerk dat je met een paar klikken aanzet.\n\nSommige apparaten hoeven helemaal niet op internet, bijvoorbeeld als je ze alleen thuis bedient via een eigen systeem zoals Home Assistant. En niet elk apparaat hoeft altijd online te zijn: een slimme tv kan van het netwerk af als je hem niet gebruikt.\n\nZorg natuurlijk ook dat de router zelf goed beveiligd is. Hoe dat werkt, lees je in onze gids [wifi-router beveiligen in 5 stappen](/artikel/wifi-router-beveiligen/).\n\n## Waar let je op bij het kopen van een slim apparaat?\n\n- **Hoe lang krijgt het updates?** Een apparaat zonder updates wordt na verloop van tijd steeds onveiliger. Kies liever een merk dat duidelijk vermeldt hoe lang het beveiligingsupdates levert.\n- **Kun je het wachtwoord veranderen** en tweestapsverificatie instellen?\n- **Werkt het ook zonder cloud?** Apparaten die lokaal werken, sturen minder gegevens naar de fabrikant.\n- **Wees voorzichtig met heel goedkope, onbekende merken.** Die krijgen vaak weinig of geen updates.\n\nVanaf **11 december 2027** gelden in de hele EU strengere regels door de Cyber Resilience Act. Fabrikanten moeten digitale producten, waaronder slimme apparaten, dan veilig ontwerpen en gratis beveiligingsupdates leveren zolang je redelijkerwijs mag verwachten dat je het product gebruikt. Ook moeten ze duidelijk aangeven hoe lang ze een product ondersteunen. Tot die tijd blijft het belangrijk om zelf goed te kiezen.\n\n## Hoe merk je dat een slim apparaat gehackt is?\n\nSignalen kunnen zijn:\n\n- het apparaat doet dingen die je niet zelf hebt gedaan, zoals een camera die beweegt of een speaker die vreemde geluiden maakt;\n- je krijgt meldingen van inlogpogingen of een wachtwoordreset die je niet hebt aangevraagd;\n- je kunt niet meer inloggen in de app;\n- je internet is opvallend traag zonder duidelijke reden.\n\nVermoed je een hack? Haal het apparaat van het netwerk, zet het terug naar de fabrieksinstellingen, verander het wachtwoord van het app-account en installeer de nieuwste update voordat je het opnieuw gebruikt. Lees ook wat je doet als je [telefoon of computer gehackt](/artikel/telefoon-computer-gehackt/) lijkt.\n\n## Wat doe je met een oud slim apparaat?\n\nKrijgt een apparaat geen updates meer, overweeg dan om het te vervangen of in ieder geval van internet af te halen. Gooi je een apparaat weg of verkoop je het, zet het dan eerst terug naar de fabrieksinstellingen en ontkoppel het van je account in de app. Zo neemt de nieuwe eigenaar je wifi-wachtwoord en gegevens niet mee.\n\nGaat het om een apparaat voor je kind, zoals een tablet of smartwatch? Lees dan ook onze gids over [ouderlijk toezicht instellen](/artikel/ouderlijk-toezicht-telefoon-kind/).",
+  "actions": [
+    "Vervang direct het standaardwachtwoord door een sterk, uniek wachtwoord.",
+    "Beveilig het app-account met tweestapsverificatie.",
+    "Zet automatische updates aan.",
+    "Zet slimme apparaten op een apart gastnetwerk.",
+    "Kies bij aankoop een merk dat duidelijk zegt hoe lang het updates levert."
+  ],
+  "faq": [
+    {
+      "q": "Hoe beveilig ik een slim apparaat?",
+      "a": "Vervang het standaardwachtwoord, zet automatische updates aan, gebruik tweestapsverificatie voor het app-account en zet het apparaat op een apart netwerk."
+    },
+    {
+      "q": "Waarom een gastnetwerk voor slimme apparaten?",
+      "a": "Zo kan een gehackt apparaat niet bij je computers en telefoons. Veel routers hebben een gastnetwerk dat je eenvoudig aanzet."
+    },
+    {
+      "q": "Zijn goedkope slimme apparaten onveilig?",
+      "a": "Niet altijd, maar onbekende merken krijgen vaak weinig of geen updates. Let bij aankoop op hoe lang de fabrikant beveiligingsupdates belooft."
+    },
+    {
+      "q": "Moeten fabrikanten beveiligingsupdates geven?",
+      "a": "Vanaf 11 december 2027 wel, door de Europese Cyber Resilience Act. Ze moeten dan gratis updates leveren zolang je het product redelijkerwijs gebruikt."
+    },
+    {
+      "q": "Hoe weet ik of mijn slimme camera gehackt is?",
+      "a": "Let op acties die je niet zelf deed, onverwachte inlogmeldingen of dat je niet meer kunt inloggen. Haal het apparaat dan van het netwerk en reset het."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "België",
+      "Europa"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "slimme apparaten beveiligen",
+    "smart home veilig",
+    "slimme camera beveiligen",
+    "slimme deurbel veilig",
+    "IoT beveiliging thuis"
+  ],
+  "image_query": "smart home",
+  "image": null,
+  "severity": "laag",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Rijksoverheid",
+      "title": "Hoe kan ik slimme apparaten veilig gebruiken?",
+      "url": "https://www.rijksoverheid.nl/vraag-en-antwoord/bescherming-van-consumenten/hoe-kan-ik-slimme-apparaten-veilig-gebruiken"
+    },
+    {
+      "name": "Test-Aankoop",
+      "title": "Tips voor veiligere slimme toestellen",
+      "url": "https://www.test-aankoop.be/hightech/smart-home/antwoord-van-expert/tips-voor-veiligere-slimme-toestellen"
+    },
+    {
+      "name": "KVK",
+      "title": "IoT: al je apparaten online, hoe doe je dat veilig?",
+      "url": "https://www.kvk.nl/veilig-zakendoen/iot-al-je-apparaten-online-hoe-doe-je-dat-veilig/"
+    },
+    {
+      "name": "Ondernemersplein",
+      "title": "Veilige digitale producten verplicht (CRA)",
+      "url": "https://ondernemersplein.overheid.nl/wetswijzigingen/veilige-digitale-producten-verplicht-cra/"
+    }
+  ],
+  "published": "2026-12-25T06:25:53+00:00",
+  "model": "redactie"
+}
