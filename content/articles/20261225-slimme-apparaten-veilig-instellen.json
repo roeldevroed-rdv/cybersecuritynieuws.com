@@ -57,7 +57,15 @@
     "IoT beveiliging thuis"
   ],
   "image_query": "smart home",
-  "image": null,
+  "image": {
+    "id": 3920905,
+    "file": "slimme-apparaten-veilig-instellen.jpg",
+    "alt": "Slimme apparaten veilig instellen: zo beveilig je camera, speaker en deurbel",
+    "credit": "geralt",
+    "credit_url": "https://pixabay.com/users/geralt-9301/",
+    "page_url": "https://pixabay.com/photos/smart-home-house-technology-3920905/",
+    "provider": "Pixabay"
+  },
   "severity": "laag",
   "zero_day": false,
   "patch_available": false,
