@@ -1,0 +1,83 @@
+{
+  "id": "20261225-datalek-serrala-betaalgegevens-achmea-menzis-dela-verzekerden",
+  "slug": "datalek-serrala-betaalgegevens-achmea-menzis-dela-verzekerden",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalek bij leverancier Serrala: betaalgegevens van 350.000 klanten Achmea, Menzis en DELA ingezien",
+  "tldr": "Bij Serrala, dat betaalbevestigingen verstuurt voor verzekeraars, zijn betaalgegevens van zo'n 350.000 verzekerden ingezien: ongeveer 200.000 bij Achmea (ook Zilveren Kruis, Centraal Beheer, FBTO), 115.000 bij Menzis en 35.000 bij DELA. Het gaat om klanten die via een betaallink betalen. Medische gegevens en rekeningnummers zijn niet buitgemaakt. Pas op voor nepfacturen.",
+  "meta_description": "Datalek bij Serrala: betaalgegevens van 350.000 verzekerden van Achmea, Zilveren Kruis, Menzis en DELA ingezien. Pas op voor nepfacturen met je polisnummer.",
+  "body": "Door een hack bij Serrala, een leverancier die betaalverzoeken en betalingsbevestigingen verstuurt, hebben onbevoegden betaalgegevens kunnen inzien van ongeveer 350.000 verzekerden. Het gaat om klanten van Achmea (met Zilveren Kruis, Centraal Beheer en FBTO), Menzis en uitvaartverzekeraar DELA. Medische gegevens zijn volgens de verzekeraars niet buitgemaakt. Dat melden de [NOS](https://nos.nl/l/2645329), [NU.nl](https://www.nu.nl/tech/6420992/hackers-zien-betaalgegevens-in-van-honderdduizenden-verzekerden.html) en [Tweakers](https://tweakers.net/nieuws/255942/datalek-bij-leverancier-raakt-198000-achmea-en-115000-menzis-klanten.html).\n\n## Wie zijn er getroffen?\n\n- **Achmea:** ongeveer 198.000 tot 200.000 verzekerden van Achmea, Zilveren Kruis, Centraal Beheer en FBTO.\n- **Menzis:** mogelijk 115.000 van de bijna 1,9 miljoen verzekerden.\n- **DELA:** ongeveer 35.000 dossiers.\n\nNiet alle klanten zijn geraakt. Het gaat alleen om mensen die hun premie niet automatisch laten afschrijven, maar elke maand een betaallink per mail krijgen, en om mensen die hun eigen risico via zo'n link betalen. Na de betaling kregen zij een bevestigingsmail via Serrala.\n\n## Welke gegevens zijn ingezien?\n\nVolgens de NOS gaat het om e-mailadressen, betaalde bedragen, relatienummers, betalingskenmerken, polisnummers en omschrijvingen van betalingen, zoals premie of zorgkosten. Serrala heeft geen aanwijzingen dat bankrekeningnummers of creditcardgegevens zijn ingezien. Het bedrijf informeerde de verzekeraars woensdag en zegt dat het lek kort na het incident is gedicht. Hoe de aanvallers binnenkwamen, is niet bekend.\n\n## Waarom is dit gevaarlijk?\n\nMet deze gegevens kunnen oplichters heel geloofwaardige nepmails maken: een 'betaalverzoek' of 'herinnering' met jouw echte polisnummer, relatienummer en een bedrag dat je eerder betaalde. Juist omdat het om mensen gaat die al gewend zijn om via een link in de mail te betalen, is de kans groot dat zo'n nepmail niet opvalt. Lees hoe je een [nepmail herkent](/artikel/nepmail-bank-herkennen/) en wat je doet als je [toch op een phishinglink hebt geklikt](/artikel/phishinglink-geklikt-wat-nu/).\n\nHet is de zoveelste keer dat een datalek via een leverancier loopt, net als eerder bij [Roompot](/artikel/datalek-roompot-gegevens-gasten-2022-2025-gestolen-via-it-partner/).",
+  "actions": [
+    "Betaal nooit via een link in een onverwachte mail of sms; log zelf in via de website of app van je verzekeraar.",
+    "Controleer bij twijfel het verzoek telefonisch via het nummer op de officiële website.",
+    "Overweeg je premie via automatische incasso te betalen in plaats van via een betaallink.",
+    "Heb je al op een verdachte link geklikt of betaald? Neem direct contact op met je bank."
+  ],
+  "faq": [
+    {
+      "q": "Ben ik getroffen door het datalek bij Serrala?",
+      "a": "Alleen als je bij Achmea, Zilveren Kruis, Centraal Beheer, FBTO, Menzis of DELA je premie of eigen risico via een betaallink in de mail betaalt. De verzekeraars informeren getroffen klanten."
+    },
+    {
+      "q": "Zijn mijn medische gegevens gelekt?",
+      "a": "Nee, volgens de verzekeraars niet. Het gaat om e-mailadressen, bedragen, polis- en relatienummers en betalingsomschrijvingen."
+    },
+    {
+      "q": "Zijn mijn bankgegevens gelekt?",
+      "a": "Serrala heeft geen aanwijzingen dat bankrekeningnummers of creditcardgegevens zijn ingezien."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Financieel",
+      "Zorg"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "datalek Achmea",
+    "datalek Zilveren Kruis",
+    "datalek Menzis",
+    "datalek DELA",
+    "Serrala hack"
+  ],
+  "image_query": "insurance documents",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NOS",
+      "title": "Opnieuw gegevens buitgemaakt, nu bij verzekeraars als Achmea en Menzis",
+      "url": "https://nos.nl/l/2645329"
+    },
+    {
+      "name": "NU.nl",
+      "title": "Hackers zien betaalgegevens in van honderdduizenden verzekerden",
+      "url": "https://www.nu.nl/tech/6420992/hackers-zien-betaalgegevens-in-van-honderdduizenden-verzekerden.html"
+    },
+    {
+      "name": "Tweakers",
+      "title": "Datalek bij leverancier raakt 198.000 Achmea- en 115.000 Menzis-klanten",
+      "url": "https://tweakers.net/nieuws/255942/datalek-bij-leverancier-raakt-198000-achmea-en-115000-menzis-klanten.html"
+    }
+  ],
+  "published": "2026-12-25T18:24:30+00:00",
+  "model": "redactie",
+  "ig_title": "Datalek bij Achmea, Menzis en DELA",
+  "ig_highlight": "350.000 verzekerden",
+  "linkedin_tekst": "Krijg jij binnenkort een betaalverzoek van je verzekeraar? Kijk dan extra goed.\n\nBij Serrala, de leverancier die betaalbevestigingen verstuurt voor onder meer Achmea, Zilveren Kruis, Menzis en DELA, zijn betaalgegevens van zo'n 350.000 verzekerden ingezien: e-mailadressen, polisnummers, relatienummers en bedragen. Medische gegevens en rekeningnummers zijn niet buitgemaakt, maar de gegevens zijn ideaal voor geloofwaardige nepfacturen.\n\nAlle details:",
+  "linkedin": true,
+  "instagram": true
+}
