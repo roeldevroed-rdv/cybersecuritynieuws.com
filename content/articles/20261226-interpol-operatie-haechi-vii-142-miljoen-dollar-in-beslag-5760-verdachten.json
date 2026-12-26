@@ -1,0 +1,75 @@
+{
+  "id": "20261226-interpol-operatie-haechi-vii-142-miljoen-dollar-in-beslag-5760-verdachten",
+  "slug": "interpol-operatie-haechi-vii-142-miljoen-dollar-in-beslag-5760-verdachten",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Interpol legt 142 miljoen dollar beslag bij actie tegen online fraude, 5.760 verdachten in beeld",
+  "tldr": "Bij Operatie HAECHI VII van Interpol hebben opsporingsdiensten in 48 landen van juli tot en met november 2026 5.760 verdachten in beeld gebracht en ongeveer 142 miljoen dollar aan bezittingen in beslag genomen. Het ging om onder meer telefoonfraude, datingfraude, sextortion, beleggingsfraude, CEO-fraude en webwinkelfraude.",
+  "meta_description": "Interpol-operatie HAECHI VII: 142 miljoen dollar in beslag en 5.760 verdachten bij actie tegen telefoon-, dating-, beleggings- en CEO-fraude in 48 landen.",
+  "body": "Interpol heeft bij een internationale actie tegen online fraude ongeveer 142 miljoen dollar aan bezittingen in beslag genomen en 5.760 verdachten in beeld gebracht. Dat maakte de organisatie op 21 december bekend in een [persbericht](https://www.interpol.int/News-and-Events/News/2026/International-effort-to-tackle-financial-crime-seizes-USD-142-million-in-assets). De operatie, HAECHI VII, liep van juli tot en met november 2026 in 48 landen. Ook [The Hacker News](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html) bericht erover.\n\n## Op welke fraude was de actie gericht?\n\nDe actie richtte zich op financiële criminaliteit via internet en telefoon, zoals:\n\n- telefoonfraude, waarbij oplichters zich voordoen als bank of overheid;\n- [datingfraude](/artikel/datingfraude-herkennen/);\n- online afpersing met seksueel beeldmateriaal (sextortion);\n- [beleggingsfraude](/artikel/beleggingsfraude-herkennen/);\n- illegaal online gokken;\n- [CEO- en factuurfraude](/artikel/ceo-fraude-factuurfraude-herkennen/), waarbij criminelen zich per mail voordoen als directeur of leverancier;\n- fraude met webwinkels.\n\n## Wat is er in beslag genomen?\n\nVan de ongeveer 142 miljoen dollar was zo'n 132 miljoen gewoon geld, 8 miljoen cryptovaluta en ongeveer 2 miljoen fysieke bezittingen, zoals huizen en auto's. Interpol noemt de cijfers voorlopig. Een opvallend voorbeeld: in Cambodja werd bijna 13 miljoen dollar teruggehaald nadat een bedrijf uit Singapore slachtoffer was geworden van CEO-fraude.\n\nWelke landen precies meededen en of daar Nederland of België bij waren, staat niet in de berichtgeving die wij konden inzien.\n\n## Wat betekent dit voor jou?\n\nDe actie laat zien hoe groot en internationaal georganiseerd online fraude is. Hoewel er nu geld is teruggehaald, krijgen de meeste slachtoffers hun geld nooit terug. Voorkomen blijft daarom het belangrijkst: wees wantrouwig bij onverwachte verzoeken om geld, ook als die van een bekende of je bank lijken te komen. Ben je toch opgelicht? Lees in onze gids [wat je kunt doen om je geld terug te krijgen](/artikel/opgelicht-geld-terug/) en bekijk de [top 10 oplichtingstrucs van 2026](/artikel/oplichtingstrucs-2026/).",
+  "actions": [
+    "Maak nooit geld over na een onverwacht verzoek, ook niet als het van een bekende of je bank lijkt te komen.",
+    "Bel bij twijfel zelf terug via een nummer dat je al kende.",
+    "Controleer bij een betaalverzoek van een 'leverancier' altijd telefonisch of het rekeningnummer klopt.",
+    "Opgelicht? Neem direct contact op met je bank en doe aangifte bij de politie."
+  ],
+  "faq": [
+    {
+      "q": "Wat is Operatie HAECHI VII?",
+      "a": "Een door Interpol geleide actie tegen online financiële fraude in 48 landen, van juli tot en met november 2026."
+    },
+    {
+      "q": "Hoeveel geld is er in beslag genomen?",
+      "a": "Ongeveer 142 miljoen dollar, waarvan 132 miljoen in gewoon geld, 8 miljoen in crypto en 2 miljoen in bezittingen. Interpol noemt de cijfers voorlopig."
+    },
+    {
+      "q": "Krijgen slachtoffers hun geld terug?",
+      "a": "In een deel van de zaken is geld teruggehaald, zoals bijna 13 miljoen dollar na CEO-fraude bij een bedrijf uit Singapore. Voor de meeste slachtoffers is terugkrijgen lastig."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": [
+      "Crypto"
+    ]
+  },
+  "keywords": [
+    "Interpol HAECHI VII",
+    "online fraude actie",
+    "Interpol 142 miljoen",
+    "CEO-fraude",
+    "datingfraude"
+  ],
+  "image_query": "police investigation",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Interpol",
+      "title": "International effort to tackle financial crime seizes USD 142 million in assets",
+      "url": "https://www.interpol.int/News-and-Events/News/2026/International-effort-to-tackle-financial-crime-seizes-USD-142-million-in-assets"
+    },
+    {
+      "name": "The Hacker News",
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
+    }
+  ],
+  "published": "2026-12-26T06:28:14+00:00",
+  "model": "redactie"
+}
