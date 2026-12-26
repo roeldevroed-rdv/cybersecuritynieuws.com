@@ -51,7 +51,15 @@
     "datingfraude"
   ],
   "image_query": "police investigation",
-  "image": null,
+  "image": {
+    "id": 2122376,
+    "file": "interpol-operatie-haechi-vii-142-miljoen-dollar-in-beslag-5760-verdachten.jpg",
+    "alt": "Interpol legt 142 miljoen dollar beslag bij actie tegen online fraude, 5.760 verdachten in beeld",
+    "credit": "4711018",
+    "credit_url": "https://pixabay.com/users/4711018-4711018/",
+    "page_url": "https://pixabay.com/photos/police-arrest-handcuffs-crime-2122376/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
