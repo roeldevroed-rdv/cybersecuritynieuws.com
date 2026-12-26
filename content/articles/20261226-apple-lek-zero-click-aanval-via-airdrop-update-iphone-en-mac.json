@@ -1,0 +1,75 @@
+{
+  "id": "20261226-apple-lek-zero-click-aanval-via-airdrop-update-iphone-en-mac",
+  "slug": "apple-lek-zero-click-aanval-via-airdrop-update-iphone-en-mac",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Apple-lek maakte zero-click-aanval via AirDrop mogelijk, ook bij 'Alleen contacten'",
+  "tldr": "Een lek in iOS en macOS (CVE-2026-114015) maakte het mogelijk om via AirDrop een iPhone of Mac over te nemen zonder dat de gebruiker iets hoefde te doen, ook met AirDrop op 'Alleen contacten'. Apple dichtte het lek deze week. Installeer de nieuwste update; de onderzoekers raden aan AirDrop uit te zetten als je het niet gebruikt.",
+  "meta_description": "Lek in iOS en macOS maakte via AirDrop een zero-click-aanval mogelijk, ook bij 'Alleen contacten'. Update je iPhone en Mac en zet AirDrop uit.",
+  "body": "Een kwetsbaarheid in iOS en macOS maakte het mogelijk om via AirDrop een iPhone of Mac over te nemen zonder dat het slachtoffer iets hoefde te doen, een zogeheten zero-click-aanval. Dat werkte zelfs als AirDrop op 'Alleen contacten' stond. Apple heeft het lek (CVE-2026-114015) deze week gedicht, meldt [Security.NL](https://www.security.nl/posting/967512/Apple-lek+maakt+zero-click-aanval+via+AirDrop+mogelijk).\n\n## Hoe werkte de aanval?\n\nHet lek zat in boringssl, een onderdeel dat versleutelde verbindingen opzet. Door een fout bij het controleren van certificaten kon een aanvaller in de buurt zich voordoen als de eigenaar van de iPhone. Het toestel accepteerde dan zonder vragen een pdf-bestand via AirDrop.\n\nSecuritybedrijf [Calif.io](https://calif.io/research/airdrop) bouwde een aanval die daar gebruik van maakt. Het pdf-bestand misbruikte een onbekend lek in de pdf-viewer, daarna volgden een ontsnapping uit de beveiligde omgeving van de viewer en een kernel-exploit. Zo kon de iPhone volledig worden overgenomen. Details over die laatste exploits zijn niet openbaar gemaakt.\n\n## Wie liep risico?\n\nVoor de aanval moest de aanvaller in de buurt zijn, binnen het bereik van wifi en bluetooth. Het gaat dus vooral om plekken waar veel mensen samenkomen, zoals een trein, vliegveld of evenement. Een aanval als deze is kostbaar om te bouwen en wordt daarom meestal ingezet tegen specifieke doelwitten, zoals journalisten, politici of bestuurders. Toch is updaten voor iedereen verstandig, omdat details over het lek nu openbaar zijn.\n\n## Waarom is AirDrop uitzetten verstandig?\n\nDe onderzoekers waarschuwen dat een aanvaller vanaf één gehackt Apple-apparaat ook je andere Apple-apparaten via AirDrop kan aanvallen. Daarvoor gebruikt hij een sleutel van het eerste toestel, waardoor dat zelfs werkt tegen apparaten die volledig zijn bijgewerkt. De beste verdediging is volgens hen AirDrop uitzetten als je het niet gebruikt.\n\nEr zijn geen meldingen dat de aanval al in het wild is gebruikt. Wel dichtte Apple eerder deze week ook een [misbruikt iPhone-lek in de back-upfunctie](/artikel/apple-dicht-misbruikt-iphone-lek-in-back-upfunctie-update-naar-ios-27-3-1/). Lees ook hoe je herkent of je [telefoon gehackt](/artikel/telefoon-computer-gehackt/) is.",
+  "actions": [
+    "Installeer de nieuwste update voor iOS, iPadOS en macOS.",
+    "Zet AirDrop uit als je het niet gebruikt (Instellingen > Algemeen > AirDrop > Ontvangen uit).",
+    "Zet AirDrop alleen even aan als je echt iets wilt delen.",
+    "Zet automatische updates aan."
+  ],
+  "faq": [
+    {
+      "q": "Ben ik kwetsbaar als AirDrop op 'Alleen contacten' staat?",
+      "a": "Ja, de aanval werkte ook met die instelling. Installeer de update en zet AirDrop uit als je het niet gebruikt."
+    },
+    {
+      "q": "Is het lek al misbruikt?",
+      "a": "Daar zijn geen meldingen van. Het gaat om een aanval die onderzoekers hebben gedemonstreerd."
+    },
+    {
+      "q": "Hoe zet ik AirDrop uit?",
+      "a": "Op een iPhone via Instellingen > Algemeen > AirDrop en dan 'Ontvangen uit' kiezen."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": [
+      "Apple"
+    ]
+  },
+  "keywords": [
+    "AirDrop lek",
+    "CVE-2026-114015",
+    "zero-click iPhone",
+    "boringssl lek",
+    "Apple update"
+  ],
+  "image_query": "iphone",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-114015"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Apple-lek maakt zero-click-aanval via AirDrop mogelijk",
+      "url": "https://www.security.nl/posting/967512/Apple-lek+maakt+zero-click-aanval+via+AirDrop+mogelijk"
+    },
+    {
+      "name": "Calif.io",
+      "title": "AirDrop research",
+      "url": "https://calif.io/research/airdrop"
+    }
+  ],
+  "published": "2026-12-26T16:25:17+00:00",
+  "model": "redactie"
+}

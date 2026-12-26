@@ -1,0 +1,74 @@
+{
+  "id": "20261226-nep-ncsc-app-steelt-geld-via-nfc-met-betaalpas-slachtoffer",
+  "slug": "nep-ncsc-app-steelt-geld-via-nfc-met-betaalpas-slachtoffer",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Nep-NCSC-app laat criminelen pinnen met jouw betaalpas via NFC",
+  "tldr": "Oplichters die zich voordoen als bankmedewerker laten slachtoffers een nep-app installeren via een nagemaakte NCSC-website. Volgens analist Jeroen Gui stuurt die app de communicatie met je betaalpas via NFC door naar een crimineel bij een pin- of betaalautomaat. Houd je pas nooit tegen je telefoon op verzoek van een beller en installeer geen apps via een link.",
+  "meta_description": "Nep-NCSC-app misbruikt je betaalpas via NFC: oplichters bellen als bankmedewerker en laten je de pas tegen je telefoon houden. Zo werkt de truc.",
+  "body": "Een nep-app die zich voordoet als app van het Nationaal Cyber Security Centrum (NCSC) wordt gebruikt om via NFC geld te stelen met de betaalpas van slachtoffers. Dat ontdekte securityanalist [Jeroen Gui](https://jeroengui.be/blog/fake-ncsc-app-nfc-bank-card-relay/), meldt [Security.NL](https://www.security.nl/posting/967518/%27Malafide+NCSC-app+fraudeert+via+NFC+met+betaalpas+van+slachtoffers%27). De Fraudehelpdesk waarschuwde eerder al voor de app, maar wist toen niet wat hij precies deed.\n\n## Hoe werkt de truc?\n\nHet begint met een telefoontje van een zogenaamde bankmedewerker. Die vertelt dat er in een supermarkt in Brussel misbruik is gemaakt van je bankrekening. Om je rekening te 'beveiligen' moet je een website bezoeken die lijkt op die van het NCSC en daar een app installeren als 'veiligheidsprotocol'.\n\nDie app doet volgens Gui iets slims: hij kopieert je pas niet, maar geeft het gesprek met de chip door. Je wordt gevraagd je betaalpas tegen je telefoon te houden. Een crimineel die ergens anders bij een pin- of betaalautomaat staat, houdt tegelijk zijn telefoon tegen die automaat. Elke vraag van de automaat gaat via een server van de criminelen naar jouw telefoon en jouw pas, en het antwoord van je pas gaat terug. Zo kan de crimineel geld opnemen of betalen alsof hij jouw pas in handen heeft.\n\n## Is dit nieuw?\n\nNiet helemaal. In oktober waarschuwde de Nederlandse politie al voor [bankhelpdeskfraude](/artikel/nep-bankmedewerker-telefoonfraude/) met een NFC-app; twee verdachten zouden 170 mensen voor zo'n 380.000 euro hebben opgelicht. Ook Belgische banken waarschuwden eerder voor deze methode. Nieuw is dat oplichters nu het NCSC als dekmantel gebruiken.\n\n## Hoe bescherm je jezelf?\n\nEen bank, het NCSC of de politie vraagt je nooit om een app te installeren via een link of om je betaalpas tegen je telefoon te houden. Krijg je zo'n verzoek, hang dan op en bel zelf je bank via het nummer op de achterkant van je pas. Lees ook onze gidsen over [telefoonfraude met een nep-bankmedewerker](/artikel/nep-bankmedewerker-telefoonfraude/) en [geld terugkrijgen na oplichting](/artikel/opgelicht-geld-terug/).",
+  "actions": [
+    "Houd je betaalpas nooit tegen je telefoon op verzoek van een beller.",
+    "Installeer nooit een app via een link die je krijgt van een 'bankmedewerker' of 'NCSC'.",
+    "Hang op en bel zelf je bank via het nummer op je pas.",
+    "Toch gedaan? Laat direct je pas blokkeren en doe aangifte."
+  ],
+  "faq": [
+    {
+      "q": "Wat doet de nep-NCSC-app?",
+      "a": "De app leest via NFC je betaalpas uit en stuurt de communicatie door naar een crimineel bij een pin- of betaalautomaat, die daarmee geld kan opnemen of betalen."
+    },
+    {
+      "q": "Heeft het NCSC een app voor consumenten?",
+      "a": "Een bank, het NCSC of de politie vraagt je nooit een app via een link te installeren of je pas tegen je telefoon te houden."
+    },
+    {
+      "q": "Wat moet ik doen als ik de app heb geïnstalleerd?",
+      "a": "Laat direct je betaalpas blokkeren via je bank, verwijder de app en doe aangifte bij de politie."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": [
+      "Android"
+    ]
+  },
+  "keywords": [
+    "nep NCSC app",
+    "NFC fraude betaalpas",
+    "bankhelpdeskfraude NFC",
+    "NFC relay fraude"
+  ],
+  "image_query": "bank card phone",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "'Malafide NCSC-app fraudeert via NFC met betaalpas van slachtoffers'",
+      "url": "https://www.security.nl/posting/967518/%27Malafide+NCSC-app+fraudeert+via+NFC+met+betaalpas+van+slachtoffers%27"
+    },
+    {
+      "name": "Jeroen Gui",
+      "title": "Fake NCSC app: NFC bank card relay",
+      "url": "https://jeroengui.be/blog/fake-ncsc-app-nfc-bank-card-relay/"
+    }
+  ],
+  "published": "2026-12-26T16:25:17+00:00",
+  "model": "redactie"
+}
