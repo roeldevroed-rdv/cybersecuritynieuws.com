@@ -50,7 +50,15 @@
     "NFC relay fraude"
   ],
   "image_query": "bank card phone",
-  "image": null,
+  "image": {
+    "id": 5200427,
+    "file": "nep-ncsc-app-steelt-geld-via-nfc-met-betaalpas-slachtoffer.jpg",
+    "alt": "Nep-NCSC-app laat criminelen pinnen met jouw betaalpas via NFC",
+    "credit": "Obsahovka",
+    "credit_url": "https://pixabay.com/users/Obsahovka-14586160/",
+    "page_url": "https://pixabay.com/photos/eet-checkout-payment-money-cash-5200427/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

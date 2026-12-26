@@ -49,7 +49,15 @@
     "Apple update"
   ],
   "image_query": "iphone",
-  "image": null,
+  "image": {
+    "id": 5507342,
+    "file": "apple-lek-zero-click-aanval-via-airdrop-update-iphone-en-mac.jpg",
+    "alt": "Apple-lek maakte zero-click-aanval via AirDrop mogelijk, ook bij 'Alleen contacten'",
+    "credit": "zerotake",
+    "credit_url": "https://pixabay.com/users/zerotake-17997622/",
+    "page_url": "https://pixabay.com/photos/cellphones-smartphones-mobile-phones-5507342/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,
