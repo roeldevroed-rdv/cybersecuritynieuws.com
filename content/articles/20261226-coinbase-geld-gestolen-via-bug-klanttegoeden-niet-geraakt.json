@@ -1,0 +1,73 @@
+{
+  "id": "20261226-coinbase-geld-gestolen-via-bug-klanttegoeden-niet-geraakt",
+  "slug": "coinbase-geld-gestolen-via-bug-klanttegoeden-niet-geraakt",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Coinbase: aanvallers stalen bedrijfsgeld via bug in platform, tegoeden van klanten niet geraakt",
+  "tldr": "Bij cryptobeurs Coinbase hebben aanvallers via een bug in het platform een niet genoemd bedrag aan bedrijfsgeld gestolen. Berichten over 80 miljoen dollar bevestigt Coinbase niet; het spreekt van een 'klein bedrag'. Volgens Coinbase zijn er geen accounts of systemen binnengedrongen en zijn klanttegoeden niet geraakt. Let op voor phishing die op dit nieuws inspeelt.",
+  "meta_description": "Coinbase meldt diefstal van bedrijfsgeld via een bug in het platform. Klanttegoeden zijn volgens de beurs niet geraakt. Pas op voor phishing over dit nieuws.",
+  "body": "Aanvallers hebben bij cryptobeurs Coinbase een niet genoemd bedrag aan eigen geld van het bedrijf gestolen door misbruik te maken van een bug in het platform. Dat meldt [Security.NL](https://www.security.nl/posting/967507/Coinbase+meldt+diefstal+van+%27corporate+cash%27+via+bug+in+platform) op basis van een reactie van Coinbase. Ook [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html) bericht erover; volgens die site ging het om een fout in de verwerking van stortingen.\n\n## Hoeveel is er gestolen?\n\nOp internet verschenen berichten dat er bij een aanval op Coinbase 80 miljoen dollar was buitgemaakt, voornamelijk in de stablecoin USDC en een deel in cbBTC. Coinbase bevestigt dat bedrag niet. Het bedrijf spreekt van een 'klein bedrag' aan 'corporate cash', dus geld van Coinbase zelf. Om welk bedrag het precies gaat en hoe de bug werkte, heeft Coinbase niet bekendgemaakt.\n\n## Zijn klanten geraakt?\n\nVolgens Coinbase hebben de aanvallers geen toegang gekregen tot accounts of systemen van het bedrijf en zijn de tegoeden van klanten niet geraakt. Het misbruikte probleem is inmiddels verholpen en Coinbase probeert het gestolen geld terug te halen. Klanten hoeven dus niets te doen aan hun account.\n\nWel is het slim om extra op te letten. Oplichters gebruiken nieuws over hacks vaak als aanleiding voor nepmails en -sms'jes, bijvoorbeeld een bericht dat je 'je account moet beveiligen' of 'je tegoed moet verifiëren' via een link. Eerder deze maand bleek al dat [gegevens van Coinbase-klanten waren gestolen via verificatiebedrijf AU10TIX](/artikel/coinbase-klanten-identiteitsgegevens-gestolen-bij-hack-au10tix/), en zulke gegevens maken nepberichten extra geloofwaardig.\n\nTypische signalen van zo'n nepbericht zijn haast ('binnen 24 uur'), een dreiging ('anders wordt je account geblokkeerd') en een link naar een site die net iets anders heet dan coinbase.com. Een telefoontje of mail met het verzoek om je crypto naar een 'veilige wallet' over te zetten, is een bekende oplichtingstruc: doe dat nooit.\n\nLees hoe je [phishing herkent](/artikel/wat-is-phishing/) en hoe je [beleggings- en cryptofraude](/artikel/beleggingsfraude-herkennen/) voorkomt.",
+  "actions": [
+    "Klik niet op links in mails of sms'jes over deze hack; open zelf de Coinbase-app of -website.",
+    "Gebruik tweestapsverificatie, het liefst met een passkey of beveiligingssleutel.",
+    "Geef nooit je herstelzin of inlogcodes aan iemand, ook niet aan een 'medewerker van Coinbase'.",
+    "Krijg je een verdacht bericht? Meld het bij de Fraudehelpdesk."
+  ],
+  "faq": [
+    {
+      "q": "Is mijn geld bij Coinbase in gevaar?",
+      "a": "Volgens Coinbase niet: de aanvallers stalen geld van het bedrijf zelf en de tegoeden van klanten zijn niet geraakt."
+    },
+    {
+      "q": "Is er 80 miljoen dollar gestolen?",
+      "a": "Dat bedrag circuleert online, maar Coinbase bevestigt het niet en spreekt van een 'klein bedrag'."
+    },
+    {
+      "q": "Moet ik iets doen?",
+      "a": "Niet aan je account, maar wees alert op phishing die inspeelt op dit nieuws."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": [
+      "Crypto"
+    ]
+  },
+  "keywords": [
+    "Coinbase hack",
+    "Coinbase bug",
+    "Coinbase gestolen",
+    "cryptobeurs hack"
+  ],
+  "image_query": "cryptocurrency",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Coinbase meldt diefstal van 'corporate cash' via bug in platform",
+      "url": "https://www.security.nl/posting/967507/Coinbase+meldt+diefstal+van+%27corporate+cash%27+via+bug+in+platform"
+    },
+    {
+      "name": "The Hacker News",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+    }
+  ],
+  "published": "2026-12-26T14:24:26+00:00",
+  "model": "redactie"
+}
