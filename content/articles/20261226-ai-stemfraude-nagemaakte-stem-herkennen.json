@@ -57,7 +57,15 @@
     "deepfake stem herkennen"
   ],
   "image_query": "phone call",
-  "image": null,
+  "image": {
+    "id": 5011982,
+    "file": "ai-stemfraude-nagemaakte-stem-herkennen.jpg",
+    "alt": "AI-stemfraude: zo herken je een nagemaakte stem van een familielid",
+    "credit": "Peggy_Marco",
+    "credit_url": "https://pixabay.com/users/Peggy_Marco-1553824/",
+    "page_url": "https://pixabay.com/photos/emergency-call-phone-phone-booth-5011982/",
+    "provider": "Pixabay"
+  },
   "severity": "laag",
   "zero_day": false,
   "patch_available": false,
