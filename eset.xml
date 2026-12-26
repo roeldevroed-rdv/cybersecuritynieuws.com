@@ -1,0 +1,909 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>EsetBlog</title>
+    <link>https://www.eset.com/blog</link>
+    <language>en</language>
+    <description>EsetBlog</description>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/threat-landscape/attack-surface-management/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/threat-landscape/attack-surface-management/</guid>
+      <title>What is attack surface management (ASM)?</title>
+      <description>Your attack surface never stands still, and neither should your defenses.</description>
+      <pubDate>Tue, 22 Dec 2026 09:51:35 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/12-26/surface-1920x1080.png</image>
+      <category>Sidebar Position Top</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/threat-landscape/ai-quantum-computers/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/threat-landscape/ai-quantum-computers/</guid>
+      <title>AI, quantum computers and your encryption: What changed and what to do now</title>
+      <description>AI models found new cracks in the math behind encryption, governments told organizations to hurry, and big tech pulled its deadlines forward. Here is what happened, how worried you should be, and what to do about it.</description>
+      <pubDate>Mon, 21 Dec 2026 15:07:49 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/12-26/crypography-1920x1080.jpg</image>
+      <category>Featured</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/malicious-ai-skills-agent-security-risks/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/malicious-ai-skills-agent-security-risks/</guid>
+      <title>We analyzed 900,000 AI skills. 3,000 were malicious</title>
+      <description>AI lets businesses build more with less, even without technical expertise. But what happens when the ability to create technology outpaces the ability to secure it?</description>
+      <pubDate>Mon, 21 Dec 2026 10:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/12-2026/malicious-ai-1920x1080.png</image>
+      <category>Prevention and Awareness</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/patching-dilemma-which-vulnerabilities-should-business-fix-first/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/patching-dilemma-which-vulnerabilities-should-business-fix-first/</guid>
+      <title>The patching dilemma: Which vulnerabilities should your business fix first?</title>
+      <description>The answer may often depend as much on the cost of interrupting a business operation as on the severity of the vulnerability itself.</description>
+      <pubDate>Fri, 18 Dec 2026 10:30:30 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/12-26/vulnerabilities-prioritization-patching-management.jpg</image>
+      <category>Prevention and Awareness</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/vibe-coding-security/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/vibe-coding-security/</guid>
+      <title>Vibe coding: When AI code works but isn’t secure</title>
+      <description>Thanks to artificial intelligence, almost anyone can easily develop software on their own today. However, there is a big difference between an application that works and one that is secure.</description>
+      <pubDate>Fri, 18 Dec 2026 10:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/12-2026/vibe-coding-1920x1080.jpg</image>
+      <category>Prevention and Awareness</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/</link>
+      <guid>https://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/</guid>
+      <title>Trading in trouble: GhostBroker roots Android devices while DarkSwordBroker targets iOS</title>
+      <description>ESET researchers have discovered Android malware that bundles 133 exploit profiles to root devices, live-stream victim’s screens, and enable remote control, alongside iOS malware that targets keychain and cryptocurrency wallet data.</description>
+      <pubDate>Thu, 17 Dec 2026 09:45:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/12-26/ghostbroker/ghostbroker-darkswordbroker-android-ios-rooting.png</image>
+      <category>ESET research</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/what-to-do-email-hacked/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/what-to-do-email-hacked/</guid>
+      <title>What to do if your email is hacked</title>
+      <description>Your email account holds the keys to your digital life. But what happens when those keys fall into the wrong hands?</description>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/home-topics/hacked-email-1920x1080.jpg</image>
+      <category>Featured</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/</link>
+      <guid>https://www.eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/</guid>
+      <title>IIS servers under siege: Inside a week of mass NemesIIS exploitation</title>
+      <description>ESET blocks millions of attempts to exploit the critical flaw as cybercriminals and state-aligned actors alike race to compromise vulnerable IIS servers.</description>
+      <pubDate>Wed, 16 Dec 2026 18:51:30 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/12-26/nemesiis-exploitation.jpg</image>
+      <category>ESET Research</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/research/randreaper-uefi-wiper-targets-israeli-company/</link>
+      <guid>https://www.eset.com/blog/en/research/randreaper-uefi-wiper-targets-israeli-company/</guid>
+      <title>RandReaper: UEFI wiper targets an Israeli company</title>
+      <description>ESET Research discovers RandReaper, a Rust-based UEFI wiper deployed in a destructive attack against an Israeli company</description>
+      <pubDate>Wed, 16 Dec 2026 06:55:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/12-26/randreaper/randreaper-iran-wiper.png</image>
+      <category>ESET Research</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/how-to-protect-company-data-when-using-ai/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/how-to-protect-company-data-when-using-ai/</guid>
+      <title>How to protect company data when interacting with AI</title>
+      <description>When your team opens the door to AI, what might slip out, and what might sneak in? Here are five habits to keep company data safe and spot risky replies.</description>
+      <pubDate>Mon, 14 Dec 2026 10:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/12-2026/ai-data-protection.jpg</image>
+      <category>Prevention and Awareness</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/threat-landscape/nemesiis-vulnerability-microsoft-net-framework/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/threat-landscape/nemesiis-vulnerability-microsoft-net-framework/</guid>
+      <title>NemesIIS exploitation: A view from ESET MDR</title>
+      <description>Here's what some of ESET's data reveals about exploitation of the critical flaw in .NET Framework, and how organizations can protect themselves.</description>
+      <pubDate>Fri, 11 Dec 2026 11:50:21 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/12-2026/nemesiis.jpg</image>
+      <category>Threat landscape</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/mdr-and-services/smbs-want-expert-cybersecurity-support-without-giving-up-control/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/mdr-and-services/smbs-want-expert-cybersecurity-support-without-giving-up-control/</guid>
+      <title>SMBs want expert cybersecurity support without giving up control</title>
+      <description>Why security providers must act like an extension of the customer’s in-house team</description>
+      <pubDate>Fri, 11 Dec 2026 10:05:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/12-26/mdr-expert-support.png</image>
+      <category>MDR &amp; Services</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/identity-and-data-protection/what-is-data-security/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/identity-and-data-protection/what-is-data-security/</guid>
+      <title>What is data security? Definition, principles and best practices</title>
+      <description>Data security protects sensitive information from unauthorized access, alteration, loss and disruption.</description>
+      <pubDate>Fri, 11 Dec 2026 10:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/12-2026/data-security-1920x1080.png</image>
+      <category>Identity and Data Protection</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/research/predictions-2027/</link>
+      <guid>https://www.eset.com/blog/en/research/predictions-2027/</guid>
+      <title>A glimpse into the crystal ball: Cybersecurity predictions for 2027</title>
+      <description>From autonomous AI agents and increasingly scalable cyberattacks to shifting geopolitical priorities, ESET experts reveal what could shape the cybersecurity landscape in 2027.</description>
+      <pubDate>Thu, 10 Dec 2026 13:37:53 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/12-2026/predictions2027-1920x1080.jpg</image>
+      <category>Featured</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/shadow-ai-risks-for-small-businesses/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/shadow-ai-risks-for-small-businesses/</guid>
+      <title>Shadow AI: When employees become the IT department</title>
+      <description>Your next data leak could start with a helpful AI prompt.</description>
+      <pubDate>Thu, 10 Dec 2026 10:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/12-2026/shadow-ai-1920x1080.png</image>
+      <category>Prevention and Awareness</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/device-protection/can-macs-get-viruses/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/device-protection/can-macs-get-viruses/</guid>
+      <title>Can Macs get viruses? How to tell and what to do</title>
+      <description>Macs may have a reputation for strong security, but they're not immune to malware. Here's how to spot the warning signs and keep your device safe.</description>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/home-topics/1920x1080-1-2-3-4-5-6-7-8-9-10-11-12-13-14-15.jpg</image>
+      <category>Featured</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/cloud-and-application-security/securing-cloud-workloads/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/cloud-and-application-security/securing-cloud-workloads/</guid>
+      <title>In the crosshairs: How to secure cloud workloads</title>
+      <description>With regulations like DORA, third-party risk gains new consequences.</description>
+      <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/12-2026/ecwp-dora.jpg</image>
+      <category>Cloud and Application Security</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/compliance-and-regulations/digital-sovereignty-dutch-eset-agreement/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/compliance-and-regulations/digital-sovereignty-dutch-eset-agreement/</guid>
+      <title>European cyber sovereignty takes a practical step forward via a digital procurement mechanism</title>
+      <description>Can Europe strengthen cybersecurity without sacrificing innovation? The Netherlands offers an answer.</description>
+      <pubDate>Thu, 03 Dec 2026 10:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/12-2026/eu-sovereignty-1920x1080.jpg</image>
+      <category>Compliance and Regulations</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/supplier-data-breach-response/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/supplier-data-breach-response/</guid>
+      <title>Your supplier was breached. Now what?</title>
+      <description>You cannot control a supplier’s breach response. So, what steps can you take to protect your own business?</description>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/12-2026/supplier-breach-1920x1080.jpg</image>
+      <category>Prevention and Awareness</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/research/silent-takeover-new-android-malware-secretly-streams-screens/</link>
+      <guid>https://www.eset.com/blog/en/research/silent-takeover-new-android-malware-secretly-streams-screens/</guid>
+      <title>Silent takeover: New Android malware secretly streams screens</title>
+      <description>ESET Research has discovered TZRat, new Android malware that can elevate its privileges and stream the victim's screen without any notifications or consent dialog popups.</description>
+      <pubDate>Tue, 01 Dec 2026 09:58:09 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/11-26/tzrat/malware-screen-stream-takeover-android.jpg</image>
+      <category>ESET Research</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/videos/month-security-tony-anscombe-november-2026/</link>
+      <guid>https://www.eset.com/blog/en/videos/month-security-tony-anscombe-november-2026/</guid>
+      <title>This month in security with Tony Anscombe – November 2026 edition</title>
+      <description>If a misconfigured router can ground US flights for hours, which parts of your business could a single IT failure bring to a halt?</description>
+      <pubDate>Mon, 30 Nov 2026 15:19:52 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/11-26/month-in-security-thumbnail.jpg</image>
+      <category>Videos</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/cloud-and-application-security/what-is-cloud-security/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/cloud-and-application-security/what-is-cloud-security/</guid>
+      <title>What is cloud security? Definition, risks, and best practices</title>
+      <description>Cloud security protects your data and workloads, but who is responsible for what?</description>
+      <pubDate>Fri, 27 Nov 2026 10:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/11-2026/cloud-security.jpg</image>
+      <category>Cloud and Application Security</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/do-you-need-a-siem/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/do-you-need-a-siem/</guid>
+      <title>Do you need a SIEM? How to evaluate it for your organization</title>
+      <description>Where SIEM fits alongside SOC, XDR, MDR and SOAR, and what to consider before adopting one</description>
+      <pubDate>Wed, 25 Nov 2026 10:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/11-2026/alt-1920x1080.png</image>
+      <category>Prevention and Awareness</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/what-is-siem/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/what-is-siem/</guid>
+      <title>What is SIEM and how does it work?</title>
+      <description>From scattered logs to connected clues: discover how SIEM helps security teams see the bigger picture.</description>
+      <pubDate>Wed, 25 Nov 2026 10:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/11-2026/siem1-1920x1080.jpg</image>
+      <category>Endpoint Security and XDR</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/mdr-and-services/five-msp-cyber-resilience-myths/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/mdr-and-services/five-msp-cyber-resilience-myths/</guid>
+      <title>Five myths about MSP cyber resilience (and the truth behind them)</title>
+      <description>Let’s debunk a few myths about MSP cyber resilience, shall we?</description>
+      <pubDate>Mon, 23 Nov 2026 10:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/11-2026/msp-cyber-resilience.jpg</image>
+      <category>MDR &amp; Services</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/is-ebay-safe/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/is-ebay-safe/</guid>
+      <title>Is eBay safe? Common eBay scams to look out for</title>
+      <description>eBay is one of the most recognized and established online shopping platforms, something scammers are very aware of, and often use to their advantage.</description>
+      <pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/home-topics/ebay-11920x1080.jpg</image>
+      <category>Privacy and Identity Protection</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/cybersecurity-protection/iot-devices-no-longer-supported-smart-home-safe/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/cybersecurity-protection/iot-devices-no-longer-supported-smart-home-safe/</guid>
+      <title>My IoT devices are no longer supported – is my smart home safe?</title>
+      <description>End-of-life smart devices can be a security risk if left unmanaged – here’s what to do instead</description>
+      <pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/11-26/unsupported-iot.jpg</image>
+      <category>Cybersecurity Protection</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/eset-windows-endpoint-security-platform-resilience/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/eset-windows-endpoint-security-platform-resilience/</guid>
+      <title>ESET builds on the Windows endpoint security platform to advance endpoint resilience</title>
+      <description>Close collaboration with Microsoft paves the way for new protections that reduce reliance on kernel access.</description>
+      <pubDate>Wed, 18 Nov 2026 14:27:59 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/11-2026/build-1920x1080.jpg</image>
+      <category>Endpoint Security and XDR</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/cybersecurity-protection/who-was-trying-phone-how-one-ring-phone-scams-work/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/cybersecurity-protection/who-was-trying-phone-how-one-ring-phone-scams-work/</guid>
+      <title>Who was that trying to phone me just now? How one-ring phone scams work</title>
+      <description>Sometimes it only takes one ring to get your attention – here’s how to keep “wangiri” scammers at bay</description>
+      <pubDate>Wed, 18 Nov 2026 10:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/11-26/one-ring-scams.jpg</image>
+      <category>Cybersecurity Protection</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/threat-landscape/nato-crossed-swords-2026/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/threat-landscape/nato-crossed-swords-2026/</guid>
+      <title>AI-equipped red teams vs cybersecurity platforms at NATO Crossed Swords 2026</title>
+      <description>ESET put its AI-powered defenses to the test against simulated adversaries at NATO’s Crossed Swords 2026.</description>
+      <pubDate>Mon, 16 Nov 2026 13:35:13 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/11-2026/crossed-swords26.png</image>
+      <category>Featured</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/threat-intelligence/ai-cyber-attribution-soc-defense/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/threat-intelligence/ai-cyber-attribution-soc-defense/</guid>
+      <title>How AI is changing cyber attribution, and what SOCs should do next</title>
+      <description>As AI muddies attribution, intelligence-led defense becomes the real edge.</description>
+      <pubDate>Mon, 16 Nov 2026 10:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/11-2026/cyber-attribution-1920x1080.png</image>
+      <category>Threat Intelligence</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/is-it-safe-upload-passport-id-online/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/is-it-safe-upload-passport-id-online/</guid>
+      <title>Is it safe to upload my passport or ID online?</title>
+      <description>Sometimes we have no choice but to share some of our most sensitive identification documents and biometrics with third-party services. Here’s how to minimize the risk.</description>
+      <pubDate>Mon, 16 Nov 2026 09:55:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/11-26/online-id-passport-upload.jpg</image>
+      <category>Privacy and Identity Protection</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/cybersecurity-protection/gta-vi-isnt-out-yet-scams-full-swing/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/cybersecurity-protection/gta-vi-isnt-out-yet-scams-full-swing/</guid>
+      <title>GTA VI isn’t out yet – and the scammers are already out in full force</title>
+      <description>Cybercriminals attempt to cash in on the hype around the game, luring fans with malware-laced downloads and ‘early access’ that doesn’t exist</description>
+      <pubDate>Fri, 13 Nov 2026 10:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/11-26/gta-1920x1080-ai-label.png</image>
+      <category>Cybersecurity Protection</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/device-protection/old-iphone/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/device-protection/old-iphone/</guid>
+      <title>Old iPhone, new tricks: How to pass it on safely</title>
+      <description>Giving an older iPhone a second life makes sense, but the older the device, the more attention its security deserves.</description>
+      <pubDate>Tue, 10 Nov 2026 10:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/11-2026/old-iphone-1920x1080.png</image>
+      <category>Device Protection</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/</link>
+      <guid>https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/</guid>
+      <title>Exchange for breakfast: Turla’s Cereal tricks are not for kids</title>
+      <description>ESET Research describes Turla’s Cereal toolset, featuring a novel Exchange email collection module, a unique C&amp;C mechanism, and sophisticated .NET execution tricks</description>
+      <pubDate>Tue, 10 Nov 2026 09:57:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/11-26/turla-cereal/exchange-turla-cereal-tricks.jpg</image>
+      <category>ESET research</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/</guid>
+      <title>What is wiper malware and why is it so dangerous?</title>
+      <description>Some cyberattacks leave nothing to chance.</description>
+      <pubDate>Mon, 09 Nov 2026 10:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/11-2026/wiper-malware.jpg</image>
+      <category>Prevention and Awareness</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/device-protection/iphones-viruses/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/device-protection/iphones-viruses/</guid>
+      <title>Can iPhones get viruses? What’s real, what’s malware, what’s a scam, and what actually protects you?</title>
+      <description>Understand the difference between viruses and malware, scams, and hacks so you can respond with confidence.</description>
+      <pubDate>Mon, 09 Nov 2026 09:13:47 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/11-2026/ems-libra-launch1920x1080.jpg</image>
+      <category>Device Protection</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/family-safety-online/is-chatgpt-safe-for-kids/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/family-safety-online/is-chatgpt-safe-for-kids/</guid>
+      <title>Is ChatGPT safe for kids and teens? What ChatGPT for Teens changes</title>
+      <description>ChatGPT can help teenagers study, answer questions and explore new interests. But can it also put them at risk? Here's what parents should know about ChatGPT for Teens, its safety features, and the risks that remain.</description>
+      <pubDate>Thu, 05 Nov 2026 08:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/sko/eset-sko-cover-foto-1254x837-chat-for-teens.jpg</image>
+      <category>Featured</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/ai-supply-chain-security-risks/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/ai-supply-chain-security-risks/</guid>
+      <title>The hidden dependencies of AI adoption</title>
+      <description>One compromised dependency, thousands of potential victims.</description>
+      <pubDate>Wed, 04 Nov 2026 10:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/11-2026/ai-supply-chain.jpg</image>
+      <category>Threat landscape</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/</link>
+      <guid>https://www.eset.com/blog/en/research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/</guid>
+      <title>SlippyNunchucks hijacks Sogou Input Method’s brand promotion mechanism to distribute malware</title>
+      <description>ESET Research analyzes a DNS hijacking operation abusing insecure HTTP communications in Windows versions of Sogou Input Method</description>
+      <pubDate>Wed, 04 Nov 2026 09:55:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/11-26/slippynunchucks/slippynunchucks-malware.jpg</image>
+      <category>ESET research</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/email-spoofing/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/email-spoofing/</guid>
+      <title>What is email spoofing? How it works and how to prevent it</title>
+      <description>Email spoofing fakes the identity of the sender so that the message looks like it’s coming from your own company. Here’s how it works and how SPF, DKIM, and DMARC help detect and block spoofed messages.</description>
+      <pubDate>Tue, 03 Nov 2026 10:09:46 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/11-2026/email-spoofing-1920x1080.png</image>
+      <category>Sidebar Position Bottom</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/research/gorbag-orcs-border-harvesting-intelligence-ukraine/</link>
+      <guid>https://www.eset.com/blog/en/research/gorbag-orcs-border-harvesting-intelligence-ukraine/</guid>
+      <title>Gorbag: Orcs at the border harvesting intelligence from Ukraine</title>
+      <description>ESET researchers uncover Gorbag, a Russia-aligned group using simple infostealers to harvest data from Ukrainian organizations near the front line</description>
+      <pubDate>Tue, 03 Nov 2026 09:50:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/10-26/gorbag-phishing.jpg</image>
+      <category>ESET research</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/threat-landscape/transport-sector-cybersecurity/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/threat-landscape/transport-sector-cybersecurity/</guid>
+      <title>Transport fever: Putting security in the front seat</title>
+      <description>A dark age is upon the transport sector, in which digital threats enable physical ones.</description>
+      <pubDate>Mon, 02 Nov 2026 10:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/11-2026/eset-transport.jpg</image>
+      <category>Threat landscape</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/when-confusion-reigns-trusted-vendors-guide-smb-customers/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/when-confusion-reigns-trusted-vendors-guide-smb-customers/</guid>
+      <title>When confusion reigns, trusted vendors must guide their SMB customers</title>
+      <description>SMBs need guided onboarding and supervised protection to optimize their investments</description>
+      <pubDate>Mon, 02 Nov 2026 09:55:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/10-26/mdr-smbs-guided-onboarding.jpg</image>
+      <category>MDR &amp; Services</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/videos/month-security-tony-anscombe-october-2026/</link>
+      <guid>https://www.eset.com/blog/en/videos/month-security-tony-anscombe-october-2026/</guid>
+      <title>This month in security with Tony Anscombe – October 2026 edition</title>
+      <description>The PHP2Shell disclosure and other major cybersecurity news this month brought into relief the need for well-thought-out cyber-readiness plans</description>
+      <pubDate>Fri, 30 Oct 2026 15:03:14 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/10-26/tony-anscombe-monthly-video-october-2026.png</image>
+      <category>Videos</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/cybersecurity-protection/amatera-how-prolific-infostealer-works-spreads/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/cybersecurity-protection/amatera-how-prolific-infostealer-works-spreads/</guid>
+      <title>Amatera: How the prolific infostealer works and spreads</title>
+      <description>The malware that topped ESET’s infostealer detections in Latin America in the first half of 2026 is an example of how cybercrime has professionalized</description>
+      <pubDate>Thu, 29 Oct 2026 08:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/10-26/amatera-infostealer.jpg</image>
+      <category>Cybersecurity Protection</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/lessons-cybersecurity-black-week/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/lessons-cybersecurity-black-week/</guid>
+      <title>Lessons from cybersecurity Black Week</title>
+      <description>A critical PHP flaw, leaked Linux kernel reports, a poisoned LiteLLM release, and more, all in seven days. Which threats called for immediate action, and which generated more noise than real danger?</description>
+      <pubDate>Wed, 28 Oct 2026 10:33:51 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/10-26/black-week-php2shell.png</image>
+      <category>Prevention and Awareness</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/cybersecurity-protection/ai-aided-scams/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/cybersecurity-protection/ai-aided-scams/</guid>
+      <title>AI-aided scams are here. And ESET comes up with tools to stop them</title>
+      <description>As AI transforms the threat landscape, users need to upgrade their cyber awareness and security.</description>
+      <pubDate>Wed, 28 Oct 2026 10:15:58 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/10-2026/ehs-ai-cover-1920x1080.jpg</image>
+      <category>Featured</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2026-q3-2026/</link>
+      <guid>https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2026-q3-2026/</guid>
+      <title>ESET APT Activity Report Q2 2026–Q3 2026</title>
+      <description>An overview of the activities of selected APT groups investigated and analyzed by ESET Research in Q2 2026 and Q3 2026</description>
+      <pubDate>Wed, 28 Oct 2026 09:45:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/10-26/eset-apt-activity-report-q2-2026-q3-2026.jpg</image>
+      <category>ESET research</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/is-temu-legit/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/is-temu-legit/</guid>
+      <title>Is Temu legit? How to shop safely and avoid scams</title>
+      <description>Temu is a legitimate, recognized online marketplace, and that makes it a target for scammers. This article talks about marketing place risks and related scams, and shows you how to spot fake offers and scam links.</description>
+      <pubDate>Tue, 27 Oct 2026 08:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/home-topics/1920x1080-1-2-3-4-5-6-7-8-9-10-11-12-13-14.jpg</image>
+      <category>Privacy and Identity Protection</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/videos/php2shell-what-know-two-critical-php-flaws/</link>
+      <guid>https://www.eset.com/blog/en/videos/php2shell-what-know-two-critical-php-flaws/</guid>
+      <title>PHP2Shell: What to know about two critical PHP flaws</title>
+      <description>Here's the lowdown on CVE-2026-109618 and CVE-2026-109619, as well as what website owners and IT teams should do to stay safe – all in a little more than two minutes</description>
+      <pubDate>Mon, 26 Oct 2026 13:25:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/10-26/tony-anscombe-php2shell.png</image>
+      <category>Videos</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/air-gapped-systems-critical-infrastructure-security/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/air-gapped-systems-critical-infrastructure-security/</guid>
+      <title>What is air-gapping, and why is it important for critical infrastructure?</title>
+      <description>To connect or not to connect? That is the question.</description>
+      <pubDate>Mon, 26 Oct 2026 10:04:06 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/10-2026/eset-air-gap.jpg</image>
+      <category>Prevention and Awareness</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/eset-neocortex/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/eset-neocortex/</guid>
+      <title>Beyond the alert: How ESET is teaching AI to understand security incidents</title>
+      <description>Inside ESET NeoCortex, the cybersecurity model that will never go rogue.</description>
+      <pubDate>Thu, 22 Oct 2026 14:14:51 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/10-2026/live-cortex-1920x1080.png</image>
+      <category>Featured</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/compliance-and-regulations/what-is-cyber-warranty/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/compliance-and-regulations/what-is-cyber-warranty/</guid>
+      <title>What is a cyber warranty and why are security vendors offering them?</title>
+      <description>Cyber warranties may help cover incident costs, but terms matter. Learn what to check before counting on one.</description>
+      <pubDate>Thu, 22 Oct 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/10-2026/umb-1920x1080.png</image>
+      <category>Compliance and Regulations</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/compliance-and-regulations/cyber-insurance-vs-cyber-warranty/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/compliance-and-regulations/cyber-insurance-vs-cyber-warranty/</guid>
+      <title>Cyber insurance vs. cyber warranty: What’s the difference?</title>
+      <description>Cyber insurance or cyber warranty? Learn how coverage, claims, and requirements differ—and why it matters.</description>
+      <pubDate>Thu, 22 Oct 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/10-2026/insur-warrant-1920x1080.png</image>
+      <category>Compliance and Regulations</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/</link>
+      <guid>https://www.eset.com/blog/en/research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/</guid>
+      <title>MythicRatatoskr: An Yggdrasil-enabled backdoor deployed in a UAC-0099-Sandworm collaboration</title>
+      <description>ESET researchers uncover MythicRatatoskr – a previously unknown Go-based backdoor hiding its C&amp;C server inside the Yggdrasil mesh network – that paved the way for a destructive attack against a Ukrainian grain firm</description>
+      <pubDate>Thu, 22 Oct 2026 08:45:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/10-26/mythicratatoskr/mythicratatoskr-yggdrasil-uac0099-sandworm.jpg</image>
+      <category>ESET research</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/mdr-and-services/inside-eset-mdr-security-analyst-mitsuyuki-soto-part-two/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/mdr-and-services/inside-eset-mdr-security-analyst-mitsuyuki-soto-part-two/</guid>
+      <title>Meet the team: Inside ESET MDR with security analyst Mitsuyuki Soto, part two</title>
+      <description>Mr. Soto explains what happens when MDR moves from quiet protection to live incident response.</description>
+      <pubDate>Wed, 21 Oct 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/10-2026/mitsuyuki-soto-interview-part-2.png</image>
+      <category>MDR &amp; Services</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/is-ad-scam-how-tell-before-click/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/is-ad-scam-how-tell-before-click/</guid>
+      <title>Is the ad a scam? How to tell before you click</title>
+      <description>You can trust a social media platform and still get scammed by an ad running on it</description>
+      <pubDate>Tue, 20 Oct 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/10-26/ads-scams-facebook-instagram.png</image>
+      <category>Privacy and Identity Protection</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/fake-captcha-scam-clickfix/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/fake-captcha-scam-clickfix/</guid>
+      <title>Fake CAPTCHA scam: How to spot ClickFix and what to do next</title>
+      <description>CAPTCHAs are a familiar sight for any internet user. But cybercriminals are exploiting the trust we place in them to deliver fake CAPTCHA scams designed to install malware or grant unwanted permissions. Here’s how they work, what’s at stake, and how to stay safe.</description>
+      <pubDate>Tue, 20 Oct 2026 07:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/home-topics/1920x1080-1-2-3-4-5-6-7-8-9-10-11-12-13.jpg</image>
+      <category>Featured</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/what-is-threat-detection-and-response-tdr/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/what-is-threat-detection-and-response-tdr/</guid>
+      <title>What is threat detection and response? The wide world of TDR</title>
+      <description>Let’s go beyond endpoint security, shall we?</description>
+      <pubDate>Mon, 19 Oct 2026 09:28:28 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/10-2026/tdr-1920x1080.jpg</image>
+      <category>Endpoint Security and XDR</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/cybersecurity-protection/inbox-flooded-signup-messages-email-bombing/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/cybersecurity-protection/inbox-flooded-signup-messages-email-bombing/</guid>
+      <title>Inbox flooded with sign-up messages? Email bombing explained</title>
+      <description>If you’re suddenly being overwhelmed with sign-up emails, it could very well be a sign of something more serious</description>
+      <pubDate>Fri, 16 Oct 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/10-26/email-bombing-explained.jpg</image>
+      <category>Cybersecurity Protection</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/eset-protect-av-comparatives-epr-2026/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/eset-protect-av-comparatives-epr-2026/</guid>
+      <title>AV-Comparatives names ESET PROTECT Enterprise Cloud a certified leader for a seventh time, highlighting increased ROI</title>
+      <description>With cyber resilience, trust and digital sovereignty now deal makers in the security market, the certification of the ESET PROTECT solution as a leader in the EPR Comparative Report 2026 underlines consistent quality, cost and capability.</description>
+      <pubDate>Fri, 16 Oct 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/10-2026/epec-leader.jpg</image>
+      <category>Endpoint Security and XDR</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/cybersecurity-protection/medicare-open-enrollment-season-scams/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/cybersecurity-protection/medicare-open-enrollment-season-scams/</guid>
+      <title>Medicare scam calls, texts and ads: What to watch for this Open Enrollment</title>
+      <description>Open Enrollment is peak season for Medicare fraud – here’s how to tell real outreach from fakes and keep your details safe</description>
+      <pubDate>Wed, 14 Oct 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/10-26/medicare-scams-calls-texts.png</image>
+      <category>Cybersecurity Protection</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/mdr-and-services/inside-eset-mdr-security-analyst-mitsuyuki-soto-part-one/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/mdr-and-services/inside-eset-mdr-security-analyst-mitsuyuki-soto-part-one/</guid>
+      <title>Meet the team: Inside ESET MDR with security analyst Mitsuyuki Soto, part one</title>
+      <description>Mr. Soto takes us inside the analyst-led work that helps customers reach effortless security outcomes.</description>
+      <pubDate>Wed, 14 Oct 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/10-2026/mitsuyuki-soto-interview-part-1.png</image>
+      <category>MDR &amp; Services</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/mdr-and-services/msp-cyber-resilience-mdr/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/mdr-and-services/msp-cyber-resilience-mdr/</guid>
+      <title>From polycrisis to resilience: The growing security opportunity for MSPs</title>
+      <description>With attacks constantly knocking at SMBs’ doors, MSPs have an opportunity to become strategic resilience partners.</description>
+      <pubDate>Tue, 13 Oct 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/10-2026/mspglobal-eset.jpg</image>
+      <category>MDR &amp; Services</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/family-safety-online/what-to-do-when-a-data-breach-notice-tells-you-almost-nothing/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/family-safety-online/what-to-do-when-a-data-breach-notice-tells-you-almost-nothing/</guid>
+      <title>What to do when a data breach notice doesn't say much</title>
+      <description>Data breach notifications are telling victims less than ever. What the company leaves out can still shape what you do next.</description>
+      <pubDate>Mon, 12 Oct 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/10-26/breach-notice-vague.png</image>
+      <category>Family Safety Online</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/compliance-and-regulations/digital-sovereignty-business-continuity/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/compliance-and-regulations/digital-sovereignty-business-continuity/</guid>
+      <title>Digital sovereignty and why trust matters for business continuity</title>
+      <description>Gartner® explores how geopolitical, regulatory, and tech risks reshape European digital control.</description>
+      <pubDate>Thu, 08 Oct 2026 11:18:58 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/10-2026/european-context.jpg</image>
+      <category>Compliance and Regulations</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/research/matchboil-new-tricks-same-old-evil-intentions/</link>
+      <guid>https://www.eset.com/blog/en/research/matchboil-new-tricks-same-old-evil-intentions/</guid>
+      <title>MATCHBOIL: New tricks, same old evil intentions</title>
+      <description>ESET Research catalogs the changes of UAC-0099’s MATCHBOIL downloader from 2024 to 2026</description>
+      <pubDate>Thu, 08 Oct 2026 08:45:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/10-26/matchboil/matchboil-eset-research.png</image>
+      <category>ESET research</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/family-safety-online/smart-toys-ai-safety/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/family-safety-online/smart-toys-ai-safety/</guid>
+      <title>Smart toys and AI assistants: Are they safe for your child?</title>
+      <description>A toy that can listen, learn and talk back can open up new ways to play - but it also brings new questions about privacy, security and trust.</description>
+      <pubDate>Thu, 08 Oct 2026 07:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/sko/eset-sko-cover-foto-1254x837-smart-toys.jpg</image>
+      <category>Featured</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/brand-deal-scam-targeting-youtube-creators/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/brand-deal-scam-targeting-youtube-creators/</guid>
+      <title>Inside a brand deal scam targeting YouTube creators</title>
+      <description>A plausible-sounding sponsorship offer could mask an attempt to compromise your Google account</description>
+      <pubDate>Wed, 07 Oct 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/09-26/influencers-scams.png</image>
+      <category>Privacy and Identity Protection</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/quest-simplicity-why-smbs-want-advanced-protection-without-complexity/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/quest-simplicity-why-smbs-want-advanced-protection-without-complexity/</guid>
+      <title>The quest for simplicity: Why SMBs want advanced protection without the complexity</title>
+      <description>The cybersecurity market is often making it tougher for SMBs to keep threats at bay</description>
+      <pubDate>Tue, 06 Oct 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/10-26/smb-cybersecurity-quest-simplicity.jpg</image>
+      <category>MDR &amp; Services</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/what-never-share-ai-chatbot/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/what-never-share-ai-chatbot/</guid>
+      <title>What you should never share with an AI chatbot</title>
+      <description>Let’s celebrate Cybersecurity Awareness Month with a deeper look at how humans treat their friendly neighborhood AI.</description>
+      <pubDate>Tue, 06 Oct 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/10-2026/askme-1920x1080.png</image>
+      <category>Privacy and Identity Protection</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/mdr-and-services/mdr-guided-onboarding/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/mdr-and-services/mdr-guided-onboarding/</guid>
+      <title>MDR onboarding: Why building a secure foundation for security service(s) matters</title>
+      <description>You can’t protect what you can’t see.</description>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/10-2026/mdr-onboarding-1920x1080.jpg</image>
+      <category>MDR &amp; Services</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/ai-security-how-to-protect-your-business/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/ai-security-how-to-protect-your-business/</guid>
+      <title>AI is changing security: Here’s how to keep up</title>
+      <description>Faced with a new AI-driven attack surface, it’s time for cybersecurity to take the reins.</description>
+      <pubDate>Wed, 30 Sep 2026 14:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/9-2026/ai-security-1920x1080.png</image>
+      <category>Prevention and Awareness</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/videos/month-security-tony-anscombe-september-2026/</link>
+      <guid>https://www.eset.com/blog/en/videos/month-security-tony-anscombe-september-2026/</guid>
+      <title>This month in security with Tony Anscombe – September 2026 edition</title>
+      <description>Autonomous AI agents go on a hacking spree, and Microsoft ships what used to be a year's worth of security patches in one go – here's how to keep pace</description>
+      <pubDate>Wed, 30 Sep 2026 08:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/09-26/tony-anscombe-thumbnail.png</image>
+      <category>Videos</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/cybersecurity-protection/timeshare-exit-scams-fake-buyers-recovery-scams/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/cybersecurity-protection/timeshare-exit-scams-fake-buyers-recovery-scams/</guid>
+      <title>Timeshare exit scams: From fake buyers to recovery fraud</title>
+      <description>Con artists are targeting timeshare owners who want out – and some victims are hit twice</description>
+      <pubDate>Tue, 29 Sep 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/09-26/timeshares-exit-scams.png</image>
+      <category>Cybersecurity Protection</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/devil-email-wearing-new-mask/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/devil-email-wearing-new-mask/</guid>
+      <title>The devil is still in the email – but wears a new mask</title>
+      <description>When phishing can increasingly pass familiar checks, avoiding or limiting the damage depends on how quickly your company can detect and contain the attack</description>
+      <pubDate>Mon, 28 Sep 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/09-26/email-phishing-evolution-ai.png</image>
+      <category>Prevention and Awareness</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/device-protection/is-new-vibe-coded-app-safe-5-questions-ask-first/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/device-protection/is-new-vibe-coded-app-safe-5-questions-ask-first/</guid>
+      <title>Is that vibe coded app safe? 5 checks before you download</title>
+      <description>As AI lets anyone build software, here’s how to vet that shiny new app before it exposes your data</description>
+      <pubDate>Fri, 25 Sep 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/09-26/vibe-coded-apps.jpg</image>
+      <category>Device Protection</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/cybersecurity-protection/been-told-pay-bitcoin-atm-read-first/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/cybersecurity-protection/been-told-pay-bitcoin-atm-read-first/</guid>
+      <title>Been told to pay at a Bitcoin ATM? Read this first</title>
+      <description>Crypto ATM scams often follow a predictable script – here’s how to recognize it and what to do if you’ve already been caught out</description>
+      <pubDate>Thu, 24 Sep 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/09-26/btc-atm-scams.png</image>
+      <category>Cybersecurity Protection</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/cybersecurity-protection/your-connection-is-not-private/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/cybersecurity-protection/your-connection-is-not-private/</guid>
+      <title>Your connection is not private: What it means and how to fix it</title>
+      <description>Seeing “Your connection is not private” in your browser? Don’t worry, there’s likely a perfectly valid explanation, even if your browser chose the most dramatic way to say it.</description>
+      <pubDate>Thu, 24 Sep 2026 07:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/home-topics/connect-1920x1080.jpg</image>
+      <category>Featured</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/what-is-xdr/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/what-is-xdr/</guid>
+      <title>What is XDR? How extended detection and response works</title>
+      <description>Expand your detection horizons.</description>
+      <pubDate>Wed, 23 Sep 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/9-2026/xdr-1920x1080.jpg</image>
+      <category>Endpoint Security and XDR</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/family-safety-online/looking-for-free-robux-heres-whats-real-whats-scam/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/family-safety-online/looking-for-free-robux-heres-whats-real-whats-scam/</guid>
+      <title>Looking for free Robux? Here’s what’s real, and what’s a scam</title>
+      <description>Fake giveaways, free Robux generators and lookalike login pages all target the same thing – your Roblox account</description>
+      <pubDate>Tue, 22 Sep 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/09-26/free-robux-scams.jpg</image>
+      <category>Family Safety Online</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/what-is-endpoint-security/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/what-is-endpoint-security/</guid>
+      <title>What is endpoint security and how it differs from antivirus</title>
+      <description>Understanding the difference is critical because modern attacks rarely stop at malware.</description>
+      <pubDate>Tue, 22 Sep 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/9-2026/layers-1920x1080.jpg</image>
+      <category>Endpoint Security and XDR</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/smb-cybersecurity-squeeze-ai-agents-work-old-attacks-overdrive/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/smb-cybersecurity-squeeze-ai-agents-work-old-attacks-overdrive/</guid>
+      <title>The SMB cybersecurity squeeze: AI agents at work, old attacks in overdrive</title>
+      <description>As AI opens new paths to company data while making familiar attacks faster and cheaper, SMBs need protection designed around the time and expertise available to operate it</description>
+      <pubDate>Mon, 21 Sep 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/09-26/agents-ai-cybersecurity.png</image>
+      <category>MDR &amp; Services</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/satellites-cyber-frontier/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/satellites-cyber-frontier/</guid>
+      <title>Satellites: The next cyber frontier?</title>
+      <description>Our critical infrastructure now depends on systems hundreds of miles above Earth. The security risks? Closer than you think.</description>
+      <pubDate>Fri, 18 Sep 2026 12:54:05 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/9-2026/satellites1920x1080.jpg</image>
+      <category>Sidebar Position Top</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/nudify-apps-fake-nude-you/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/nudify-apps-fake-nude-you/</guid>
+      <title>‘Nudify’ apps: What to do if someone makes a fake nude of you</title>
+      <description>Whether you’re a victim, the parent of a victim, or just concerned, here’s what you can do about fake nude images</description>
+      <pubDate>Fri, 18 Sep 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/09-26/nudify-apps.png</image>
+      <category>Privacy and Identity Protection</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/what-is/common-types-of-scams/</link>
+      <guid>https://www.eset.com/blog/en/what-is/common-types-of-scams/</guid>
+      <title>Common types of scams: how to spot them and what to do next</title>
+      <description>Scams are increasingly convincing and easier to mass produce. Learn how to avoid them.</description>
+      <pubDate>Thu, 17 Sep 2026 13:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/home-topics/scam-cover.jpeg</image>
+      <category>Sidebar Position Bottom</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/research/beware-sparrowock-backdoor-bites-commands-catch/</link>
+      <guid>https://www.eset.com/blog/en/research/beware-sparrowock-backdoor-bites-commands-catch/</guid>
+      <title>Beware the SparroWock: The backdoor that bites, the commands that catch</title>
+      <description>ESET researchers document SparroWocky, the new flagship backdoor of the FamousSparrow APT group</description>
+      <pubDate>Thu, 17 Sep 2026 08:50:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/09-26/sparrowocky/sparrowock-eset-research.jpg</image>
+      <category>ESET research</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/cyberthreats-moving-faster-smbs-readiness-must-accelerate/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/cyberthreats-moving-faster-smbs-readiness-must-accelerate/</guid>
+      <title>Cyberthreats are moving faster than SMBs: Readiness must accelerate</title>
+      <description>As AI adoption expands the attack surface and adds to the security workload, businesses need automation backed by experts</description>
+      <pubDate>Wed, 16 Sep 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/09-26/esc4ai-simplicity.jpg</image>
+      <category>MDR &amp; Services</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/guardbreaker-derailing-ai-assisted-malware-analysis-code-comment/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/guardbreaker-derailing-ai-assisted-malware-analysis-code-comment/</guid>
+      <title>GuardBreaker: Derailing AI-assisted malware analysis with a code comment</title>
+      <description>LLM-based code scanners won’t help attackers build a nuclear weapon, but that refusal could work in their favor</description>
+      <pubDate>Thu, 10 Sep 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/09-26/guardbreaker-llm-guardrails-trip.png</image>
+      <category>Prevention and Awareness</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/cybersecurity-protection/fake-virus-alerts/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/cybersecurity-protection/fake-virus-alerts/</guid>
+      <title>Fake virus alert: How to spot and remove browser notification scams</title>
+      <description>A flashing virus warning on your computer or mobile device can be alarming. But most browser-based alerts are scareware designed to trick you. They’re not a sign that your device is infected. Here’s how to spot fake virus alerts and what steps to take next to stop scammers from stealing your money and data.</description>
+      <pubDate>Thu, 10 Sep 2026 07:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/home-topics/fake-virus-1920x1080.jpg</image>
+      <category>Featured</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/cybersecurity-protection/safe-word-what-why-need-one/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/cybersecurity-protection/safe-word-what-why-need-one/</guid>
+      <title>Safe word: What is it and why do you need one?</title>
+      <description>AI scams are now hyper-realistic. But there’s one simple way to see through them.</description>
+      <pubDate>Wed, 09 Sep 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/09-26/safe-word.jpg</image>
+      <category>Cybersecurity Protection</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/device-protection/android-scams-8-tips/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/device-protection/android-scams-8-tips/</guid>
+      <title>From smishing to fake support: A list of the most common Android scams, with 8 simple tips to stay safe</title>
+      <description>Phones are the most common gateway for scams. Learn how to spot them.</description>
+      <pubDate>Tue, 08 Sep 2026 08:37:29 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/9-2026/android-scams-1920x1080.jpg</image>
+      <category>Featured</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/mdr-and-services/what-is-mdr/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/mdr-and-services/what-is-mdr/</guid>
+      <title>What is MDR? The benefits of effortless, supervised cybersecurity</title>
+      <description>Security operations support without building everything yourself.</description>
+      <pubDate>Mon, 07 Sep 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/9-2026/what-is-mdr.jpg</image>
+      <category>MDR &amp; Services</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/threat-landscape/what-is-business-email-compromise-bec/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/threat-landscape/what-is-business-email-compromise-bec/</guid>
+      <title>What is Business Email Compromise (BEC)?</title>
+      <description>In the era of instant communication and remote approvals, business email compromise shows how quickly routine processes can become attack paths.</description>
+      <pubDate>Thu, 03 Sep 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/9-2026/business-email-compromise.jpg</image>
+      <category>Threat landscape</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/family-safety-online/screen-time-vs-internet-addiction/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/family-safety-online/screen-time-vs-internet-addiction/</guid>
+      <title>Too much screen time or internet addiction? How to tell the difference</title>
+      <description>Is frequent scrolling a sign of addiction? Not necessarily.</description>
+      <pubDate>Thu, 03 Sep 2026 07:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/sko/eset-sko-cover-foto-1254x837-internet-addiction.jpg</image>
+      <category>Featured</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/family-safety-online/ive-been-deepfaked-what-do/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/family-safety-online/ive-been-deepfaked-what-do/</guid>
+      <title>I’ve been deepfaked: What do I do?</title>
+      <description>Don’t panic if you spot an illegally created image or video of you online – there are ways to request its removal</description>
+      <pubDate>Wed, 02 Sep 2026 11:48:09 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/09-26/deepfakes-take-it-down.jpg</image>
+      <category>Family Safety Online</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/amazon-scams-identification-guide/</link>
+      <guid>https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/amazon-scams-identification-guide/</guid>
+      <title>Amazon Scams: How to identify, verify, report, and avoid them</title>
+      <description>Amazon is one of the world’s most trusted brands — which is exactly why scammers love to impersonate it. Learn how to spot fake Amazon messages, avoid common fraud tactics, and use simple tools to protect yourself from online scams.</description>
+      <pubDate>Tue, 01 Sep 2026 12:46:01 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/home-topics/amazon-scam-1920x1080.jpg</image>
+      <category>Featured</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/videos/month-security-tony-anscombe-august-2026/</link>
+      <guid>https://www.eset.com/blog/en/videos/month-security-tony-anscombe-august-2026/</guid>
+      <title>This month in security with Tony Anscombe – August 2026 edition</title>
+      <description>Details about the Hugging Face hack, critical infrastructure under attack, a spoofed in-flight Wi-Fi network, and more of this month's cybersecurity news</description>
+      <pubDate>Mon, 31 Aug 2026 08:55:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/2026/08-26/month-security-thumbnail-tony-anscombe.png</image>
+      <category>Videos</category>
+    </item>
+    <item>
+      <link>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-ai-in-cybersecurity/</link>
+      <guid>https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-ai-in-cybersecurity/</guid>
+      <title>What is AI in cybersecurity? Uses, benefits, risks, and examples</title>
+      <description>AI gives security teams more speed and scale, but not a free pass on the basics.</description>
+      <pubDate>Thu, 27 Aug 2026 09:00:00 +0000</pubDate>
+      <image>https://web-assets.esetstatic.com/blog/images/2026/8-2026/ai-in-cybersecurity-eset.jpg</image>
+      <category>Prevention and Awareness</category>
+    </item>
+  </channel>
+</rss>

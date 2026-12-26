@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Arctic Wolf</title>
+	<atom:link href="https://arcticwolf.com/feed/" rel="self" type="application/rss+xml" />
+	<link>https://arcticwolf.com/</link>
+	<description>The Leaders in Security Operations</description>
+	<lastBuildDate>Thu, 24 Dec 2026 03:53:29 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.2</generator>
+
+<image>
+	<url>https://arcticwolf.com/wp-content/uploads/2019/11/aw-favicon-rebrand-150x150.png</url>
+	<title>Arctic Wolf</title>
+	<link>https://arcticwolf.com/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Helping Organizations Adopt AI With Confidence</title>
+		<link>https://arcticwolf.com/resources/blog/helping-organizations-adopt-ai-with-confidence/</link>
+		
+		<dc:creator><![CDATA[Dan Schiappa]]></dc:creator>
+		<pubDate>Mon, 21 Dec 2026 13:45:31 +0000</pubDate>
+				<category><![CDATA[Blog]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=144348</guid>
+
+					<description><![CDATA[Security leaders are now being asked to manage AI on two fronts at once, and each one carries real consequences for the business. The first comes from outside the organization, where attackers are using AI to move faster, scale their campaigns, and make phishing and impersonation far harder to detect. The second is emerging from <a href="https://arcticwolf.com/resources/blog/helping-organizations-adopt-ai-with-confidence/" class="more-link">...<span class="screen-reader-text">  Helping Organizations Adopt AI With Confidence</span></a>]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Arctic Wolf Announces Intent to Acquire RAD Security to Help Organizations Secure Agentic AI</title>
+		<link>https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai/</link>
+		
+		<dc:creator><![CDATA[Arctic Wolf]]></dc:creator>
+		<pubDate>Mon, 21 Dec 2026 13:45:18 +0000</pubDate>
+				<category><![CDATA[Press Releases]]></category>
+		<category><![CDATA[Press Releases - UK]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=144346</guid>
+
+					<description><![CDATA[Planned acquisition builds on Arctic Wolf&#8217;s agentic security leadership, expanding the Aurora Superintelligence Platform to bring AI visibility, governance, and protection to organizations seeking to securely adopt AI EDEN PRAIRIE, Minn. – December 21, 2026 – Arctic Wolf®, the cybersecurity and AI company, today announced it has signed a definitive agreement to acquire RAD Security, <a href="https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai/" class="more-link">...<span class="screen-reader-text">  Arctic Wolf Announces Intent to Acquire RAD Security to Help Organizations Secure Agentic AI</span></a>]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Attackers Can Bypass Your Endpoint Security. They Can’t Bypass Intent.</title>
+		<link>https://arcticwolf.com/resources/blog/attackers-can-bypass-your-endpoint-security-they-cant-bypass-intent/</link>
+		
+		<dc:creator><![CDATA[Mike McCleary]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 20:26:01 +0000</pubDate>
+				<category><![CDATA[Blog]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=144224</guid>
+
+					<description><![CDATA[Why are vulnerable driver attacks still prevalent when they are a known challenge in cybersecurity? Because a signed driver isn’t an inherently malicious piece of software. In fact, in a BYOVD attack, the driver is doing exactly what it was built to do. The driver carries a valid signature from a vendor Windows trusts, and <a href="https://arcticwolf.com/resources/blog/attackers-can-bypass-your-endpoint-security-they-cant-bypass-intent/" class="more-link">...<span class="screen-reader-text">  Attackers Can Bypass Your Endpoint Security. They Can’t Bypass Intent.</span></a>]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>How Arctic Wolf&#8217;s Managed Detection and Response Defends Against Threats in the Modern AI Era</title>
+		<link>https://arcticwolf.com/resources/technical-videos/how-arctic-wolf-delivers-managed-detection-and-response-with-broad-visibility-and-proactive-security/</link>
+		
+		<dc:creator><![CDATA[Arctic Wolf]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 15:00:53 +0000</pubDate>
+				<category><![CDATA[Technical Videos]]></category>
+		<category><![CDATA[Managed Detection and Response]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=128795</guid>
+
+					<description><![CDATA[See how Aurora® Managed Detection and Response combines broad visibility, agent-led investigations, response capabilities, and human experts to defend customers against modern threats and reduce the impact of attacks over time.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>2026 Wrapped: Security Lessons for MSPs</title>
+		<link>https://arcticwolf.com/resources/blog-uk/2026-security-lessons-for-msps/</link>
+		
+		<dc:creator><![CDATA[Cristina Carretero]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 20:25:31 +0000</pubDate>
+				<category><![CDATA[Blog - UK]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=144154</guid>
+
+					<description><![CDATA[2026 was a year where there was more of everything: more AI-driven attacks, more vulnerabilities to patch, and more attention on the tools technicians rely on every day. Managed service providers (MSPs) sit at the center of dozens of networks, which makes them some of the busiest defenders around and some of the most efficient <a href="https://arcticwolf.com/resources/blog-uk/2026-security-lessons-for-msps/" class="more-link">...<span class="screen-reader-text">  2026 Wrapped: Security Lessons for MSPs</span></a>]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>2026 Wrapped: Security Lessons for MSPs</title>
+		<link>https://arcticwolf.com/resources/blog/2026-wrapped-security-lessons-for-msps/</link>
+		
+		<dc:creator><![CDATA[Cristina Carretero]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 20:17:17 +0000</pubDate>
+				<category><![CDATA[Blog]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=144107</guid>
+
+					<description><![CDATA[2026 was a year where there was more of everything: more AI-driven attacks, more vulnerabilities to patch, and more attention on the tools technicians rely on every day. Managed service providers (MSPs) sit at the center of dozens of networks, which makes them some of the busiest defenders around and some of the most efficient <a href="https://arcticwolf.com/resources/blog/2026-wrapped-security-lessons-for-msps/" class="more-link">...<span class="screen-reader-text">  2026 Wrapped: Security Lessons for MSPs</span></a>]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>How to Manage Agent Deployment with Arctic Wolf</title>
+		<link>https://arcticwolf.com/resources/technical-videos/how-to-manage-agent-deployment-with-arctic-wolf/</link>
+		
+		<dc:creator><![CDATA[Arctic Wolf]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 14:02:49 +0000</pubDate>
+				<category><![CDATA[Technical Videos]]></category>
+		<category><![CDATA[Managed Detection and Response]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=125605</guid>
+
+					<description><![CDATA[The Arctic Wolf portal provides various self-service capabilities including telemetry and integrations. In this demo, we will look specifically at the options and functionality available for agent deployment and management.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Matching Machine Speed: The Arctic Wolf Agentic SOC Response to NemesIIS</title>
+		<link>https://arcticwolf.com/resources/blog-de/matching-machine-speed-the-arctic-wolf-agentic-soc-response-nemesiis/</link>
+		
+		<dc:creator><![CDATA[Lisa Tetrault]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 21:56:41 +0000</pubDate>
+				<category><![CDATA[Blog - DE]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=143955</guid>
+
+					<description><![CDATA[On Tuesday, 8 December  2026, shortly after Microsoft released its patch, Arctic Wolf started to see the first wave of exploitation of NemesIIS (CVE-2026-142748) and our SOC began responding. NemesIIS is a critical, unauthenticated remote code execution (RCE) vulnerability affecting ASP.NET applications running on Microsoft .NET Framework. We’ve continued to monitor, respond to exploitation attempts, <a href="https://arcticwolf.com/resources/blog-de/matching-machine-speed-the-arctic-wolf-agentic-soc-response-nemesiis/" class="more-link">...<span class="screen-reader-text">  Matching Machine Speed: The Arctic Wolf Agentic SOC Response to NemesIIS</span></a>]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Matching Machine Speed: The Arctic Wolf Agentic SOC Response to NemesIIS</title>
+		<link>https://arcticwolf.com/resources/blog-uk/the-arctic-wolf-agentic-soc-response-to-nemesiis/</link>
+		
+		<dc:creator><![CDATA[Lisa Tetrault]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 21:49:27 +0000</pubDate>
+				<category><![CDATA[Blog - UK]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=143809</guid>
+
+					<description><![CDATA[On Tuesday, 8 December  2026, shortly after Microsoft released its patch, Arctic Wolf started to see the first wave of exploitation of NemesIIS (CVE-2026-142748) and our SOC began responding. NemesIIS is a critical, unauthenticated remote code execution (RCE) vulnerability affecting ASP.NET applications running on Microsoft .NET Framework. We’ve continued to monitor, respond to exploitation attempts, <a href="https://arcticwolf.com/resources/blog-uk/the-arctic-wolf-agentic-soc-response-to-nemesiis/" class="more-link">...<span class="screen-reader-text">  Matching Machine Speed: The Arctic Wolf Agentic SOC Response to NemesIIS</span></a>]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Anticipate Your Adversary With a Threat-Informed Exposure Strategy</title>
+		<link>https://arcticwolf.com/resources/blog/anticipate-your-adversary-with-a-threat-informed-exposure-strategy/</link>
+		
+		<dc:creator><![CDATA[Shannon Murphy]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 18:29:05 +0000</pubDate>
+				<category><![CDATA[Blog]]></category>
+		<guid isPermaLink="false">https://arcticwolf.com/?p=143818</guid>
+
+					<description><![CDATA[With the vulnerability apocalypse, rogue AI at play, and misconfigurations influencing cascading disruptions, security teams have never had to deal with more risk than right now. Attack surface and exposure management tools now surface thousands of findings across the environment. And that’s only if a security team has pursued a proactive cyber risk strategy; many <a href="https://arcticwolf.com/resources/blog/anticipate-your-adversary-with-a-threat-informed-exposure-strategy/" class="more-link">...<span class="screen-reader-text">  Anticipate Your Adversary With a Threat-Informed Exposure Strategy</span></a>]]></description>
+		
+		
+		
+			</item>
+	</channel>
+</rss>

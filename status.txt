@@ -1,0 +1,17 @@
+OK    NU.nl: 25193 bytes
+OK    NU.nl Tech: 25496 bytes
+OK    NOS: 60122 bytes
+OK    NOS Tech: 91658 bytes
+OK    Tweakers: 39923 bytes
+OK    NCSC: 48710 bytes
+OK    Computable: 68211 bytes
+OK    Arctic Wolf: 11523 bytes
+OK    CrowdStrike: 5303 bytes
+OK    SentinelOne: 21492 bytes
+OK    Palo Alto Networks: 101794 bytes
+OK    Check Point: 29290 bytes
+OK    ESET: 71240 bytes
+OK    Fortinet: 14741 bytes
+OK    Microsoft Security: 365128 bytes
+OK    Rapid7: 452480 bytes
+OK    HPE Newsroom: 45724 bytes

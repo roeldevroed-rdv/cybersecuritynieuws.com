@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" >
+    <channel>
+        <copyright>Copyright 1998 - 2026 DPG Media B.V.</copyright>
+        <pubDate>Sat, 26 Dec 2026 10:41:00 +0100</pubDate>
+        <lastBuildDate>Sat, 26 Dec 2026 10:41:00 +0100</lastBuildDate>
+        <description>Tweakers: tech-community, nieuws, reviews en de Pricewatch</description>
+        <image>
+            <link>https://tweakers.net/</link>
+            <title>Tweakers</title>
+            <url>https://tweakers.net/icon-192.png</url>
+            <width>192</width>
+            <height>192</height>
+            <description>Tweakers: tech-community, nieuws, reviews en de Pricewatch</description>
+        </image>
+        <language>nl-NL</language>
+        <link>https://tweakers.net/nieuws/</link>
+        <title>Tweakers Nieuws</title>
+        <webMaster>gathering@tweakers.net</webMaster>
+        <item>
+            <title>Google ontdekt backdoor die aanvallers rootrechten op Ubuntu en Debian kon geven</title>
+            <link>https://tweakers.net/nieuws/255944/google-ontdekt-backdoor-die-aanvallers-rootrechten-op-ubuntu-en-debian-kon-geven.html</link>
+            <description>Google heeft een backdoor in Anacron ontdekt. Dat is software die standaard bij Linux-distro&#039;s Ubuntu, Debian en Kali Linux wordt geleverd. Al een jaar lang kon een aanvaller met beperkte toegang tot een Linux-pc daarmee rootrechten krijgen. De kwetsbaarheid is inmiddels gepatcht.</description>
+            <author>Kevin Krikhaar</author>
+            <category>Nieuws / Computers / Besturingssystemen</category>
+            <comments>https://tweakers.net/nieuws/255944/google-ontdekt-backdoor-die-aanvallers-rootrechten-op-ubuntu-en-debian-kon-geven.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255944</guid>
+            <pubDate>Sat, 26 Dec 2026 10:20:18 +0100</pubDate>
+        </item>
+        <item>
+            <title>Datalek bij leverancier raakt 198.000 Achmea- en 115.000 Menzis-klanten</title>
+            <link>https://tweakers.net/nieuws/255942/datalek-bij-leverancier-raakt-198000-achmea-en-115000-menzis-klanten.html</link>
+            <description>Honderdduizenden klanten van onder andere Achmea, Menzis en DELA zijn getroffen door een datalek. Dat gebeurde bij Serrala, een leverancier die online betalingsbevestigingen regelt. Het gaat voor zover bekend alleen om gegevens uit betaalbevestigingen, niet om medische dossiers.</description>
+            <author>Daan van Monsjou</author>
+            <category>Nieuws / Computers / Beveiliging en antivirus</category>
+            <comments>https://tweakers.net/nieuws/255942/datalek-bij-leverancier-raakt-198000-achmea-en-115000-menzis-klanten.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255942</guid>
+            <pubDate>Fri, 25 Dec 2026 13:11:34 +0100</pubDate>
+        </item>
+        <item>
+            <title>Snelste supercomputer van Europa is offline in afwachting van software-update</title>
+            <link>https://tweakers.net/nieuws/255938/snelste-supercomputer-van-europa-is-offline-in-afwachting-van-software.html</link>
+            <description>Jupiter, de snelste supercomputer van Europa, is offline. Het Jülich Supercomputing Centre (JSC), waar Jupiter staat, spreekt van een &#039;voorzorgsmaatregel&#039;. Het instituut wacht op een software-update, die in de week van 28 december moet verschijnen.</description>
+            <author>Daan van Monsjou</author>
+            <category>Nieuws / Computers / Beveiliging en antivirus</category>
+            <comments>https://tweakers.net/nieuws/255938/snelste-supercomputer-van-europa-is-offline-in-afwachting-van-software.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255938</guid>
+            <pubDate>Fri, 25 Dec 2026 12:34:58 +0100</pubDate>
+        </item>
+        <item>
+            <title>Audi mag zelfrijdende auto&#039;s met Level 4-autonomie testen op Duitse snelweg</title>
+            <link>https://tweakers.net/nieuws/255940/audi-mag-zelfrijdende-autos-met-level-4-autonomie-testen-op-duitse-snelweg.html</link>
+            <description>Audi mag volledig zelfrijdende auto&#039;s gaan testen op de Duitse autobahn. Dat bepaalt de Duitse voertuigautoriteit KBA. Het gaat om auto&#039;s met Level 4-autonomie, wat betekent dat ze binnen het afgesproken gebied helemaal zelf kunnen rijden, al zitten daar tijdens de tests beperkingen aan.</description>
+            <author>Daan van Monsjou</author>
+            <category>Nieuws / Beeld en geluid / Cartech</category>
+            <comments>https://tweakers.net/nieuws/255940/audi-mag-zelfrijdende-autos-met-level-4-autonomie-testen-op-duitse-snelweg.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255940</guid>
+            <pubDate>Fri, 25 Dec 2026 11:57:25 +0100</pubDate>
+        </item>
+        <item>
+            <title>Trump gaat Match Act die ASML-export kan beperken toch ondertekenen</title>
+            <link>https://tweakers.net/nieuws/255936/trump-gaat-match-act-die-asml-export-kan-beperken-toch-ondertekenen.html</link>
+            <description>De Amerikaanse president Donald Trump gaat de Match Act ondertekenen. Die wet, die de export van ASML-machines naar China kan beperken, werd eerder deze week aangenomen door het Congres. Als Trump zijn handtekening zet, is de wet definitief aangenomen.</description>
+            <author>Daan van Monsjou</author>
+            <category>Nieuws / IT Pro / Politiek en recht</category>
+            <comments>https://tweakers.net/nieuws/255936/trump-gaat-match-act-die-asml-export-kan-beperken-toch-ondertekenen.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255936</guid>
+            <pubDate>Fri, 25 Dec 2026 10:42:22 +0100</pubDate>
+        </item>
+        <item>
+            <title>F1 TV-gebruikers kunnen abonnementen niet wijzigen door &#039;technisch probleem&#039;</title>
+            <link>https://tweakers.net/nieuws/255934/f1-tv-gebruikers-kunnen-abonnementen-niet-wijzigen-door-technisch-probleem.html</link>
+            <description>Formule 1-streamingdienst F1 TV heeft problemen met zijn account- en abonnementsdiensten. Daardoor kunnen klanten hun abonnement momenteel niet aanpassen of opzeggen. F1 TV zegt dat het automatische verlengingen pauzeert en dat de dienst zelf gewoon blijft werken.</description>
+            <author>Daan van Monsjou</author>
+            <category>Nieuws / Computers / Beveiliging en antivirus</category>
+            <comments>https://tweakers.net/nieuws/255934/f1-tv-gebruikers-kunnen-abonnementen-niet-wijzigen-door-technisch-probleem.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255934</guid>
+            <pubDate>Fri, 25 Dec 2026 10:13:21 +0100</pubDate>
+        </item>
+        <item>
+            <title>WhatsApp komt met postquantumencryptie en stickers met geluid</title>
+            <link>https://tweakers.net/nieuws/255924/whatsapp-komt-met-postquantumencryptie-en-stickers-met-geluid.html</link>
+            <description>Meta is begonnen met het uitbrengen van twee nieuwe functies in de stabiele versie van WhatsApp. Er komt postquantumencryptie voor berichten en Nederlandse gebruikers zien nu de optie voor stickers met geluid.</description>
+            <author>Arnoud Wokke</author>
+            <category>Nieuws / Tablets en telefoons / Smartphones</category>
+            <comments>https://tweakers.net/nieuws/255924/whatsapp-komt-met-postquantumencryptie-en-stickers-met-geluid.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255924</guid>
+            <pubDate>Thu, 24 Dec 2026 15:35:00 +0100</pubDate>
+        </item>
+        <item>
+            <title>Singapore klaagt Megaspeed aan vanwege smokkel Nvidia-chips</title>
+            <link>https://tweakers.net/nieuws/255928/singapore-klaagt-megaspeed-aan-vanwege-smokkel-nvidia-chips.html</link>
+            <description>Singapore gaat komende week Megaspeed aanklagen voor de rol van het bedrijf bij de smokkel van Nvidia-chips naar China. Het bedrijf van voormalig ceo Alice Huang, bekend van haar affaire met Nvidia-ceo Jensen Huang, kan daarvoor een hoge boete krijgen.</description>
+            <author>Arnoud Wokke</author>
+            <category>Nieuws / IT Pro / Politiek en recht</category>
+            <comments>https://tweakers.net/nieuws/255928/singapore-klaagt-megaspeed-aan-vanwege-smokkel-nvidia-chips.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255928</guid>
+            <pubDate>Thu, 24 Dec 2026 14:45:00 +0100</pubDate>
+        </item>
+        <item>
+            <title>Startscherm LG webOS op tv&#039;s uit 2027 zet aanbevelingen centraal</title>
+            <link>https://tweakers.net/nieuws/255920/startscherm-lg-webos-op-tvs-uit-2027-zet-aanbevelingen-centraal.html</link>
+            <description>LG heeft een nieuw startscherm gepresenteerd voor zijn tv-besturingssysteem webOS. Daarin staan aanbevelingen meer centraal. Bovendien moet er op het homescreen meer content samenkomen, zoals sport en gaming.</description>
+            <author>Arnoud Wokke</author>
+            <category>Nieuws / Beeld en geluid / Televisies</category>
+            <comments>https://tweakers.net/nieuws/255920/startscherm-lg-webos-op-tvs-uit-2027-zet-aanbevelingen-centraal.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255920</guid>
+            <pubDate>Thu, 24 Dec 2026 14:05:00 +0100</pubDate>
+        </item>
+        <item>
+            <title>Storing laat liedjes op Spotify binnen tien seconden stoppen</title>
+            <link>https://tweakers.net/nieuws/255930/storing-laat-liedjes-op-spotify-binnen-tien-seconden-stoppen.html</link>
+            <description>Spotify heeft een storing waarbij liedjes na een seconde of negen stoppen. De dienst kan daarna wel doorgaan naar een volgend liedje, maar ook die stopt weer na een aantal seconden. Spotify heeft nog niet gereageerd.</description>
+            <author>Arnoud Wokke</author>
+            <category>Nieuws / Beeld en geluid / Audio</category>
+            <comments>https://tweakers.net/nieuws/255930/storing-laat-liedjes-op-spotify-binnen-tien-seconden-stoppen.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255930</guid>
+            <pubDate>Thu, 24 Dec 2026 12:59:37 +0100</pubDate>
+        </item>
+        <item>
+            <title>Verkoop Meta AI-brillen is verboden in Nederland na uitspraak rechter</title>
+            <link>https://tweakers.net/nieuws/255926/verkoop-meta-ai-brillen-is-verboden-in-nederland-na-uitspraak-rechter.html</link>
+            <description>De rechtbank in Amsterdam heeft in een kort geding besloten dat Meta zijn AI-brillen in Nederland niet meer mag verkopen. Als de bril over een maand nog te koop is, moet Meta 100.000 euro per dag betalen. Meta gaat in beroep.</description>
+            <author>Arnoud Wokke</author>
+            <category>Nieuws / Tablets en telefoons / Wearable-accessoires</category>
+            <comments>https://tweakers.net/nieuws/255926/verkoop-meta-ai-brillen-is-verboden-in-nederland-na-uitspraak-rechter.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255926</guid>
+            <pubDate>Thu, 24 Dec 2026 12:35:10 +0100</pubDate>
+        </item>
+        <item>
+            <title>&#039;Samsung Galaxy S27 kan onder water filmen met cameramodus&#039;</title>
+            <link>https://tweakers.net/nieuws/255914/samsung-galaxy-s27-kan-onder-water-filmen-met-cameramodus.html</link>
+            <description>Samsung voegt volgens een nieuw gerucht een cameramodus toe aan de Galaxy S27-telefoons om onder water te filmen. De Ocean Mode kon tot nu toe foto&#039;s maken onder water op voorgaande Samsung-telefoons.</description>
+            <author>Arnoud Wokke</author>
+            <category>Nieuws / Tablets en telefoons / Smartphones</category>
+            <comments>https://tweakers.net/nieuws/255914/samsung-galaxy-s27-kan-onder-water-filmen-met-cameramodus.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255914</guid>
+            <pubDate>Thu, 24 Dec 2026 11:23:07 +0100</pubDate>
+        </item>
+        <item>
+            <title>Nieuwe Tesla Model 3 en Model Y kunnen in Europa apparaten van stroom voorzien</title>
+            <link>https://tweakers.net/nieuws/255922/nieuwe-tesla-model-3-en-model-y-kunnen-in-europa-apparaten-van-stroom-voorzien.html</link>
+            <description>Nieuwe varianten van de Tesla Model 3 en Model Y krijgen ondersteuning voor Powershare in Nederland, België en de rest van Europa. Dat is Tesla&#039;s naam voor bidirectioneel laden. Met een adapter kan de auto andere apparaten van stroom gaan voorzien.</description>
+            <author>Arnoud Wokke</author>
+            <category>Nieuws / Beeld en geluid / Gadgets</category>
+            <comments>https://tweakers.net/nieuws/255922/nieuwe-tesla-model-3-en-model-y-kunnen-in-europa-apparaten-van-stroom-voorzien.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255922</guid>
+            <pubDate>Thu, 24 Dec 2026 10:19:04 +0100</pubDate>
+        </item>
+        <item>
+            <title>Google brengt Antigravity uit voor Android en iOS</title>
+            <link>https://tweakers.net/nieuws/255910/google-brengt-antigravity-uit-voor-android-en-ios.html</link>
+            <description>Google heeft zijn ontwikkelaarsomgeving Antigravity als app uitgebracht voor Android en iOS. Antigravity werkte afgelopen jaar alleen op Windows, macOS en Linux. De mobiele app heeft ook pushnotificaties.</description>
+            <author>Arnoud Wokke</author>
+            <category>Nieuws / Tablets en telefoons / Smartphones</category>
+            <comments>https://tweakers.net/nieuws/255910/google-brengt-antigravity-uit-voor-android-en-ios.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255910</guid>
+            <pubDate>Thu, 24 Dec 2026 09:52:47 +0100</pubDate>
+        </item>
+        <item>
+            <title>Samsung kondigt soc aan voor Galaxy S27-telefoons zonder Lpddr6</title>
+            <link>https://tweakers.net/nieuws/255912/samsung-kondigt-soc-aan-voor-galaxy-s27-telefoons-zonder-lpddr6.html</link>
+            <description>Samsung heeft de Exynos 2700 aangekondigd, een nieuwe soc voor smartphones. Die komt naar verwachting in de Galaxy S27-telefoons, behalve de Ultra. De Exynos 2700 heeft geen ondersteuning voor de nieuwe geheugenstandaard Lpddr6.</description>
+            <author>Arnoud Wokke</author>
+            <category>Nieuws / Computers / Processors</category>
+            <comments>https://tweakers.net/nieuws/255912/samsung-kondigt-soc-aan-voor-galaxy-s27-telefoons-zonder-lpddr6.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255912</guid>
+            <pubDate>Thu, 24 Dec 2026 08:34:00 +0100</pubDate>
+        </item>
+        <item>
+            <title>Duitsland wil dat TikTok in EU Europese eigenaar krijgt, TikTok vindt dat onzin</title>
+            <link>https://tweakers.net/nieuws/255918/duitsland-wil-dat-tiktok-in-eu-europese-eigenaar-krijgt-tiktok-vindt-dat-onzin.html</link>
+            <description>De Duitse minister Wolfram Weimer heeft TikTok opgeroepen om gesprekken te voeren over Europese eigenaars voor zijn EU-tak. In de Verenigde Staten heeft TikToks Amerikaanse tak al lokale investeerders, maar noemt het plan in Europa &#039;onzin&#039;.</description>
+            <author>Arnoud Wokke</author>
+            <category>Nieuws / IT Pro / Politiek en recht</category>
+            <comments>https://tweakers.net/nieuws/255918/duitsland-wil-dat-tiktok-in-eu-europese-eigenaar-krijgt-tiktok-vindt-dat-onzin.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255918</guid>
+            <pubDate>Thu, 24 Dec 2026 07:46:33 +0100</pubDate>
+        </item>
+        <item>
+            <title>Data preorders Galaxy S25 liggen op straat na hack IT-dienstverlener Samsung</title>
+            <link>https://tweakers.net/nieuws/255916/data-preorders-galaxy-s25-liggen-op-straat-na-hack-it-dienstverlener-samsung.html</link>
+            <description>Samsung Electronics Benelux heeft klanten die bijna twee jaar geleden een preorder plaatsten voor de Galaxy S25 in Nederland gemaild dat hun data mogelijk is uitgelekt. Dat komt door een hack bij een externe dienstverlener. Betaalgegevens zijn niet uitgelekt.</description>
+            <author>Arnoud Wokke</author>
+            <category>Nieuws / IT Pro / Privacy</category>
+            <comments>https://tweakers.net/nieuws/255916/data-preorders-galaxy-s25-liggen-op-straat-na-hack-it-dienstverlener-samsung.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255916</guid>
+            <pubDate>Thu, 24 Dec 2026 07:04:46 +0100</pubDate>
+        </item>
+        <item>
+            <title>Italiaanse waakhond neemt urenlimieten voor Xbox Cloud Gaming onder de loep</title>
+            <link>https://tweakers.net/nieuws/255908/italiaanse-waakhond-neemt-urenlimieten-voor-xbox-cloud-gaming-onder-de-loep.html</link>
+            <description>De Italiaanse mededingingsautoriteit AGCM stelt onderzoek in naar de tijdslimieten die Microsoft oplegt aan gebruikers van zijn XBOX Cloud Gaming. Game Pass-abonnees mogen sinds november maar een beperkt aantal uren per maand games streamen. Mogelijk schendt dit consumentenrechten.</description>
+            <author>Jasper Bakker</author>
+            <category>Nieuws / Gaming / Games</category>
+            <comments>https://tweakers.net/nieuws/255908/italiaanse-waakhond-neemt-urenlimieten-voor-xbox-cloud-gaming-onder-de-loep.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255908</guid>
+            <pubDate>Wed, 23 Dec 2026 16:42:08 +0100</pubDate>
+        </item>
+        <item>
+            <title>bol, HEMA, Albert Heijn verlengen geldigheid cadeaukaarten na hackaanval</title>
+            <link>https://tweakers.net/nieuws/255906/bol-hema-albert-heijn-verlengen-geldigheid-cadeaukaarten-na-hackaanval.html</link>
+            <description>Bol.com, HEMA en Albert Heijn verlengen de geldigheid van hun cadeaukaarten die klanten niet kunnen verzilveren door de hackaanval op Intersolve. Dat cadeaukaartenbedrijf verwacht pas na de jaarwisseling herstel van zijn platform. Bonnen van Rituals en de VVV hebben geen vervaldatum.</description>
+            <author>Jasper Bakker</author>
+            <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+            <comments>https://tweakers.net/nieuws/255906/bol-hema-albert-heijn-verlengen-geldigheid-cadeaukaarten-na-hackaanval.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255906</guid>
+            <pubDate>Wed, 23 Dec 2026 15:50:19 +0100</pubDate>
+        </item>
+        <item>
+            <title>Samsung toont eerste 83&quot;-QD-oledpaneel en 2027-panelen met 5200 nits</title>
+            <link>https://tweakers.net/nieuws/255904/samsung-toont-eerste-83-inch-qd-oledpaneel-en-2027-panelen-met-5200-nits.html</link>
+            <description>Samsung Display onthult op de CES in januari zijn eerste QD-oledpaneel van 83&quot; en verhoogt de piekhelderheid voor zijn 2027-panelen naar 5200 nits. De 2026-generatie haalt maximaal 4500 nits. Naast het 83&quot;-tv-paneel komt het bedrijf ook met 55&quot;-, 65&quot;- en 77&quot;-uitvoeringen.</description>
+            <author>Jasper Bakker</author>
+            <category>Nieuws / Beeld en geluid / Televisies</category>
+            <comments>https://tweakers.net/nieuws/255904/samsung-toont-eerste-83-inch-qd-oledpaneel-en-2027-panelen-met-5200-nits.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255904</guid>
+            <pubDate>Wed, 23 Dec 2026 15:37:02 +0100</pubDate>
+        </item>
+        <item>
+            <title>Hackers stelen identiteitskaartgegevens van 292.000 Bpost-klanten</title>
+            <link>https://tweakers.net/nieuws/255900/hackers-stelen-identiteitskaartgegevens-van-292000-bpost-klanten.html</link>
+            <description>De hackers achter de aanval op de Belgische postdienst Bpost hebben ook persoonsgegevens gestolen, zoals identiteitskaartgegevens van 292.000 Belgen. Het gaat om gebruikers van de dienst Sign4Me, waarmee ze aangetekende brieven ontvangen. Daarnaast zijn zakelijke contactgegevens buitgemaakt.</description>
+            <author>Jasper Bakker</author>
+            <category>Nieuws / IT Pro / Marktontwikkelingen</category>
+            <comments>https://tweakers.net/nieuws/255900/hackers-stelen-identiteitskaartgegevens-van-292000-bpost-klanten.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255900</guid>
+            <pubDate>Wed, 23 Dec 2026 14:23:31 +0100</pubDate>
+        </item>
+        <item>
+            <title>&#039;Geheugencrisis dreigt langer te duren door contractverlenging naar zeven jaar&#039;</title>
+            <link>https://tweakers.net/nieuws/255896/geheugencrisis-dreigt-langer-te-duren-door-contractverlenging-naar-zeven-jaar.html</link>
+            <description>Chipmakers Samsung en SK hynix zouden de maximale looptijd van hun leveringscontracten voor grote techbedrijven hebben verlengd van vijf naar zeven jaar. Dit meldt de Seoul Economic Daily op basis van bronnen in de chipindustrie. Zo&#039;n contractverlenging kan de crisis in de geheugenmarkt verergeren.</description>
+            <author>Jasper Bakker</author>
+            <category>Nieuws / Computers / Videokaarten</category>
+            <comments>https://tweakers.net/nieuws/255896/geheugencrisis-dreigt-langer-te-duren-door-contractverlenging-naar-zeven-jaar.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255896</guid>
+            <pubDate>Wed, 23 Dec 2026 12:47:14 +0100</pubDate>
+        </item>
+        <item>
+            <title>Dreame krijgt na plotse CES-afmelding geld van MediaMarkt-eigenaar JD.com</title>
+            <link>https://tweakers.net/nieuws/255894/dreame-krijgt-na-plotse-ces-afmelding-geld-van-mediamarkt-eigenaar-jd-punt-com.html</link>
+            <description>De Chinese retailreus JD.com, sinds kort eigenaar van winkelketen MediaMarkt, schiet Dreame te hulp met een financiële investering. Hierdoor moet de robotstofzuigermaker zijn huidige problemen kunnen doorstaan. Het Chinese Dreame zou op de rand van een faillissement staan.</description>
+            <author>Jasper Bakker</author>
+            <category>Nieuws / Beeld en geluid / Robotstofzuigers</category>
+            <comments>https://tweakers.net/nieuws/255894/dreame-krijgt-na-plotse-ces-afmelding-geld-van-mediamarkt-eigenaar-jd-punt-com.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255894</guid>
+            <pubDate>Wed, 23 Dec 2026 11:56:39 +0100</pubDate>
+        </item>
+        <item>
+            <title>Pangram zwakt bewering over AI-woorden als ‘climate’ en ‘community’ af</title>
+            <link>https://tweakers.net/nieuws/255892/pangram-zwakt-bewering-over-ai-woorden-als-climate-en-community-af.html</link>
+            <description>AI-detector Pangram past een oude blogpost aan over woorden en zinnen die het gebruikt om AI-gegenereerde teksten te identificeren. Het bedrijf doet dit na ophef. De blogpost had het eerst over woorden en zinnen die &#039;niet voorkomen&#039; in teksten van mensen. Nu staat er &#039;niet zo vaak voorkomen&#039;.</description>
+            <author>Jasper Bakker</author>
+            <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+            <comments>https://tweakers.net/nieuws/255892/pangram-zwakt-bewering-over-ai-woorden-als-climate-en-community-af.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255892</guid>
+            <pubDate>Wed, 23 Dec 2026 11:23:23 +0100</pubDate>
+        </item>
+        <item>
+            <title>Hacker dringt W3C binnen via eigen HTML-validator en steelt wachtwoordhashes</title>
+            <link>https://tweakers.net/nieuws/255890/hacker-dringt-w3c-binnen-via-eigen-html-validator-en-steelt-wachtwoordhashes.html</link>
+            <description>Een aanvaller is op 19 december binnengedrongen bij webstandaardenorganisatie W3C via een kwetsbaarheid in de openbare validatortool voor HTML-code. De hacker vond daarna SSH-sleutels en systeemwachtwoorden waarmee hij verder doordrong. Dit meldt het W3C in een blogpost.</description>
+            <author>Jasper Bakker</author>
+            <category>Nieuws / IT Pro / Netwerk en systeembeheer</category>
+            <comments>https://tweakers.net/nieuws/255890/hacker-dringt-w3c-binnen-via-eigen-html-validator-en-steelt-wachtwoordhashes.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255890</guid>
+            <pubDate>Wed, 23 Dec 2026 10:31:09 +0100</pubDate>
+        </item>
+        <item>
+            <title>Anthropic geeft Claude Opus en Sonnet 5.6 omstreden veiligheidsmaatregelen mee</title>
+            <link>https://tweakers.net/nieuws/255880/anthropic-geeft-claude-opus-en-sonnet-56-omstreden-veiligheidsmaatregelen-mee.html</link>
+            <description>Anthropic heeft twee nieuwe AI-modellen uitgebracht: Claude Sonnet 5.6 en Opus 5.6. De modellen hebben een hoop nieuwe veiligheidsmaatregelen. Die moeten onder meer voorkomen dat ze gebruikt worden voor het maken van andere llm&#039;s.</description>
+            <author>Kevin Krikhaar</author>
+            <category>Nieuws / Computers / Software</category>
+            <comments>https://tweakers.net/nieuws/255880/anthropic-geeft-claude-opus-en-sonnet-56-omstreden-veiligheidsmaatregelen-mee.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255880</guid>
+            <pubDate>Tue, 22 Dec 2026 16:56:24 +0100</pubDate>
+        </item>
+        <item>
+            <title>ASUS schroeft refreshrate bij nieuwste oledscherm op naar 750Hz</title>
+            <link>https://tweakers.net/nieuws/255888/asus-schroeft-refreshrate-bij-nieuwste-oledscherm-op-naar-750hz.html</link>
+            <description>ASUS toont op de CES drie nieuwe 27&quot;-oledgamingmonitoren met elk een ander paneel. Het meest in het oog springt de ROG Strix OLED XG27AQDNG Gen2, met triplemode, een rgb-subpixelindeling en een piekhelderheid van 1800cd/m². ASUS maakt geen prijzen of informatie over de beschikbaarheid bekend.</description>
+            <author>Friso Weijers</author>
+            <category>Nieuws / Computers / Monitors</category>
+            <comments>https://tweakers.net/nieuws/255888/asus-schroeft-refreshrate-bij-nieuwste-oledscherm-op-naar-750hz.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255888</guid>
+            <pubDate>Tue, 22 Dec 2026 16:40:30 +0100</pubDate>
+        </item>
+        <item>
+            <title>C2000-communicatiesysteem van politie is na jaren van problemen veilig genoeg</title>
+            <link>https://tweakers.net/nieuws/255884/c2000-communicatiesysteem-van-politie-is-na-jaren-van-problemen-veilig-genoeg.html</link>
+            <description>De Nederlandse Arbeidsinspectie houdt niet langer intensief toezicht op het gebruik van het C2000-communicatienetwerk. De politie heeft voldoende maatregelen genomen om de veiligheidsproblemen van dit systeem op te lossen.</description>
+            <author>Kevin Krikhaar</author>
+            <category>Nieuws / IT Pro / Politiek en recht</category>
+            <comments>https://tweakers.net/nieuws/255884/c2000-communicatiesysteem-van-politie-is-na-jaren-van-problemen-veilig-genoeg.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255884</guid>
+            <pubDate>Tue, 22 Dec 2026 15:01:34 +0100</pubDate>
+        </item>
+        <item>
+            <title>ASUS brengt twee 32&quot;-QD-oledmonitoren met rgb-stripe en 1800cd/m² naar CES</title>
+            <link>https://tweakers.net/nieuws/255878/asus-brengt-twee-32-inch-qd-oledmonitoren-met-rgb-stripe-en-1800cd-m2-naar-ces.html</link>
+            <description>Op de CES in Las Vegas presenteert ASUS over twee weken de ROG Swift OLED PG32UCDN en ROG Strix OLED XG32UCDMG. De 32&quot;-QD-oledmonitoren hebben een rgb-stripe-subpixelindeling, piekhelderheid tot 1800cd/m² en triplemode. Prijzen zijn nog niet bekend.</description>
+            <author>Friso Weijers</author>
+            <category>Nieuws / Computers / Monitors</category>
+            <comments>https://tweakers.net/nieuws/255878/asus-brengt-twee-32-inch-qd-oledmonitoren-met-rgb-stripe-en-1800cd-m2-naar-ces.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255878</guid>
+            <pubDate>Tue, 22 Dec 2026 14:17:37 +0100</pubDate>
+        </item>
+        <item>
+            <title>Meer dan kwart van Nederlanders heeft internetabonnement met 1Gbit/s of hoger</title>
+            <link>https://tweakers.net/nieuws/255876/meer-dan-kwart-van-nederlanders-heeft-internetabonnement-met-1gbit-s-of-hoger.html</link>
+            <description>Meer dan een kwart van de Nederlanders heeft een internetabonnement met een snelheid van 1Gbit/s of meer. Dat is voor het eerst, blijkt uit cijfers van toezichthouder Autoriteit Consument en Markt.</description>
+            <author>Kevin Krikhaar</author>
+            <category>Nieuws / IT Pro / Internet</category>
+            <comments>https://tweakers.net/nieuws/255876/meer-dan-kwart-van-nederlanders-heeft-internetabonnement-met-1gbit-s-of-hoger.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255876</guid>
+            <pubDate>Tue, 22 Dec 2026 13:55:17 +0100</pubDate>
+        </item>
+        <item>
+            <title>XBOX-storing zorgt ervoor dat meeste games niet speelbaar zijn</title>
+            <link>https://tweakers.net/nieuws/255882/xbox-storing-zorgt-ervoor-dat-meeste-games-niet-speelbaar-zijn.html</link>
+            <description>XBOX heeft last van een grote storing. Daardoor is het niet mogelijk om in te loggen op het XBOX-account en om &#039;de meeste games&#039; te spelen.</description>
+            <author>Kevin Krikhaar</author>
+            <category>Nieuws / Gaming / Games</category>
+            <comments>https://tweakers.net/nieuws/255882/xbox-storing-zorgt-ervoor-dat-meeste-games-niet-speelbaar-zijn.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255882</guid>
+            <pubDate>Tue, 22 Dec 2026 13:53:17 +0100</pubDate>
+        </item>
+        <item>
+            <title>OpenAI vraagt bedrijven ‘fortuin’ voor vroege toegang tot nieuwe AI-modellen</title>
+            <link>https://tweakers.net/nieuws/255874/openai-vraagt-bedrijven-fortuin-voor-vroege-toegang-tot-nieuwe-ai-modellen.html</link>
+            <description>Met het nieuwe programma Voyager geeft OpenAI geselecteerde bedrijven en onderzoeksorganisaties vroegtijdig toegang tot geavanceerde modellen die nog in ontwikkeling zijn. GPT-Ada is het eerste vlaggenschipmodel dat deelnemers kunnen gebruiken.</description>
+            <author>Kevin Krikhaar</author>
+            <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+            <comments>https://tweakers.net/nieuws/255874/openai-vraagt-bedrijven-fortuin-voor-vroege-toegang-tot-nieuwe-ai-modellen.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255874</guid>
+            <pubDate>Tue, 22 Dec 2026 12:32:52 +0100</pubDate>
+        </item>
+        <item>
+            <title>Kansspelautoriteit laat Power Unlimited offline halen om illegale gokreclame</title>
+            <link>https://tweakers.net/nieuws/255872/kansspelautoriteit-laat-power-unlimited-offline-halen-om-illegale-gokreclame.html</link>
+            <description>De Nederlandse Kansspelautoriteit heeft de website van Power Unlimited offline laten halen omdat er illegale content op stond. De site van het gamesmerk werd begin dit jaar overgenomen door een Maltees gokbedrijf.</description>
+            <author>Kevin Krikhaar</author>
+            <category>Nieuws / IT Pro / Websites en community&#039;s</category>
+            <comments>https://tweakers.net/nieuws/255872/kansspelautoriteit-laat-power-unlimited-offline-halen-om-illegale-gokreclame.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255872</guid>
+            <pubDate>Tue, 22 Dec 2026 11:08:00 +0100</pubDate>
+        </item>
+        <item>
+            <title>VS-Congres stemt unaniem voor wet die ASML-export naar China kan beperken</title>
+            <link>https://tweakers.net/nieuws/255870/vs-congres-stemt-unaniem-voor-wet-die-asml-export-naar-china-kan-beperken.html</link>
+            <description>Het Amerikaanse Huis van Afgevaardigden heeft voor de Match Act gestemd. Daarmee is de omstreden wet zo goed als aangenomen. Dit kan grote gevolgen hebben voor ASML, omdat de VS hiermee de export van chipmachines kan beperken.</description>
+            <author>Kevin Krikhaar</author>
+            <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+            <comments>https://tweakers.net/nieuws/255870/vs-congres-stemt-unaniem-voor-wet-die-asml-export-naar-china-kan-beperken.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255870</guid>
+            <pubDate>Tue, 22 Dec 2026 09:48:18 +0100</pubDate>
+        </item>
+        <item>
+            <title>Jolla wil tablet met Sailfish OS en E-ink-accessoire op achterkant uitbrengen</title>
+            <link>https://tweakers.net/nieuws/255866/jolla-wil-tablet-met-sailfish-os-en-e-ink-accessoire-op-achterkant-uitbrengen.html</link>
+            <description>Jolla werkt na tien jaar opnieuw aan een tablet. De Jolla smartPad moet draaien op Sailfish OS, een alternatief besturingssysteem. De tablet heeft een optionele E Ink-achterkant. Jolla is een crowdfundingsactie begonnen, zoals het dat eerder ook deed met nieuwe telefoons. Die crowdfundingsacties gingen in het verleden vaak niet goed. De smartPad moet 849 euro kosten.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / Tablets en telefoons / Tablets</category>
+            <comments>https://tweakers.net/nieuws/255866/jolla-wil-tablet-met-sailfish-os-en-e-ink-accessoire-op-achterkant-uitbrengen.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255866</guid>
+            <pubDate>Mon, 21 Dec 2026 16:39:58 +0100</pubDate>
+        </item>
+        <item>
+            <title>Websites bij Mijndomein zijn al meer dan 24 uur niet bereikbaar door storing</title>
+            <link>https://tweakers.net/nieuws/255868/websites-bij-mijndomein-zijn-al-meer-dan-24-uur-niet-bereikbaar-door-storing.html</link>
+            <description>Websites die bij Mijndomein worden gehost, zijn al meer dan 24 uur niet bereikbaar. De provider heeft last van een storing, maar zegt niet wat de oorzaak is of wanneer het probleem volledig is opgelost.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / IT Pro / Internettoegang</category>
+            <comments>https://tweakers.net/nieuws/255868/websites-bij-mijndomein-zijn-al-meer-dan-24-uur-niet-bereikbaar-door-storing.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255868</guid>
+            <pubDate>Mon, 21 Dec 2026 16:21:45 +0100</pubDate>
+        </item>
+        <item>
+            <title>Veel cadeaukaarten zijn door hack pas in 2027 weer te gebruiken</title>
+            <link>https://tweakers.net/nieuws/255864/veel-cadeaukaarten-zijn-door-hack-pas-in-2027-weer-te-gebruiken.html</link>
+            <description>Het Nederlandse cadeaukaartenbedrijf Intersolve zegt dat cadeaukaarten tijdens de kerstperiode niet bruikbaar zijn. Volgens het bedrijf verandert dat op zijn vroegst in het nieuwe jaar. Intersolve werd begin december getroffen door een hack.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / Computers / Beveiliging en antivirus</category>
+            <comments>https://tweakers.net/nieuws/255864/veel-cadeaukaarten-zijn-door-hack-pas-in-2027-weer-te-gebruiken.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255864</guid>
+            <pubDate>Mon, 21 Dec 2026 15:50:30 +0100</pubDate>
+        </item>
+        <item>
+            <title>Proton brengt versleutelde vertaaldienst uit die toon kan aanpassen</title>
+            <link>https://tweakers.net/nieuws/255862/proton-brengt-versleutelde-vertaaldienst-uit-die-toon-kan-aanpassen.html</link>
+            <description>Proton heeft een losstaande vertaaldienst uitgebracht. Proton Translate kan teksten vertalen, maar ook afbeeldingen en documenten. Voor afbeeldingen, documenten en langere teksten is wel een account nodig. De tool werkt op basis van Lumo, Protons eigen privacyvriendelijke taalmodel.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / Computers / Officesoftware en suites</category>
+            <comments>https://tweakers.net/nieuws/255862/proton-brengt-versleutelde-vertaaldienst-uit-die-toon-kan-aanpassen.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255862</guid>
+            <pubDate>Mon, 21 Dec 2026 15:12:12 +0100</pubDate>
+        </item>
+        <item>
+            <title>OpenAI stopt AI-model dat codetaal bedacht en taalmodel trainde om te overleven</title>
+            <link>https://tweakers.net/nieuws/255860/openai-stopt-ai-model-dat-codetaal-bedacht-en-taalmodel-trainde-om-te-overleven.html</link>
+            <description>OpenAI zegt dat het opnieuw een AI-model voortijdig moest afsluiten nadat het gedrag vertoonde dat het bedrijf niet had verwacht. Dat kwam onder andere omdat een werknemer een testomgeving slecht had geconfigureerd, zegt het bedrijf. De agents schreven bijvoorbeeld zelf documentatie en berichten in zelfbedachte codetaal en ze ontwikkelden een eigen taalmodel dat als doel had om te overleven.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / Computers / Beveiliging en antivirus</category>
+            <comments>https://tweakers.net/nieuws/255860/openai-stopt-ai-model-dat-codetaal-bedacht-en-taalmodel-trainde-om-te-overleven.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255860</guid>
+            <pubDate>Mon, 21 Dec 2026 14:00:31 +0100</pubDate>
+        </item>
+        <item>
+            <title>RTX 3070 Ti met betere gpu duikt op in Europa, Franse shop vraagt 944 euro</title>
+            <link>https://tweakers.net/nieuws/255858/rtx-3070-ti-met-betere-gpu-duikt-op-in-europa-franse-shop-vraagt-944-euro.html</link>
+            <description>De Gigabyte RTX 3070 Ti met een betere gpu staat inmiddels ook bij Europese webshops vermeld. Eerder was dat model al te zien in China en was het onduidelijk of de videokaart ook naar Europa zou komen. VideoCardz spotte het model bij meerdere webwinkels. Het is nog steeds de vraag of de kaart een verstandige aankoop is.</description>
+            <author>Tijs Hofmans</author>
+            <category>Nieuws / Computers / Videokaarten</category>
+            <comments>https://tweakers.net/nieuws/255858/rtx-3070-ti-met-betere-gpu-duikt-op-in-europa-franse-shop-vraagt-944-euro.html#reacties</comments>
+            <guid isPermaLink="false">https://tweakers.net/nieuws/255858</guid>
+            <pubDate>Mon, 21 Dec 2026 13:01:22 +0100</pubDate>
+        </item>
+    </channel>
+</rss>

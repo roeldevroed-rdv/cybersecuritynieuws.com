@@ -1,0 +1,625 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+    xmlns:content="http://purl.org/rss/1.0/modules/content/"
+    xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:atom="http://www.w3.org/2005/Atom"
+    xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+    xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+        >
+
+<channel>
+    <title>Palo Alto Networks Blog</title>
+    <atom:link href="https://www.paloaltonetworks.com/blog/feed/" rel="self" type="application/rss+xml" />
+    <link>https://www.paloaltonetworks.com/blog/</link>
+    <description>Palo Alto Networks Blog</description>
+    <lastBuildDate>Mon, 21 Dec 2026 01:59:05 +0000</lastBuildDate>
+    <language>en-US</language>
+    <sy:updatePeriod>
+	hourly    </sy:updatePeriod>
+    <sy:updateFrequency>
+	1    </sy:updateFrequency>
+    <generator>https://wordpress.org/?v=7.2</generator>
+    <item>
+	<title>Defender’s Guide to Frontier AI: How to Accelerate Your Organization’s Move to Post-Quantum Cryptography</title>
+	<link>https://www.paloaltonetworks.com/blog/2026/12/defenders-guide-to-frontier-ai-how-to-accelerate-your-organizations-move-to-post-quantum-cryptography/</link>
+	    		<comments>https://www.paloaltonetworks.com/blog/2026/12/defenders-guide-to-frontier-ai-how-to-accelerate-your-organizations-move-to-post-quantum-cryptography/#respond</comments>
+	    
+	<dc:creator><![CDATA[Lee Klarich]]></dc:creator>
+	<pubDate>Wed, 16 Dec 2026 13:59:05 +0000</pubDate>
+		<dcterms:extent>7</dcterms:extent>
+	<enclosure url="https://www.paloaltonetworks.com/blog/wp-content/uploads/2026/12/CryptoFissurePatch_1920x1080_B.jpg" type="image/jpeg"  length="994446"/>
+	    		<category><![CDATA[AI Security]]></category>
+		<category><![CDATA[Cybersecurity]]></category>
+		<category><![CDATA[Points of View]]></category>
+	<guid isPermaLink="false">https://www.paloaltonetworks.com/blog/?p=377141</guid>
+
+	    		<description><![CDATA[<p>Up until very recently, organizations generally assumed they had 3-5 years before they needed to be fully transitioned to post-quantum cryptography (PQC). This was based on the uncertain timing of when quantum &#8230;</p>
+<p>The post <a href="https://www.paloaltonetworks.com/blog/2026/12/defenders-guide-to-frontier-ai-how-to-accelerate-your-organizations-move-to-post-quantum-cryptography/">Defender’s Guide to Frontier AI: How to Accelerate Your Organization’s Move to Post-Quantum Cryptography</a> appeared first on <a href="https://www.paloaltonetworks.com/blog">Palo Alto Networks Blog</a>.</p>
+]]></description>
+						<content:encoded><![CDATA[<p>Up until very recently, organizations generally assumed they had 3-5 years before they needed to be fully transitioned to post-quantum cryptography (PQC). This was based on the uncertain timing of when quantum computers will be viable and a secondary assumption that current cryptography is safe until then. Quantum computing is no longer the only factor driving the timeline - Frontier AI is now part of the equation, and it moves much faster. Quantum computing is a hardware problem measured in years. Frontier AI is a software problem advancing in months, and it’s forcing a reassessment of classical cryptography.</p>
+<p>On December 2, the NSA urged operators of national security systems to accelerate their move to PQC immediately. OpenAI and Anthropic quickly followed with a joint announcement urging all companies to do the same. Since then, every security leader I speak with has been asking the same questions. Is current cryptography safe? Where do I start? And how long do I have to execute? And candidly, there’s also a mix of suspicion that this isn’t that urgent given the lack of details.</p>
+<p>Here are my three takeaways from those announcements:</p>
+<ol>
+<li><strong>Move to CNSA 1.0 or CNSA 2.0 approved cryptography or equivalent.</strong> All cryptography that is pre-CNSA 1.0 should be considered unsafe or at high risk.</li>
+<li><strong>Target CNSA 2.0 or equivalent where possible.</strong> It is secure against both quantum computers and AI decoding, which lets you avoid double-upgrades. Where CNSA 2.0 is not yet practical, CNSA 1.0 is secure for now. One exception worth noting is ML-KEM 768. It was not available when CNSA 1.0 was defined, and CNSA 2.0 recommends ML-KEM 1024, but it is more secure than any pre-PQC protocol. Our recommendation is that ML-KEM 768 is an acceptable substitute for ML-KEM 1024. I’ve included a <a href="#cnsa-table">table at the end of this post</a> for reference.</li>
+<li><strong>You have three to six months for your most critical cryptography.</strong> I define critical cryptography as any cryptography that is the sole method of protecting sensitive data or systems. SSL access to SaaS applications over the public internet is a clear example and an immediate priority to upgrade to TLS 1.3+, IPSec for protecting site to site connections, all remote access regardless of underlying technology, etc.</li>
+</ol>
+<p>This is no longer a project for the end of the decade. The work belongs on your immediate plan, and every organization should be focused on transforming to PQC as quickly as possible, with the least operational risk, while addressing the most critical exposure first.</p>
+<p>The good news is that PQC is not new. The standards are established, and many solutions already support it on classical hardware. The bad news is that no organization of significant or even moderate size has completed a full transformation that I’m aware of. There is no proven playbook, and most teams that start quickly get buried in complexity.</p>
+<h2>Starting with (and waiting for) complete visibility fails</h2>
+<p>Most organizations approach a PQC program the same way, and it fails in practice.</p>
+<p>First, they try to achieve complete visibility before taking action. It sounds logical. How do you know what to transform without a full inventory of your current estate? In practice, treating discovery as a single upfront phase breaks down. I’ve seen cryptography inventory projects run for two years or more without finishing. By the time a team maps the entire environment, the environment has changed enough that they have to start over.</p>
+<p>You need enough visibility to identify your riskiest environments and start moving. You do not need visibility into every system in the enterprise before you begin.</p>
+<p>Second, teams apply the same priority to every cryptographic migration. Moving completely from classical cryptography to PQC will take most organizations multiple years. When every system gets the same urgency, the scope becomes unmanageable and the program stalls.</p>
+<p>As long as an organization treats this as a decision still to be made, people will keep explaining why it’s too hard. At some point, you have to start executing. Given the compressed timeline, security teams need to operate more like startups - don’t wait until every last detail of a multi-year plan is written, validated, and tested before you begin implementation. Get targeted visibility on your highest-risk exposure, start testing and validating in those environments, and build momentum.</p>
+<h2>How to make it simple(r)</h2>
+<p>With the timeline compressed from years to months, here’s the four-step approach I urge every organization to follow:</p>
+<ol>
+<li><strong>Stack-rank your priorities by security risk</strong> and treat each phase as its own project.</li>
+<li><strong>Perform visibility and assessment rapidly as you begin each phase</strong> using technology that runs continuously.</li>
+<li><strong>Build a plan and start migrating</strong>, moving from the least operationally sensitive systems to the most operationally sensitive.</li>
+<li><strong>Repeat for each phase.</strong> Overlap phases where possible so long-lead-time work can start in advance.</li>
+</ol>
+<p>It’s important to note that migration is not a one-and-done effort. Once PQC is live, disable deprecated and classical fallbacks so systems cannot silently downgrade. Keep continuous live-traffic discovery running permanently. Without it, new microservices, shadow SaaS, and vendor updates can reintroduce weak ciphers into environments you already secured.</p>
+<h2>It all depends on getting the order right</h2>
+<p>Here’s a five-phase stack-rank to start from, though you will need to tailor it to your own environment:</p>
+<ol>
+<li><strong>Communication over public infrastructure.</strong> This is the easiest traffic for attackers to target.
+<ul>
+<li>Identify all connections exposed to attackers if current cryptography is no longer secure as well as harvest now, decrypt later attacks.</li>
+<li>Include internet-facing applications, remote access, VPNs, TLS inspection and network communications.</li>
+<li>Map the cryptography in use and decide which flows to protect first.</li>
+<li>Leverage compensating controls where legacy infrastructure cannot be migrated, such as cipher translation proxies.</li>
+</ul>
+</li>
+<li><strong>PKI and Trust Infrastructure.</strong> Begin modernizing your trust infrastructure early because it underpins your broader post-quantum migration.
+<ul>
+<li>Identify cryptographic exposure across public and private CAs, signing keys, certificates, HSMs and trust stores.</li>
+<li>Map signing algorithms and trust dependencies, and prioritize migration to post-quantum signing.</li>
+<li>Automate certificate issuance, renewal and deployment to accelerate the transition to 47-day public TLS certificates (per CA/B Forum recommendations).</li>
+</ul>
+</li>
+<li><strong>Private applications.</strong> Identify internal applications and service-to-service communications exposed to cryptographic risk.
+<ul>
+<li>Include internal APIs, microservices, workload identities, service meshes and cryptographic libraries.</li>
+<li>Map cryptographic protocols, algorithms and application dependencies, and prioritize migration to hybrid post-quantum cryptography.</li>
+<li>Automate certificate issuance, renewal and deployment of enterprise certificates.</li>
+</ul>
+</li>
+<li><strong>Software development.</strong> Identify software and firmware signing infrastructure exposed to cryptographic compromise.
+<ul>
+<li>Include CI/CD pipelines, code-signing certificates, signing keys, HSMs and hardware roots of trust.</li>
+<li>Map signing algorithms, verification dependencies and vendor readiness, and prioritize migration to post-quantum signatures.</li>
+</ul>
+</li>
+<li><strong>Data at rest.</strong> Identify sensitive data stores and cryptographic infrastructure exposed to cryptographic risk.
+<ul>
+<li>Include databases, cloud storage, backups, archives, secrets vaults, KMS and HSMs.</li>
+<li>Map cryptographic algorithms, key protection mechanisms and data retention requirements.</li>
+<li>Prioritize AES-256 and migration of vulnerable asymmetric key protection mechanisms.</li>
+</ul>
+</li>
+</ol>
+<p>At Palo Alto Networks, we started building PQC capabilities into our products in 2022. Today, we have the <a href="/network-security/cryptographic-reset#readiness" target="_blank" rel="noopener noreferrer">core capabilities</a> customers need to migrate their most critical cryptography to PQC. Our hardware and software NGFWs, Prisma Access, Prisma Browser, and GlobalProtect are all PQC-ready. Quantum-Safe Security (QSS) delivers a unified Cryptographic Bill of Materials (CBOM), continuous behavioral posture with paths to remediation, integrating with Cortex and third-party systems to extend that view across your environment. Next-Gen Trust Security (NGTS) provides the PQC-ready certificate management and automation required to meet 47-day certificate lifecycles.</p>
+<p>A full PQC transformation is complex, and frontier AI is compressing the timeline. Waiting for complete visibility before taking action is not an option. By ranking your exposure by risk, using continuous discovery, and executing on the highest-priority phases first, you can turn a multi-year problem into work your team can start today and keep the advantage with the defender.</p>
+<p>&nbsp;</p>
+<div id="cnsa-table" style="scroll-margin-top: 100px; background-color: #ffffff;">
+<img fetchpriority="high" decoding="async" class="aligncenter size-full" style="background-color: #ffffff;" src="https://www.paloaltonetworks.com/blog/wp-content/uploads/2026/12/CNSA_Compare.png" alt="Comparison of CNSA 1.0 and CNSA 2.0 cryptographic algorithms" width="750" height="329" />
+</div>
+<p>The post <a href="https://www.paloaltonetworks.com/blog/2026/12/defenders-guide-to-frontier-ai-how-to-accelerate-your-organizations-move-to-post-quantum-cryptography/">Defender’s Guide to Frontier AI: How to Accelerate Your Organization’s Move to Post-Quantum Cryptography</a> appeared first on <a href="https://www.paloaltonetworks.com/blog">Palo Alto Networks Blog</a>.</p>
+]]></content:encoded>
+			    
+	    		<wfw:commentRss>https://www.paloaltonetworks.com/blog/2026/12/defenders-guide-to-frontier-ai-how-to-accelerate-your-organizations-move-to-post-quantum-cryptography/feed/</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+	    
+	    
+	    <post-id xmlns="com-wordpress:feed-additions:1">377141</post-id>    </item>
+        <item>
+	<title>Announcing Prisma AIRS in Australia – AI Security for the Agentic Enterprise</title>
+	<link>https://www.paloaltonetworks.com/blog/2026/12/announcing-prisma-airs-in-australia-ai-security-for-the-agentic-enterprise/</link>
+	    		<comments>https://www.paloaltonetworks.com/blog/2026/12/announcing-prisma-airs-in-australia-ai-security-for-the-agentic-enterprise/#respond</comments>
+	    
+	<dc:creator><![CDATA[Hoseb Dermanillian and Steve Manley]]></dc:creator>
+	<pubDate>Tue, 15 Dec 2026 00:06:21 +0000</pubDate>
+		<dcterms:extent>3</dcterms:extent>
+	<enclosure url="https://www.paloaltonetworks.com/blog/wp-content/uploads/2026/12/Prisma_AIRS_Aus-scaled.jpeg" type="image/jpeg"  length="516392"/>
+	    		<category><![CDATA[AI Security]]></category>
+		<category><![CDATA[Announcement]]></category>
+		<category><![CDATA[Cybersecurity]]></category>
+		<category><![CDATA[Products and Services]]></category>
+		<category><![CDATA[Public Sector]]></category>
+	<guid isPermaLink="false">https://www.paloaltonetworks.com/blog/?p=376998</guid>
+
+	    		<description><![CDATA[<p>Australian organisations are shifting from static LLM-based workflows to autonomous agents. However, this introduces a new attack surface that traditional security tools simply aren't built to handle. Today’s AI agents don't just &#8230;</p>
+<p>The post <a href="https://www.paloaltonetworks.com/blog/2026/12/announcing-prisma-airs-in-australia-ai-security-for-the-agentic-enterprise/">Announcing Prisma AIRS in Australia – AI Security for the Agentic Enterprise</a> appeared first on <a href="https://www.paloaltonetworks.com/blog">Palo Alto Networks Blog</a>.</p>
+]]></description>
+						<content:encoded><![CDATA[<p>Australian organisations are shifting from static LLM-based workflows to autonomous agents. However, this introduces a new attack surface that traditional security tools simply aren't built to handle. Today’s AI agents don't just generate text, they hold credentials, query sensitive databases, execute code, and trigger multi-step workflows across cloud environments with minimal human oversight.</p>
+<p>Australia’s 2026 National Defence Strategy highlights this exact risk, warning that state actors are actively leveraging AI for targeted cyber campaigns. Defending against this requires security that moves at machine speed.</p>
+<h2>Australia’s Evolving AI Security Mandate</h2>
+<p>The era of voluntary AI guidelines in Australia is over. With the rollout of the "<a href="https://www.homeaffairs.gov.au/about-us/our-portfolios/cyber-security/strategy/2023-2030-australian-cyber-security-strategy" target="_blank" rel="noopener noreferrer">Cyber Secure Australia</a>" vision, the Safe and Responsible AI framework, and impending mandatory legislation for AI infrastructure, compliance is about to get strict. Operating safely now means adhering to tight regulatory frameworks, including the newly launched ASD Essentials (evolving the Essential Eight), the updated ASD Information Security Manual (ISM), PSPF, APRA CPS 234 and 230, the Privacy Act, and Critical Infrastructure obligations.</p>
+<h2>Announcing Prisma AIRS Australian Cloud Landing</h2>
+<p>To meet these demands, our comprehensive AI Security platform Prisma AIRS is now available in Australia.</p>
+<p>This localised investment supports the government's push against "subcontracting Australia's sovereignty and security". By offering onshore data residency, ultra-low latency, and domestic security controls, Prisma AIRS lets Australian enterprises and government agencies adopt frontier AI safely and compliantly.</p>
+<p><strong>Key Benefits for Australian Customers:</strong></p>
+<ul>
+<li><strong>Domestic Data Sovereignty:</strong> Process AI telemetry locally without cross-border data exposure.</li>
+<li><strong>Streamlined Compliance:</strong> Built-in alignment with APRA, the ASD ISM, PSPF, and the Privacy Act.</li>
+<li><strong>Enable Key AI Use Cases:</strong> Safely adopt AI coding, secure your AI enterprise apps, and tightly govern autonomous AI agents without compromising on Australian data sovereignty or compliance requirements.</li>
+<li><strong>Confident Innovation:</strong> Deploy AI safely in highly regulated sectors like banking, healthcare, and government.</li>
+</ul>
+<p><strong>Comprehensive AI Security with Prisma AIRS secures your AI ecosystem from end to end:</strong></p>
+<figure id="attachment_376999" aria-describedby="caption-attachment-376999" class="wp-caption alignnone"><img decoding="async" class="wp-image-376999 size-full" src="https://www.paloaltonetworks.com/blog/wp-content/uploads/2026/12/0b89ec2a-80af-47a5-8dc3-7138dcf5ca54.png" alt="" width="960" height="540" srcset="https://www.paloaltonetworks.com/blog/wp-content/uploads/2026/12/0b89ec2a-80af-47a5-8dc3-7138dcf5ca54.png 960w, https://www.paloaltonetworks.com/blog/wp-content/uploads/2026/12/0b89ec2a-80af-47a5-8dc3-7138dcf5ca54-230x129.png 230w, https://www.paloaltonetworks.com/blog/wp-content/uploads/2026/12/0b89ec2a-80af-47a5-8dc3-7138dcf5ca54-500x281.png 500w, https://www.paloaltonetworks.com/blog/wp-content/uploads/2026/12/0b89ec2a-80af-47a5-8dc3-7138dcf5ca54-768x432.png 768w, https://www.paloaltonetworks.com/blog/wp-content/uploads/2026/12/0b89ec2a-80af-47a5-8dc3-7138dcf5ca54-510x287.png 510w, https://www.paloaltonetworks.com/blog/wp-content/uploads/2026/12/0b89ec2a-80af-47a5-8dc3-7138dcf5ca54-71x40.png 71w, https://www.paloaltonetworks.com/blog/wp-content/uploads/2026/12/0b89ec2a-80af-47a5-8dc3-7138dcf5ca54-533x300.png 533w" sizes="(max-width: 960px) 100vw, 960px" /><figcaption id="caption-attachment-376999" class="wp-caption-text"><strong>Figure 1:</strong> Prisma AIRS end-to-end AI security architecture.</figcaption></figure>
+<ul>
+<li><a href="/ai-security/ai-supply-chain-security" target="_blank" rel="noopener noreferrer">AI Supply Chain Security</a>: Scan third-party models for vulnerabilities, removing supply-chain and tampering risks.</li>
+<li><a href="/prisma/ai-red-teaming" target="_blank" rel="noopener noreferrer">AI Red Teaming</a>: Run automated, adaptive penetration tests to find weak spots at machine speed.</li>
+<li><a href="/prisma/prisma-ai-runtime-security/ai-runtime-security" target="_blank" rel="noopener noreferrer">AI Runtime Security<img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2122.png" alt="™" class="wp-smiley" style="height: 1em; max-height: 1em;" /></a>: Protect live applications in real time against LLM threats, data leaks, and prompt injections.</li>
+<li><a href="/ai-security/ai-gateway" target="_blank" rel="noopener noreferrer">AI Gateway</a>: Gain complete visibility and governance, control your token spend and route AI traffic to sanctioned resources.</li>
+<li><a href="/ai-security/agent-identity-security" target="_blank" rel="noopener noreferrer">Agentic AI Identity Solution</a>: Give every AI agent a unique, non-human identity, manage access to sensitive resources, and maintain full inventory visibility to help meet updated ISM AI agent register requirements.</li>
+</ul>
+<p>Securing your AI ecosystem is critical for maintaining trust and navigating shifts like the NSW Work Health and Safety Amendment Act 2026. <a href="/ai-security" target="_blank" rel="noopener noreferrer">Prisma AIRS gives you the governance, visibility, and protection you need to build with AI securely.</a></p>
+<h2>Take the Next Step</h2>
+<p>Ready to secure your AI frontier with Australia's dedicated cloud landing? <strong><a href="/ai-security/prisma-airs-contact-us.html" target="_blank" rel="noopener noreferrer">Contact us</a></strong>.</p>
+<p>The post <a href="https://www.paloaltonetworks.com/blog/2026/12/announcing-prisma-airs-in-australia-ai-security-for-the-agentic-enterprise/">Announcing Prisma AIRS in Australia – AI Security for the Agentic Enterprise</a> appeared first on <a href="https://www.paloaltonetworks.com/blog">Palo Alto Networks Blog</a>.</p>
+]]></content:encoded>
+			    
+	    		<wfw:commentRss>https://www.paloaltonetworks.com/blog/2026/12/announcing-prisma-airs-in-australia-ai-security-for-the-agentic-enterprise/feed/</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+	    
+	    
+	    <post-id xmlns="com-wordpress:feed-additions:1">376998</post-id>    </item>
+        <item>
+	<title>Making AI Governance Enforceable: A 7-Step Roadmap for the Agentic Era</title>
+	<link>https://www.paloaltonetworks.com/blog/2026/12/making-ai-governance-enforceable-a-7-step-roadmap-for-the-agentic-era/</link>
+	    		<comments>https://www.paloaltonetworks.com/blog/2026/12/making-ai-governance-enforceable-a-7-step-roadmap-for-the-agentic-era/#respond</comments>
+	    
+	<dc:creator><![CDATA[Daniel Kroese]]></dc:creator>
+	<pubDate>Mon, 14 Dec 2026 20:40:49 +0000</pubDate>
+		<dcterms:extent>7</dcterms:extent>
+	<enclosure url="https://www.paloaltonetworks.com/blog/wp-content/uploads/2026/12/Network_nodes_PANW-scaled.jpeg" type="image/jpeg"  length="403864"/>
+	    		<category><![CDATA[AI Security]]></category>
+		<category><![CDATA[Cybersecurity]]></category>
+		<category><![CDATA[Points of View]]></category>
+		<category><![CDATA[Public Sector]]></category>
+	<guid isPermaLink="false">https://www.paloaltonetworks.com/blog/?p=376956</guid>
+
+	    		<description><![CDATA[<p>As enterprises race to adopt AI, leadership teams are setting policies to prevent AI agents from taking unauthorized actions, such as sharing sensitive data or making financial commitments without approval. But policies &#8230;</p>
+<p>The post <a href="https://www.paloaltonetworks.com/blog/2026/12/making-ai-governance-enforceable-a-7-step-roadmap-for-the-agentic-era/">Making AI Governance Enforceable: A 7-Step Roadmap for the Agentic Era</a> appeared first on <a href="https://www.paloaltonetworks.com/blog">Palo Alto Networks Blog</a>.</p>
+]]></description>
+						<content:encoded><![CDATA[<p>As enterprises race to adopt AI, leadership teams are setting policies to prevent AI agents from taking unauthorized actions, such as sharing sensitive data or making financial commitments without approval. But policies alone cannot stop those actions. When an agent is about to cross an approved boundary, can the organization discover what’s happening, check the action against policy, and intervene before it’s too late?</p>
+<p>As AI moves from generating answers to taking action, resilience - the ability to maintain or restore operations with minimal disruption - will be the differentiating factor between the safe and secure adoption of AI and risk exposure. AI agents can plan, use tools, access business systems, manipulate data, and execute multistep tasks with limited human intervention. As enterprises delegate more authority to these systems, realizing their benefits depends on the ability to keep their actions within approved boundaries. Our responsibility to govern AI agents is paramount.</p>
+<p>To meet this moment and advance secure AI adoption, Palo Alto Networks has released its <a href="/apps/pan/public/downloadResource?pagePath=/content/pan/en_US/resources/whitepapers/ai-agent-governance-roadmap" target="_blank" rel="noopener noreferrer">AI Agent Governance Roadmap</a>. A practical, 7-step guide, the AI Agent Governance Roadmap will help enterprises close the gap between adopting agentic AI and securing the ecosystem in which it operates. The roadmap connects policy objectives with the security capabilities needed to enforce them. Its central premise is straightforward: <strong>Security makes AI governance enforceable.</strong></p>
+<h2>AI Adoption is Outpacing the Controls to Govern It</h2>
+<p>The research cited in our roadmap illustrates the gap: 99% of organizations have adopted AI agents, yet fewer than 10% have implemented basic controls such as agent registries. Between November 2025 and October 2026, we <a href="https://investors.paloaltonetworks.com/static-files/633a3ac1-9b2a-4ab6-b12e-ae2ad9e74006" target="_blank" rel="noopener noreferrer">observed</a> a stunning ninefold increase in agentic AI traffic. Adoption is moving faster than the security and governance needed to support it.</p>
+<p>Organizations have spent years protecting data, applications, and infrastructure. Agentic AI adds another dimension: protecting the decisions and actions that connect them. An agent’s authority may extend across tools, data sources, and even other agents. Because of the interconnected construct, a mistake or compromise can reach far beyond a single system, with resulting actions that cannot simply be undone.</p>
+<p>This changes what effective governance requires. An inventory can tell an enterprise which agents exist. A pre-deployment assessment can evaluate initial configurations. Neither safeguard, on its own, can establish whether an agent's next action is authorized, especially after its tools, permissions, or operating context change. These are essential building blocks, but governance also requires the ability to inspect actions as they happen and intervene mid-task when it crosses its defined boundaries.</p>
+<h2>Growing Global Recognition of Security’s Foundational Role</h2>
+<p>We developed the roadmap against a backdrop of emerging guidance from the Five Eyes cybersecurity agencies, the National Security Agency (NSA), the Open Worldwide Application Security Project (OWASP), and Singapore’s Cyber Security Agency (CSA).</p>
+<p>These publications approach agentic AI from different perspectives. Five Eyes addresses adoption risks and safeguards; OWASP identifies critical threats to agentic applications; the NSA examines security considerations for the Model Context Protocol (MCP), which connects agents with external tools and services; and Singapore’s CSA addresses security across the agent lifecycle.</p>
+<p>Together, they point toward growing global recognition that trustworthy AI depends on security. Principles such as accountability, appropriate access, and human oversight need mechanisms that work during operation, not just language in a governance framework.</p>
+<p>Our roadmap draws these complementary perspectives into practical recommendations for enterprises. It is not a new regulatory standard or a substitute for broader AI governance. It is a foundation for making governance work in an agentic environment.</p>
+<h2>Turning Policy into Operational Control</h2>
+<p>The roadmap’s seven recommendations work together to help organizations understand the agentic environment and enforce boundaries within it.</p>
+<ol>
+<li><strong>Know your agents - build a living inventory.</strong> Governance starts with continuous discovery, including agents deployed outside official channels. A useful registry captures ownership, tool access, permissions, connected data sources, and lifecycle status. Its significance is practical: an organization cannot consistently apply policy to agents it doesn’t know exist. Discovery must keep pace as agents are created, changed, and retired.</li>
+<li><strong>Proactively assess risks of agentic systems.</strong> Risk depends on what an agent can do, what it can access, and the consequences if it fails. An agent approved for a narrow task may present a different risk after gaining new tools or credentials. Our roadmap reports that over 40% of deployed agents already have access to sensitive data, underscoring why access boundaries need ongoing scrutiny. Risk assessments should be done regularly and respond to material changes, using <a href="/ai-security/ai-red-teaming" target="_blank" rel="noopener noreferrer">adversarial testing</a> to challenge assumptions before greater autonomy is granted.</li>
+<li><strong>Understand your agentic supply chain.</strong> An agent’s security depends on more than its underlying model. Tools, plugins, skills, and other components it invokes can introduce risk. Maintaining AI Bills of Materials (AI-BOMs) and verifying third-party components helps organizations understand that dependency chain. Trust in an agent should not automatically extend to everything it can call.</li>
+<li><strong>Give every agent its own verified identity.</strong> Identity connects an action to the agent taking it and makes permissions enforceable. The roadmap calls for unique, cryptographically verifiable identities and task-specific, time-limited access. This gives substance to least privilege: an agent should receive the authority needed for its current task, rather than carry broad access indefinitely.</li>
+<li><strong>Secure agents in runtime with real-time inspection and emergency brake controls.</strong> This is where the distinction between observing and governing becomes especially important. Logging an unauthorized action after it finishes may help explain an incident, but it does not prevent that action. Organizations need inspection during execution and the ability to suspend an agent or revoke its access mid-task. Those containment capabilities should be tested before deployment expands.</li>
+<li><strong>Keep humans in the loop for high-impact actions.</strong> Meaningful oversight requires deciding in advance which actions need human approval, such as making financial commitments, changing permissions, or deleting audit records. That boundary must be set by people, not left to the agent. Technical controls then need to enforce the approval requirement before execution. Human accountability becomes an operating rule, rather than an expectation that someone is watching.</li>
+<li><strong>Centralize visibility to make accountability and governance enforceable.</strong> Disconnected views of agents, models, and tools make consistent enforcement and incident reconstruction harder. The roadmap recommends working toward a <a href="/ai-security/ai-gateway" target="_blank" rel="noopener noreferrer">centralized enforcement architecture</a> that authenticates and authorizes interactions, applies policy, and produces a unified audit trail. The goal is to connect the preceding controls so that governance follows agent activity across the ecosystem.</li>
+</ol>
+<h2>A Foundation for Resilient and Sustained Adoption</h2>
+<p>These seven steps are not a silver bullet, a compliance checklist, or a guarantee against incidents. Securing agents is an evolving journey. Organizations should begin with clearly defined, lower-risk tasks and expand autonomy as their ability to monitor, contain, and govern those systems matures.</p>
+<p>For policymakers and industry, the opportunity is to build on the growing recognition of security’s role in trustworthy AI and focus on practical outcomes: attributable actions, bounded authority, meaningful human approval, and tested intervention capabilities. Our roadmap will help inform that conversation as we work with stakeholders around the world.</p>
+<p>At Palo Alto Networks, we see connecting governance objectives with security enforcement as a core part of enabling safe and trusted AI. Enterprises need both the freedom to innovate and the ability to retain control over the systems acting on their behalf.</p>
+<p>Security makes AI governance enforceable, and Palo Alto Networks is leading the charge to empower enterprises with the tools to <a href="/ai-security" target="_blank" rel="noopener noreferrer">deploy AI agents</a> confidently and responsibly. Effective AI agent governance requires people, processes, and technology working in concert. Our mission at Palo Alto Networks is to help your organization in this journey.</p>
+<p>The post <a href="https://www.paloaltonetworks.com/blog/2026/12/making-ai-governance-enforceable-a-7-step-roadmap-for-the-agentic-era/">Making AI Governance Enforceable: A 7-Step Roadmap for the Agentic Era</a> appeared first on <a href="https://www.paloaltonetworks.com/blog">Palo Alto Networks Blog</a>.</p>
+]]></content:encoded>
+			    
+	    		<wfw:commentRss>https://www.paloaltonetworks.com/blog/2026/12/making-ai-governance-enforceable-a-7-step-roadmap-for-the-agentic-era/feed/</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+	    
+	    
+	    <post-id xmlns="com-wordpress:feed-additions:1">376956</post-id>    </item>
+        <item>
+	<title>When Cyber Shifts at AI Speed: Why Prisma Browser Is a Smart First Step for Education and Now E-Rate Eligible</title>
+	<link>https://www.paloaltonetworks.com/blog/2026/12/when-cyber-shifts-at-ai-speed-why-prisma-browser-is-a-smart-first-step-for-education-and-now-e-rate-eligible/</link>
+	    		<comments>https://www.paloaltonetworks.com/blog/2026/12/when-cyber-shifts-at-ai-speed-why-prisma-browser-is-a-smart-first-step-for-education-and-now-e-rate-eligible/#respond</comments>
+	    
+	<dc:creator><![CDATA[Jason Crist]]></dc:creator>
+	<pubDate>Wed, 09 Dec 2026 18:47:16 +0000</pubDate>
+		<dcterms:extent>4</dcterms:extent>
+	<enclosure url="https://www.paloaltonetworks.com/blog/wp-content/uploads/2026/12/Education_PANW-scaled.jpeg" type="image/jpeg"  length="313495"/>
+	    		<category><![CDATA[Cybersecurity]]></category>
+		<category><![CDATA[Products and Services]]></category>
+		<category><![CDATA[Public Sector]]></category>
+		<category><![CDATA[Vertical]]></category>
+	<guid isPermaLink="false">https://www.paloaltonetworks.com/blog/?p=376292</guid>
+
+	    		<description><![CDATA[<p>Every student deserves a safe digital learning environment. Every teacher should be able to embrace new technologies without worrying about cybersecurity. And every school should be able to afford the foundational perimeter &#8230;</p>
+<p>The post <a href="https://www.paloaltonetworks.com/blog/2026/12/when-cyber-shifts-at-ai-speed-why-prisma-browser-is-a-smart-first-step-for-education-and-now-e-rate-eligible/">When Cyber Shifts at AI Speed: Why Prisma Browser Is a Smart First Step for Education and Now E-Rate Eligible</a> appeared first on <a href="https://www.paloaltonetworks.com/blog">Palo Alto Networks Blog</a>.</p>
+]]></description>
+						<content:encoded><![CDATA[<p>Every student deserves a safe digital learning environment. Every teacher should be able to embrace new technologies without worrying about cybersecurity. And every school should be able to afford the foundational perimeter security needed to make that possible.</p>
+<p>We're excited to announce that the core firewall-as-a-service (FWaaS) capabilities within Palo Alto Networks Prisma® Browser are eligible for E-Rate category 2 funding. As the first to market with E-Rate eligibility, this milestone reflects our commitment to helping educational institutions protect their students, staff and sensitive data without compromising the learning experience or stretching already limited budgets.</p>
+<h2>The Digital Classroom Has Changed. Security Must Follow.</h2>
+<p>Technology has fundamentally transformed the way students learn and teachers teach. Chromebooks and tablets have become classroom essentials. Cloud-based educational applications, such as Google Workspace for Education, have made learning more collaborative and accessible. Generative AI (GenAI) is opening up entirely new possibilities for personalized and interactive learning.</p>
+<p>At the center of this transformation is the browser.</p>
+<p>Yet, the same technologies that enrich education also introduce significant risks. Students can encounter inappropriate content, fall victim to phishing attacks or inadvertently download malware. According to the <a href="https://www.cisecurity.org/insights/white-papers/state-k-12-cybersecurity-report-2026" target="_blank" rel="noopener noreferrer">2026 State of K-12 Cybersecurity Report</a>, nearly 65% of observed malware infections originated from web-based threats, including malicious online advertising (malvertising) and social engineering attacks. Even routine online activities, such as researching a school assignment or accessing trusted websites, can expose students and educators to cyberthreats.</p>
+<p>For school IT teams, the challenge is particularly acute: an expanding attack surface, increasingly sophisticated threats, stringent regulatory requirements and limited resources to address them all. And the threat landscape isn't standing still—districts must defend against AI-accelerated attacks today while preparing for post-quantum risks that could expose long-lived student records and sensitive district data tomorrow.</p>
+<h2>Securing Learning Where It Happens: In the Browser</h2>
+<p>Schools have invested heavily in securing their networks and managing their devices. But owning and managing a device doesn't necessarily mean having sufficient visibility and control over what happens inside its browser.</p>
+<p>Traditional consumer browsers were designed primarily for individual use, not to address the complex security, privacy and governance requirements of educational institutions. Activities as simple as copying and pasting information, installing an extension or uploading a document to an AI application can introduce significant security risks.</p>
+<p>Rather than restricting access to the technologies that make modern education possible, schools need to embed security directly into the digital learning experience.</p>
+<p>That's where <a href="/sase/prisma-browser" target="_blank" rel="noopener noreferrer">Prisma Browser</a> comes in.</p>
+<h2>One Secure Browser Solution for the Entire School Community</h2>
+<p>Prisma Browser brings AI-powered security, granular visibility and policy enforcement directly into the browser, helping schools create safer digital learning environments while simplifying security operations.</p>
+<p>With Prisma Browser, schools can:</p>
+<ul>
+<li><strong>Create safer online learning environments.</strong> Automatically block harmful and age-inappropriate websites, enforce safe search and restrict access to distracting content.</li>
+<li><strong>Protect students and staff from sophisticated cyberthreats.</strong> Prevent phishing, malware, malicious browser extensions and advanced AI-powered attacks before they compromise accounts or sensitive information.</li>
+<li><strong>Enable responsible GenAI use.</strong> Give students and teachers the freedom to explore AI tools while enforcing school policies, protecting sensitive information and helping prevent misuse.</li>
+<li><strong>Safeguard sensitive data and academic integrity.</strong> Protect student records, personally identifiable information and confidential exam materials through granular controls over copying, pasting, downloading, printing and screenshots.</li>
+<li><strong>Simplify IT operations and support compliance.</strong> Centralized policy management, streamline deployment and gain visibility into browsing activity while supporting compliance with requirements such as CIPA and FERPA.</li>
+</ul>
+<h2>Protection That Extends Beyond the Classroom</h2>
+<p>Learning doesn't stop when students leave school, and neither should their protection.</p>
+<p>Prisma Browser provides flexible deployment options to accommodate the diverse technology environments found across K–12 institutions. Schools can deploy the Prisma Browser Extension to secure existing Chrome browsers on Chromebooks, use the dedicated mobile browser to protect iOS and Android tablets, or deploy the full secure enterprise browser on laptops and desktops for more comprehensive protection and control.</p>
+<p>Students and teachers benefit from a familiar browsing experience, while IT teams can extend security policies across campuses, devices and remote learning environments without complex infrastructure changes.</p>
+<h2>Breaking Down the Financial Barriers to Better Security</h2>
+<p>The federal E-Rate program helps eligible U.S. schools and libraries afford essential connectivity and eligible technology services.</p>
+<p>With Prisma Browser now E-Rate eligible, qualifying schools have an opportunity to significantly reduce the cost of bringing advanced browser security into their digital learning environments. This milestone helps schools future-proof their security posture for the AI and post-quantum era—building resilient protection that scales with emerging threats while preserving valuable resources for their core mission: educating the next generation.</p>
+<p>With Prisma Browser, schools can empower students to explore, teachers to innovate and IT teams to protect, every click, every day.</p>
+<p>Contact the Palo Alto Networks’ <a href="mailto:erate@paloaltonetworks.com">E-Rate team</a> (erate@paloaltonetworks.com) to learn more about Prisma Browser for K–12, E-Rate funding opportunities and our exclusive education pricing.</p>
+<p>The post <a href="https://www.paloaltonetworks.com/blog/2026/12/when-cyber-shifts-at-ai-speed-why-prisma-browser-is-a-smart-first-step-for-education-and-now-e-rate-eligible/">When Cyber Shifts at AI Speed: Why Prisma Browser Is a Smart First Step for Education and Now E-Rate Eligible</a> appeared first on <a href="https://www.paloaltonetworks.com/blog">Palo Alto Networks Blog</a>.</p>
+]]></content:encoded>
+			    
+	    		<wfw:commentRss>https://www.paloaltonetworks.com/blog/2026/12/when-cyber-shifts-at-ai-speed-why-prisma-browser-is-a-smart-first-step-for-education-and-now-e-rate-eligible/feed/</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+	    
+	    
+	    <post-id xmlns="com-wordpress:feed-additions:1">376292</post-id>    </item>
+        <item>
+	<title>UK NCAP: A New Era of Collective Defence</title>
+	<link>https://www.paloaltonetworks.com/blog/2026/12/uk-ncap-a-new-era-of-collective-defence/</link>
+	    		<comments>https://www.paloaltonetworks.com/blog/2026/12/uk-ncap-a-new-era-of-collective-defence/#respond</comments>
+	    
+	<dc:creator><![CDATA[Carla Baker]]></dc:creator>
+	<pubDate>Wed, 09 Dec 2026 10:19:49 +0000</pubDate>
+		<dcterms:extent>5</dcterms:extent>
+	<enclosure url="https://www.paloaltonetworks.com/blog/wp-content/uploads/2026/12/Blog-UK-NCAP-A-New-Era-of-Collective-Defence-scaled.jpeg" type="image/jpeg"  length="695080"/>
+	    		<category><![CDATA[AI Security]]></category>
+		<category><![CDATA[Cybersecurity]]></category>
+	<guid isPermaLink="false">https://www.paloaltonetworks.com/blog/?p=376261</guid>
+
+	    		<description><![CDATA[<p>The UK National Cyber Action Plan (NCAP), arrives at a watershed moment for national resilience. Alongside the 10th anniversary of the National Cyber Security Centre in October and the progression of the &#8230;</p>
+<p>The post <a href="https://www.paloaltonetworks.com/blog/2026/12/uk-ncap-a-new-era-of-collective-defence/">UK NCAP: A New Era of Collective Defence</a> appeared first on <a href="https://www.paloaltonetworks.com/blog">Palo Alto Networks Blog</a>.</p>
+]]></description>
+						<content:encoded><![CDATA[<p><span style="font-weight: 400;">The </span><a href="https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan" rel="nofollow,noopener" ><span style="font-weight: 400;">UK National Cyber Action Plan</span></a><span style="font-weight: 400;"> (NCAP), arrives at a watershed moment for national resilience. Alongside the 10th anniversary of the National Cyber Security Centre in October and the progression of the Cyber Security &amp; Resilience Bill, the Plan signals a fundamental shift in how the UK defends itself. Built around over 40 commitments, it centres on three overarching pillars: confronting threats, strengthening resilience, and securing growth. It marks a significant evolution in how the Government conceives of national security in cyberspace, and who is expected to build it. </span></p>
+<p><span style="font-weight: 400;">Crucially, these changes land as the threat landscape undergoes a step change. The advent of frontier AI attack capabilities and the deployment of Mythos-class models capable of autonomous zero-day discovery and exploitation have placed acute pressure on organisations. Against threats operating at machine speed, government delivered protections reach their natural limit.  The NCAP’s central message is clear. The government can no longer act as the sole guarantor of day-to-day enterprise resilience, issuing a clear national call to action for every board, operator, and technology provider to step up. </span></p>
+<p>&nbsp;</p>
+<h2><b>The End of an Era </b></h2>
+<p><span style="font-weight: 400;">A decade ago, the NCSC Active Cyber Defence (ACD 1.0) programme broke new ground by delivering government run services to government departments and parts of the Critical National Infrastructure (CNI). However, today, both industry capabilities and the threat landscape have fundamentally changed. The rapid evolution of ransomware-as-a-service, coupled with sophisticated nation-state campaigns like Salt Typhoon and Volt Typhoon, and now AI-accelerated vulnerability discovery have outgrown a purely state-delivered model. As the NCSC warned in its recent</span><a href="https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks" rel="nofollow,noopener" ><span style="font-weight: 400;"> guidance</span></a><span style="font-weight: 400;"> on agentic AI, “none of the weaknesses being exploited are new or novel…What has changed, is how quickly and persistently threat actors can conduct attacks.” </span></p>
+<p><span style="font-weight: 400;">In a volatile geopolitical era, national defence must shift from merely protecting data confidentiality to guaranteeing the continuity of critical services. The mission has changed from preventing leaks to keeping the lights on. This new reality underpins the government’s transition to ACD 2.0 and a recognition that the state cannot scale to run the day-to-day defences of the wider economy alone. By partnering with industry, ACD 2.0 moves away from periodic, basic checks toward automated, AI-driven platform architectures capable of continuous attack surface management and real-time threat detection. </span></p>
+<p>&nbsp;</p>
+<h2><b>Building Resilient Foundations </b></h2>
+<p><span style="font-weight: 400;">As the government redefines its operational boundary, it is also establishing clearer ‘rules of the road’ so no void is left behind. Over the past decade, UK policy has shifted from the "carrot" approach of the 2010 Cyber Security Strategy (aka voluntary guidance) to formal regulatory "sticks”. The DSIT-developed codes of practice for software and AI, alongside the Cyber Security &amp; Resilience Bill, signal that ‘trust but verify’ has become the definitive mantra for the policy ecosystem. </span></p>
+<p><span style="font-weight: 400;">This era requires technology partners who actively demonstrate their security to meet the new era of threats. Leading by example, Palo Alto Networks has long championed demonstrable trust by aligning with UK benchmarks such as Cyber Essentials Plus and the Telecom Security Act Vendor Assessment, and serving as a founding Ambassador for the Software Security Code of Practice. Yet policy and regulation alone will not move corporate boards that still view cyber security as a cost. To shift boardroom behaviour at scale, the government must pair its new governance drive around cyber risk reporting with its sharpest economic lever: public procurement. Making integrated, resilient security architectures a prerequisite for public contracts will help turn compliance from a box-ticking exercise into a commercial differentiator. This will incentivise enterprises to replace fragmented point tools with unified approaches that accelerate operations.</span></p>
+<p>&nbsp;</p>
+<h2><b>Co-creating Defence at Scale</b></h2>
+<p><span style="font-weight: 400;">Ultimately, the NCAP recognises that the private sector holds significant global telemetry and threat intelligence, as well as leading engineering capability that no government can replicate alone. The Plan’s flagship investments, including £60 million to build an industry-partnered UK Cyber Shield for agentic defence, £70 million for a new National Exposure and Real-Time Vulnerability Centre, and £40 million for a National Agentic Security Unit, demonstrate a clear commitment to partner with the tech sector to co-create approaches to enhance our collective defence. Translating that ambition into enhanced national resilience requires combining continuous attack surface visibility across critical infrastructure, automated protections that contain breaches before services fail, and real-time intelligence fusion that compresses response times from weeks to minutes. </span></p>
+<p><span style="font-weight: 400;">Industry is already leading in this regard. Initiatives like Anthropic’s Project Glasswing, OpenAI’s Daybreak, and Palo Alto Networks own</span><a href="/critical-defense-program"><span style="font-weight: 400;"> Frontier AI Critical Defense Programme</span></a><span style="font-weight: 400;">, demonstrate how the cyber security sector is already at the heart of this new, private sector-led defence model. We are using frontier AI to proactively uncover and patch critical vulnerabilities across foundational software before they can be weaponised.</span></p>
+<p><span style="font-weight: 400;">As the UK enters a new era of collective cyber defence, the need for genuine partnerships has never been clearer. As the government continues to focus on setting the strategic direction, raising the statutory floor, and managing systemic risk, industry is bringing the automated scale and AI-native defence needed to secure a modern digital economy. Executed in true partnership, the NCAP provides the blueprint for a far more resilient UK.</span></p>
+<p>The post <a href="https://www.paloaltonetworks.com/blog/2026/12/uk-ncap-a-new-era-of-collective-defence/">UK NCAP: A New Era of Collective Defence</a> appeared first on <a href="https://www.paloaltonetworks.com/blog">Palo Alto Networks Blog</a>.</p>
+]]></content:encoded>
+			    
+	    		<wfw:commentRss>https://www.paloaltonetworks.com/blog/2026/12/uk-ncap-a-new-era-of-collective-defence/feed/</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+	    
+	    
+	    <post-id xmlns="com-wordpress:feed-additions:1">376261</post-id>    </item>
+        <item>
+	<title>Built-in Protection: How Australia’s Public Safety Legacy and Proposed New AI Laws Offer a Global Blueprint for Cyber Defence</title>
+	<link>https://www.paloaltonetworks.com/blog/2026/12/built-in-protection-how-australias-public-safety-legacy-and-proposed-new-ai-laws-offer-a-global-blueprint-for-cyber-defence/</link>
+	    		<comments>https://www.paloaltonetworks.com/blog/2026/12/built-in-protection-how-australias-public-safety-legacy-and-proposed-new-ai-laws-offer-a-global-blueprint-for-cyber-defence/#respond</comments>
+	    
+	<dc:creator><![CDATA[Nicole Quinn]]></dc:creator>
+	<pubDate>Tue, 08 Dec 2026 20:58:22 +0000</pubDate>
+		<dcterms:extent>6</dcterms:extent>
+	<enclosure url="https://www.paloaltonetworks.com/blog/wp-content/uploads/2026/12/Australia_PANW-scaled.jpeg" type="image/jpeg"  length="1086376"/>
+	    		<category><![CDATA[AI Security]]></category>
+		<category><![CDATA[Cybersecurity]]></category>
+		<category><![CDATA[Points of View]]></category>
+		<category><![CDATA[Public Sector]]></category>
+	<guid isPermaLink="false">https://www.paloaltonetworks.com/blog/?p=376125</guid>
+
+	    		<description><![CDATA[<p>The security challenges posed by autonomous artificial intelligence can seem daunting, until you consider how societies have successfully navigated high-stakes technological shifts in the past. Take the automobile. As car ownership surged &#8230;</p>
+<p>The post <a href="https://www.paloaltonetworks.com/blog/2026/12/built-in-protection-how-australias-public-safety-legacy-and-proposed-new-ai-laws-offer-a-global-blueprint-for-cyber-defence/">Built-in Protection: How Australia’s Public Safety Legacy and Proposed New AI Laws Offer a Global Blueprint for Cyber Defence</a> appeared first on <a href="https://www.paloaltonetworks.com/blog">Palo Alto Networks Blog</a>.</p>
+]]></description>
+						<content:encoded><![CDATA[<p>The security challenges posed by autonomous artificial intelligence can seem daunting, until you consider how societies have successfully navigated high-stakes technological shifts in the past.</p>
+<p>Take the automobile. As car ownership surged through the 1950s and 1960s, faster vehicle speeds pushed annual road fatalities in the Australian state of Victoria up by more than 80 per cent, reaching a record 1,061 lives lost in 1970 alone. That public safety crisis demanded an intervention that went well beyond driver awareness campaigns and painted lines on the road. Legislators recognised that protecting the public required pairing human accountability with compulsory, engineered physical controls. In 1970, Victoria made global history by passing the world’s first mandatory seat belt law.</p>
+<p>Over the following decades, seat belts were reinforced by airbags, crumple zones, and anti-lock braking systems built directly into every vehicle chassis. That combination of mandatory safety standards, engineered hardware controls, and driver training drove Victoria’s annual road toll down by more than 70 per cent over the next thirty years.</p>
+<p>Today, governments and enterprises worldwide stand at an identical inflection point with artificial intelligence.</p>
+<p>In November 2026, the Australian Government took a decisive step to close the gap between rapid AI innovation and public safety, announcing mandatory AI safety and security protections under its forthcoming <a href="https://www.pm.gov.au/media/new-australian-ai-safety-and-security-protections" target="_blank" rel="noopener noreferrer"><strong>Australian AI Standards</strong></a> legislation. Aligned with the interim findings of the Australian Parliament's Joint Select Committee on Artificial Intelligence, the policy sends a clear signal to global tech leaders: voluntary guidelines are no longer enough for frontier technologies.</p>
+<h2>From Rules of the Road to Enforceable Guardrails</h2>
+<p>For decades, technology governance relied on rules governing how humans use software. While regulatory boundaries remain essential, static policies cannot intercept a prompt injection attack in real time or stop an autonomous AI agent from executing unauthorised commands across enterprise networks.</p>
+<p>As organisations and public agencies rapidly transition from simple chatbots to autonomous AI agents (software granted authority to access sensitive records, financial systems, and external APIs), the fundamental governance question has changed. Leaders can no longer focus solely on controlling what software can <em>see</em>; they must govern what software is authorised to <em>do</em>.</p>
+<p>Australia’s new legislative framework targets this exact operational gap, mirroring a broader global pivot toward AI accountability seen in the European Union, Singapore, and allied <a href="https://www.cyber.gov.au/blog/five-eyes-cyber-security-agencies-statement" target="_blank" rel="noopener noreferrer">Five Eyes cyber guidance</a>. Under Australia's proposed regime, enforced by a dedicated regulator with significant financial penalties, frontier AI companies will be legally obligated to:</p>
+<ul>
+<li>Maintain security controls across all stages of development and deployment</li>
+<li>Identify and manage serious risks associated with their models</li>
+<li>Allow independent evaluation of their models</li>
+<li>Provide mandatory notification of incidents to the Australian Government rapidly</li>
+<li>Maintain and publish safety and security frameworks to ensure good governance, risk management and transparency</li>
+<li>Respond to updated standards and rules as technologies change.</li>
+</ul>
+<p>As Australia’s Minister for Home Affairs and Cyber Security Tony Burke emphasised in the announcement, malicious actors already have access to cutting-edge AI, meaning defenders must possess the same, or better, capabilities under clear guardrails.</p>
+<h2>Securing the AI Supply Chain and Agentic Workflows</h2>
+<p>Capturing the economic and productivity benefits of AI without opening a dangerous operational security gap requires embedding <strong>Secure AI by Design</strong> directly into the digital chassis.</p>
+<p>Modern AI applications are rarely built from scratch. They are assembled from third-party foundation models, open-source libraries, datasets, and plugins, each introducing potential supply chain vulnerabilities. Furthermore, when adversaries weaponise frontier models to compress cyberattack timelines from weeks down to minutes, manual approvals and periodic compliance audits become obsolete.</p>
+<p>Operationalising lifecycle security mandates, whether in Sydney, San Francisco, or Singapore, requires architectural enforcement across three core areas:</p>
+<ul>
+<li><strong>Full-Lifecycle Runtime Protection:</strong> Organisations must inspect prompts, model responses, and data flows in real time. Solutions like <strong>Palo Alto Networks Prisma® AIRS<img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2122.png" alt="™" class="wp-smiley" style="height: 1em; max-height: 1em;" /> (AI Runtime Security)</strong> act as engineered "crumple zones" for enterprise AI by discovering unsanctioned "shadow AI" usage, validating models before deployment, and blocking prompt injections, model tampering, and sensitive data leaks inline before harm occurs.</li>
+<li><strong>Unified AI Gateways and Identity Boundaries:</strong> Across modern enterprises, machine identities already outnumber human employees by more than 100 to 1. Just as physical security issues a visitor pass and revokes it upon exit, autonomous agents require cryptographically verifiable identities and strict, least-privilege access. Routing agent-to-tool and agent-to-agent communications through centralised AI gateways enables every automated action to be authenticated, authorised, and logged.</li>
+<li><strong>Machine-on-Machine Defence:</strong> Security teams cannot defend against automated, AI-orchestrated attacks with human-driven responses. Using products powered by <strong>Precision AI®</strong> across network, cloud, and security operations, defenders can detect anomalies, deploy automated virtual patches, and sever unauthorised connections at machine speed. This protects critical infrastructure like power grids, transit networks, and hospitals that cannot be taken offline for conventional maintenance.</li>
+</ul>
+<h2>Equipping Defenders and Pre-Deployment Evaluation</h2>
+<p>Crucially, Australia’s new framework recognises that public safety depends on pre-deployment scrutiny and rapid incident response. Requiring independent evaluation of frontier models and rapid government notification creates an early-warning system against rogue agent behaviour and novel exploits.</p>
+<p>However, regulators, critical infrastructure operators, and national cyber agencies such as the Australian Signals Directorate (ASD) and the Australian AI Safety Institute (AISI) cannot mitigate risks they cannot analyse in advance. Staying ahead of machine-speed threats requires structured, early access to frontier capabilities so defenders can stress-test architectures before vulnerabilities are weaponised in the wild.</p>
+<p>This is the exact methodology behind <strong>Unit 42® Frontier AI Defense</strong>. By pairing elite security researchers with multi-model defensive testing harnesses, Unit 42 continuously red-teams AI ecosystems to uncover complex, chained exposures that traditional scanners miss and validate real-world exploitability before attackers can strike. Combined with Unit 42’s incident response services, global organisations gain the frontline telemetry and rapid containment capabilities needed to meet strict regulatory reporting timelines and maintain operational resilience.</p>
+<h2>Setting a Global Standard for Secure AI</h2>
+<p>Half a century ago, Australia demonstrated that bold legislative leadership paired with mandatory, engineered safety controls could save lives and set an international benchmark.</p>
+<p>With the introduction of mandatory Australian AI Standards, Australia is helping shape the global playbook once again. It proves that public safety and rapid technological innovation are not competing priorities, but mutually reinforcing pillars of digital trust. By building continuous, automated security into AI systems from day one, organisations everywhere can innovate with confidence, safeguard critical infrastructure, and protect the communities they serve.</p>
+<p>The post <a href="https://www.paloaltonetworks.com/blog/2026/12/built-in-protection-how-australias-public-safety-legacy-and-proposed-new-ai-laws-offer-a-global-blueprint-for-cyber-defence/">Built-in Protection: How Australia’s Public Safety Legacy and Proposed New AI Laws Offer a Global Blueprint for Cyber Defence</a> appeared first on <a href="https://www.paloaltonetworks.com/blog">Palo Alto Networks Blog</a>.</p>
+]]></content:encoded>
+			    
+	    		<wfw:commentRss>https://www.paloaltonetworks.com/blog/2026/12/built-in-protection-how-australias-public-safety-legacy-and-proposed-new-ai-laws-offer-a-global-blueprint-for-cyber-defence/feed/</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+	    
+	    
+	    <post-id xmlns="com-wordpress:feed-additions:1">376125</post-id>    </item>
+        <item>
+	<title>The ARTEX Wake-Up Call: Why Response Speed Is Cybersecurity’s New Metric</title>
+	<link>https://www.paloaltonetworks.com/blog/2026/12/the-artex-wake-up-call-why-response-speed-is-cybersecuritys-new-metric/</link>
+	    		<comments>https://www.paloaltonetworks.com/blog/2026/12/the-artex-wake-up-call-why-response-speed-is-cybersecuritys-new-metric/#respond</comments>
+	    
+	<dc:creator><![CDATA[Stefano Ciminelli]]></dc:creator>
+	<pubDate>Tue, 08 Dec 2026 09:38:31 +0000</pubDate>
+		<dcterms:extent>5</dcterms:extent>
+	<enclosure url="https://www.paloaltonetworks.com/blog/wp-content/uploads/2026/12/Blog-The-ARTEX-Wake-Up-Call-Why-Response-Speed-Is-Cybersecuritys-New-Metric-scaled.jpeg" type="image/jpeg"  length="367385"/>
+	    		<category><![CDATA[AI Security]]></category>
+		<category><![CDATA[Threat Intelligence]]></category>
+		<category><![CDATA[Unit 42]]></category>
+	<guid isPermaLink="false">https://www.paloaltonetworks.com/blog/?p=375981</guid>
+
+	    		<description><![CDATA[<p>When five sales reps and their customers called me in a single morning with questions about what they needed to do about ARTEX, it became clear the conversation had profoundly changed. Until &#8230;</p>
+<p>The post <a href="https://www.paloaltonetworks.com/blog/2026/12/the-artex-wake-up-call-why-response-speed-is-cybersecuritys-new-metric/">The ARTEX Wake-Up Call: Why Response Speed Is Cybersecurity’s New Metric</a> appeared first on <a href="https://www.paloaltonetworks.com/blog">Palo Alto Networks Blog</a>.</p>
+]]></description>
+						<content:encoded><![CDATA[<p><span style="font-weight: 400;">When five sales reps and their customers called me in a single morning with questions about what they needed to do about ARTEX, it became clear the conversation had profoundly changed. </span><span style="font-weight: 400;">Until recently, most threat analysis focused on identifying high-value targets or cataloging software vulnerabilities. Today, the emergence of agentic offensive frameworks, powered by openweights AI models such as GLM and tools such as ARTEX, Cairn, and CyberStrikeAI, has fundamentally altered the dynamics of cyber warfare</span><span style="font-weight: 400;">.</span></p>
+<p><span style="font-weight: 400;">At Palo Alto Networks Unit 42, our teams across EMEA are currently fielding more than 50 customer calls a day regarding tools like ARTEX and are actively conducting incident response investigations where these tools are deployed. The lesson from the field is clear: </span><span style="font-weight: 400;">The </span><span style="font-weight: 400;">defining metric in modern cyber defense is no longer the sheer volume of vulnerabilities managed, but the velocity at which an organization can respond.</span></p>
+<p><span style="font-weight: 400;"> </span></p>
+<h2><b>Understanding the Shift to Agentic Offensive Frameworks</b></h2>
+<p><span style="font-weight: 400;">To understand why response speed has become paramount, we must look at how threat actors are using modern AI frameworks.</span></p>
+<p><span style="font-weight: 400;">Traditionally, a targeted attack required significant manual labour, specialised technical expertise, and sequential execution. Attackers had to manually scan networks, identify weaknesses, write custom exploits, and navigate internal networks step-by-step.</span></p>
+<p><span style="font-weight: 400;">Agentic offensive tools change this paradigm by integrating automated orchestration with open AI models (such as GLM). Threat actors no longer need high-level technical skills for every stage of an attack. Instead, they can set high-level operational objectives and delegate execution to autonomous agents.</span></p>
+<p><span style="font-weight: 400;">These agents can independently:</span></p>
+<ul>
+<li style="font-weight: 400;" aria-level="1"><b>Discover Targets &amp; Orchestrate Campaigns:</b><span style="font-weight: 400;"> Automate scanning and target discovery across multiple organizations in parallel.</span></li>
+<li style="font-weight: 400;" aria-level="1"><b>Maintain Persistence &amp; Move Laterally:</b><span style="font-weight: 400;"> Execute complex sequences of actions to establish operational footholds while mimicking legitimate administrative activity.</span></li>
+<li style="font-weight: 400;" aria-level="1"><b>Manipulate &amp; Exfiltrate Data:</b><span style="font-weight: 400;"> Conduct automated credential theft, document tampering, and exfiltration at machine speed.</span></li>
+</ul>
+<p><span style="font-weight: 400;">In one recent investigation, Unit 42 observed a campaign where 19 distinct organisations were targeted simultaneously within a two-week window using tools like Cairn paired with open AI models. This level of parallel execution demonstrates that the capacity constraint in cybersecurity has flipped: Attackers are no longer bottlenecked by human labor, putting the operational burden entirely onto defenders.</span></p>
+<p>&nbsp;</p>
+<h2><b>The Elimination of the "Too Small to Target" Defense</b></h2>
+<p><span style="font-weight: 400;">A critical consequence of autonomous AI frameworks is the democratisation of attack capabilities. Because the cost and technical barrier to launch sophisticated, wide-reaching campaigns have plummeted, attackers no longer need to restrict their focus to traditional "crown jewels" like multinational financial institutions or major enterprises.</span></p>
+<p><span style="font-weight: 400;">Small and medium-sized businesses (SMBs), regional suppliers, and mid-market companies are now squarely in the crosshairs. Every entity connected to the internet represents a viable target when scanning and initial compromise costs approach zero.</span></p>
+<p><span style="font-weight: 400;">Furthermore, regulatory and supply chain interdependencies mean that non-traditional sectors face heightened exposure. For instance, a European frozen vegetable producer recently found itself classified as critical infrastructure due to a government supply contract, overnight elevating a mid-market manufacturing operation into a prime target for ransomware threat actors.</span></p>
+<p><span style="font-weight: 400;">Believing that an organization is "too small to be noticed" is no longer a viable security posture.</span></p>
+<p>&nbsp;</p>
+<h2><b>Moving Beyond Vulnerability Counting to Response Velocity</b></h2>
+<p><span style="font-weight: 400;">For years, security teams have measured success by tracking vulnerability backlogs, attempting to patch thousands of potential weaknesses across complex environments. However, when threat actors can deploy autonomous agents operating at machine speed, traditional approval-heavy remediation processes and manual patching workflows cannot keep pace.</span></p>
+<p><span style="font-weight: 400;">When attackers move at the speed of software execution, waiting days or weeks for internal approvals to patch a critical vulnerability creates an untenable window of exposure.</span></p>
+<p><span style="font-weight: 400;">To counter these threats effectively, defenders must realign their capabilities around response velocity. Rather than managing vast, unprioritized lists of thousands of vulnerabilities, organizations should shift their focus to the rapid mitigation of critical, actively exploited exposure points. Achieving this requires replacing traditional, multi-layered approval cycles with streamlined, automated patching and defense execution. Finally, security teams must move beyond simple signature matching or basic tool blocking, adopting AI-driven behavioral analysis capable of detecting complex, anomalous agentic movements within internal environments.</span></p>
+<p>&nbsp;</p>
+<h2><b>A Strategic Path Forward</b></h2>
+<p><span style="font-weight: 400;">Addressing the challenge of agentic AI does not require panic or radical disruption; it requires operational modernization. Organizations looking to adapt to this shifting landscape should focus on three practical priorities:</span></p>
+<table style="width: 100%;">
+<thead>
+<tr>
+<th style="width: 25.0902%;">
+<h4><b>Defensive Focus Area</b></h4>
+</th>
+<th style="width: 34.4766%;">
+<h4><b>Traditional Approach</b></h4>
+</th>
+<th style="width: 39.5307%;">
+<h4><b>AI-Era Modernized Approach</b></h4>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="width: 25.0902%;"><b>Patch Management</b></td>
+<td style="width: 34.4766%;"><span style="font-weight: 400;">Manual review cycles prioritizing total vulnerability counts.</span></td>
+<td style="width: 39.5307%;"><span style="font-weight: 400;">Automated, velocity-driven patching for critical vulnerabilities.</span></td>
+</tr>
+<tr>
+<td style="width: 25.0902%;"><b>Threat Detection</b></td>
+<td style="width: 34.4766%;"><span style="font-weight: 400;">Static rule-based blocking of known tools or IP addresses.</span></td>
+<td style="width: 39.5307%;"><span style="font-weight: 400;">AI-driven behavioral analysis capable of identifying agentic lateral movement.</span></td>
+</tr>
+<tr>
+<td style="width: 25.0902%;"><b>Operational Strategy</b></td>
+<td style="width: 34.4766%;"><span style="font-weight: 400;">Reactive incident management with high approval friction.</span></td>
+<td style="width: 39.5307%;"><span style="font-weight: 400;">Proactive threat hunting, continuous exposure evaluation, and real-time response automation.</span></td>
+</tr>
+</tbody>
+</table>
+<p><span style="font-weight: 400;">The rise of agentic tools like ARTEX signals a permanent evolution in threat actor operations, but it also provides a clear roadmap for defenders. By matching the speed of autonomous attackers with AI-driven defense strategies, prioritized remediation, and reduced response times, organizations of all sizes can effectively secure their environments against modern cyber threats.</span></p>
+<p>&nbsp;</p>
+<p><span style="font-weight: 400;">For more information please refer to Unit 42’s latest </span><a href="https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/"><span style="font-weight: 400;">Threat Insight</span></a><span style="font-weight: 400;">.</span></p>
+<p>The post <a href="https://www.paloaltonetworks.com/blog/2026/12/the-artex-wake-up-call-why-response-speed-is-cybersecuritys-new-metric/">The ARTEX Wake-Up Call: Why Response Speed Is Cybersecurity’s New Metric</a> appeared first on <a href="https://www.paloaltonetworks.com/blog">Palo Alto Networks Blog</a>.</p>
+]]></content:encoded>
+			    
+	    		<wfw:commentRss>https://www.paloaltonetworks.com/blog/2026/12/the-artex-wake-up-call-why-response-speed-is-cybersecuritys-new-metric/feed/</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+	    
+	    
+	    <post-id xmlns="com-wordpress:feed-additions:1">375981</post-id>    </item>
+        <item>
+	<title>Securing Critical National Infrastructure in the Age of Hybrid Warfare</title>
+	<link>https://www.paloaltonetworks.com/blog/2026/12/securing-critical-national-infrastructure-in-the-age-of-hybrid-warfare/</link>
+	    		<comments>https://www.paloaltonetworks.com/blog/2026/12/securing-critical-national-infrastructure-in-the-age-of-hybrid-warfare/#respond</comments>
+	    
+	<dc:creator><![CDATA[Helmut Reisinger]]></dc:creator>
+	<pubDate>Thu, 03 Dec 2026 15:57:10 +0000</pubDate>
+		<dcterms:extent>3</dcterms:extent>
+	<enclosure url="https://www.paloaltonetworks.com/blog/wp-content/uploads/2026/12/Hybrid_Warfare_Cybersecurity-scaled.jpeg" type="image/jpeg"  length="262610"/>
+	    		<category><![CDATA[Cybersecurity]]></category>
+		<category><![CDATA[Points of View]]></category>
+	<guid isPermaLink="false">https://www.paloaltonetworks.com/blog/?p=375750</guid>
+
+	    		<description><![CDATA[<p>In modern hybrid warfare, cyber adversaries are launching attacks and disrupting critical national infrastructure, vital public services, and placing heightened pressure on democratic institutions. Following the recent NATO Cyber Defence Conference in &#8230;</p>
+<p>The post <a href="https://www.paloaltonetworks.com/blog/2026/12/securing-critical-national-infrastructure-in-the-age-of-hybrid-warfare/">Securing Critical National Infrastructure in the Age of Hybrid Warfare</a> appeared first on <a href="https://www.paloaltonetworks.com/blog">Palo Alto Networks Blog</a>.</p>
+]]></description>
+						<content:encoded><![CDATA[<p>In modern hybrid warfare, cyber adversaries are launching attacks and disrupting critical national infrastructure, vital public services, and placing heightened pressure on democratic institutions. Following the recent NATO Cyber Defence Conference in Brussels—where Palo Alto Networks joined NATO leadership—it was reinforced that cybersecurity is fundamental to our collective defence, deterrence, and societal stability. As the Alliance evolves toward a data-centric collective multi-domain defence model, a central priority is operationalizing public-private partnerships at machine speed.</p>
+<h2>Moving Beyond Information Sharing to Operational Readiness</h2>
+<p>While information sharing remains essential, passive, human-led threat intelligence exchange is no longer sufficient against threats unfolding at machine speed. Complete situational awareness and effective defence require deep, active, and multi-directional operational collaboration.</p>
+<p>Trust cannot be built during a crisis. If a major cyber crisis strikes tomorrow, governments and industry cannot afford to spend critical hours negotiating decision-making rights, legal boundaries, or communication protocols. We must build operational muscle memory beforehand through institutionalized public-private tabletop exercises, joint wargaming, and procedural stress tests. By running scenarios and practicing emergency decision-making processes before a crisis occurs, we shrink response timelines from weeks to seconds.</p>
+<h2>Three Strategic Imperatives for Operational Resilience</h2>
+<p>To transform strategic intent into operational reality, governments and CNI operators must focus on three core imperatives:</p>
+<h3>1. Set Clear Priorities and Risk Appetite (Political Responsibility)</h3>
+<p>Strategy requires choice. As Admiral Sir Keith Blount noted, if everything is protected equally, nothing is prioritized. Political leadership must define the essential national functions and critical capabilities that absolutely must withstand attack. By establishing clear risk tolerance and identifying underlying dependencies, governments can concentrate scarce commercial and defence resources where they matter most.</p>
+<h3>2. Build Pre-Aligned Trust and Speed (Operational Urgency)</h3>
+<p>Operational collaboration requires clarity on decision-making authorities, governance, and public-private interoperability long before a crisis occurs. Establishing trusted relationships and clear legal frameworks in peacetime ensures that defenders can react in real time when seconds count.</p>
+<h3>3. Focus on Outcomes and Continuity Over Compliance (Resilience Focus)</h3>
+<p>Audits, checkboxes, and regulatory compliance do not equate to operational resilience. Passing an audit does not guarantee survival during a coordinated hybrid attack. True resilience must be measured by operational continuity under degraded conditions: Can mission-critical intelligence still reach commanders? Can essential public services remain functional while systems are under attack? Success lies in rapid containment and maintaining core functions under attack.</p>
+<h2>Responding as One</h2>
+<p>Collective and multi-domain defence in the 21st century is incomplete without deep, operational partnership between NATO, Allied nations, and technology leaders.</p>
+<p>Defending our open societies and critical infrastructure requires that we align strategic clarity with operational capabilities. By institutionalizing joint preparation, establishing clear strategic priorities, and building operational trust today, governments and industry can stand as one—ensuring our collective resilience, deterrence, and stability in an unpredictable world.</p>
+<p>The post <a href="https://www.paloaltonetworks.com/blog/2026/12/securing-critical-national-infrastructure-in-the-age-of-hybrid-warfare/">Securing Critical National Infrastructure in the Age of Hybrid Warfare</a> appeared first on <a href="https://www.paloaltonetworks.com/blog">Palo Alto Networks Blog</a>.</p>
+]]></content:encoded>
+			    
+	    		<wfw:commentRss>https://www.paloaltonetworks.com/blog/2026/12/securing-critical-national-infrastructure-in-the-age-of-hybrid-warfare/feed/</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+	    
+	    
+	    <post-id xmlns="com-wordpress:feed-additions:1">375750</post-id>    </item>
+        <item>
+	<title>The Mythos moment is coming for Cryptography. Get ready for what’s next.</title>
+	<link>https://www.paloaltonetworks.com/blog/2026/12/mythos-moment-coming-for-cryptography/</link>
+	    		<comments>https://www.paloaltonetworks.com/blog/2026/12/mythos-moment-coming-for-cryptography/#respond</comments>
+	    
+	<dc:creator><![CDATA[Anand Oswal]]></dc:creator>
+	<pubDate>Tue, 01 Dec 2026 18:25:51 +0000</pubDate>
+		<dcterms:extent>4</dcterms:extent>
+	<enclosure url="https://www.paloaltonetworks.com/blog/wp-content/uploads/2026/12/AI_Cryptographic_Breakthroughs_Option2.png" type="image/png"  length="4143749"/>
+	    		<category><![CDATA[AI Security]]></category>
+		<category><![CDATA[Cybersecurity]]></category>
+		<category><![CDATA[Points of View]]></category>
+	<guid isPermaLink="false">https://www.paloaltonetworks.com/blog/?p=375608</guid>
+
+	    		<description><![CDATA[<p>Editor’s Note — December 03: Our perspective on frontier AI reaching a Mythos moment for cryptographic security has now got major validation from the NSA, CISA, NCSC UK, Cyber Gov Australia and &#8230;</p>
+<p>The post <a href="https://www.paloaltonetworks.com/blog/2026/12/mythos-moment-coming-for-cryptography/">The Mythos moment is coming for Cryptography. Get ready for what’s next.</a> appeared first on <a href="https://www.paloaltonetworks.com/blog">Palo Alto Networks Blog</a>.</p>
+]]></description>
+						<content:encoded><![CDATA[<p><em><strong>Editor’s Note — December 03:</strong> Our perspective on frontier AI reaching a Mythos moment for cryptographic security has now got major validation from the <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation" target="_blank" rel="noopener noreferrer">NSA</a>, <a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities" target="_blank" rel="noopener noreferrer">CISA</a>, <a href="https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography" target="_blank" rel="noopener noreferrer">NCSC UK</a>, <a href="https://www.cyber.gov.au/blog/ai-and-the-future-of-cryptography" target="_blank" rel="noopener noreferrer">Cyber Gov Australia</a> and the Office of the National Cyber Director. Their new guidance urging organizations to accelerate their transition to post-quantum cryptography now is timely and completely aligned with our viewpoint.</em></p>
+<p><em>The takeaway is consistent: Enterprises must accelerate cryptographic modernization urgently before adversaries act on harvested data or vulnerable legacy systems.</em></p>
+<p><em>As I shared in my post below, waiting for every underlying vendor to patch on their own schedule is not a viable strategy. Our approach focuses on giving enterprises control at the architecture layer with Next-Generation Trust Security (NGTS) and Continuous Frontier AI Defense (CFAID), which is adding CryptoAnalyze as a service. Together, they give your teams ongoing visibility into cryptographic exposure and hybrid protection across your environment so you can act before the next breakthrough lands.</em></p>
+<p><em>The guidance from Washington is clear, and your window to prepare is open now. Let’s get to work!</em></p>
+<hr />
+<p>AI is solving problems we assumed were out of reach. Give a frontier model enough compute and enough persistence, and problems long thought too hard for the human mind start to give way. Software vulnerabilities were first. With Mythos, frontier AI rewrote the rules of discovery, working at a speed and scale that outran human defenses alone. Now it’s cryptography’s turn.</p>
+<p>Speculation around Anthropic’s latest research sparked fears that a widely used cryptographic algorithm had been broken. The published results tell a narrower story. The research focuses on lattice-based cryptography, the math underneath the new post-quantum standards (ML-KEM and ML-DSA), and the attacks it proposes are not practical against today’s approved standards. The guidance hasn’t changed: keep adopting ML-KEM, and use hybrid cryptography where it’s supported.</p>
+<p>That is good news, but it’s not a reason to move on. Our view is that it’s close. If not this time, within the next six months.</p>
+<h2>What this means</h2>
+<p>When an algorithm falls, the encrypted data adversaries are already harvesting becomes readable, and the certificates and identities built on the same math can be forged. Post-quantum migration won’t save you if the algorithms you’re moving to are the next to fall. With cryptography embedded across applications, devices, and partner systems, your exposure lasts until the last of those suppliers updates.</p>
+<h2>What’s the solve?</h2>
+<p><em>The hard solve:</em> Recast all cryptography. Every vendor updates its cryptography, in a coordinated fashion, across every product. If that sounds familiar, it should. It’s the same patching problem the industry is already struggling through with AI-discovered vulnerabilities, and just like software, cryptography is in everything. That kind of coordination takes years. You don’t have years.</p>
+<p><em>The alternate:</em> A hybrid crypto approach that sits at the enterprise layer, on top of all your vendors, so your protection doesn’t depend on each of them moving at once. That is what we built with Palo Alto Networks Next-Generation Trust Security (NGTS), which we are updating based on this research. It holds the line across your environment until your underlying vendors all consistently update.</p>
+<h3>Here are five steps to take now:</h3>
+<ol>
+<li><strong>Find your cryptographic exposure.</strong> Continuously inventory algorithms, keys and certificates, and map the systems and business processes that depend on them.</li>
+<li><strong>Diversify your cryptographic risk.</strong> Prioritize sensitive, long-lived data and critical communications. Use approved post-quantum standards and hybrid key establishment, so a breakthrough against one algorithm doesn’t expose your data.</li>
+<li><strong>Design for change, not a one-time migration.</strong> Identify where network and cloud infrastructure can apply cryptographic policy at scale, and test interoperability and the processes for retiring vulnerable implementations.</li>
+<li><strong>Automate digital trust.</strong> Build the ability to discover, issue, renew and replace certificates and machine identities on demand, not on a manual schedule.</li>
+<li><strong>Modernize the architecture, not just the algorithms.</strong> Align security, network and cloud leadership around consolidating onto modern platforms, so your infrastructure can absorb future cryptographic shifts without disrupting the business.</li>
+</ol>
+<h2>There’s no quick solve</h2>
+<p>You can’t defend cryptography you can’t see, and the risk will keep moving as AI keeps solving the most difficult problems. Palo Alto Networks Continuous Frontier AI Defense (CFAID) will add CryptoAnalyze as a service, so you always know where your cryptography is and how exposed it is when the next break lands.</p>
+<p>The lesson from Anthropic’s research isn’t that today’s cryptography has failed. It’s that the time you’ll have to respond to the next breakthrough is shorter than the time your organization needs to change. Don’t wait for the break to set your deadline. Set it now.</p>
+<p>Learn more about Palo Alto Networks <a href="/network-security/next-gen-trust-security">Next-Generation Trust Security</a>.</p>
+<p>The post <a href="https://www.paloaltonetworks.com/blog/2026/12/mythos-moment-coming-for-cryptography/">The Mythos moment is coming for Cryptography. Get ready for what’s next.</a> appeared first on <a href="https://www.paloaltonetworks.com/blog">Palo Alto Networks Blog</a>.</p>
+]]></content:encoded>
+			    
+	    		<wfw:commentRss>https://www.paloaltonetworks.com/blog/2026/12/mythos-moment-coming-for-cryptography/feed/</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+	    
+	    
+	    <post-id xmlns="com-wordpress:feed-additions:1">375608</post-id>    </item>
+        <item>
+	<title>Why AI Makes Identity Security Urgent</title>
+	<link>https://www.paloaltonetworks.com/blog/2026/11/why-ai-makes-identity-security-urgent/</link>
+	    		<comments>https://www.paloaltonetworks.com/blog/2026/11/why-ai-makes-identity-security-urgent/#respond</comments>
+	    
+	<dc:creator><![CDATA[Michael Khoury]]></dc:creator>
+	<pubDate>Mon, 23 Nov 2026 23:26:23 +0000</pubDate>
+		<dcterms:extent>8</dcterms:extent>
+	<enclosure url="https://www.paloaltonetworks.com/blog/wp-content/uploads/2026/11/why_AI_makes_identity_security_urgent-scaled.jpeg" type="image/jpeg"  length="224777"/>
+	    		<category><![CDATA[Partners]]></category>
+		<category><![CDATA[Points of View]]></category>
+		<category><![CDATA[Products and Services]]></category>
+	<guid isPermaLink="false">https://www.paloaltonetworks.com/blog/?p=375152</guid>
+
+	    		<description><![CDATA[<p>With contributions from Scott Whitehouse and Maor Franco. Helping Customers Move from Urgency to Action As organizations put AI agents to work, they’re giving more identities access to sensitive information, critical systems &#8230;</p>
+<p>The post <a href="https://www.paloaltonetworks.com/blog/2026/11/why-ai-makes-identity-security-urgent/">Why AI Makes Identity Security Urgent</a> appeared first on <a href="https://www.paloaltonetworks.com/blog">Palo Alto Networks Blog</a>.</p>
+]]></description>
+						<content:encoded><![CDATA[<p><em>With contributions from Scott Whitehouse and Maor Franco.</em></p>
+<h2>Helping Customers Move from Urgency to Action</h2>
+<p>As organizations put AI agents to work, they’re giving more identities access to sensitive information, critical systems and the ability to take action across the business. Each new agent deployment involves decisions about how much access the agent needs — and how to control that access.</p>
+<p><a href="/blog/2025/09/securing-the-future-of-ai/">AI adds a new layer of security complexity</a> for customers already working to manage the permissions employees and machines hold. Excessive privileges, exposed credentials and forgotten accounts create opportunities for malicious actors both inside and outside the organization, and AI can help them exploit those weaknesses faster. <a href="https://unit42.paloaltonetworks.com/ai-assisted-cyber-attack-inside-a-unit-42-investigation/">In a recent Unit 42 investigation</a>, an attacker used AI agents to breach an enterprise network in less than 10 hours — an intrusion that would typically take human operators about two weeks. Along the way, the agents exploited exposed credentials to gain privileged access and steal cloud keys.</p>
+<p>Customers need to bring existing access under control while establishing guardrails for AI initiatives. When separate tools and teams manage different parts of identity security, it becomes harder to see the full picture and act on it consistently. That makes a unified approach to identity security increasingly essential — one enabled by <a href="/idira">Idira<img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2122.png" alt="™" class="wp-smiley" style="height: 1em; max-height: 1em;" /></a>, the Palo Alto Networks next-generation identity security platform.</p>
+<p><a href="/blog/2026/06/a-defining-moment-in-identity-security/">In a previous post</a>, I highlighted the opportunity for Palo Alto Networks and our partners to seize a defining moment in identity security and help customers rethink identity as a foundation of security for the AI enterprise. (You can explore that connection further in <a href="/content/dam/pan/en_US/partners/videos/identity-security-enhances-partner-program-english.mp4">this video</a> and <a href="/blog/identity-security/frontier-ai-identity-security-90-day-plan/">blog post</a>.) Our challenge, and opportunity, is to help customers understand where their current approach leaves them exposed and take practical steps to close those gaps.</p>
+<p>For partners, this creates a full services lifecycle: assessing identity risk, implementing modern privilege controls and managing governance over time. Each stage is a natural engagement, and together they give partners a path to grow with customers as their AI use expands.</p>
+<h2>Recognizing Why Identity Security Can’t Wait</h2>
+<p>When organizations adopt AI, they’re introducing agents into environments where employees may already have more access than they need, and machine accounts may still hold permissions from projects that ended months ago. Adding agents without addressing those gaps can compound the risk.</p>
+<p>Partners can help customers connect their AI plans with the access decisions those initiatives require. A customer may be focused on what a new agent can accomplish, but they also need to understand what they’re authorizing it to do. An agent acting for an employee should stay within the access appropriate to that person and task. Establishing those boundaries at the outset puts customers in a better position to expand AI use securely.</p>
+<p>Those access decisions also matter when something goes wrong. If an identity is compromised, the permissions attached to it can determine how far an attacker gets and what damage they can cause. Reducing unnecessary access — and limiting how long elevated permissions remain available — removes some of the fuel that allows an attack to spread.</p>
+<p><a href="https://www.verizon.com/business/resources/reports/2026-dbir-data-breach-investigations-report.pdf" rel="nofollow,noopener" >Verizon’s 2026 Data Breach Investigations Report</a> reinforces that point: Privilege management could help mitigate roughly 65% of the privilege escalation and credential access techniques examined in its analysis. Controlling permissions can make a meaningful difference in how far an attacker gets.</p>
+<p>Network, cloud and endpoint defenses remain essential, of course. But <a href="/cyberpedia/what-is-identity-security">identity security</a> reinforces those protections by limiting what an attacker can do with a compromised account or credential. <a href="/resources/research/unit-42-incident-response-report">The 2026 Global Incident Response Report</a> from Unit 42 underscores its importance, finding that identity weaknesses played a material role in nearly 90% of investigations over the past year. Strong identity security can help stop an initial intrusion from escalating into data theft, disrupted operations or lasting damage to customer trust.</p>
+<h2>Rethinking Who and What Holds Privilege</h2>
+<p>Ask customers who their privileged users are and, for many, IT administrators will likely come to mind first. But access to sensitive information and important business systems extends to users across the organization.</p>
+<p>Think about the access people need to do their jobs. Someone in marketing may manage the company’s social accounts, while a colleague in sales can download customer records and confidential pricing agreements. Neither may be considered a privileged user, yet a compromised account could damage the company’s reputation or expose sensitive customer information, confidential business plans or intellectual property. Now consider a developer giving an AI agent access to code repositories. That agent is taking on access that carries its own risks and needs appropriate controls.</p>
+<p>Examining privileged access in these everyday activities can bring more people into the identity security discussion. Application owners, development teams and business leaders can help identify which permissions are necessary and where tighter controls could interfere with day-to-day work. For example, cumbersome access processes can encourage developers to find workarounds. Making appropriate access easier to obtain while ensuring elevated permissions expire when no longer needed can reduce exposure without slowing development.</p>
+<h2>Keeping Access Aligned with Business Needs</h2>
+<p>Access is often granted to meet an immediate business need. But without continuous oversight, permissions, credentials and connections can persist long after that need has passed. This accumulated “identity debt” can leave organizations exposed in ways they no longer recognize or fully understand.</p>
+<p>Consider a partner implementing a new application for a customer. The project may require temporary access and connections between systems. Before the project ends, the partner should work with the customer to determine which permissions remain necessary, who will own the associated identities and how access will be reviewed and revoked over time.</p>
+<p>According to our <a href="/idira/idira-identity-security-landscape">2026 Identity Security Landscape report</a>, machine identities, including AI agents, now outnumber human identities 109 to 1. These identities often retain access they no longer need. Securing them requires different controls than securing human users, but a unified approach helps customers manage permissions across all identities and adjust them as business needs change.</p>
+<h2>Enabling Continuous Discovery, Control and Governance of Identities Through Platformization</h2>
+<p>Partners can help customers get started with implementing identity security by focusing on three priorities:</p>
+<ul>
+<li><strong>Discover identity risk.</strong> Help customers see which human, machine and AI agent identities have access, what privileges they hold and where credentials may be exposed. AI-driven discovery and analytics can surface risks that are difficult to find manually. Identifying excessive privileges and standing access gives partners a practical starting point for a customer assessment.</li>
+<li><strong>Control every privilege.</strong> Partners can help customers rethink how much access they leave in place between tasks. Modern privileged access management (PAM) from Idira<img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2122.png" alt="™" class="wp-smiley" style="height: 1em; max-height: 1em;" /> supports a move toward zero standing privilege for every identity, with elevated permissions granted just in time to perform authorized work. Organizations can give people the access they need while reducing the risk that comes with leaving those permissions always on.</li>
+<li><strong>Automate governance.</strong> Keep permissions aligned with changing roles, projects and business needs. CORA AI, built into Idira, helps automate how access is granted, reviewed and removed across the identity lifecycle. That helps businesses keep pace with change, reduce administrative work and support compliance.</li>
+</ul>
+<p>These activities need to work together. Once a customer identifies excessive access, they need to adjust permissions and keep them aligned with evolving business needs. Continuous discovery helps them spot new risks along the way. Idira<img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2122.png" alt="™" class="wp-smiley" style="height: 1em; max-height: 1em;" /> simplifies this process by bringing discovery, privilege controls and governance together across human, machine and agentic identities.</p>
+<h2>Bringing Identity Security into Customer Transformation Plans</h2>
+<p>Partners are well-positioned to connect identity security to the transformations customers already have underway. A cloud migration, application modernization project or AI deployment is a chance to help customers evaluate who and what needs access and how to manage that access from the start.</p>
+<p>Some customers will need an assessment and a road map. Others will seek implementation expertise, privilege modernization or ongoing operational support. Understanding those needs gives partners a starting point to expand their services and help customers make identity security part of their broader security strategy. <a href="/partners/managed-security-service-providers">For managed security service providers (MSSPs)</a>, Idira offers an opportunity to build managed identity security services on a unified platform, with native identity posture management and threat detection capabilities, rather than stitching together separate tools.</p>
+<p>Our customers are making many critical decisions about AI and access now. We can help them ask the right questions before granting permissions, put processes in place to revisit those decisions as their business changes and make identity security part of how they operate, with access that serves a clear purpose and is removed when that purpose ends.</p>
+<h2>Ready to Lead the Identity Security Conversation?</h2>
+<p>Through the NextWave program, partner teams can build their knowledge of Idira<img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2122.png" alt="™" class="wp-smiley" style="height: 1em; max-height: 1em;" /> and its role in <a href="/why-paloaltonetworks/platformization">Palo Alto Networks broader platformization strategy</a>. I encourage sales, technical and services teams to explore the latest resources and enablement in the <a href="/partners">NextWave Partner Portal</a> and bring identity security into the next discussion about a customer’s cloud, application or AI plans.</p>
+<h2>Key Takeaways</h2>
+<ul>
+<li>AI makes identity security more urgent by expanding access and accelerating attacks.</li>
+<li>A unified platform connects discovery, privilege controls and governance to secure every identity - human, machine and AI agent.</li>
+<li>Through the newly reimagined NextWave program, partners can build Idira<img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2122.png" alt="™" class="wp-smiley" style="height: 1em; max-height: 1em;" /> expertise and deliver services that can help customers strengthen identity security.</li>
+</ul>
+<p>The post <a href="https://www.paloaltonetworks.com/blog/2026/11/why-ai-makes-identity-security-urgent/">Why AI Makes Identity Security Urgent</a> appeared first on <a href="https://www.paloaltonetworks.com/blog">Palo Alto Networks Blog</a>.</p>
+]]></content:encoded>
+			    
+	    		<wfw:commentRss>https://www.paloaltonetworks.com/blog/2026/11/why-ai-makes-identity-security-urgent/feed/</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+	    
+	    
+	    <post-id xmlns="com-wordpress:feed-additions:1">375152</post-id>    </item>
+    </channel>
+</rss>
