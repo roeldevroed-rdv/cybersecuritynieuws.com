@@ -1,0 +1,87 @@
+{
+  "id": "20261227-microsoft-helpdeskfraude",
+  "slug": "microsoft-helpdeskfraude",
+  "type": "gids",
+  "topic_id": null,
+  "title": "Microsoft-helpdeskfraude: nepmedewerker belt over een virus, wat doe je?",
+  "tldr": "Belt 'Microsoft' over een virus of zie je een pop-up met een nummer om te bellen, dan is het altijd oplichting. Hang op, bel niet, en geef nooit toegang tot je computer via AnyDesk, TeamViewer of Snelle hulp. Al toegang gegeven? Haal de computer van internet, bel je bank en verander je wachtwoorden.",
+  "meta_description": "Microsoft-helpdeskfraude: een nepmedewerker belt over een virus of een pop-up zegt dat je pc besmet is. Zo herken je het en dit doe je als je toegang gaf.",
+  "body": "Belt iemand van 'Microsoft' of 'de helpdesk' omdat er een virus op je computer zou zitten, of verschijnt er een pop-up met een nummer dat je moet bellen? Dan is het **altijd oplichting**. Microsoft belt nooit ongevraagd over virussen. Hang op, bel het nummer niet, en geef **nooit toegang tot je computer** via programma's als AnyDesk, TeamViewer of Snelle hulp (Quick Assist). Heb je al toegang gegeven? Haal de computer van internet, bel je bank en verander je wachtwoorden.\n\n## Hoe werkt Microsoft-helpdeskfraude?\n\nDeze vorm van oplichting bestaat al sinds 2008 en komt volgens de Consumentenbond nog steeds veel voor. Er zijn twee varianten:\n\n- **Het telefoontje.** Een beller, vaak in het Engels of in gebrekkig Nederlands, zegt van Microsoft, Windows of je internetprovider te zijn. Hij beweert dat je computer virussen verspreidt of gehackt is en dat hij je kan helpen.\n- **De pop-up.** Tijdens het surfen verschijnt een schermvullende melding, soms met piepend geluid, dat je computer 'geblokkeerd' of 'besmet' is. Je moet een nummer bellen van 'Microsoft-support'. Die melding is gewoon een website; je computer is niet besmet.\n\nIn beide gevallen wil de oplichter dat je een programma installeert waarmee hij je computer op afstand kan overnemen, zoals AnyDesk, TeamViewer of de ingebouwde Windows-functie Snelle hulp. Eenmaal binnen laat hij 'bewijs' zien van het virus, bijvoorbeeld foutmeldingen die op elke computer staan, en vraagt hij geld voor de 'reparatie'. Of hij laat je inloggen bij je bank om 'te controleren of je geld veilig is' en maakt intussen geld over. Ook installeert hij soms malware die wachtwoorden steelt.\n\n## Hoe herken je het?\n\n1. **Je wordt ongevraagd gebeld** door 'Microsoft', 'Windows' of een 'technische afdeling'. Microsoft belt nooit zelf over virussen.\n2. **Een pop-up met een telefoonnummer** en een dringende waarschuwing. Echte foutmeldingen van Windows bevatten geen telefoonnummer om te bellen.\n3. **Je moet een programma installeren** of een code doorgeven zodat iemand kan meekijken.\n4. **Je moet betalen**, bijvoorbeeld met cadeaukaarten, crypto of via je internetbankieren, voor een reparatie of 'licentie'.\n5. **Haast en angst**: 'als u nu ophangt, raakt u al uw bestanden kwijt'.\n\n## Wat doe je bij zo'n telefoontje of pop-up?\n\n- **Telefoontje:** hang direct op. Ga niet in discussie en geef geen informatie.\n- **Pop-up:** bel het nummer niet. Sluit de browser. Lukt dat niet, druk dan op **Ctrl + Shift + Esc**, kies de browser in Taakbeheer en klik op **Taak beëindigen**. Of start de computer opnieuw op. Open daarna je browser zonder de vorige tabbladen te herstellen.\n- **Twijfel je of er echt iets mis is met je computer?** Laat [Windows-beveiliging](/artikel/virusscanner-nodig/) een scan doen of vraag hulp aan iemand die je kent, of een computerwinkel in de buurt.\n\n## Wat doe je als je al toegang hebt gegeven?\n\n1. **Haal de computer direct van internet**: trek de netwerkkabel eruit of zet wifi uit.\n2. **Bel je bank** als je tijdens of na het gesprek hebt ingelogd of iets hebt betaald. Gebruik het nummer op de achterkant van je pas.\n3. **Verwijder het programma** dat je op verzoek hebt geïnstalleerd, zoals AnyDesk of TeamViewer.\n4. **Verander je wachtwoorden** vanaf een ander apparaat, te beginnen met je e-mail en bank, en zet [tweestapsverificatie](/artikel/tweestapsverificatie/) aan.\n5. **Laat de computer controleren** of zet hem terug naar de fabrieksinstellingen, na een [back-up](/artikel/back-up-maken/) van je persoonlijke bestanden.\n6. **Doe aangifte** bij de politie en meld het bij de Fraudehelpdesk.\n\nWees daarna alert op vervolgfraude: oplichters bellen soms terug als 'bank' of 'politie' om je te 'helpen' je geld terug te krijgen. Lees hoe je een [nep-bankmedewerker](/artikel/nep-bankmedewerker-telefoonfraude/) herkent.\n\n## Welke andere 'helpdesks' doen oplichters na?\n\nDezelfde truc wordt niet alleen met de naam van Microsoft uitgevoerd. Oplichters doen zich ook voor als:\n\n- **je internetprovider**, die zegt dat je verbinding 'gehackt' is of wordt afgesloten;\n- **je bank**, die je computer of telefoon wil 'beveiligen' (lees over de [nep-NCSC-app](/artikel/nep-ncsc-app-steelt-geld-via-nfc-met-betaalpas-slachtoffer/) die zo werd verspreid);\n- **Apple of Google**, met een melding dat je account is overgenomen;\n- **een antivirusbedrijf**, met een factuur voor een verlenging die je 'kunt annuleren' door te bellen.\n\nHet patroon is steeds hetzelfde: een onverwacht probleem, haast, en een verzoek om iets te installeren, in te loggen of te betalen. Herken je dat patroon, dan herken je de truc, welke naam er ook wordt gebruikt.\n\n## Waarom trappen mensen erin?\n\nOplichters spelen in op angst en onzekerheid over computers. De pop-ups zien er overtuigend uit, met het logo van Microsoft en officieel klinkende teksten. Aan de telefoon klinken de oplichters zelfverzekerd en technisch, en ze laten 'bewijs' zien dat in werkelijkheid niets betekent. Vooral oudere mensen en mensen die weinig van computers weten zijn een doelwit.\n\nBespreek deze truc daarom met ouders, grootouders en buren. Spreek af dat ze nooit iemand toegang geven tot hun computer zonder eerst met jou te overleggen. Lees ook onze [top 10 oplichtingstrucs van 2026](/artikel/oplichtingstrucs-2026/) en wat je doet als je [opgelicht bent](/artikel/opgelicht-geld-terug/).\n\n## Mag een echte helpdesk wel meekijken?\n\nSoms laat een echte helpdesk, bijvoorbeeld van je werk of een bedrijf waar je zelf contact mee hebt gezocht, je een programma installeren om mee te kijken. Het verschil: **jij hebt zelf contact opgenomen**, via een nummer of website die je zelf hebt opgezocht. Geef nooit toegang aan iemand die jou onverwacht belt, mailt of via een pop-up benadert.",
+  "actions": [
+    "Hang op als 'Microsoft' ongevraagd belt over een virus.",
+    "Bel nooit een nummer uit een pop-up; sluit de browser.",
+    "Geef nooit toegang tot je computer via AnyDesk, TeamViewer of Snelle hulp aan iemand die jou benadert.",
+    "Al toegang gegeven? Haal de computer van internet, bel je bank en verander je wachtwoorden.",
+    "Bespreek deze truc met ouders en grootouders."
+  ],
+  "faq": [
+    {
+      "q": "Belt Microsoft ooit zelf over een virus?",
+      "a": "Nee. Microsoft belt nooit ongevraagd over virussen of problemen met je computer."
+    },
+    {
+      "q": "Is een pop-up dat mijn computer besmet is echt?",
+      "a": "Nee, een pop-up met een telefoonnummer is altijd oplichting. Het is een website; sluit de browser en bel het nummer niet."
+    },
+    {
+      "q": "Ik heb AnyDesk geïnstalleerd voor een beller, wat nu?",
+      "a": "Haal de computer van internet, verwijder AnyDesk, bel je bank als je hebt ingelogd of betaald, en verander je wachtwoorden vanaf een ander apparaat."
+    },
+    {
+      "q": "Hoe sluit ik een pop-up die niet weggaat?",
+      "a": "Druk op Ctrl + Shift + Esc, kies de browser in Taakbeheer en klik op Taak beëindigen, of start de computer opnieuw op."
+    },
+    {
+      "q": "Waar meld ik Microsoft-helpdeskfraude?",
+      "a": "Doe aangifte bij de politie en meld het bij de Fraudehelpdesk."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft"
+    ]
+  },
+  "keywords": [
+    "Microsoft helpdeskfraude",
+    "nep Microsoft medewerker",
+    "AnyDesk oplichting",
+    "pop-up computer besmet",
+    "helpdeskfraude"
+  ],
+  "image_query": "computer support",
+  "image": null,
+  "severity": "laag",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Consumentenbond",
+      "title": "Microsoft-helpdesk oplichting",
+      "url": "https://www.consumentenbond.nl/veilig-internetten/microsoft-helpdesk-oplichting"
+    },
+    {
+      "name": "AnyDesk",
+      "title": "Abuse management",
+      "url": "https://support.anydesk.com/Abuse"
+    },
+    {
+      "name": "Microsoft",
+      "title": "Cyber Signals: AI-powered deception",
+      "url": "https://microsoft.com/en-us/security/blog/2025/04/16/cyber-signals-issue-9-ai-powered-deception-emerging-fraud-threats-and-countermeasures"
+    }
+  ],
+  "published": "2026-12-27T08:24:58+00:00",
+  "model": "redactie"
+}
