@@ -1,0 +1,75 @@
+{
+  "id": "20261227-blackboard-offline-na-beveiligingsincident-belgische-studenten-in-blokperiode",
+  "slug": "blackboard-offline-na-beveiligingsincident-belgische-studenten-in-blokperiode",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Leerplatform Blackboard offline na beveiligingsincident, Belgische studenten zitten midden in blokperiode",
+  "tldr": "Blackboard heeft zijn leerplatform wereldwijd offline gehaald na een beveiligingsincident. In België raakt dat onder meer studenten van KU Leuven (Toledo), UAntwerpen en UHasselt, die juist voor hun examens studeren. Of er gegevens van studenten zijn buitgemaakt, is niet bekend. Pas op voor phishing die inspeelt op de storing.",
+  "meta_description": "Blackboard offline na beveiligingsincident: studenten van onder meer KU Leuven, UAntwerpen en UHasselt kunnen niet bij hun lesmateriaal. Dit weten we.",
+  "body": "Het digitale leerplatform Blackboard ligt wereldwijd plat na een beveiligingsincident. Het bedrijf heeft de dienst uit voorzorg offline gehaald en onderzoekt wat er is gebeurd. Dat melden onder meer [Tweakers](https://tweakers.net/nieuws/255956/leerplatform-blackboard-is-offline-juist-in-leerperiode-in-belgisch-onderwijs.html) en [The Next Web](https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams). Vooral in België komt de storing slecht uit: veel studenten zitten midden in de blokperiode en hebben hun lesmateriaal nodig om te leren voor de examens.\n\n## Wie zijn getroffen?\n\nBlackboard wordt door honderden onderwijsinstellingen gebruikt. In België gaat het volgens berichtgeving onder meer om KU Leuven, UAntwerpen en UHasselt, en om meerdere hogescholen. Bij KU Leuven opent het portaal Toledo nog wel, maar zijn de cursussen erin niet bereikbaar. Instellingen die een ander leerplatform gebruiken, zoals UGent en VUB, hebben volgens die berichten geen last van de storing.\n\nVolgens The Next Web wil Blackboard de dienst pas weer aanzetten 'als het bedrijf er zeker van is dat dat veilig kan'. Een tijdstip is niet genoemd. Volgens berichtgeving overweegt UAntwerpen het examenrooster op te schuiven als de storing langer duurt; een besluit is daar nog niet over genomen.\n\n## Zijn er gegevens gestolen?\n\nDat is niet bekend. Tweakers spreekt van een hack, maar Blackboard zelf heeft het alleen over een beveiligingsincident en heeft niet gezegd wat er precies is gebeurd, of aanvallers bij gegevens van studenten of docenten konden en wie erachter zit. Blackboard is onderdeel van het Amerikaanse bedrijf Anthology.\n\n## Wat moet je als student doen?\n\nVolg vooral de berichten van je eigen hogeschool of universiteit, via hun website, de studentenmail of sociale media, en niet via onbekende links. Oplichters maken graag misbruik van zo'n storing met nepmails, bijvoorbeeld 'log hier opnieuw in om je cursussen terug te krijgen' of 'verifieer je account'. Log alleen in via het adres dat je zelf kent. Lees hoe je [phishing herkent](/artikel/wat-is-phishing/) en wat je doet als je [op een phishinglink hebt geklikt](/artikel/phishinglink-geklikt-wat-nu/). Gebruik je hetzelfde wachtwoord voor je studentenaccount en andere diensten? Verander het dan voor de zekerheid; een [wachtwoordmanager](/artikel/wachtwoordmanager/) helpt daarbij.",
+  "actions": [
+    "Volg de berichten van je eigen onderwijsinstelling via kanalen die je kent.",
+    "Klik niet op links in mails over 'opnieuw inloggen' of 'account herstellen'; ga zelf naar het bekende adres.",
+    "Verander je wachtwoord als je het ook voor andere diensten gebruikt.",
+    "Zet tweestapsverificatie aan op je studentenaccount als dat kan."
+  ],
+  "faq": [
+    {
+      "q": "Waarom is Blackboard offline?",
+      "a": "Blackboard heeft de dienst uit voorzorg offline gehaald na een beveiligingsincident en onderzoekt wat er is gebeurd."
+    },
+    {
+      "q": "Zijn mijn gegevens gestolen?",
+      "a": "Dat is nog niet bekend. Blackboard heeft niet gezegd of aanvallers bij gegevens van studenten of docenten konden."
+    },
+    {
+      "q": "Welke Belgische instellingen zijn getroffen?",
+      "a": "Volgens berichtgeving onder meer KU Leuven (Toledo), UAntwerpen, UHasselt en meerdere hogescholen. Instellingen met een ander leerplatform, zoals UGent en VUB, zouden geen last hebben."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "België",
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Onderwijs"
+    ],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Blackboard offline",
+    "Blackboard hack",
+    "Toledo KU Leuven storing",
+    "Blackboard beveiligingsincident"
+  ],
+  "image_query": "students studying",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Tweakers",
+      "title": "Leerplatform BlackBoard is offline, juist in leerperiode in Belgisch onderwijs",
+      "url": "https://tweakers.net/nieuws/255956/leerplatform-blackboard-is-offline-juist-in-leerperiode-in-belgisch-onderwijs.html"
+    },
+    {
+      "name": "The Next Web",
+      "title": "Blackboard will end its outage 'only when we are confident to do so'",
+      "url": "https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams"
+    }
+  ],
+  "published": "2026-12-27T16:24:58+00:00",
+  "model": "redactie"
+}
