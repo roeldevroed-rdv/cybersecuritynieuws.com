@@ -1,0 +1,89 @@
+{
+  "id": "20261227-virusscanner-nodig",
+  "slug": "virusscanner-nodig",
+  "type": "gids",
+  "topic_id": null,
+  "title": "Heb ik een virusscanner nodig? Is Windows Defender genoeg?",
+  "tldr": "Windows 10 en 11 hebben met Microsoft Defender al een goede basisvirusscanner, mits je hem aan laat staan en updates installeert. Volgens de Consumentenbond beschermt Defender minder goed tegen nepwebsites; een extra (gratis) scanner of browserbescherming helpt daarbij. Op een iPhone heb je geen virusscanner nodig. Updates, tweestapsverificatie en back-ups beschermen minstens zo goed.",
+  "meta_description": "Heb je een virusscanner nodig of is Windows Defender genoeg? Zo zit het op Windows, Mac, iPhone en Android, en dit beschermt je minstens zo goed.",
+  "body": "Op een Windows-pc met Windows 10 of 11 zit al een virusscanner ingebouwd: **Microsoft Defender**. Die is voor de meeste mensen een goede basis, mits je hem aan laat staan en Windows bijwerkt. Volgens tests van de Consumentenbond beschermt Defender minder goed tegen **nepwebsites (phishing)** dan sommige andere scanners; daar kan een extra (gratis) scanner of een goede browserbescherming helpen. Op een iPhone heb je geen virusscanner nodig, en op Android en Mac is vooral voorzichtigheid belangrijk.\n\n## Is de ingebouwde virusscanner van Windows genoeg?\n\nMicrosoft Defender Antivirus zit standaard in Windows 10 en 11 en staat automatisch aan als je geen andere virusscanner hebt. Hij scant bestanden, downloads en USB-sticks en krijgt updates via Windows Update. Volgens de Consumentenbond is Defender de afgelopen jaren beter geworden, maar is het niet de beste scanner in hun test.\n\nHet grootste minpunt dat de Consumentenbond noemt, is bescherming tegen phishing: Defender zelf houdt in hun test nepwebsites slecht tegen. Gebruik je Microsoft Edge, dan helpt de ingebouwde functie Microsoft Defender SmartScreen wel om bekende nepsites te blokkeren. Wil je extra bescherming, kies dan een scanner die in onafhankelijke tests goed scoort op phishing. De Consumentenbond noemt onder meer de gratis versies van AVG en Bitdefender als goede opties.\n\nBelangrijk: installeer **niet twee virusscanners tegelijk** die allebei actief scannen. Die kunnen elkaar in de weg zitten en je computer traag maken. Installeer je een andere scanner, dan zet Windows Defender automatisch een stap opzij.\n\n## Hoe controleer je of Windows Defender aanstaat?\n\n1. Open **Start** en typ **Windows-beveiliging**.\n2. Kies **Virus- en bedreigingsbeveiliging**. Staat daar een groen vinkje, dan is de bescherming actief.\n3. Controleer onder **Updates voor virus- en bedreigingsbeveiliging** of de laatste update recent is.\n4. Kijk bij **App- en browserbeheer** of de bescherming op basis van reputatie (SmartScreen) aanstaat. Die waarschuwt voor bekende nepsites en verdachte downloads.\n5. Laat af en toe een **snelle scan** draaien, of een volledige scan als je iets niet vertrouwt.\n\nStaat er een rood kruis of een melding dat de bescherming is uitgeschakeld terwijl je dat niet zelf hebt gedaan? Dat kan een teken zijn dat er malware actief is. Lees dan wat je doet als je [computer gehackt](/artikel/telefoon-computer-gehackt/) lijkt.\n\n## Heb je een virusscanner nodig op een Mac?\n\nmacOS heeft ingebouwde beveiliging, zoals Gatekeeper, dat controleert of apps van een bekende ontwikkelaar komen, en XProtect, dat bekende malware blokkeert. Voor de meeste Mac-gebruikers is dat met regelmatige updates een goede basis. Toch bestaat er Mac-malware, zoals programma's die wachtwoorden en cryptowallets stelen. Die komt meestal binnen via illegale software, nep-updates of 'handige' tools van onbekende websites. Download apps daarom bij voorkeur uit de App Store of van de officiële site van de maker.\n\n## En op je iPhone of Android-telefoon?\n\n- **iPhone:** apps kunnen niet buiten hun eigen omgeving kijken, dus een 'virusscanner' kan op een iPhone weinig doen. Het grootste risico zijn nepwebsites, nepberichten en [phishing](/artikel/wat-is-phishing/). Installeer updates zo snel mogelijk; Apple dicht regelmatig lekken die actief worden misbruikt.\n- **Android:** Google Play Protect controleert apps in de Play Store en op je toestel. Het grootste risico zijn apps die je buiten de Play Store installeert via een link, zoals de [nep-NCSC-app die via NFC je betaalpas misbruikt](/artikel/nep-ncsc-app-steelt-geld-via-nfc-met-betaalpas-slachtoffer/). Installeer nooit een app via een link die je van een beller of in een sms krijgt. Een extra beveiligingsapp kan zinvol zijn, maar kies dan een bekend merk.\n\n## Wat beschermt je beter dan een virusscanner?\n\nEen virusscanner is maar één onderdeel. Veel oplichting werkt zonder virus: criminelen proberen je zelf iets te laten doen, zoals inloggen op een nepsite of geld overmaken. Daartegen helpt geen scanner. Deze maatregelen beschermen je minstens zo goed:\n\n1. **Updates installeren**: zet automatische updates aan voor je besturingssysteem, browser en apps.\n2. **[Tweestapsverificatie](/artikel/tweestapsverificatie/)** op je belangrijkste accounts, of nog beter een [passkey](/artikel/wat-is-een-passkey/).\n3. **Een [wachtwoordmanager](/artikel/wachtwoordmanager/)** met een uniek wachtwoord per site.\n4. **[Back-ups maken](/artikel/back-up-maken/)**, zodat je bij ransomware of een kapotte computer niets kwijtraakt.\n5. **Gezond wantrouwen** bij onverwachte berichten, links en telefoontjes.\n\n## Wat doe je als je virusscanner iets vindt?\n\n1. **Laat de scanner het bestand in quarantaine zetten** of verwijderen. Open het niet meer.\n2. **Bedenk waar het vandaan kwam**: een bijlage, een download of een USB-stick? Verwijder de bron ook.\n3. **Verander je wachtwoorden** vanaf een ander, schoon apparaat als je denkt dat er een wachtwoorddief op je computer zat, en begin met je e-mail en bank.\n4. **Herhaal een volledige scan** om te controleren of alles weg is.\n5. **Twijfel je?** Laat de computer nakijken of zet hem terug naar de fabrieksinstellingen, na een [back-up](/artikel/back-up-maken/) van je persoonlijke bestanden.\n\n## Gratis of betaald: wat kies je?\n\nGratis virusscanners beschermen vaak prima tegen virussen. Betaalde pakketten bieden extra's, zoals een VPN, een wachtwoordmanager, ouderlijk toezicht of bescherming voor meerdere apparaten. Of je die nodig hebt, hangt af van je situatie. Let op bij gratis scanners: ze proberen je vaak een betaalde versie te verkopen met meldingen die alarmerend klinken. Een virusscanner heeft bovendien veel toegang tot je computer, dus kies een bekend merk dat goed scoort in onafhankelijke tests, zoals die van de Consumentenbond of Test-Aankoop.\n\nPas ook op voor nep-virusscanners: pop-ups op websites die zeggen dat je computer 'besmet' is en dat je meteen software moet downloaden of een nummer moet bellen. Dat is altijd oplichting. Sluit het venster en bel niet.",
+  "actions": [
+    "Laat Microsoft Defender aan staan en installeer Windows-updates.",
+    "Overweeg een extra scanner of browserbescherming tegen nepwebsites.",
+    "Installeer geen twee virusscanners die allebei actief scannen.",
+    "Download apps alleen uit de officiële winkels of van de site van de maker.",
+    "Zet tweestapsverificatie aan en maak back-ups."
+  ],
+  "faq": [
+    {
+      "q": "Is Windows Defender genoeg?",
+      "a": "Voor de meeste mensen is Defender een goede basis. Volgens de Consumentenbond beschermt hij minder goed tegen nepwebsites; een extra scanner of browserbescherming kan daarbij helpen."
+    },
+    {
+      "q": "Heb ik een virusscanner nodig op mijn iPhone?",
+      "a": "Nee. Apps kunnen op een iPhone niet buiten hun eigen omgeving kijken. Installeer updates en wees alert op nepwebsites en nepberichten."
+    },
+    {
+      "q": "Heb ik een virusscanner nodig op mijn Mac?",
+      "a": "macOS heeft ingebouwde beveiliging die met updates voor de meeste mensen voldoende is. Download apps alleen uit de App Store of van de officiële site van de maker."
+    },
+    {
+      "q": "Kan ik twee virusscanners tegelijk gebruiken?",
+      "a": "Beter niet als ze allebei actief scannen: ze kunnen elkaar hinderen en je computer vertragen."
+    },
+    {
+      "q": "Is een gratis virusscanner goed genoeg?",
+      "a": "Gratis scanners beschermen vaak prima tegen virussen. Betaalde pakketten bieden extra's zoals een VPN of wachtwoordmanager."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft",
+      "Apple",
+      "Android"
+    ]
+  },
+  "keywords": [
+    "virusscanner nodig",
+    "Windows Defender genoeg",
+    "beste gratis virusscanner",
+    "virusscanner Mac",
+    "antivirus iPhone"
+  ],
+  "image_query": "laptop security",
+  "image": null,
+  "severity": "laag",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Consumentenbond",
+      "title": "Beste virusscanners",
+      "url": "https://consumentenbond.nl/virusscanner/beste"
+    },
+    {
+      "name": "Consumentenbond",
+      "title": "Gratis virusscanner",
+      "url": "https://www.consumentenbond.nl/virusscanner/gratis-virusscanner"
+    },
+    {
+      "name": "Consumentenbond",
+      "title": "Microsoft Defender",
+      "url": "https://www.consumentenbond.nl/virusscanner/producten/microsoft"
+    }
+  ],
+  "published": "2026-12-27T06:25:07+00:00",
+  "model": "redactie"
+}
