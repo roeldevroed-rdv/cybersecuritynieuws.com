@@ -60,7 +60,15 @@
     "antivirus iPhone"
   ],
   "image_query": "laptop security",
-  "image": null,
+  "image": {
+    "id": 4511128,
+    "file": "virusscanner-nodig.jpg",
+    "alt": "Heb ik een virusscanner nodig? Is Windows Defender genoeg?",
+    "credit": "rupixen",
+    "credit_url": "https://pixabay.com/users/rupixen-11154019/",
+    "page_url": "https://pixabay.com/photos/cyber-security-crack-crime-access-4511128/",
+    "provider": "Pixabay"
+  },
   "severity": "laag",
   "zero_day": false,
   "patch_available": false,
