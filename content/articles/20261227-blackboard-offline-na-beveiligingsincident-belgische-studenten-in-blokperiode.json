@@ -51,7 +51,15 @@
     "Blackboard beveiligingsincident"
   ],
   "image_query": "students studying",
-  "image": null,
+  "image": {
+    "id": 2557396,
+    "file": "blackboard-offline-na-beveiligingsincident-belgische-studenten-in-blokperiode.jpg",
+    "alt": "Leerplatform Blackboard offline na beveiligingsincident, Belgische studenten zitten midden in blokperiode",
+    "credit": "StockSnap",
+    "credit_url": "https://pixabay.com/users/StockSnap-894430/",
+    "page_url": "https://pixabay.com/photos/people-girls-women-students-2557396/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
