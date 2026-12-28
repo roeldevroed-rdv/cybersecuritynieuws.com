@@ -49,7 +49,15 @@
     "sandbox inbraak"
   ],
   "image_query": "programming code",
-  "image": null,
+  "image": {
+    "id": 1841550,
+    "file": "mistral-ai-meldt-inbraak-in-vibe-sandboxes-klantcode-en-sleutels-mogelijk-ingezien.jpg",
+    "alt": "Mistral AI meldt inbraak in Vibe-sandboxes: klantcode en sleutels mogelijk ingezien",
+    "credit": "Pexels",
+    "credit_url": "https://pixabay.com/users/Pexels-2286921/",
+    "page_url": "https://pixabay.com/photos/coding-computer-hacker-hacking-1841550/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
