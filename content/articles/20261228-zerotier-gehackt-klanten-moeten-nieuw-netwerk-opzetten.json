@@ -49,7 +49,15 @@
     "controllersleutel gestolen"
   ],
   "image_query": "network server cables",
-  "image": null,
+  "image": {
+    "id": 2852025,
+    "file": "zerotier-gehackt-klanten-moeten-nieuw-netwerk-opzetten.jpg",
+    "alt": "ZeroTier gehackt: klanten moeten nieuw netwerk opzetten",
+    "credit": "rebcenter-moscow",
+    "credit_url": "https://pixabay.com/users/rebcenter-moscow-6351207/",
+    "page_url": "https://pixabay.com/photos/farm-mining-the-ethereum-market-2852025/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

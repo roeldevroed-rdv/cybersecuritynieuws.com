@@ -50,7 +50,15 @@
     "scan naar e-mail werkt niet"
   ],
   "image_query": "office printer email",
-  "image": null,
+  "image": {
+    "id": 1839737,
+    "file": "microsoft-zet-smtp-basic-authentication-in-exchange-online-eind-januari-uit.jpg",
+    "alt": "Microsoft zet SMTP Basic Authentication in Exchange Online eind januari uit",
+    "credit": "Pexels",
+    "credit_url": "https://pixabay.com/users/Pexels-2286921/",
+    "page_url": "https://pixabay.com/photos/alphabets-close-up-letters-assorted-1839737/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
