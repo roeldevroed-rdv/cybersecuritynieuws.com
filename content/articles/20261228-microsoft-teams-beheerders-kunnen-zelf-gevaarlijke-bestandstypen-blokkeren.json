@@ -50,7 +50,15 @@
     "Teams beveiliging"
   ],
   "image_query": "office team chat laptop",
-  "image": null,
+  "image": {
+    "id": 5382501,
+    "file": "microsoft-teams-beheerders-kunnen-zelf-gevaarlijke-bestandstypen-blokkeren.jpg",
+    "alt": "Microsoft Teams: beheerders kunnen nu zelf gevaarlijke bestandstypen blokkeren",
+    "credit": "RonaldCandonga",
+    "credit_url": "https://pixabay.com/users/RonaldCandonga-17383039/",
+    "page_url": "https://pixabay.com/photos/job-office-team-business-internet-5382501/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
