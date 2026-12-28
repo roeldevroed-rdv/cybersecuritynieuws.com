@@ -1,0 +1,68 @@
+{
+  "id": "20261228-zerotier-gehackt-klanten-moeten-nieuw-netwerk-opzetten",
+  "slug": "zerotier-gehackt-klanten-moeten-nieuw-netwerk-opzetten",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "ZeroTier gehackt: klanten moeten nieuw netwerk opzetten",
+  "tldr": "Mesh-vpn-dienst ZeroTier meldt een datalek. Aanvallers hebben mogelijk controllersleutels en gehashte wachtwoorden gestolen. ZeroTier adviseert klanten een nieuw netwerk aan te maken en alle apparaten daarnaar over te zetten. Gebruikers doen er ook goed aan hun wachtwoord te veranderen.",
+  "meta_description": "ZeroTier gehackt: controllersleutels en gehashte wachtwoorden mogelijk gestolen. Klanten moeten een nieuw netwerk opzetten en hun apparaten overzetten.",
+  "body": "De mesh-vpn-dienst ZeroTier is slachtoffer geworden van een datalek. Dat meldt het bedrijf zelf, schrijft [Tweakers](https://tweakers.net/nieuws/255968/mesh-vpn-dienst-zerotier-adviseert-klanten-om-nieuw-netwerk-op-te-zetten-na-hack.html). Aanvallers hebben mogelijk controllersleutels en gehashte wachtwoorden buitgemaakt. ZeroTier adviseert klanten om een nieuw netwerk aan te maken en al hun apparaten daarnaar over te zetten.\n\n## Wat is ZeroTier?\n\nMet ZeroTier verbind je apparaten op verschillende plekken met elkaar alsof ze op hetzelfde lokale netwerk zitten. Het wordt gebruikt door bedrijven om servers en kantoren te koppelen, door IT-beheerders voor beheer op afstand, en door thuisgebruikers en hobbyisten om bijvoorbeeld bij hun NAS, camera's of thuisserver te komen. Het is vergelijkbaar met diensten als Tailscale.\n\n## Waarom is dit ernstig?\n\nMet een controllersleutel kan een aanvaller zich mogelijk voordoen als de beheerder van een netwerk, en bijvoorbeeld eigen apparaten toelaten tot dat netwerk. Daarmee kan iemand binnenkomen op plekken die normaal alleen voor jouw eigen apparaten bedoeld zijn. Dat verklaart waarom ZeroTier niet alleen een nieuw wachtwoord adviseert, maar een volledig nieuw netwerk.\n\nDe gestolen wachtwoorden zijn gehasht, dus niet direct leesbaar. Zwakke of veelgebruikte wachtwoorden kunnen criminelen daar soms toch uit terugrekenen. Hoe de aanvallers binnenkwamen en hoeveel klanten zijn getroffen, is niet bekend.\n\n## Wat moet je doen?\n\nGebruik je ZeroTier, maak dan een nieuw netwerk aan en zet al je apparaten daarnaar over, zoals het bedrijf adviseert. Verwijder daarna het oude netwerk. Verander je wachtwoord bij ZeroTier, en ook bij andere diensten als je hetzelfde wachtwoord gebruikt. Zet tweestapsverificatie aan als dat kan. Controleer daarnaast welke apparaten toegang hadden tot je netwerk en of je iets onbekends ziet. Lees ook of je eigenlijk [een VPN nodig hebt](/artikel/vpn-nodig/), hoe je een [sterk wachtwoord maakt](/artikel/sterk-wachtwoord-maken/) en wat je doet na een [datalek](/artikel/datalek-wat-nu/).",
+  "actions": [
+    "Maak een nieuw ZeroTier-netwerk aan en zet al je apparaten over.",
+    "Verwijder het oude netwerk zodra alles is overgezet.",
+    "Verander je ZeroTier-wachtwoord en hergebruikte wachtwoorden elders.",
+    "Zet tweestapsverificatie aan en controleer welke apparaten toegang hadden."
+  ],
+  "faq": [
+    {
+      "q": "Wat is er gestolen bij ZeroTier?",
+      "a": "Mogelijk controllersleutels en gehashte wachtwoorden van klanten, volgens het bedrijf."
+    },
+    {
+      "q": "Waarom moet ik een nieuw netwerk aanmaken?",
+      "a": "Met een gestolen controllersleutel kan een aanvaller zich mogelijk voordoen als beheerder van je netwerk. Een nieuw netwerk sluit dat risico uit."
+    },
+    {
+      "q": "Is een nieuw wachtwoord genoeg?",
+      "a": "Nee. ZeroTier adviseert een nieuw netwerk; verander daarnaast ook je wachtwoord."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "MKB",
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": [
+      "Firewalls & VPN"
+    ]
+  },
+  "keywords": [
+    "ZeroTier hack",
+    "ZeroTier datalek",
+    "mesh vpn gehackt",
+    "controllersleutel gestolen"
+  ],
+  "image_query": "network server cables",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Tweakers",
+      "title": "Mesh-vpn-dienst ZeroTier adviseert klanten om nieuw netwerk op te zetten na hack",
+      "url": "https://tweakers.net/nieuws/255968/mesh-vpn-dienst-zerotier-adviseert-klanten-om-nieuw-netwerk-op-te-zetten-na-hack.html"
+    }
+  ],
+  "published": "2026-12-28T16:24:55+00:00",
+  "model": "redactie"
+}

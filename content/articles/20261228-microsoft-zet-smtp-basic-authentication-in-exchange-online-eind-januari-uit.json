@@ -1,0 +1,69 @@
+{
+  "id": "20261228-microsoft-zet-smtp-basic-authentication-in-exchange-online-eind-januari-uit",
+  "slug": "microsoft-zet-smtp-basic-authentication-in-exchange-online-eind-januari-uit",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Microsoft zet SMTP Basic Authentication in Exchange Online eind januari uit",
+  "tldr": "Microsoft schakelt vanaf eind januari 2027 SMTP Basic Authentication in Exchange Online standaard uit. Apparaten en apps die zo nog mail versturen, zoals printers, scanners en oudere software, stoppen dan met mailen. Beheerders kunnen tot 31 maart 2027 een uitzondering maken voor maximaal 50 mailboxen.",
+  "meta_description": "Microsoft zet SMTP Basic Authentication in Exchange Online eind januari 2027 standaard uit. Printers en oude apps stoppen dan met mailen. Dit moet je regelen.",
+  "body": "Microsoft schakelt vanaf eind januari 2027 SMTP Basic Authentication in Exchange Online standaard uit. Dat meldt [BleepingComputer](https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/). Apparaten en programma's die via deze oude inlogmethode mail versturen, kunnen dan geen mail meer sturen. Microsoft waarschuwt daar al sinds 2019 voor.\n\n## Wat verandert er precies?\n\nBij Basic Authentication stuurt een app of apparaat gewoon een gebruikersnaam en wachtwoord mee om in te loggen. Dat is kwetsbaar: wachtwoorden kunnen worden onderschept of geraden met password spraying, waarbij aanvallers veelgebruikte wachtwoorden op veel accounts proberen. Volgens Microsoft maakt meer dan 99 procent van de password-spray-aanvallen gebruik van Basic Authentication. De moderne vervanger, OAuth, werkt met tokens die niet herbruikbaar zijn voor andere diensten.\n\nVoor bestaande Microsoft 365-omgevingen gaat SMTP Basic Authentication eind januari standaard uit. Tot half maart 2027 kunnen beheerders het zo nodig weer aanzetten. Via een nieuwe selfservice-optie kunnen ze bovendien tot 31 maart 2027 een uitzondering maken voor maximaal 50 mailboxen. Nieuwe omgevingen ondersteunen alleen nog OAuth. De definitieve einddatum maakt Microsoft in de tweede helft van 2027 bekend.\n\n## Wie heeft hier last van?\n\nVooral het mkb, scholen en kleinere organisaties met oudere apparatuur. Denk aan multifunctionele printers en scanners die 'scan naar e-mail' doen, alarmsystemen, NAS-apparaten, webshops of boekhoudsoftware die via smtp.office365.com mail versturen, en zelfgeschreven scripts. Microsoft waarschuwt dat klanten wier mailverkeer plotseling stopt geen spoedhulp kunnen krijgen, omdat het een geplande wijziging is.\n\n## Wat moet je nu doen?\n\nZoek uit welke apparaten en apps nog via SMTP met een wachtwoord inloggen; de inlograpporten in Microsoft Entra ID tonen dat. Stap over op OAuth als het apparaat dat ondersteunt, of gebruik een andere route zoals een SMTP-relay via een connector. Maak alleen als noodoplossing een tijdelijke uitzondering. Lees ook waarom [tweestapsverificatie](/artikel/tweestapsverificatie/) zo belangrijk is en hoe je een [sterk wachtwoord](/artikel/sterk-wachtwoord-maken/) maakt.",
+  "actions": [
+    "Inventariseer printers, scanners, apps en scripts die via SMTP met een wachtwoord mailen.",
+    "Controleer de inlograpporten in Microsoft Entra ID op Basic Authentication.",
+    "Stap over op OAuth of een SMTP-relay via een connector.",
+    "Maak alleen tijdelijk een uitzondering (max. 50 mailboxen, tot 31 maart 2027)."
+  ],
+  "faq": [
+    {
+      "q": "Wanneer zet Microsoft SMTP Basic Authentication uit?",
+      "a": "Vanaf eind januari 2027 standaard voor bestaande omgevingen; nieuwe omgevingen ondersteunen alleen nog OAuth."
+    },
+    {
+      "q": "Welke apparaten kunnen stoppen met mailen?",
+      "a": "Vooral printers en scanners met 'scan naar e-mail', NAS-apparaten, oudere software en scripts die met een wachtwoord via SMTP mailen."
+    },
+    {
+      "q": "Kan ik uitstel krijgen?",
+      "a": "Beheerders kunnen tot 31 maart 2027 een uitzondering maken voor maximaal 50 mailboxen en het tot half maart weer aanzetten."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "MKB",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft",
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "SMTP Basic Authentication Exchange Online",
+    "basic auth uitgeschakeld",
+    "Exchange Online OAuth",
+    "scan naar e-mail werkt niet"
+  ],
+  "image_query": "office printer email",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Microsoft will disable Exchange Online basic auth in January",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
+    }
+  ],
+  "published": "2026-12-28T16:24:55+00:00",
+  "model": "redactie"
+}
