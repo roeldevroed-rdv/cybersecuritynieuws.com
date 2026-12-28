@@ -1,0 +1,67 @@
+{
+  "id": "20261228-springer-nature-haalt-nature-en-andere-platforms-offline-na-cyberaanval",
+  "slug": "springer-nature-haalt-nature-en-andere-platforms-offline-na-cyberaanval",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Springer Nature haalt Nature en andere platforms offline na cyberaanval",
+  "tldr": "Wetenschappelijke uitgever Springer Nature heeft meerdere systemen en platforms offline gehaald na een cyberaanval die op 24 december werd ontdekt. Websites als Nature, Springer Nature Link en BioMed Central zijn onbereikbaar. Volgens de uitgever zijn klantgegevens en onderzoeksgegevens niet geraakt; herstel volgt stapsgewijs vanaf komende week.",
+  "meta_description": "Springer Nature haalt Nature, Springer Nature Link en BioMed Central offline na een cyberaanval op 24 december. Dit is bekend en dit betekent het voor jou.",
+  "body": "De wetenschappelijke uitgever Springer Nature heeft meerdere systemen en platforms offline gehaald na een cyberaanval. Het bedrijf ontdekte de aanval op 24 december, meldt [BleepingComputer](https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/). Springer Nature geeft onder meer het tijdschrift Nature uit en is een van de grootste wetenschappelijke uitgevers ter wereld, met veel lezers en auteurs aan Nederlandse en Belgische universiteiten en hogescholen.\n\n## Welke platforms zijn onbereikbaar?\n\nVolgens BleepingComputer gaat het onder meer om de websites van Nature, Springer Nature Link, BioMed Central en SNAPP, het systeem waarmee auteurs artikelen indienen en laten verwerken. Wie de sites probeert te openen, krijgt een foutmelding '503 Service Unavailable'.\n\nSpringer Nature zegt de systemen uit voorzorg te hebben uitgeschakeld. Een team met externe specialisten onderzoekt de aanval. 'Het is de verwachting dat de toegang stapsgewijs wordt hersteld, te beginnen in de komende week', aldus de uitgever. Tot die tijd blijven websites en publicatiesystemen offline.\n\n## Zijn er gegevens gestolen?\n\nDat is niet helemaal duidelijk. In een verklaring op LinkedIn zei Springer Nature dat de aanvallers niet bij klantgegevens konden, en op de eigen website meldt het bedrijf dat er geen aanwijzingen zijn dat onderzoeksgegevens zijn geraakt. Tegelijk heeft de uitgever niet gezegd hoe de aanvallers binnenkwamen en of er andere gegevens zijn buitgemaakt. Ook is niet bekend wie achter de aanval zit; geen ransomwaregroep heeft de aanval opgeëist.\n\nDe aanval volgt kort op de storing van leerplatform [Blackboard](/artikel/blackboard-offline-na-beveiligingsincident-belgische-studenten-in-blokperiode/), waardoor ook Belgische studenten niet bij hun lesmateriaal konden. Onderwijs en wetenschap zijn een geliefd doelwit, zeker rond de feestdagen als er minder mensen werken.\n\n## Wat moet je doen?\n\nBen je onderzoeker, student of auteur bij Springer Nature, dan hoef je voorlopig niets te doen behalve wachten tot de platforms terug zijn. Let wel op nepmails die inspelen op de storing, bijvoorbeeld over het 'opnieuw indienen' van een artikel, een 'betaling voor publicatiekosten' of het 'verifiëren van je account'. Ga zelf naar de bekende website in plaats van op een link te klikken. Lees hoe je [phishing herkent](/artikel/wat-is-phishing/) en wat je doet als je [op een phishinglink hebt geklikt](/artikel/phishinglink-geklikt-wat-nu/).",
+  "actions": [
+    "Wacht tot Springer Nature de platforms stapsgewijs herstelt; volg officiële berichten.",
+    "Klik niet op links in mails over opnieuw indienen, betalen of account verifiëren.",
+    "Verander je wachtwoord als je het ook voor andere diensten gebruikt.",
+    "Bewaar kopieën van ingediende manuscripten en correspondentie."
+  ],
+  "faq": [
+    {
+      "q": "Waarom is Nature offline?",
+      "a": "Springer Nature heeft na een cyberaanval op 24 december uit voorzorg meerdere systemen en websites uitgeschakeld."
+    },
+    {
+      "q": "Zijn er gegevens gestolen?",
+      "a": "Volgens Springer Nature zijn klantgegevens en onderzoeksgegevens niet geraakt. Of er andere gegevens zijn buitgemaakt, heeft de uitgever niet gezegd."
+    },
+    {
+      "q": "Wanneer zijn de websites weer bereikbaar?",
+      "a": "De uitgever verwacht de toegang stapsgewijs te herstellen, te beginnen in de komende week."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "Grote organisaties",
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Onderwijs"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Springer Nature cyberaanval",
+    "Nature offline",
+    "Springer Nature hack",
+    "BioMed Central storing"
+  ],
+  "image_query": "science journal library",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+    }
+  ],
+  "published": "2026-12-28T12:24:40+00:00",
+  "model": "redactie"
+}
