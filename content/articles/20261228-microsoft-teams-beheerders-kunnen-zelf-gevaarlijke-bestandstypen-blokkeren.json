@@ -1,0 +1,69 @@
+{
+  "id": "20261228-microsoft-teams-beheerders-kunnen-zelf-gevaarlijke-bestandstypen-blokkeren",
+  "slug": "microsoft-teams-beheerders-kunnen-zelf-gevaarlijke-bestandstypen-blokkeren",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Microsoft Teams: beheerders kunnen nu zelf gevaarlijke bestandstypen blokkeren",
+  "tldr": "Beheerders van Microsoft Teams kunnen voortaan zelf bepalen welke bestandstypen in chats en kanalen worden geblokkeerd. De uitbreiding van 'Weaponizable file protection' is deze maand algemeen beschikbaar. Let op: met een eigen lijst krijg je geen automatische updates meer van Microsofts standaardlijst.",
+  "meta_description": "Microsoft Teams laat beheerders zelf gevaarlijke bestandstypen blokkeren via Weaponizable file protection. Zo stel je het in en hier moet je op letten.",
+  "body": "Beheerders van Microsoft Teams kunnen voortaan zelf aanpassen welke bestandstypen worden geblokkeerd in chats en kanalen. Dat meldt [BleepingComputer](https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/). Het gaat om een uitbreiding van 'Weaponizable file protection', een functie die berichten met gevaarlijke bijlagen tegenhoudt. Microsoft kondigde de uitbreiding in september aan en die is deze maand algemeen beschikbaar.\n\n## Waarom is dit belangrijk?\n\nCriminelen gebruiken Teams steeds vaker om medewerkers aan te vallen. Ze sturen bijvoorbeeld als externe partij een bericht met een bijlage die er onschuldig uitziet, maar malware bevat. Ransomwarebendes doen zich in Teams ook voor als helpdesk om medewerkers te laten klikken of software te laten installeren. Door bestandstypen die vaak voor aanvallen worden gebruikt te blokkeren, wordt het lastiger om via Teams malware binnen te krijgen.\n\nTot nu toe gebruikte de functie een vaste lijst van Microsoft. Organisaties kunnen die lijst nu zelf aanvullen of inkorten, bijvoorbeeld om een bestandstype te blokkeren dat bij een actuele aanvalscampagne wordt misbruikt. De functie werkt op Android, iOS, macOS, de desktop-app en de webversie, voor gewone cloudomgevingen wereldwijd.\n\n## Hoe stel je het in?\n\nIn het Teams-beheercentrum ga je naar Berichten en dan Berichtinstellingen (Messaging settings). Zet 'Weaponizable file protection' aan en voeg bestandsextensies toe of verwijder ze. Het kan ook via PowerShell met de cmdlet Set-CsTeamsMessagingConfiguration.\n\nLet op: wie een eigen lijst maakt, krijgt geen automatische updates meer van de door Microsoft aanbevolen standaardlijst. Nieuwe gevaarlijke bestandstypen die Microsoft later toevoegt, moet je dan zelf bijhouden. Met 'Reset to default' ga je terug naar de standaardlijst en krijg je weer automatische updates.\n\n## Welke Teams-beveiliging is er nog bijgekomen?\n\nMicrosoft heeft de afgelopen maanden meer beveiliging aan Teams toegevoegd. QR-codes van externe afzenders worden vervaagd, tegen [QR-code-fraude](/artikel/qr-code-fraude-quishing/). Gebruikers kunnen verdachte gastuitnodigingen melden, externe bots kunnen automatisch uit vergaderingen worden geweerd en beheerders kunnen externe gebruikers blokkeren via de Defender-portal. Lees ook hoe je [ransomware](/artikel/wat-is-ransomware/) voorkomt en wat [CEO-fraude](/artikel/ceo-fraude-factuurfraude-herkennen/) is.",
+  "actions": [
+    "Zet 'Weaponizable file protection' aan in het Teams-beheercentrum.",
+    "Maak alleen een eigen lijst als het nodig is; houd die dan zelf bij.",
+    "Beperk berichten van externe gebruikers en gasten in Teams tot wat nodig is.",
+    "Leer medewerkers geen bijlagen te openen van onbekende externe afzenders in Teams."
+  ],
+  "faq": [
+    {
+      "q": "Wat is Weaponizable file protection in Teams?",
+      "a": "Een functie die chat- en kanaalberichten met gevaarlijke bijlagen blokkeert, op basis van een lijst met bestandstypen."
+    },
+    {
+      "q": "Kan ik zelf bestandstypen toevoegen?",
+      "a": "Ja, sinds deze maand kunnen beheerders de lijst aanpassen via het Teams-beheercentrum of PowerShell."
+    },
+    {
+      "q": "Wat is het nadeel van een eigen lijst?",
+      "a": "Je krijgt dan geen automatische updates meer van Microsofts standaardlijst. Met 'Reset to default' ga je terug."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "MKB",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft",
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Microsoft Teams bestanden blokkeren",
+    "Weaponizable file protection",
+    "Teams malware bijlage",
+    "Teams beveiliging"
+  ],
+  "image_query": "office team chat laptop",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/"
+    }
+  ],
+  "published": "2026-12-28T14:24:25+00:00",
+  "model": "redactie"
+}
