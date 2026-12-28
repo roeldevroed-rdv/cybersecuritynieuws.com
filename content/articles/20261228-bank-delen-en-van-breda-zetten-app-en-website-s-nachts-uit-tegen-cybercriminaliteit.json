@@ -1,0 +1,66 @@
+{
+  "id": "20261228-bank-delen-en-van-breda-zetten-app-en-website-s-nachts-uit-tegen-cybercriminaliteit",
+  "slug": "bank-delen-en-van-breda-zetten-app-en-website-s-nachts-uit-tegen-cybercriminaliteit",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Bank Delen en Van Breda zetten app en website 's nachts uit tegen cybercriminaliteit",
+  "tldr": "De Belgische banken Delen en Van Breda hebben tijdens de kerstdagen hun app en website 's nachts uit voorzorg uitgeschakeld. Aanleiding is volgens Bank Delen een algemene stijging van cybercriminaliteit rond de feestdagen. Er is geen aanval op de banken gemeld. Klanten kunnen hun rekeningen overdag gewoon raadplegen.",
+  "meta_description": "Bank Delen en Van Breda schakelden rond kerst hun app en website 's nachts uit voorzorg uit wegens meer cybercriminaliteit. Dit betekent het voor klanten.",
+  "body": "De Belgische banken Delen en Van Breda hebben de afgelopen dagen hun app en website 's nachts uit voorzorg uitgeschakeld. Dat meldt [Security.NL](https://www.security.nl/posting/967599/Banken+Van+Breda+en+Delen+schakelden+uit+voorzorg+app+en+website+uit) op basis van de Belgische krant De Tijd. Volgens Bank Delen is er rond de kerstdagen 'een algemene verhoging van de cybercriminaliteit' vastgesteld.\n\n## Wat hebben de banken gedaan?\n\nBank Delen heeft de website en de app waarmee klanten hun rekeningen raadplegen tussen 22.00 en 6.00 uur stilgelegd, 'om ervoor te zorgen dat er geen enkel risico zou zijn voor de klanten'. De rest van de dienstverlening werkt volgens de bank gewoon. Zusterbank Van Breda nam ook voorzorgsmaatregelen. Die bank kan tijdens de daluren de app helemaal uitzetten, maar bijvoorbeeld ook alleen verbindingen vanaf buitenlandse IP-adressen blokkeren.\n\nEr is geen aanval op Delen of Van Breda gemeld en geen sprake van een datalek. Het gaat om een voorzorgsmaatregel.\n\n## Waarom juist rond de feestdagen?\n\nCriminelen weten dat er tijdens de feestdagen minder mensen werken bij bedrijven en IT-afdelingen. Een aanval of verdachte activiteit wordt dan later opgemerkt. Ook mensen thuis zijn minder alert en krijgen veel berichten over pakketjes, cadeaus en betalingen. Onlangs haalde de Belgische bank Argenta nog [haar website offline na een cyberaanval](/artikel/argenta-haalt-website-offline-na-cyberaanval-gegevens-uit-3000-contactformulieren-gestolen/). Ook de Australische overheid riep bedrijven op om systemen die niet nodig zijn tijdens de feestdagen uit te zetten.\n\nDoor 's nachts de toegang te beperken, verkleinen de banken de tijd waarin criminelen ongemerkt kunnen inloggen met gestolen gegevens of geld kunnen wegsluizen.\n\n## Wat betekent dit voor klanten?\n\nBen je klant bij Delen of Van Breda, dan kun je 's nachts mogelijk niet inloggen. Overdag werkt alles normaal. Wees wel extra alert op berichten die inspelen op dit nieuws, zoals een mail of sms over 'onderhoud' of 'opnieuw activeren' met een link. Log alleen in via de officiële app of door het adres zelf te typen. Lees in onze gids hoe je [veilig internetbankiert](/artikel/veilig-internetbankieren/) en hoe je een [nepmail van je bank herkent](/artikel/nepmail-bank-herkennen/).",
+  "actions": [
+    "Log alleen in via de officiële bankapp of door het adres zelf te typen.",
+    "Klik niet op links in berichten over 'onderhoud' of 'heractivering' van je bankapp.",
+    "Zet meldingen aan voor afschrijvingen in je bankapp.",
+    "Bel bij twijfel je bank via het nummer op je bankpas."
+  ],
+  "faq": [
+    {
+      "q": "Zijn Bank Delen of Van Breda gehackt?",
+      "a": "Nee, er is geen aanval of datalek gemeld. De banken zetten hun app en website 's nachts uit voorzorg uit."
+    },
+    {
+      "q": "Wanneer kan ik niet inloggen?",
+      "a": "Bank Delen legde de app en website stil tussen 22.00 en 6.00 uur. Overdag werkt alles normaal."
+    },
+    {
+      "q": "Waarom doen banken dit rond de feestdagen?",
+      "a": "Rond de feestdagen stijgt de cybercriminaliteit en worden aanvallen later opgemerkt. Door de toegang 's nachts te beperken, verkleinen de banken het risico."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Bank Delen app offline",
+    "Van Breda app uit",
+    "bank app 's nachts uit",
+    "cybercriminaliteit feestdagen"
+  ],
+  "image_query": "bank app smartphone night",
+  "image": null,
+  "severity": "laag",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Banken Van Breda en Delen schakelden uit voorzorg app en website uit",
+      "url": "https://www.security.nl/posting/967599/Banken+Van+Breda+en+Delen+schakelden+uit+voorzorg+app+en+website+uit"
+    }
+  ],
+  "published": "2026-12-28T10:24:24+00:00",
+  "model": "redactie"
+}
