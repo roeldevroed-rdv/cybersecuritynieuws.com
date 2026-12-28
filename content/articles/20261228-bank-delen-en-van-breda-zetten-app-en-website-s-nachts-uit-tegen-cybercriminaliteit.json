@@ -47,7 +47,15 @@
     "cybercriminaliteit feestdagen"
   ],
   "image_query": "bank app smartphone night",
-  "image": null,
+  "image": {
+    "id": 1894723,
+    "file": "bank-delen-en-van-breda-zetten-app-en-website-s-nachts-uit-tegen-cybercriminaliteit.jpg",
+    "alt": "Bank Delen en Van Breda zetten app en website 's nachts uit tegen cybercriminaliteit",
+    "credit": "stevepb",
+    "credit_url": "https://pixabay.com/users/stevepb-282134/",
+    "page_url": "https://pixabay.com/photos/smartphone-cellphone-touchscreen-1894723/",
+    "provider": "Pixabay"
+  },
   "severity": "laag",
   "zero_day": false,
   "patch_available": false,
