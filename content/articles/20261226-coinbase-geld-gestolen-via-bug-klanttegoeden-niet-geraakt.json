@@ -74,8 +74,15 @@
       "name": "The Hacker News",
       "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+    },
+    {
+      "name": "NU.nl",
+      "title": "Hackers stelen 'klein bedrag' bij cryptobeurs Coinbase, zou om miljoenen gaan",
+      "url": "https://www.nu.nl/tech/6421079/hackers-stelen-klein-bedrag-bij-cryptobeurs-coinbase-zou-om-miljoenen-gaan.html"
     }
   ],
   "published": "2026-12-26T14:24:26+00:00",
-  "model": "redactie"
+  "model": "redactie",
+  "updated": "2026-12-28T08:13:45+00:00",
+  "update_note": "Ook [NU.nl](https://www.nu.nl/tech/6421079/hackers-stelen-klein-bedrag-bij-cryptobeurs-coinbase-zou-om-miljoenen-gaan.html) meldt op basis van Coinbase dat de aanvallers misbruik maakten van een bug in de verwerking van stortingen en dat het om een 'klein bedrag' aan bedrijfsgeld gaat. Berichten dat het om miljoenen gaat, heeft Coinbase niet bevestigd."
 }
