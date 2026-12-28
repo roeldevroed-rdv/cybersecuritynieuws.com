@@ -1,0 +1,73 @@
+{
+  "id": "20261228-mistral-ai-meldt-inbraak-in-vibe-sandboxes-klantcode-en-sleutels-mogelijk-ingezien",
+  "slug": "mistral-ai-meldt-inbraak-in-vibe-sandboxes-klantcode-en-sleutels-mogelijk-ingezien",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Mistral AI meldt inbraak in Vibe-sandboxes: klantcode en sleutels mogelijk ingezien",
+  "tldr": "Het Franse AI-bedrijf Mistral waarschuwt gebruikers van zijn programmeerhulp Vibe dat een onbekende partij toegang had tot tijdelijke cloudomgevingen die op 3 en 4 november zijn aangemaakt. Broncode, bestanden, sessiegeschiedenis en geheime sleutels kunnen zijn ingezien. Gebruikers moeten hun sleutels en tokens vervangen en hun code controleren.",
+  "meta_description": "Mistral AI meldt inbraak in Vibe-sandboxes van 3 en 4 november: broncode, bestanden en geheime sleutels mogelijk ingezien. Vervang je tokens en check je code.",
+  "body": "Het Franse AI-bedrijf Mistral heeft gebruikers van Vibe, zijn AI-hulp voor programmeurs, gewaarschuwd voor een inbraak. Een onbekende partij kreeg toegang tot een beperkt aantal tijdelijke cloudomgevingen (sandboxes) die op 3 en 4 november zijn aangemaakt. Dat schreef Mistral op 24 december in een mail aan klanten, melden onder meer [The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html) en [MLQ.ai](https://mlq.ai/news/mistral-ai-warns-vibe-users-an-unidentified-third-party-accessed-coding-sandboxes-created-nov-3-4/).\n\n## Wat kan er zijn ingezien?\n\nIn zo'n sandbox werkt Vibe aan de code van een gebruiker. Volgens de mail van Mistral kunnen de volgende gegevens zijn ingezien:\n\n- broncode die vanuit GitHub in de sandbox was geladen;\n- geüploade bestanden;\n- de inhoud en geschiedenis van sessies;\n- wachtwoorden, API-sleutels en andere geheimen die in de sandbox stonden.\n\nMistral zegt dat de toegang binnen enkele uren is gestopt en dat de gestolen inloggegevens zijn ingetrokken. Wat er precies is gekopieerd, kan het bedrijf niet met zekerheid zeggen. Ook is niet bekend hoeveel gebruikers zijn getroffen, hoe de indringer binnenkwam en wanneer Mistral de inbraak ontdekte. Een openbare verklaring heeft Mistral nog niet gegeven.\n\n## Waarom is dit lastig?\n\nElke sandbox kan een GitHub-token krijgen waarmee Vibe code kan lezen en wijzigen in gekoppelde repositories. Mistral heeft niet bevestigd of de indringer zo'n token heeft gebruikt. Bovendien bewaart GitHub sommige auditgegevens, zoals het klonen en pushen van code, maar zeven dagen; sporen van begin november zijn dus al verdwenen. En een sleutel die in de sandbox stond, blijft geldig tot je hem zelf intrekt bij de dienst die hem heeft uitgegeven.\n\n## Wat moeten ontwikkelaars en bedrijven doen?\n\nGebruikte jij of je team Vibe begin november, ga er dan van uit dat geheimen in die sandboxes zijn uitgelekt. Vervang ze en controleer of er ongewenste wijzigingen in je code zijn gedaan. Het voorval laat ook zien dat je AI-programmeerhulpen niet meer toegang moet geven dan nodig. Lees hoe [ransomwarebendes](/artikel/wat-is-ransomware/) gestolen sleutels misbruiken en waarom [tweestapsverificatie](/artikel/tweestapsverificatie/) belangrijk blijft.",
+  "actions": [
+    "Vervang alle API-sleutels, wachtwoorden en tokens die in Vibe-sandboxes van begin november stonden.",
+    "Trek de GitHub-toegang van Vibe in en geef opnieuw alleen de minimaal nodige rechten.",
+    "Controleer je repositories op onbekende commits of wijzigingen sinds 3 november.",
+    "Zet geen geheimen rechtstreeks in code of in AI-werkomgevingen; gebruik een secrets manager."
+  ],
+  "faq": [
+    {
+      "q": "Wat is Mistral Vibe?",
+      "a": "Een AI-hulp voor programmeurs van het Franse bedrijf Mistral, die in tijdelijke cloudomgevingen aan code werkt."
+    },
+    {
+      "q": "Welke gebruikers zijn getroffen?",
+      "a": "Gebruikers met sandboxes die op 3 en 4 november zijn aangemaakt. Hoeveel het er zijn, heeft Mistral niet gezegd."
+    },
+    {
+      "q": "Wat moet ik doen als ik Vibe gebruikte?",
+      "a": "Vervang alle sleutels en tokens die in de sandbox stonden en controleer je code op ongewenste wijzigingen."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Europa"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "MKB",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Mistral AI datalek",
+    "Mistral Vibe inbraak",
+    "AI programmeerhulp hack",
+    "sandbox inbraak"
+  ],
+  "image_query": "programming code",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Hacker News",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+    },
+    {
+      "name": "MLQ.ai",
+      "title": "Mistral AI warns Vibe users an unidentified third party accessed coding sandboxes created Nov. 3-4",
+      "url": "https://mlq.ai/news/mistral-ai-warns-vibe-users-an-unidentified-third-party-accessed-coding-sandboxes-created-nov-3-4/"
+    }
+  ],
+  "published": "2026-12-28T06:24:47+00:00",
+  "model": "redactie"
+}
