@@ -48,7 +48,15 @@
     "BioMed Central storing"
   ],
   "image_query": "science journal library",
-  "image": null,
+  "image": {
+    "id": 6912224,
+    "file": "springer-nature-haalt-nature-en-andere-platforms-offline-na-cyberaanval.jpg",
+    "alt": "Springer Nature haalt Nature en andere platforms offline na cyberaanval",
+    "credit": "serendypita",
+    "credit_url": "https://pixabay.com/users/serendypita-23202926/",
+    "page_url": "https://pixabay.com/photos/books-library-bookshelf-old-books-6912224/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
