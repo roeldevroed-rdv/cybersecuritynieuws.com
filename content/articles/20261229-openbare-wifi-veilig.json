@@ -56,7 +56,15 @@
     "veilig internetten openbare wifi"
   ],
   "image_query": "cafe laptop wifi",
-  "image": null,
+  "image": {
+    "id": 2242213,
+    "file": "openbare-wifi-veilig.jpg",
+    "alt": "Is openbare wifi veilig? Zo gebruik je wifi in café, hotel en trein zonder risico",
+    "credit": "Engin_Akyurt",
+    "credit_url": "https://pixabay.com/users/Engin_Akyurt-3656355/",
+    "page_url": "https://pixabay.com/photos/coffee-workspace-cafe-drink-2242213/",
+    "provider": "Pixabay"
+  },
   "severity": "laag",
   "zero_day": false,
   "patch_available": false,
