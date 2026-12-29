@@ -49,7 +49,15 @@
     "BSN gelekt"
   ],
   "image_query": "payroll office documents",
-  "image": null,
+  "image": {
+    "id": 1015400,
+    "file": "datalek-visma-cash-salarisgegevens-en-bsn-van-werknemers-mogelijk-buitgemaakt.jpg",
+    "alt": "Datalek bij Visma Cash: salarisgegevens en BSN van werknemers mogelijk buitgemaakt",
+    "credit": "Peggy_Marco",
+    "credit_url": "https://pixabay.com/users/Peggy_Marco-1553824/",
+    "page_url": "https://pixabay.com/photos/taxes-play-dough-tax-office-1015400/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
