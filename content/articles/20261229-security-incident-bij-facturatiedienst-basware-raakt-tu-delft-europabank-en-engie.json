@@ -1,0 +1,73 @@
+{
+  "id": "20261229-security-incident-bij-facturatiedienst-basware-raakt-tu-delft-europabank-en-engie",
+  "slug": "security-incident-bij-facturatiedienst-basware-raakt-tu-delft-europabank-en-engie",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Security-incident bij facturatiedienst Basware raakt TU Delft, Europabank en Engie",
+  "tldr": "Bij Basware, dat voor meer dan 6500 organisaties facturen verwerkt, is een cyberincident geweest. Onder meer de TU Delft, Europabank, Engie, Equans, Alstom en Peab hebben hun klanten of leveranciers geïnformeerd. Of er gegevens zijn buitgemaakt, wordt nog onderzocht. Pas op voor nepfacturen en verzoeken om rekeningnummers te wijzigen.",
+  "meta_description": "Cyberincident bij facturatiedienst Basware raakt onder meer TU Delft, Europabank, Engie en Equans. Mogelijk factuurgegevens ingezien. Pas op voor factuurfraude.",
+  "body": "Bij Basware, een bedrijf dat software levert voor de financiële administratie en voor meer dan 6500 organisaties facturen verwerkt, is een cybersecurity-incident geweest. Dat meldt [Security.NL](https://www.security.nl/posting/967793/Talloze+bedrijven+getroffen+door+security-incident+bij+facturatiedienst+Basware). Verschillende klanten van Basware hebben hun eigen klanten en leveranciers inmiddels ingelicht. Of er gegevens zijn gestolen, wordt nog onderzocht.\n\n## Welke organisaties zijn getroffen?\n\nVolgens Security.NL hebben onder meer de TU Delft, de Belgische Europabank, energiebedrijven Engie en Equans, bouwbedrijf Peab, verhuurbedrijf Ramirent, transportbedrijf Alstom en farmaceut Grünenthal hun relaties geïnformeerd. Het werkelijke aantal getroffen organisaties kan groter zijn, gezien het aantal klanten van Basware.\n\nDe TU Delft laat weten dat 'niet valt uit te sluiten' dat gegevens van facturen van leveranciers van de universiteit zijn betrokken. Daarnaast kunnen betalingen aan leveranciers vertraging oplopen. Opvallend: de TU Delft maakte eerder deze maand ook bekend dat [statelijke hackers onderzoeksgegevens stalen](/artikel/tu-delft-gehackt-statelijke-hackers-stalen-onderzoeksgegevens/). Er is geen aanwijzing dat de twee incidenten met elkaar te maken hebben.\n\n## Waarom is dit riskant?\n\nFactuurgegevens zijn goud waard voor oplichters. Wie weet welke leverancier welke factuur stuurt, voor welk bedrag en naar welke contactpersoon, kan een zeer overtuigende nepfactuur maken of een 'wijziging van het rekeningnummer' doorgeven. Dat heet factuurfraude, en het kost bedrijven elk jaar veel geld. Het is het zoveelste lek via een leverancier: eerder deze maand ging het bij [Serrala](/artikel/datalek-serrala-betaalgegevens-achmea-menzis-dela-verzekerden/) mis met betaalgegevens van verzekerden.\n\n## Wat moet je doen?\n\nBen je leverancier of klant van een van de genoemde organisaties, of werkt je bedrijf zelf met Basware? Wees de komende tijd extra alert op facturen en betaalverzoeken. Controleer een verzoek om een rekeningnummer te wijzigen altijd telefonisch, via een nummer dat je zelf al had en niet via de mail. Lees hoe je [CEO- en factuurfraude herkent](/artikel/ceo-fraude-factuurfraude-herkennen/).",
+  "actions": [
+    "Wees alert op facturen en betaalverzoeken van bekende leveranciers.",
+    "Controleer een wijziging van een rekeningnummer altijd telefonisch via een bekend nummer.",
+    "Laat betalingen boven een bepaald bedrag door twee personen goedkeuren.",
+    "Volg berichten van Basware en de getroffen organisaties."
+  ],
+  "faq": [
+    {
+      "q": "Wat is Basware?",
+      "a": "Basware levert software voor de financiële administratie en verwerkt facturen voor meer dan 6500 organisaties."
+    },
+    {
+      "q": "Welke organisaties zijn getroffen?",
+      "a": "Onder meer de TU Delft, Europabank, Engie, Equans, Peab, Ramirent, Alstom en Grünenthal hebben hun relaties geïnformeerd."
+    },
+    {
+      "q": "Zijn er gegevens gestolen?",
+      "a": "Dat wordt nog onderzocht. De TU Delft sluit niet uit dat factuurgegevens van leveranciers zijn betrokken."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "België"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Financieel",
+      "Onderwijs",
+      "Energie"
+    ],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Basware datalek",
+    "Basware cyberincident",
+    "TU Delft Basware",
+    "Europabank datalek",
+    "factuurfraude"
+  ],
+  "image_query": "invoice office finance",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Talloze bedrijven getroffen door security-incident bij facturatiedienst Basware",
+      "url": "https://www.security.nl/posting/967793/Talloze+bedrijven+getroffen+door+security-incident+bij+facturatiedienst+Basware"
+    }
+  ],
+  "published": "2026-12-29T12:24:46+00:00",
+  "model": "redactie"
+}
