@@ -1,0 +1,66 @@
+{
+  "id": "20261229-ayvens-bank-zet-inloggen-uit-na-verhoogde-cyberactiviteit-ook-storing-bij-nibc",
+  "slug": "ayvens-bank-zet-inloggen-uit-na-verhoogde-cyberactiviteit-ook-storing-bij-nibc",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Ayvens Bank zet inloggen uit na 'verhoogde cyberactiviteit', ook storing bij NIBC",
+  "tldr": "Spaarders van Ayvens Bank (voorheen LeasePlan Bank) kunnen tijdelijk niet inloggen. De bank zag 'verhoogde cyberactiviteit' en zette uit voorzorg het inloggen en openen van spaarrekeningen uit. Er zijn volgens Ayvens geen aanwijzingen dat geld is verdwenen. Ook bij NIBC is inloggen niet mogelijk; een reden noemt die bank niet.",
+  "meta_description": "Ayvens Bank (voorheen LeasePlan Bank) zet inloggen uit na verhoogde cyberactiviteit; ook bij NIBC storing. Volgens de bank is geen geld verdwenen. Wat te doen.",
+  "body": "Klanten van Ayvens Bank kunnen op dit moment niet inloggen. Volgens de bank is er 'verhoogde cyberactiviteit vastgesteld' en is uit voorzorg besloten om 'de inlogmogelijkheid voor klanten tijdelijk uit te schakelen en het openen van nieuwe spaarrekeningen tijdelijk onmogelijk te maken'. Dat meldt de [NOS](https://nos.nl/l/2645693).\n\n## Wie zijn getroffen?\n\nAyvens Bank is een online spaarbank die tot oktober 2024 LeasePlan Bank heette. Volgens eigen cijfers uit 2024 had de bank meer dan 280.000 klanten in Nederland en Duitsland. Hoeveel spaarders er nu in Nederland zijn, zegt de bank niet.\n\nMet het blokkeren van de toegang wil Ayvens voorkomen dat 'onbevoegden' bij de systemen en spaarrekeningen kunnen. Er zijn volgens de bank geen aanwijzingen dat spaartegoeden zijn getroffen of dat er geld is verdwenen. Ayvens wil de toegang 'zo snel mogelijk' herstellen en stuurt klanten een e-mail.\n\nOok bij NIBC is het volgens de NOS niet mogelijk om in te loggen of een spaarrekening te openen. Die bank geeft geen reden. Daarnaast heeft [BNG Bank een beveiligingsincident](/artikel/bng-bank-beveiligingsincident-gemeenten-kunnen-geen-uitkeringen-betalen/), waardoor gemeenten geen uitkeringen kunnen betalen. Of de incidenten met elkaar te maken hebben, is niet bekend.\n\n## Wat moet je doen als spaarder?\n\nJe hoeft niets te doen: je spaargeld staat volgens de bank veilig. Wees wel extra alert, want de e-mail die Ayvens nu stuurt is een ideaal moment voor oplichters om nepmails te versturen. Klik niet op links om 'je account te herstellen' of 'opnieuw te verifiëren', en geef nooit codes door, ook niet aan iemand die belt namens de bank. Wacht tot de bank meldt dat inloggen weer kan en ga dan zelf naar de website of app. Lees hoe je een [nepmail van je bank herkent](/artikel/nepmail-bank-herkennen/) en hoe de truc met de [nep-bankmedewerker](/artikel/nep-bankmedewerker-telefoonfraude/) werkt.",
+  "actions": [
+    "Wacht tot Ayvens of NIBC meldt dat inloggen weer kan, en log dan zelf in via de bekende site of app.",
+    "Klik niet op links in mails of sms'jes over 'account herstellen' of 'verifiëren'.",
+    "Geef nooit codes door aan iemand die belt namens de bank.",
+    "Controleer je rekening zodra je weer kunt inloggen."
+  ],
+  "faq": [
+    {
+      "q": "Waarom kan ik niet inloggen bij Ayvens Bank?",
+      "a": "Ayvens heeft na 'verhoogde cyberactiviteit' het inloggen uit voorzorg tijdelijk uitgezet."
+    },
+    {
+      "q": "Is mijn spaargeld veilig?",
+      "a": "Volgens Ayvens zijn er geen aanwijzingen dat spaartegoeden zijn getroffen of dat geld is verdwenen."
+    },
+    {
+      "q": "Is Ayvens Bank hetzelfde als LeasePlan Bank?",
+      "a": "Ja, de spaarbank heette tot oktober 2024 LeasePlan Bank."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Ayvens Bank inloggen storing",
+    "Ayvens Bank cyberactiviteit",
+    "LeasePlan Bank storing",
+    "NIBC storing"
+  ],
+  "image_query": "savings bank online login",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NOS",
+      "title": "Klanten kunnen niet bij spaarrekening Ayvens Bank vanwege 'verhoogde cyberactiviteit'",
+      "url": "https://nos.nl/l/2645693"
+    }
+  ],
+  "published": "2026-12-29T06:24:58+00:00",
+  "model": "redactie"
+}
