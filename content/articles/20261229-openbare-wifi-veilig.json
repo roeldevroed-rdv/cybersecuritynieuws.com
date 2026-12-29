@@ -1,0 +1,90 @@
+{
+  "id": "20261229-openbare-wifi-veilig",
+  "slug": "openbare-wifi-veilig",
+  "type": "gids",
+  "topic_id": null,
+  "title": "Is openbare wifi veilig? Zo gebruik je wifi in café, hotel en trein zonder risico",
+  "tldr": "Openbare wifi is handig, maar je weet niet wie het netwerk beheert. Surf en lees gerust, maar doe geen bankzaken en vul geen wachtwoorden of betaalgegevens in zonder extra bescherming. Het veiligst is de hotspot van je eigen telefoon of een betrouwbare VPN. Controleer de netwerknaam en zet tweestapsverificatie aan.",
+  "meta_description": "Is openbare wifi veilig? Dit zijn de risico's van wifi in café, hotel en trein, wat je wel en niet doet, en hoe je je beschermt met hotspot, VPN en 2FA.",
+  "body": "Openbare wifi in een café, hotel, trein of op het vliegveld is handig, maar niet zonder risico. Je weet niet wie het netwerk beheert en wie er nog meer op zit. Gebruik het gerust om te surfen of nieuws te lezen, maar **doe geen bankzaken en vul geen wachtwoorden of betaalgegevens in** zonder extra bescherming. Het veiligst is de **mobiele hotspot van je eigen telefoon**, of een betrouwbare VPN.\n\n## Is openbare wifi gevaarlijk?\n\nNiet altijd, maar je hebt er weinig controle over. De Consumentenbond, ANWB en verzekeraars wijzen op drie risico's:\n\n- **Een nepnetwerk.** Criminelen kunnen een eigen wifi-netwerk opzetten met een betrouwbare naam, zoals 'Gratis_Wifi_Station' of de naam van het café. Wie verbinding maakt, stuurt al zijn internetverkeer via de laptop van de oplichter.\n- **Meekijken op hetzelfde netwerk.** Op een slecht beveiligd netwerk kunnen andere gebruikers soms verkeer onderscheppen of apparaten in hetzelfde netwerk benaderen.\n- **Nep-inlogpagina's.** Veel openbare netwerken laten je eerst inloggen via een webpagina. Een nepnetwerk kan daar om je e-mailadres, wachtwoord of zelfs je creditcard vragen.\n\nOok een wachtwoord op het netwerk maakt het niet automatisch veilig: als iedereen in het café hetzelfde wachtwoord heeft, kan iedereen er ook op. De ANWB raadt daarom ook openbare netwerken met wachtwoord af voor gevoelige zaken.\n\n## Wat kun je wel en niet doen op openbare wifi?\n\n**Prima:**\n- nieuws lezen, video kijken, kaarten en routes;\n- websites bezoeken die een slotje en https in de adresbalk hebben, zonder iets in te vullen.\n\n**Liever niet, of alleen met extra bescherming:**\n- internetbankieren via de browser;\n- inloggen op je mail, DigiD of andere belangrijke accounts;\n- online winkelen en betaalgegevens invullen;\n- werkbestanden openen zonder de VPN van je werkgever.\n\nMoet het toch? Gebruik dan de **app van je bank** in plaats van de website, zoals de Consumentenbond adviseert. Bankapps versleutelen het verkeer zelf en controleren of ze met de echte bank praten. Lees meer over [veilig internetbankieren](/artikel/veilig-internetbankieren/).\n\n## Hoe gebruik je openbare wifi zo veilig mogelijk?\n\n1. **Controleer de netwerknaam.** Vraag een medewerker hoe het officiële netwerk heet. Staan er twee bijna gelijke namen? Kies dan geen van beide.\n2. **Gebruik je eigen hotspot.** Zet op je telefoon de persoonlijke hotspot aan en verbind je laptop daarmee. Binnen de EU gaat dat gewoon van je bundel af. Dat is veel veiliger dan een onbekend netwerk.\n3. **Gebruik een betrouwbare VPN.** Een VPN versleutelt al je verkeer, zodat anderen op het netwerk niet kunnen meekijken. Het risico wordt kleiner, maar niet nul. Lees [wanneer een VPN nodig is](/artikel/vpn-nodig/).\n4. **Let op het slotje.** Vul alleen iets in op sites met https. Krijg je een waarschuwing over een ongeldig certificaat, ga dan niet verder.\n5. **Vul geen wachtwoord in op een inlogpagina van de wifi.** Een echt openbaar netwerk vraagt hooguit om akkoord met de voorwaarden of een kamernummer, niet om je wachtwoord van mail of social media.\n6. **Zet automatisch verbinden uit.** Laat je telefoon of laptop niet vanzelf verbinden met bekende of open netwerken, en zet wifi uit als je het niet gebruikt.\n7. **Zet bestanden delen uit.** Kies op je laptop bij een nieuw netwerk voor 'openbaar netwerk', zodat andere apparaten jouw computer niet zien.\n\n## Hoe herken je een nepnetwerk?\n\nEen nep-hotspot is lastig te herkennen, want hij kan precies dezelfde naam hebben als het echte netwerk. Let op deze signalen:\n\n- **Er zijn twee netwerken met bijna dezelfde naam**, bijvoorbeeld met een extra spatie, streepje of het woord 'Free' erbij.\n- **Het netwerk is open terwijl het officiële netwerk een wachtwoord heeft**, of andersom.\n- **De inlogpagina vraagt om persoonlijke gegevens** die er niet toe doen, zoals je wachtwoord van Google of Facebook, of je creditcard voor 'gratis' wifi.\n- **Je krijgt certificaatwaarschuwingen** in je browser op websites die normaal gewoon werken.\n- **Je wordt omgeleid naar vreemde pagina's** of krijgt opeens pop-ups om software of een 'update' te installeren.\n\nTwijfel je, verbreek dan de verbinding en gebruik je eigen hotspot. Een nepnetwerk werkt net als [phishing](/artikel/wat-is-phishing/): het lijkt echt, maar is bedoeld om je gegevens af te vangen.\n\n## Hoe beveilig je je accounts voor het geval dat?\n\nZelfs als iemand toch een wachtwoord onderschept, kun je veel schade voorkomen:\n\n- Zet overal [tweestapsverificatie](/artikel/tweestapsverificatie/) aan, of gebruik een [passkey](/artikel/wat-is-een-passkey/). Dan heeft een gestolen wachtwoord alleen geen waarde.\n- Gebruik voor elk account een ander, [sterk wachtwoord](/artikel/sterk-wachtwoord-maken/), het makkelijkst met een [wachtwoordmanager](/artikel/wachtwoordmanager/).\n- Houd je telefoon en laptop up-to-date, zodat bekende lekken in wifi en browsers gedicht zijn.\n\n## Wat doe je als je denkt dat het mis is gegaan?\n\nHeb je op een verdacht netwerk ingelogd of gegevens ingevuld?\n\n1. Verbreek direct de verbinding met het netwerk.\n2. Verander vanaf een veilige verbinding de wachtwoorden die je hebt gebruikt, te beginnen met je mail.\n3. Heb je bank- of creditcardgegevens ingevuld? Bel meteen je bank via het nummer op je pas.\n4. Controleer je accounts op vreemde inlogs en zet tweestapsverificatie aan.\n\nMerk je daarna vreemde dingen op je toestel, lees dan [hoe je herkent of je telefoon of computer gehackt is](/artikel/telefoon-computer-gehackt/). Is een account al overgenomen, volg dan de stappen in onze gids over een [gehackt account](/artikel/account-gehackt/).\n\n## Is wifi in een hotel of vakantiepark veiliger?\n\nNiet per se. Hotels, campings en vakantieparken gebruiken vaak één netwerk voor alle gasten, soms met een wachtwoord dat bij de receptie hangt. Behandel het als openbare wifi. Zeker op reis is je eigen hotspot of een VPN de beste keuze, en wees extra alert op nepberichten over je boeking: oplichters weten soms precies waar je verblijft, zoals bleek bij het [datalek bij Roompot](/artikel/datalek-roompot-gegevens-gasten-2022-2025-gestolen-via-it-partner/). Thuis kun je je eigen netwerk goed afschermen; lees hoe je je [wifi-router beveiligt](/artikel/wifi-router-beveiligen/).",
+  "actions": [
+    "Controleer bij een medewerker hoe het officiële netwerk heet.",
+    "Gebruik de hotspot van je telefoon of een betrouwbare VPN.",
+    "Doe bankzaken alleen via de app van je bank, niet via de browser.",
+    "Vul nooit wachtwoorden in op een inlogpagina van een wifi-netwerk.",
+    "Zet tweestapsverificatie aan op je belangrijkste accounts."
+  ],
+  "faq": [
+    {
+      "q": "Is openbare wifi veilig?",
+      "a": "Niet altijd. Je weet niet wie het netwerk beheert en criminelen kunnen nepnetwerken opzetten. Voor surfen is het meestal geen probleem, voor bankzaken en wachtwoorden wel."
+    },
+    {
+      "q": "Is wifi met een wachtwoord wel veilig?",
+      "a": "Niet per se. Als iedereen hetzelfde wachtwoord heeft, kan iedereen op het netwerk. Behandel het als openbare wifi."
+    },
+    {
+      "q": "Kan ik veilig bankieren op openbare wifi?",
+      "a": "Gebruik bij voorkeur de app van je bank of wacht tot je op een vertrouwd netwerk of je eigen hotspot zit. Internetbankieren via de browser op openbare wifi is af te raden."
+    },
+    {
+      "q": "Helpt een VPN op openbare wifi?",
+      "a": "Ja, een betrouwbare VPN versleutelt je verkeer zodat anderen niet kunnen meekijken. Het verkleint het risico, maar haalt het niet helemaal weg."
+    },
+    {
+      "q": "Wat is het veiligste alternatief voor openbare wifi?",
+      "a": "De persoonlijke hotspot van je eigen telefoon. Binnen de EU gaat dat gewoon van je bundel af."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "openbare wifi veilig",
+    "gratis wifi gevaarlijk",
+    "wifi hotel veilig",
+    "nep wifi hotspot",
+    "veilig internetten openbare wifi"
+  ],
+  "image_query": "cafe laptop wifi",
+  "image": null,
+  "severity": "laag",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Consumentenbond",
+      "title": "Is openbare wifi veilig?",
+      "url": "https://www.consumentenbond.nl/digitaalgids/digitaalgids-uitgelicht/is-openbare-wifi-veilig"
+    },
+    {
+      "name": "ANWB",
+      "title": "Gevaar van openbare wifinetwerken",
+      "url": "https://www.anwb.nl/verzekeringen/cyberhulp/gevaar-openbare-wifinetwerken"
+    },
+    {
+      "name": "AVROTROS Radar",
+      "title": "Veilig op openbare wifi",
+      "url": "https://radar.avrotros.nl/artikel/veilig-op-openbare-wifi-waar-moet-je-ook-alweer-om-denken-23765"
+    },
+    {
+      "name": "KPN",
+      "title": "Tips voor internetten op een openbaar wifinetwerk",
+      "url": "https://www.kpn.com/service/internet/veilig-internetten/veilig-openbaar.htm"
+    }
+  ],
+  "published": "2026-12-29T08:25:00+00:00",
+  "model": "redactie"
+}
