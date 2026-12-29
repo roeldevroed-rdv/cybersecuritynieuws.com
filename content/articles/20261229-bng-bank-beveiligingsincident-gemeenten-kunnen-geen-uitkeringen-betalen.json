@@ -49,7 +49,15 @@
     "gemeente uitkering storing"
   ],
   "image_query": "bank building netherlands",
-  "image": null,
+  "image": {
+    "id": 2633748,
+    "file": "bng-bank-beveiligingsincident-gemeenten-kunnen-geen-uitkeringen-betalen.jpg",
+    "alt": "Beveiligingsincident bij BNG Bank: gemeenten kunnen geen uitkeringen betalen",
+    "credit": "Jonny_Joka",
+    "credit_url": "https://pixabay.com/users/Jonny_Joka-4913008/",
+    "page_url": "https://pixabay.com/photos/the-hague-holland-netherlands-2633748/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

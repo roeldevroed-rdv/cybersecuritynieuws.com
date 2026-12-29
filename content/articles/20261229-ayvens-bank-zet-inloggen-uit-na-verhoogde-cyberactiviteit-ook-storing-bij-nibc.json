@@ -47,7 +47,15 @@
     "NIBC storing"
   ],
   "image_query": "savings bank online login",
-  "image": null,
+  "image": {
+    "id": 2696219,
+    "file": "ayvens-bank-zet-inloggen-uit-na-verhoogde-cyberactiviteit-ook-storing-bij-nibc.jpg",
+    "alt": "Ayvens Bank zet inloggen uit na 'verhoogde cyberactiviteit', ook storing bij NIBC",
+    "credit": "nattanan23",
+    "credit_url": "https://pixabay.com/users/nattanan23-6312362/",
+    "page_url": "https://pixabay.com/photos/money-profit-finance-business-2696219/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
