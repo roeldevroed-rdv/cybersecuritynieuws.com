@@ -1,0 +1,66 @@
+{
+  "id": "20261229-gegevens-van-ruim-100000-leden-en-supporters-belgische-partij-mr-online-gezet",
+  "slug": "gegevens-van-ruim-100000-leden-en-supporters-belgische-partij-mr-online-gezet",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Gegevens van ruim 100.000 leden en supporters van Belgische partij MR online gezet",
+  "tldr": "Criminelen hebben persoonsgegevens van meer dan 100.000 leden, oud-leden en supporters van de Belgische partij Mouvement Réformateur (MR) online gezet, waaronder rekeningnummers, adressen en geboortedatums. Slachtoffers kregen een spottende mail. Omdat het over politieke voorkeur gaat, is het een gevoelig datalek. Check op Have I Been Pwned of je erin zit en pas op voor phishing.",
+  "meta_description": "Datalek bij Belgische partij MR: gegevens van ruim 100.000 leden en supporters online, met rekeningnummers en adressen. Zo check je het en dit doe je.",
+  "body": "Criminelen hebben de persoonsgegevens van meer dan 100.000 supporters, leden en oud-leden van de Belgische politieke partij Mouvement Réformateur (MR) op internet gezet. Dat meldt [Security.NL](https://www.security.nl/posting/967811/Gestolen+gegevens+van+leden+Belgische+politieke+partij+MR+online+gelekt). Het gaat om namen, adressen, e-mailadressen, telefoonnummers, geboortedatums en bankrekeningnummers.\n\n## Wie zijn getroffen?\n\nVolgens de Belgische omroep RTBF gaat het om gegevens van tweeduizend partijvertegenwoordigers, 35.000 leden en 65.000 voormalige leden. Ook mensen die iets in de webwinkel van de partij hebben besteld, staan in de gestolen gegevens. Datalekzoekmachine Have I Been Pwned telt 58.000 unieke e-mailadressen, waarvan 61 procent al eerder in een ander datalek voorkwam.\n\nDe aanvallers stuurden slachtoffers zelf een e-mail met als onderwerp 'De volgende keer denk je wel twee keer na voordat je op MR stemt. Fijne kerst.' Ze verweten de partij dat die wel meer geld voor cybersecurity wil, maar de gegevens van de eigen leden niet goed beveiligde.\n\n## Waarom is dit een gevoelig datalek?\n\nUit de gegevens blijkt iemands politieke voorkeur. Volgens de AVG is dat een bijzonder persoonsgegeven, dat extra bescherming vraagt. Have I Been Pwned heeft het lek daarom als gevoelig aangemerkt. Daarnaast zijn rekeningnummers en adressen ideaal voor oplichters die geloofwaardige nepberichten willen sturen.\n\nHet lek staat niet op zichzelf. De afgelopen weken werden in België ook gegevens van [600.000 mensen bij de FOD Financiën](/artikel/hack-bij-fod-financien-gegevens-van-600000-belgen-gestolen/) en van [292.000 gebruikers van bpost](/artikel/bpost-gegevens-identiteitskaart-292000-belgen-gestolen-bij-hack/) gestolen. Wie in meerdere lekken zit, loopt meer risico op gerichte oplichting.\n\n## Wat moet je doen?\n\nCheck via [Have I Been Pwned](/artikel/wachtwoord-gelekt-checken/) of je e-mailadres in het lek voorkomt. Wees extra alert op mails, sms'jes en telefoontjes die je naam, adres of rekeningnummer noemen en om een betaling of codes vragen. Heb je ooit een wachtwoord gebruikt bij de partij of de webwinkel, verander het dan overal waar je hetzelfde wachtwoord gebruikte. Lees in onze gids wat je verder doet na een [datalek](/artikel/datalek-wat-nu/).",
+  "actions": [
+    "Check op Have I Been Pwned of je e-mailadres in het lek zit.",
+    "Wees alert op berichten die je naam, adres of rekeningnummer noemen.",
+    "Verander hergebruikte wachtwoorden en zet tweestapsverificatie aan.",
+    "Geef nooit codes door en betaal niet via een link in een onverwacht bericht."
+  ],
+  "faq": [
+    {
+      "q": "Welke gegevens van MR-leden zijn gelekt?",
+      "a": "Namen, adressen, e-mailadressen, telefoonnummers, geboortedatums en bankrekeningnummers van leden, oud-leden, vertegenwoordigers en klanten van de webwinkel."
+    },
+    {
+      "q": "Hoe weet ik of ik erin zit?",
+      "a": "Controleer je e-mailadres op Have I Been Pwned; de gestolen adressen zijn daar toegevoegd."
+    },
+    {
+      "q": "Waarom is dit gevoelig?",
+      "a": "Uit de gegevens blijkt iemands politieke voorkeur. Dat is volgens de AVG een bijzonder persoonsgegeven."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "MR datalek",
+    "Mouvement Réformateur hack",
+    "datalek politieke partij België",
+    "Have I Been Pwned MR"
+  ],
+  "image_query": "data leak privacy",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Gestolen gegevens van leden Belgische politieke partij MR online gelekt",
+      "url": "https://www.security.nl/posting/967811/Gestolen+gegevens+van+leden+Belgische+politieke+partij+MR+online+gelekt"
+    }
+  ],
+  "published": "2026-12-29T14:25:10+00:00",
+  "model": "redactie"
+}
