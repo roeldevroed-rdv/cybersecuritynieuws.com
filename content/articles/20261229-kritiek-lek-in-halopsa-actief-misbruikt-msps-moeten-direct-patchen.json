@@ -48,7 +48,15 @@
     "MSP kwetsbaarheid"
   ],
   "image_query": "server room it support",
-  "image": null,
+  "image": {
+    "id": 2181960,
+    "file": "kritiek-lek-in-halopsa-actief-misbruikt-msps-moeten-direct-patchen.jpg",
+    "alt": "Kritiek lek in HaloPSA actief misbruikt: MSP's moeten direct patchen",
+    "credit": "Pexels",
+    "credit_url": "https://pixabay.com/users/Pexels-2286921/",
+    "page_url": "https://pixabay.com/photos/chairs-table-contemporary-furniture-2181960/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": false,
   "patch_available": true,

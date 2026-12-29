@@ -46,7 +46,15 @@
     "Google datalek"
   ],
   "image_query": "artificial intelligence server",
-  "image": null,
+  "image": {
+    "id": 2301646,
+    "file": "google-gehackt-code-van-twee-gemini-ai-modellen-gestolen.jpg",
+    "alt": "Google gehackt: code van twee Gemini AI-modellen gestolen",
+    "credit": "Computerizer",
+    "credit_url": "https://pixabay.com/users/Computerizer-4588466/",
+    "page_url": "https://pixabay.com/photos/robot-machine-technology-mecha-ai-2301646/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
