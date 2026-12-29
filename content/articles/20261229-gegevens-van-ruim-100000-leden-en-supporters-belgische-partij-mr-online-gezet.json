@@ -47,7 +47,15 @@
     "Have I Been Pwned MR"
   ],
   "image_query": "data leak privacy",
-  "image": null,
+  "image": {
+    "id": 319668,
+    "file": "gegevens-van-ruim-100000-leden-en-supporters-belgische-partij-mr-online-gezet.jpg",
+    "alt": "Gegevens van ruim 100.000 leden en supporters van Belgische partij MR online gezet",
+    "credit": "stux",
+    "credit_url": "https://pixabay.com/users/stux-12364/",
+    "page_url": "https://pixabay.com/photos/eye-fingerprint-eye-scan-iris-319668/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

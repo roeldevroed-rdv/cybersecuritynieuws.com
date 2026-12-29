@@ -50,7 +50,15 @@
     "Ayvens storing"
   ],
   "image_query": "bank app smartphone",
-  "image": null,
+  "image": {
+    "id": 5417264,
+    "file": "storingen-bij-banken-in-nederland-en-belgie-ncsc-onderzoekt-dit-moet-je-weten.jpg",
+    "alt": "Storingen bij banken in Nederland en België: NCSC onderzoekt, dit moet je weten",
+    "credit": "viarami",
+    "credit_url": "https://pixabay.com/users/viarami-13458823/",
+    "page_url": "https://pixabay.com/photos/alipay-mobile-payment-qrcode-5417264/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
