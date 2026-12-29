@@ -1,0 +1,71 @@
+{
+  "id": "20261229-datalek-visma-cash-salarisgegevens-en-bsn-van-werknemers-mogelijk-buitgemaakt",
+  "slug": "datalek-visma-cash-salarisgegevens-en-bsn-van-werknemers-mogelijk-buitgemaakt",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalek bij Visma Cash: salarisgegevens en BSN van werknemers mogelijk buitgemaakt",
+  "tldr": "Aanvallers kregen volledige controle over een server van Visma Cash met onversleutelde salarisgegevens uit de loonsoftware CashLonen en Microloon. Daarop stonden onder meer naam, adres, BSN, IBAN en loon van werknemers van mkb-bedrijven. Of de gegevens zijn gekopieerd, valt mogelijk niet meer vast te stellen. Werkgevers moeten hun personeel waarschuwen.",
+  "meta_description": "Datalek Visma Cash: hackers kregen toegang tot salarisgegevens met BSN en IBAN uit CashLonen en Microloon. Wat het betekent en wat werknemers nu moeten doen.",
+  "body": "Door een datalek bij Visma Cash hebben aanvallers toegang gekregen tot salarisgegevens van een onbekend aantal Nederlandse werknemers. 'Onbevoegden hebben volledige controle verkregen over een server waarop onversleutelde salarisgegevens stonden', schrijft het bedrijf in een verklaring, meldt [Security.NL](https://www.security.nl/posting/967881/Datalek+Visma+Cash+raakt+salarisgegevens+van+Nederlanders).\n\n## Welke gegevens staan op de gehackte server?\n\nDe server werd gebruikt voor de salarissoftware CashLonen en Microloon, die veel mkb-bedrijven en accountantskantoren gebruiken.\n\n- **CashLonen:** gegevens uit de salarisadministratie, zoals naam, adres, geboortedatum, nationaliteit, burgerservicenummer (BSN), rekeningnummer (IBAN) en loongegevens van medewerkers.\n- **Microloon:** de loonaangiftes die via de server zijn verstuurd, met naam, adres, geboortedatum, nationaliteit, BSN en loongegevens.\n\nVolgens Visma Cash misbruikten de aanvallers een 'ernstige kwetsbaarheid in de webserversoftware'. Welk lek dat was, is niet bekendgemaakt. Of de gegevens daadwerkelijk zijn ingezien of gekopieerd, weet het bedrijf niet: de logging geeft onvoldoende inzicht en 'het is mogelijk dat dit niet meer met zekerheid kan worden vastgesteld'. Het forensisch onderzoek loopt nog.\n\n## Waarom is dit ernstig?\n\nDe combinatie van BSN, rekeningnummer en loon is precies wat oplichters zoeken. Visma Cash noemt zelf identiteitsfraude en 'geloofwaardige nepberichten aan medewerkers' als risico. Denk aan een mail die van 'de salarisadministratie' lijkt te komen met je echte gegevens erin, of een verzoek om een nieuw rekeningnummer door te geven. Het is het zoveelste lek via een leverancier deze maand, na [Basware](/artikel/security-incident-bij-facturatiedienst-basware-raakt-tu-delft-europabank-en-engie/) en [Serrala](/artikel/datalek-serrala-betaalgegevens-achmea-menzis-dela-verzekerden/).\n\n## Wat moet je doen?\n\n**Werkgevers** die CashLonen of Microloon gebruiken, moeten hun medewerkers waarschuwen, zo vraagt Visma Cash. Controleer ook of je het datalek bij de Autoriteit Persoonsgegevens moet melden. **Werknemers** zijn extra alert op berichten over salaris, belastingen of rekeningnummers, zelfs als je naam en gegevens kloppen. Lees wat je kunt doen tegen [identiteitsfraude](/artikel/identiteitsfraude-wat-te-doen/) en na een [datalek](/artikel/datalek-wat-nu/).",
+  "actions": [
+    "Werkgever? Waarschuw je medewerkers en beoordeel of je het lek bij de AP moet melden.",
+    "Wantrouw berichten over salaris, belasting of een nieuw rekeningnummer.",
+    "Geef nooit je BSN of inloggegevens via een link in een mail of sms.",
+    "Controleer je bankafschriften en vraag bij twijfel je eigen salarisadministratie."
+  ],
+  "faq": [
+    {
+      "q": "Welke software is getroffen?",
+      "a": "De salarissoftware CashLonen en Microloon van Visma Cash, die veel mkb-bedrijven en accountantskantoren gebruiken."
+    },
+    {
+      "q": "Welke gegevens staan erin?",
+      "a": "Onder meer naam, adres, geboortedatum, nationaliteit, BSN en loongegevens; bij CashLonen ook het IBAN."
+    },
+    {
+      "q": "Zijn de gegevens echt gestolen?",
+      "a": "Dat weet Visma Cash niet. De logging geeft onvoldoende inzicht en het onderzoek loopt nog."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Visma Cash datalek",
+    "CashLonen datalek",
+    "Microloon datalek",
+    "salarisgegevens gelekt",
+    "BSN gelekt"
+  ],
+  "image_query": "payroll office documents",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Datalek Visma Cash raakt salarisgegevens van Nederlanders",
+      "url": "https://www.security.nl/posting/967881/Datalek+Visma+Cash+raakt+salarisgegevens+van+Nederlanders"
+    }
+  ],
+  "published": "2026-12-29T20:04:31+00:00",
+  "model": "redactie",
+  "ig_title": "Datalek bij Visma Cash",
+  "ig_highlight": "BSN en salaris",
+  "instagram": true
+}
