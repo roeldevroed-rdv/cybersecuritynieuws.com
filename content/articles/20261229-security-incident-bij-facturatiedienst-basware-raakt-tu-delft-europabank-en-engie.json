@@ -54,7 +54,15 @@
     "factuurfraude"
   ],
   "image_query": "invoice office finance",
-  "image": null,
+  "image": {
+    "id": 876597,
+    "file": "security-incident-bij-facturatiedienst-basware-raakt-tu-delft-europabank-en-engie.jpg",
+    "alt": "Security-incident bij facturatiedienst Basware raakt TU Delft, Europabank en Engie",
+    "credit": "stevepb",
+    "credit_url": "https://pixabay.com/users/stevepb-282134/",
+    "page_url": "https://pixabay.com/photos/mistake-spill-slip-up-accident-876597/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
