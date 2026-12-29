@@ -1,0 +1,70 @@
+{
+  "id": "20261229-google-gehackt-code-van-twee-gemini-ai-modellen-gestolen",
+  "slug": "google-gehackt-code-van-twee-gemini-ai-modellen-gestolen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Google gehackt: code van twee Gemini AI-modellen gestolen",
+  "tldr": "Aanvallers hebben bij Google ingebroken in een cloudtestomgeving en de code van twee Gemini-modellen gestolen, Gemini 4 Hydrogen en Gemini 4 Carbon. Ze kwamen binnen via een kwetsbaarheid waarbij inloggegevens van een medewerker betrokken waren. Volgens Google zijn er geen klant-, gebruikers- of trainingsgegevens geraakt. Gebruikers hoeven niets te doen.",
+  "meta_description": "Google gehackt: aanvallers stalen via een testomgeving de code van Gemini 4 Hydrogen en Carbon. Geen klant- of gebruikersgegevens geraakt, aldus Google.",
+  "body": "Aanvallers hebben bij Google ingebroken en de code van twee Gemini AI-modellen gestolen. Dat heeft moederbedrijf Alphabet bekendgemaakt in een verplichte melding aan de Amerikaanse beurswaakhond SEC, meldt [BleepingComputer](https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/). De aanval vond plaats op 24 en 25 december.\n\n## Wat is er gestolen?\n\nDe aanvaller brak in op een losstaande cloudtestomgeving en stal daar de code van Gemini 4 Hydrogen en Gemini 4 Carbon, twee modellen die al publiek beschikbaar zijn. Volgens Google maakte de aanvaller misbruik van een kwetsbaarheid waarbij inloggegevens van een medewerker betrokken waren. Hoe dat precies ging en hoeveel code is buitgemaakt, zegt Google niet, schrijft ook [Security.NL](https://www.security.nl/posting/967854/Google+getroffen+door+hack%3A+code+Gemini+AI-modellen+gestolen).\n\nGoogle zegt geen aanwijzingen te hebben dat de modellen zijn aangepast, dat er een insider bij betrokken was of dat klant-, gebruikers- of trainingsgegevens zijn ingezien. Ook zijn er geen aanwijzingen dat de aanvaller bij andere modellen kwam, zoals nog niet uitgebrachte versies. De toegang is geblokkeerd en Google werkt samen met opsporingsdiensten.\n\n## Waarom is dit belangrijk?\n\nDe code van een AI-model is voor een techbedrijf een van de meest waardevolle bezittingen. Wie die heeft, kan een model mogelijk nabouwen of zoeken naar zwakke plekken. De hack past in een golf van aanvallen aan het eind van 2026, waarbij aanvallers steeds vaker AI-tools inzetten om lekken te vinden en binnen te komen. Of dat hier ook zo was, heeft Google niet gezegd. Eerder deze maand waarschuwde de Autoriteit Persoonsgegevens al dat [het aantal datalekken door cyberaanvallen fors stijgt](/artikel/autoriteit-persoonsgegevens-ruim-500-datalekken-door-cyberaanvallen-in-een-week/).\n\n## Wat moet je doen?\n\nAls gebruiker van Gemini of andere Google-diensten hoef je volgens Google niets te doen: je gegevens zijn niet geraakt. Het incident laat wel zien hoe waardevol inloggegevens van medewerkers zijn. Bescherm je eigen accounts daarom met [tweestapsverificatie](/artikel/tweestapsverificatie/) of een [passkey](/artikel/wat-is-een-passkey/).",
+  "actions": [
+    "Je hoeft als Gemini-gebruiker niets te doen; volgens Google zijn geen gebruikersgegevens geraakt.",
+    "Zet tweestapsverificatie of een passkey aan op je Google-account.",
+    "Wees alert op phishing die inspeelt op dit nieuws."
+  ],
+  "faq": [
+    {
+      "q": "Wat is er bij Google gestolen?",
+      "a": "De code van twee publiek beschikbare Gemini-modellen, Gemini 4 Hydrogen en Gemini 4 Carbon, uit een cloudtestomgeving."
+    },
+    {
+      "q": "Zijn mijn gegevens geraakt?",
+      "a": "Volgens Google zijn er geen aanwijzingen dat klant-, gebruikers- of trainingsgegevens zijn ingezien."
+    },
+    {
+      "q": "Hoe kwamen de aanvallers binnen?",
+      "a": "Via een kwetsbaarheid waarbij inloggegevens van een medewerker betrokken waren. Meer details heeft Google niet gegeven."
+    }
+  ],
+  "category": "ai",
+  "labels": {
+    "regio": [],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": [
+      "Google",
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Google gehackt",
+    "Gemini code gestolen",
+    "Gemini 4 hack",
+    "Google datalek"
+  ],
+  "image_query": "artificial intelligence server",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    },
+    {
+      "name": "Security.NL",
+      "title": "Google getroffen door hack: code Gemini AI-modellen gestolen",
+      "url": "https://www.security.nl/posting/967854/Google+getroffen+door+hack%3A+code+Gemini+AI-modellen+gestolen"
+    }
+  ],
+  "published": "2026-12-29T16:24:59+00:00",
+  "model": "redactie"
+}
