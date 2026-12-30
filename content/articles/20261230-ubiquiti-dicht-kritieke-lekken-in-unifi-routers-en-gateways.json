@@ -1,0 +1,78 @@
+{
+  "id": "20261230-ubiquiti-dicht-kritieke-lekken-in-unifi-routers-en-gateways",
+  "slug": "ubiquiti-dicht-kritieke-lekken-in-unifi-routers-en-gateways",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Ubiquiti dicht kritieke lekken in UniFi: update je router of gateway",
+  "tldr": "Ubiquiti heeft tien lekken gedicht in UniFi OS, de software op veel UniFi-routers, gateways en recorders. Drie zijn kritiek; één daarvan kan onder voorwaarden de inlogcontrole omzeilen. Voor de meeste apparaten is versie 6.1.13 de veilige versie.",
+  "meta_description": "Ubiquiti dicht tien lekken in UniFi OS, waarvan drie kritiek. Lees welke versie veilig is voor jouw UniFi-router, gateway of server en hoe je updatet.",
+  "body": "Heb je thuis of op kantoor een router, gateway of camerarecorder van UniFi? Installeer dan de nieuwste update. Ubiquiti heeft op 30 december [tien lekken gedicht](https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6) in UniFi OS, waarvan drie kritiek. Eén van de kritieke lekken kan onder bepaalde voorwaarden de inlogcontrole omzeilen.\n\nUniFi is populair bij mkb-bedrijven, scholen en mensen met een wat uitgebreider thuisnetwerk.\n\n## Welke versie is veilig?\n\n| Apparaat | Veilige versie |\n|---|---|\n| De meeste UniFi OS-apparaten, zoals Dream Machines en Cloud Gateways | 6.1.13 |\n| UniFi Express 7 | 5.2.18 |\n| UniFi OS Server (zelf gehost) | 6.0.27 |\n\nOok opslagapparaten en videorecorders met UniFi OS zijn kwetsbaar, [schrijft Cyber Security News](https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/). Controleer voor jouw model altijd het bulletin van Ubiquiti.\n\n## Hoe ernstig zijn de lekken?\n\nDe drie kritieke lekken zijn:\n\n- **CVE-2026-162357:** een fout in het scheiden van sessies, waardoor een aanvaller onder voorwaarden de inlogcontrole kan omzeilen.\n- **CVE-2026-162355** en **CVE-2026-162356:** beide met een score van 9,6. Een aanvaller heeft hiervoor wel toegang tot het netwerk en een account met beperkte rechten nodig, volgens [Forethreat](https://forethreat.com/news/ubiquiti-unifi-os-security-advisory-bulletin-075-dec-2026/).\n\nIn de berichten die we konden raadplegen staat niets over misbruik van deze lekken. Wacht toch niet met updaten: een router of gateway is de voordeur van je netwerk.\n\n## Hoe update je een UniFi-apparaat?\n\nLog in op de beheerpagina van je UniFi-apparaat, open de instellingen en zoek naar de updates van UniFi OS. Installeer de nieuwste versie en laat het apparaat herstarten. Je internet ligt dan even plat, dus kies een rustig moment. Zet daarna automatische updates aan en zorg dat de beheerpagina niet vanaf het internet bereikbaar is, als je dat niet nodig hebt.\n\nMeer tips lees je in onze gids over [je wifi-router beveiligen](/artikel/wifi-router-beveiligen/).",
+  "actions": [
+    "Controleer welke versie van UniFi OS op je apparaat staat.",
+    "Installeer 6.1.13 of nieuwer (Express 7: 5.2.18, UniFi OS Server: 6.0.27).",
+    "Zet automatische updates aan.",
+    "Sluit de beheerpagina af voor toegang vanaf internet als je die niet nodig hebt.",
+    "Verwijder oude beheeraccounts die niemand meer gebruikt."
+  ],
+  "faq": [
+    {
+      "q": "Zijn alle UniFi-apparaten kwetsbaar?",
+      "a": "Het gaat om apparaten met UniFi OS, zoals gateways, consoles, opslagapparaten en videorecorders, en om UniFi OS Server. In het bulletin van Ubiquiti staat per model welke versie je nodig hebt."
+    },
+    {
+      "q": "Kan iemand zonder account binnenkomen?",
+      "a": "Eén van de lekken, CVE-2026-162357, kan onder bepaalde voorwaarden de inlogcontrole omzeilen. Voor de meeste andere lekken heeft een aanvaller toegang tot het netwerk en een account met beperkte rechten nodig."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Firewalls & VPN"
+    ]
+  },
+  "keywords": [
+    "Ubiquiti",
+    "UniFi",
+    "UniFi OS",
+    "router",
+    "CVE-2026-162357"
+  ],
+  "image_query": "network router cables",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-162355",
+    "CVE-2026-162356",
+    "CVE-2026-162357"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Ubiquiti",
+      "title": "Security Advisory Bulletin 075",
+      "url": "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+    },
+    {
+      "name": "Cyber Security News",
+      "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
+      "url": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/"
+    },
+    {
+      "name": "Forethreat",
+      "title": "Ubiquiti fixes ten UniFi OS flaws in Security Advisory Bulletin 075",
+      "url": "https://forethreat.com/news/ubiquiti-unifi-os-security-advisory-bulletin-075-dec-2026/"
+    }
+  ],
+  "published": "2026-12-30T16:26:26+00:00",
+  "model": "redactie"
+}

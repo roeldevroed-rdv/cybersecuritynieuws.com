@@ -1,0 +1,79 @@
+{
+  "id": "20261230-citrix-gehackt-klantgegevens-gestolen-uit-endpoint-management-cloud",
+  "slug": "citrix-gehackt-klantgegevens-gestolen-uit-endpoint-management-cloud",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Citrix gehackt: wachtwoorden en sleutels van klanten gestolen uit clouddienst",
+  "tldr": "Aanvallers zijn op 24 december binnengedrongen bij de clouddienst Citrix Endpoint Management. Ze stalen gevoelige klantgegevens, zoals inloggegevens, tokens, certificaten en sleutels. Klanten moeten die nu allemaal vervangen.",
+  "meta_description": "Citrix is gehackt: aanvallers stalen inloggegevens, tokens en certificaten van klanten van Endpoint Management. Dit moet je als beheerder nu vervangen.",
+  "body": "Citrix is gehackt. Aanvallers drongen op 24 december binnen bij de clouddienst **Citrix Endpoint Management (CEM)** en stalen gevoelige gegevens van klanten, waaronder inloggegevens, tokens, certificaten en sleutels, [meldt Security.NL](https://www.security.nl/posting/967774/Citrix+gehackt+via+Apache-lek%2C+gevoelige+gegevens+van+klanten+gestolen). Gebruikt jouw organisatie CEM in de cloud, dan moet je die nu vervangen.\n\nMet CEM beheren organisaties op afstand de telefoons, laptops en apps van hun medewerkers. Het systeem bewaart daarvoor zelf ook wachtwoorden en certificaten. Wie daar binnen is, kan daardoor ook bij andere systemen komen.\n\n## Hoe kwamen de aanvallers binnen?\n\nDe aanvallers gebruikten een bekend kritiek lek in Apache Axis, **CVE-2026-90436**. Dat lek is sinds 6 november bekend, en de Amerikaanse overheidsdienst CISA waarschuwde op 18 november al voor misbruik. Via een cloudserver van CEM bereikten de aanvallers volgens Citrix ook andere delen van de omgeving, zoals klantendatabases en back-ups.\n\n## Welke gegevens zijn gestolen?\n\nDat verschilt per klant en hangt af van wat er in CEM was opgeslagen. Het kan gaan om:\n\n- gebruikersnamen, e-mailadressen en mobiele nummers;\n- apparaatgegevens en locatiegeschiedenis;\n- instellingen van directory's en gateways;\n- wachtwoorden, tokens, certificaten en sleutels.\n\nOmdat er persoonsgegevens tussen kunnen zitten, kan er ook sprake zijn van een [datalek](/artikel/datalek-wat-nu/) dat je bij de privacytoezichthouder moet melden.\n\n## Wat als je XenMobile Server zelf beheert?\n\nDan geldt een ander advies: installeer de update. Citrix heeft [een beveiligingsbulletin](https://support.citrix.com/external/article/CTX697472) uitgebracht en meldt dat het lek ook bij eigen installaties van klanten wordt misbruikt. Kwetsbaar zijn versies vóór **10.15 Rolling Patch 15** en vóór **10.16 Rolling Patch 10**. Cloudklanten hoeven voor het lek zelf niets te installeren, maar moeten wel hun gegevens vervangen.\n\nDit staat los van de [vier kritieke lekken in NetScaler](/artikel/citrix-dicht-vier-kritieke-lekken-in-netscaler-adc-en-gateway/) die Citrix eerder in december dichtte.",
+  "actions": [
+    "Vervang alle API-sleutels en access tokens in CEM, en vernieuw alle certificaten.",
+    "Wijzig de inloggegevens voor Active Directory en Microsoft Entra ID die aan CEM gekoppeld zijn.",
+    "Verander wifi- en vpn-wachtwoorden die in apparaatbeleid staan.",
+    "Controleer alle apparaten die sinds 24 december aan CEM zijn toegevoegd.",
+    "Beheer je XenMobile Server zelf? Installeer 10.15 Rolling Patch 15 of 10.16 Rolling Patch 10."
+  ],
+  "faq": [
+    {
+      "q": "Raakt deze hack ook Citrix NetScaler of Citrix Workspace?",
+      "a": "De melding van Citrix gaat over de clouddienst Citrix Endpoint Management. Over andere Citrix-diensten wordt in deze melding niets gezegd."
+    },
+    {
+      "q": "Moet ik als medewerker iets doen?",
+      "a": "Wacht op bericht van je IT-afdeling. Moet je je wachtwoord wijzigen, doe dat dan via de gewone weg en niet via een link in een onverwachte mail."
+    },
+    {
+      "q": "Hoeveel klanten zijn getroffen?",
+      "a": "Dat is in de berichtgeving niet bekendgemaakt. Citrix zegt dat het incident CEM-cloudklanten raakt en dat de gestolen gegevens per klant verschillen."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [],
+    "doelgroep": [
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Citrix",
+    "Endpoint Management",
+    "XenMobile",
+    "CVE-2026-90436",
+    "Apache Axis"
+  ],
+  "image_query": "cloud computing data center",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": false,
+  "patch_available": true,
+  "exploited": true,
+  "cves": [
+    "CVE-2026-90436"
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-90436",
+      "product": "Apache Axis"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Citrix gehackt via Apache-lek, gevoelige gegevens van klanten gestolen",
+      "url": "https://www.security.nl/posting/967774/Citrix+gehackt+via+Apache-lek%2C+gevoelige+gegevens+van+klanten+gestolen"
+    },
+    {
+      "name": "Citrix",
+      "title": "Security Advisory for Impact of CVE-2026-90436 on Citrix Endpoint Management - XenMobile Server",
+      "url": "https://support.citrix.com/external/article/CTX697472"
+    }
+  ],
+  "published": "2026-12-30T16:26:26+00:00",
+  "model": "redactie"
+}

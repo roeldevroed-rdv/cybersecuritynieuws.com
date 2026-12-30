@@ -1,0 +1,72 @@
+{
+  "id": "20261230-ncsc-aanvallen-op-banken-kunnen-ook-andere-sectoren-treffen",
+  "slug": "ncsc-aanvallen-op-banken-kunnen-ook-andere-sectoren-treffen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "NCSC: aanvallen op banken kunnen binnenkort ook andere sectoren treffen",
+  "tldr": "Het NCSC acht het zeer waarschijnlijk dat de geautomatiseerde aanvallen op Nederlandse banken op korte termijn ook andere organisaties raken. Aanvallers gebruiken AI-tools zoals ARTEX om accounts aan te maken en systemen te verkennen. In de meeste gevallen lukt het niet om verder te komen.",
+  "meta_description": "Het NCSC waarschuwt dat de geautomatiseerde aanvallen op Nederlandse banken snel ook andere sectoren kunnen raken. Zo werken ze en dit kun je nu doen.",
+  "body": "De cyberaanvallen op Nederlandse banken kunnen op korte termijn ook andere sectoren treffen. Dat acht het Nationaal Cyber Security Centrum (NCSC) 'zeer waarschijnlijk', [meldt Security.NL](https://www.security.nl/posting/968050/NCSC+verwacht+grootschalige+cyberaanvallen%2C+geeft+beveiligingstips). Het NCSC geeft voor het eerst meer details over de aanvallen en noemt maatregelen die elke organisatie kan nemen.\n\nEerder deze week zetten meerdere banken [het inloggen of hun website uit](/artikel/storingen-bij-banken-in-nederland-en-belgie-ncsc-onderzoekt-dit-moet-je-weten/). Of al die incidenten met elkaar te maken hebben, was volgens het NCSC nog niet duidelijk.\n\n## Hoe werken de aanvallen?\n\nVolgens het NCSC zijn de aanvallen vooral **verkennend**. De aanvallers gebruiken AI-tools zoals [ARTEX](/artikel/microsoft-chinese-en-noord-koreaanse-hackers-gebruiken-ai-tool-artex/) en gaan zo te werk:\n\n- **Accounts aanmaken:** ze registreren via API's nieuwe klantaccounts met tijdelijke e-mailadressen en proberen controlestappen over te slaan.\n- **Wachtwoorden raden:** ze proberen op grote schaal veelgebruikte wachtwoorden uit bij veel accounts (password spraying).\n- **Veel lawaai:** soms komen er meer dan duizend verzoeken vanaf één ip-adres, of honderden pogingen vanaf één apparaat met wisselende ip-adressen.\n\n## Zijn de aanvallers binnengekomen?\n\nBij meerdere organisaties lukte het om een account aan te maken en in te loggen. Verdere toegang werd daarna geblokkeerd. Dat de meeste aanvallen mislukken, komt volgens het NCSC mede doordat financiële instellingen hun basismaatregelen doorgaans goed op orde hebben. Juist daarom maakt het NCSC zich zorgen over sectoren waar dat niet zo is.\n\n## Wat betekent dit voor jouw organisatie?\n\nHeb je een klantportaal, webshop of app waarin mensen zelf een account kunnen aanmaken? Dan is dit advies ook voor jou. Let op ongebruikelijke registraties, beperk het aantal pogingen per ip-adres, apparaat én account, en zorg dat niemand een verplichte controle kan overslaan. Het NCSC raadt ook CAPTCHA's aan en het blokkeren van verkeer via bekende residential proxies.\n\nVoor consumenten verandert er weinig: gebruik overal een ander wachtwoord en zet [tweestapsverificatie](/artikel/tweestapsverificatie/) aan. Zo heeft wachtwoorden raden veel minder zin.",
+  "actions": [
+    "Controleer je logbestanden op ongebruikelijke registraties en inlogpogingen, vooral via API's.",
+    "Beperk het aantal pogingen per ip-adres, per apparaat en per account.",
+    "Test of iemand bij het aanmaken van een account een verplichte controle kan overslaan.",
+    "Zet CAPTCHA's op registratiepagina's en API-eindpunten.",
+    "Zet tweestapsverificatie aan voor klanten en medewerkers."
+  ],
+  "faq": [
+    {
+      "q": "Welke sectoren lopen volgens het NCSC risico?",
+      "a": "Het NCSC noemt geen specifieke sectoren. Het waarschuwt dat ook sectoren geraakt kunnen worden waar de basismaatregelen niet op orde zijn en organisaties weinig informatie met elkaar delen."
+    },
+    {
+      "q": "Zijn er bij de banken klantgegevens gestolen?",
+      "a": "Dat meldt het NCSC niet. In de meeste gevallen waren de aanvallen niet succesvol: aanvallers konden soms een account aanmaken, maar verdere toegang werd geblokkeerd."
+    },
+    {
+      "q": "Wat is password spraying?",
+      "a": "Daarbij proberen aanvallers een klein aantal veelgebruikte wachtwoorden uit bij heel veel accounts. Zo vallen ze minder op dan wanneer ze één account blijven bestoken."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "NCSC",
+    "banken",
+    "ARTEX",
+    "cyberaanval",
+    "password spraying"
+  ],
+  "image_query": "server room network",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "NCSC verwacht grootschalige cyberaanvallen, geeft beveiligingstips",
+      "url": "https://www.security.nl/posting/968050/NCSC+verwacht+grootschalige+cyberaanvallen%2C+geeft+beveiligingstips"
+    }
+  ],
+  "published": "2026-12-30T16:26:26+00:00",
+  "model": "redactie",
+  "linkedin_tekst": "De aanvallen op Nederlandse banken blijven waarschijnlijk niet bij banken.\n\nHet NCSC acht het zeer waarschijnlijk dat ook andere sectoren op korte termijn doelwit worden. Aanvallers gebruiken AI-tools om op grote schaal accounts aan te maken en wachtwoorden te raden. Bij de banken mislukt dat meestal, omdat de basis daar op orde is.\n\nIs dat bij jouw organisatie ook zo? Alle details:",
+  "linkedin": true
+}
