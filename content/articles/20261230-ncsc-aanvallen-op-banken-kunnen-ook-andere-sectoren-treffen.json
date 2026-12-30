@@ -51,7 +51,15 @@
     "password spraying"
   ],
   "image_query": "server room network",
-  "image": null,
+  "image": {
+    "id": 4926021,
+    "file": "ncsc-aanvallen-op-banken-kunnen-ook-andere-sectoren-treffen.jpg",
+    "alt": "NCSC: aanvallen op banken kunnen binnenkort ook andere sectoren treffen",
+    "credit": "herbinisaac",
+    "credit_url": "https://pixabay.com/users/herbinisaac-3467892/",
+    "page_url": "https://pixabay.com/photos/the-legal-justice-law-right-4926021/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
