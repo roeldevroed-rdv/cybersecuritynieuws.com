@@ -43,7 +43,7 @@ bg.alpha_composite(lg, (60, 60))
 
 spec = runpy.run_path(str(D / 'spec.py'), init_globals=dict(
     W=W, TOP=TOP, F=F, G=G, ease=ease, back=back, NAVY=NAVY, BLUE=BLUE, DBLUE=DBLUE, LBLUE=LBLUE,
-    YEL=YEL, RED=RED, GRN=GRN, WHITE=WHITE, Image=Image, ImageDraw=ImageDraw, ImageFilter=ImageFilter))
+    YEL=YEL, RED=RED, GRN=GRN, WHITE=WHITE, HANDLE=HANDLE, Image=Image, ImageDraw=ImageDraw, ImageFilter=ImageFilter))
 KEY, SCENES, EIND, SFX = spec['KEY'], spec['SCENES'], spec['EIND'], spec['SFX']
 
 # ---------- ondertitels: 1-2 woorden, groot, kernwoord geel
@@ -76,7 +76,7 @@ SH = H - BOT
 mask = Image.new('L', (W, SH), 255); md = ImageDraw.Draw(mask)
 for i in range(70): md.line([(0, i), (W, i)], fill=int(255 * i / 70))
 def sophie_reader():
-    cy = 70  # bovenkant uitsnede in de originele opname
+    cy = spec.get('UITSNEDE_Y', 70)  # bovenkant uitsnede; 0 als kort.mp4 al 1080x860 is
     cmd = ['ffmpeg', '-v', 'error', '-i', str(D / 'kort.mp4'), '-vf', f'crop={W}:{SH}:0:{cy},fps={FPS}', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-']
     p = subprocess.Popen(cmd, stdout=subprocess.PIPE); n = W * SH * 3; last = None
     while True:
@@ -94,8 +94,8 @@ def frame(t, soph):
     s = soph.convert('RGBA'); s.putalpha(mask); im.alpha_composite(s, (0, BOT))
     d = ImageDraw.Draw(im)
     d.rounded_rectangle([40, BOT + 30, 40 + 300, BOT + 102], 14, fill=(10, 126, 232))
-    d.text((60, BOT + 36), 'Sophie Carter', font=F(700, 30), fill=WHITE)
-    d.text((60, BOT + 72), 'AI-presentator', font=F(600, 20), fill=LBLUE)
+    d.text((60, BOT + 36), spec.get('NAAM', 'Sophie Carter'), font=F(700, 30), fill=WHITE)
+    d.text((60, BOT + 72), spec.get('FUNCTIE', 'AI-presentator'), font=F(600, 20), fill=LBLUE)
     i = max(k for k, sc in enumerate(SCENES) if sc[0] <= t)
     layer = Image.new('RGBA', (W, TOP + 60), (0, 0, 0, 0))
     SCENES[i][1](layer, t, SCENES[i][0])
@@ -116,7 +116,7 @@ inputs = ['-i', str(T / 'main.mp4'), '-loop', '1', '-t', str(END), '-i', str(T /
 fc = f'[1:v]scale={W}:{H},fps={FPS},format=yuv420p[e];[0:v][e]concat=n=2:v=1:a=0[v];[2:a]apad[vo];'
 if muz.exists():
     inputs += ['-ss', '2', '-i', str(muz)]
-    fc += f'[4:a]volume=0.11,afade=t=out:st={DUR-1.5}:d=1.5[m];[vo][3:a][m]amix=inputs=3:duration=first:normalize=0,atrim=0:{DUR}[a]'
+    fc += f'[4:a]volume={spec.get('MUZIEK', 0.11)},afade=t=out:st={DUR-1.5}:d=1.5[m];[vo][3:a][m]amix=inputs=3:duration=first:normalize=0,atrim=0:{DUR}[a]'
 else:
     fc += f'[vo][3:a]amix=inputs=2:duration=first:normalize=0,atrim=0:{DUR}[a]'
 subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', fc, '-map', '[v]', '-map', '[a]', '-t', str(DUR),
