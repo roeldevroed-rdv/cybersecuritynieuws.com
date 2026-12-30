@@ -45,6 +45,31 @@ def omslag(uit, label, kop, accent='', persoon=None, moment=1.0, groot=None, waa
     im.convert('RGB').save(uit, quality=90)
 
 
+def omslag_roel(uit, video, moment, groot, regels, midden=590, schaal=1.62):
+    """Vast ontwerp voor eigen video's van Roel (eigenaar 30 dec 2026): donkerblauw, logo, 1 groot geel woord of
+    getal, max. 2 korte witte regels, en onderin een echt beeld uit de opname (niet uitgeknipt).
+    video = liggende opname 1280x720, midden = x van het gezicht daarin. Kies een moment met open ogen, blik in de camera.
+    omslag_roel('omslag.jpg', 'ruw.mp4', 10.4, '2027', ['Dit moet je', 'gewoon doen'])"""
+    from PIL import ImageEnhance, ImageFilter
+    f = Path(tempfile.mkdtemp()) / 'p.png'
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(moment), '-i', str(video), '-frames:v', '1', '-vf', 'scale=1280:720', str(f)], check=True)
+    c = Image.new('RGBA', (W, H), (6, 16, 38, 255))
+    p = ImageEnhance.Contrast(ImageEnhance.Brightness(Image.open(f).convert('RGB')).enhance(1.08)).enhance(1.08)
+    p = p.resize((int(1280 * schaal), int(720 * schaal)), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 70, 2)).convert('RGBA')
+    m = Image.new('L', p.size, 255); d = ImageDraw.Draw(m)
+    for i in range(330): d.line([(0, i), (p.width, i)], fill=int(255 * (i / 330) ** 1.4))
+    p.putalpha(m); v = Image.new('RGBA', c.size, (0, 0, 0, 0)); v.paste(p, (int(W / 2 - midden * schaal), H - p.height + 45)); c.alpha_composite(v)
+    lg = logo_wit(); lg = lg.resize((360, int(lg.height * 360 / lg.width)), Image.LANCZOS); c.alpha_composite(lg, ((W - 360) // 2, 275))
+    d = ImageDraw.Draw(c)
+    for s in range(340, 120, -10):
+        if d.textlength(groot, font=_f(700, s)) <= 940: break
+    d.text((W / 2, 375 + (340 - s) // 2), groot, font=_f(700, s), fill=(255, 214, 51), anchor='mt')
+    for i, r in enumerate(regels[:2]):
+        g = next(g for g in range(108, 40, -4) if d.textlength(r, font=_f(700, g)) <= 940)
+        d.text((W / 2, 670 + i * 110), r, font=_f(700, g), fill=WIT, anchor='mt')
+    c.convert('RGB').save(uit, quality=91)
+
+
 def plak_achteraan(video, beeld, uit, duur=0.2):
     """Zet de omslag als laatste beelden in de video. Geeft de seconde terug voor thumbnail_at_seconds."""
     lengte = float(subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=duration', '-of', 'csv=p=0', str(video)],
