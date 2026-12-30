@@ -58,7 +58,15 @@
     "storing internetbankieren"
   ],
   "image_query": "cash euro wallet",
-  "image": null,
+  "image": {
+    "id": 1005477,
+    "file": "storing-bank-wat-te-doen.jpg",
+    "alt": "Storing bij je bank: wat moet je doen en hoeveel contant geld heb je nodig?",
+    "credit": "moerschy",
+    "credit_url": "https://pixabay.com/users/moerschy-127417/",
+    "page_url": "https://pixabay.com/photos/money-banknotes-euro-banknote-1005477/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
