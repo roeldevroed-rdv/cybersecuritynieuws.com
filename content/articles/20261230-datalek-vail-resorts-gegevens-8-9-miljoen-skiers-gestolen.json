@@ -1,0 +1,68 @@
+{
+  "id": "20261230-datalek-vail-resorts-gegevens-8-9-miljoen-skiers-gestolen",
+  "slug": "datalek-vail-resorts-gegevens-8-9-miljoen-skiers-gestolen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalek Vail Resorts: gegevens van 8,9 miljoen wintersporters gestolen",
+  "tldr": "Bij Vail Resorts, beheerder van skigebieden in onder meer Zwitserland, de VS en Canada, zijn gegevens van 8,9 miljoen klanten gestolen en online gezet. Het gaat om namen, adressen, telefoonnummers, geboortedatums en een deel van de creditcardgegevens.",
+  "meta_description": "Bij skigigant Vail Resorts zijn gegevens van 8,9 miljoen klanten gestolen en online gezet. Zo check je of jij erbij zit en waar je nu op moet letten.",
+  "body": "Ben je weleens gaan skiën in een gebied van Vail Resorts? Dan kunnen je gegevens op straat liggen. Criminelen hebben de gegevens van **8,9 miljoen klanten** gestolen en op hun eigen website gezet, [meldt Security.NL](https://www.security.nl/posting/968067/Datalek+skigigant+Vail+Resorts+raakt+gegevens+van+8%2C9+miljoen+klanten).\n\nVail Resorts is een van de grootste beheerders van skigebieden ter wereld. Het bedrijf is actief in de Verenigde Staten, Canada en Australië, en ook in Zwitserland.\n\n## Welke gegevens zijn gelekt?\n\nHet gaat om:\n\n- namen, e-mailadressen, telefoonnummers en adressen;\n- geboortedatums en geslacht;\n- een deel van de creditcardgegevens;\n- antwoorden op enquêtes, en bij een onbekend aantal klanten een geschatte inkomenscategorie.\n\nDe aanval is opgeëist door een ransomwaregroep die zich Inception noemt. De groep zegt 270 gigabyte aan gegevens te hebben buitgemaakt.\n\n## Hoe weet je of jouw gegevens erbij zitten?\n\nDe gelekte e-mailadressen zijn toegevoegd aan [Have I Been Pwned](https://haveibeenpwned.com/Breach/Vail). Op die gratis site vul je je e-mailadres in en zie je in welke bekende datalekken het voorkomt. Van de gestolen adressen stond 78 procent daar al in door een eerder lek. In onze gids lees je [hoe je zo'n controle doet](/artikel/wachtwoord-gelekt-checken/) en wat je daarna moet doen.\n\n## Waar moet je op letten?\n\nMet deze gegevens kunnen oplichters heel gerichte berichten sturen. Denk aan een mail over je skipas, een terugbetaling of een probleem met je boeking, met je eigen naam en adres erin. Dat zulke gegevens kloppen, bewijst dus niet dat een bericht echt is.\n\nKlik niet op de link, maar ga zelf naar de website van het skigebied of naar je account. Controleer ook je creditcardafschriften: er is maar een deel van de kaartgegevens gelekt, maar oplichters kunnen proberen de rest bij je los te krijgen. Lees ook wat je kunt doen [als je gegevens zijn gelekt](/artikel/datalek-wat-nu/).",
+  "actions": [
+    "Controleer je e-mailadres op Have I Been Pwned.",
+    "Klik niet op links in berichten over je skipas, boeking of een terugbetaling.",
+    "Houd je creditcardafschriften in de gaten en meld onbekende afschrijvingen bij je bank.",
+    "Geef nooit je volledige kaartnummer of beveiligingscode door na een telefoontje of mail."
+  ],
+  "faq": [
+    {
+      "q": "Moet ik mijn creditcard blokkeren?",
+      "a": "Er zijn gedeeltelijke creditcardgegevens gelekt, geen volledige. Blokkeren is daarom niet direct nodig. Zie je een onbekende afschrijving, neem dan meteen contact op met je bank of kaartuitgever."
+    },
+    {
+      "q": "Zijn er wachtwoorden gestolen?",
+      "a": "Wachtwoorden staan niet in de lijst met gelekte gegevens die nu bekend is. Gebruik je hetzelfde wachtwoord op meerdere sites, verander dat dan toch."
+    },
+    {
+      "q": "Zijn ook Nederlandse en Belgische skiërs getroffen?",
+      "a": "Dat is niet apart bekendgemaakt. Vail Resorts is ook actief in Zwitserland, dus het kan. Controleer je e-mailadres om het zeker te weten."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "Vail Resorts",
+    "datalek",
+    "wintersport",
+    "Have I Been Pwned",
+    "Inception"
+  ],
+  "image_query": "ski lift snow mountain",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Datalek skigigant Vail Resorts raakt gegevens van 8,9 miljoen klanten",
+      "url": "https://www.security.nl/posting/968067/Datalek+skigigant+Vail+Resorts+raakt+gegevens+van+8%2C9+miljoen+klanten"
+    },
+    {
+      "name": "Have I Been Pwned",
+      "title": "Vail Resorts",
+      "url": "https://haveibeenpwned.com/Breach/Vail"
+    }
+  ],
+  "published": "2026-12-30T18:25:07+00:00",
+  "model": "redactie"
+}

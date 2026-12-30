@@ -1,0 +1,69 @@
+{
+  "id": "20261230-nepmails-princess-cruises-echte-boekingsgegevens",
+  "slug": "nepmails-princess-cruises-echte-boekingsgegevens",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Nepmails Princess Cruises bevatten echte boekingsgegevens van reizigers",
+  "tldr": "Klanten van Princess Cruises krijgen nepmails waarin hun echte naam, boekingsnummer en hut staan. Ze moeten zogenaamd snel betalen, anders vervalt de reis. Hoe de oplichters aan de gegevens komen, is nog niet bekend.",
+  "meta_description": "Klanten van Princess Cruises krijgen nepmails met hun echte boekingsnummer en hut. Zo werkt de truc en zo herken je een nep-betaalverzoek na een boeking.",
+  "body": "Reizigers die een cruise hebben geboekt bij Princess Cruises krijgen sinds 27 december nepmails waarin hun **echte boekingsgegevens** staan. In de mail staat dat er nog een bedrag openstaat. Wie niet voor 29 december betaalt, zou zijn reis kwijt zijn, [schrijft CruiseMapper](https://www.cruisemapper.com/news/17112-princess-cruises-warns-guests-over-fraudulent-payment-emails).\n\nDe rederij heeft reizigers laten weten dat ze de mails moeten negeren en niets hoeven te doen.\n\n## Waarom zijn deze nepmails zo geloofwaardig?\n\nVolgens [Cruise Hive](https://www.cruisehive.com/princess-cruises-payment-emails-raise-data-breach-concerns/229010) en andere berichten staan er details in die een gewone oplichter niet kan weten:\n\n- je volledige naam en je boekingsnummer;\n- de naam van het schip en de vertrekdatum;\n- je hut en het bedrag dat je al hebt betaald.\n\nDe link gaat niet naar Princess Cruises, maar naar een nagemaakte site. Dat adres werd volgens [MalwareTips](https://malwaretips.com/blogs/princess-cruises-payment-incomplete-email-scam/) pas op 27 december geregistreerd, dezelfde dag waarop de mails begonnen.\n\n## Is Princess Cruises gehackt?\n\nDat is niet bevestigd. Het bedrijf heeft niet gezegd hoe de oplichters aan de gegevens komen. Moederbedrijf Carnival meldde in mei wel een groot datalek, maar of er een verband is, weten we niet.\n\n## Hoe herken je zo'n nep-betaalverzoek?\n\nDeze truc zien we vaker: ook bij [hotels en vakantieboekingen](/artikel/datalek-hotelsoftware-lighthouse-gasten-krijgen-nep-betaalverzoeken/) kregen reizigers nepberichten met kloppende gegevens. Dat je naam en boekingsnummer kloppen, zegt dus niets.\n\nLet op **haast**: moet je binnen een of twee dagen betalen, dan is dat een waarschuwing. Kijk daarna naar het **webadres**. Open de link niet, maar ga zelf naar de site of app waar je hebt geboekt, en kijk daar of er echt iets openstaat. Twijfel je nog, bel dan het reisbureau via het nummer op je eigen boekingsbevestiging.\n\nMeer voorbeelden vind je in onze gids over [phishing](/artikel/wat-is-phishing/).",
+  "actions": [
+    "Betaal nooit via een link in een onverwachte mail over je reis.",
+    "Log zelf in op de website of app waar je hebt geboekt en controleer of er iets openstaat.",
+    "Bel bij twijfel je reisbureau via het nummer op je boekingsbevestiging.",
+    "Heb je al betaald of kaartgegevens ingevuld? Bel meteen je bank."
+  ],
+  "faq": [
+    {
+      "q": "Hoe komen oplichters aan mijn boekingsgegevens?",
+      "a": "Vaak via een datalek bij een reisbedrijf, hotel of leverancier. In het geval van Princess Cruises is de oorzaak nog niet bekend."
+    },
+    {
+      "q": "Wat moet ik doen als ik heb betaald via zo'n link?",
+      "a": "Bel direct je bank of creditcardmaatschappij, zodat de betaling of kaart kan worden geblokkeerd. Doe daarna aangifte bij de politie."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "Princess Cruises",
+    "nepmail",
+    "phishing",
+    "boeking",
+    "cruise"
+  ],
+  "image_query": "cruise ship sea",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "CruiseMapper",
+      "title": "Princess Cruises warns guests over fraudulent payment emails containing booking details",
+      "url": "https://www.cruisemapper.com/news/17112-princess-cruises-warns-guests-over-fraudulent-payment-emails"
+    },
+    {
+      "name": "Cruise Hive",
+      "title": "Princess Cruises Payment Emails Raise Data Breach Concerns",
+      "url": "https://www.cruisehive.com/princess-cruises-payment-emails-raise-data-breach-concerns/229010"
+    },
+    {
+      "name": "MalwareTips",
+      "title": "Princess Cruises payment incomplete email scam",
+      "url": "https://malwaretips.com/blogs/princess-cruises-payment-incomplete-email-scam/"
+    }
+  ],
+  "published": "2026-12-30T18:25:07+00:00",
+  "model": "redactie"
+}
