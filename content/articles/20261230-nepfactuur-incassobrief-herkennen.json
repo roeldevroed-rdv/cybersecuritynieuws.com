@@ -59,7 +59,15 @@
     "incassobrief controleren"
   ],
   "image_query": "invoice letter bills",
-  "image": null,
+  "image": {
+    "id": 4896425,
+    "file": "nepfactuur-incassobrief-herkennen.jpg",
+    "alt": "Nepfactuur of valse aanmaning van een incassobureau? Zo herken je het",
+    "credit": "Tumisu",
+    "credit_url": "https://pixabay.com/users/Tumisu-148124/",
+    "page_url": "https://pixabay.com/photos/final-notice-warning-debt-pay-4896425/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
