@@ -1,0 +1,71 @@
+{
+  "id": "20261230-ansible-galaxy-gehackt-controleer-collections-sinds-7-december",
+  "slug": "ansible-galaxy-gehackt-controleer-collections-sinds-7-december",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Ansible Galaxy gehackt: controleer alle collections sinds 7 december",
+  "tldr": "Red Hat heeft Ansible Galaxy offline gehaald na een hack. Volgens Lava Security kwamen aanvallers op 7 december binnen via een onbekend lek en kregen ze onder meer 62 GitHub-tokens en beheerdersgegevens in handen. Controleer collections die je sindsdien hebt gedownload en vervang je tokens.",
+  "meta_description": "Ansible Galaxy is gehackt en offline. Aanvallers kregen GitHub-tokens in handen. Controleer alle collections die je sinds 7 december hebt opgehaald.",
+  "body": "Red Hat heeft Ansible Galaxy offline gehaald nadat aanvallers waren binnengedrongen in de productieomgeving. Wie sinds 7 december code van het platform heeft gedownload, moet controleren of die code niet is aangepast. Dat meldt [Security.NL](https://www.security.nl/posting/967838/Red+Hat+haalt+Ansible+Galaxy+offline+wegens+security-incident) op basis van beveiligingsbedrijf Lava Security, dat de aanval ontdekte.\n\nAnsible is software waarmee beheerders servers, netwerkapparatuur en applicaties automatisch instellen. Ansible Galaxy is de plek waar gebruikers kant-en-klare code daarvoor delen, in pakketten die 'collections' heten. Het is te vergelijken met npm voor JavaScript.\n\n## Wat is er gestolen?\n\nDe aanvallers gebruikten volgens Lava Security een lek dat nog niet bekend was. Ze uploadden zes kwaadaardige collections en kregen zo toegang tot:\n\n- 31 API-tokens van Ansible Galaxy;\n- 62 GitHub-tokens van gebruikers;\n- het wachtwoord van de productiedatabase;\n- een sleutelpaar voor de cloudomgeving bij Amazon (AWS);\n- wachtwoordhashes van vier beheerders.\n\nLava Security ontdekte de aanval op 26 december en waarschuwde Red Hat, dat het platform dezelfde dag offline haalde. De aanvallers hadden toen al bijna drie weken toegang kunnen hebben. Het onderzoek van Red Hat loopt nog. Wanneer het platform terugkomt, is niet bekend.\n\n## Is er code van anderen aangepast?\n\nDat is niet bekend. Met gestolen tokens zouden aanvallers in theorie kwaadaardige code kunnen toevoegen aan bestaande pakketten of aan GitHub-projecten van gebruikers. Er is niet gemeld dat dit is gebeurd. Omdat Ansible vaak met hoge rechten op servers draait, kunnen de gevolgen van zo'n aanpassing groot zijn. Daarom luidt het advies om alles wat sinds 7 december is opgehaald te controleren.\n\nAanvallen op plekken waar ontwikkelaars code delen komen vaker voor. Eerder deze maand gebruikten criminelen [bugmeldingen op GitHub](/artikel/nep-oplossingen-onder-bugmeldingen-op-github-installeren-malware/) om malware te verspreiden. Ook bij [HashiCorp](/artikel/hashicorp-gehackt-via-github-sleutels-voor-ondertekenen-van-terraform-en-vault-gestolen/), maker van vergelijkbare beheersoftware, werden sleutels buitgemaakt.",
+  "actions": [
+    "Maak een lijst van alle collections die sinds 7 december zijn gedownload of bijgewerkt.",
+    "Vergelijk ze met een versie van voor die datum of met de broncode van de maker.",
+    "Trek de toegang van Ansible Galaxy tot je GitHub-account in en vervang je tokens.",
+    "Zet automatische downloads van Galaxy in je systemen voorlopig uit.",
+    "Controleer je GitHub-projecten op wijzigingen die je niet herkent."
+  ],
+  "faq": [
+    {
+      "q": "Wat is Ansible Galaxy?",
+      "a": "Een platform waar beheerders kant-en-klare code delen om servers, netwerken en applicaties automatisch in te stellen."
+    },
+    {
+      "q": "Is Ansible zelf ook gehackt?",
+      "a": "De bekende informatie gaat over het platform Ansible Galaxy. Het onderzoek van Red Hat loopt nog."
+    },
+    {
+      "q": "Wanneer is Ansible Galaxy weer online?",
+      "a": "Dat is niet bekendgemaakt."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": [
+      "Open source",
+      "Linux",
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Ansible Galaxy gehackt",
+    "Red Hat hack",
+    "Ansible collections controleren",
+    "GitHub-tokens gestolen",
+    "supply chain aanval"
+  ],
+  "image_query": "server rack cables",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": true,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Red Hat haalt Ansible Galaxy offline wegens security-incident",
+      "url": "https://www.security.nl/posting/967838/Red+Hat+haalt+Ansible+Galaxy+offline+wegens+security-incident"
+    }
+  ],
+  "published": "2026-12-30T14:26:52+00:00",
+  "model": "redactie"
+}

@@ -6,7 +6,7 @@
   "title": "W3C gehackt via eigen HTML-validator: alle accountwachtwoorden gereset",
   "tldr": "Het W3C, de organisatie achter webstandaarden zoals HTML en CSS, is gehackt via een kritiek lek in zijn eigen HTML-validator. De aanvaller had 32 uur toegang en kan wachtwoordhashes, ledengegevens, e-mails van medewerkers en broncode hebben ingezien. W3C heeft alle accountwachtwoorden gereset; de gepubliceerde standaarden zijn niet aangepast.",
   "meta_description": "W3C gehackt via een lek in de eigen HTML-validator: wachtwoordhashes, ledengegevens en e-mails mogelijk ingezien. Alle wachtwoorden zijn gereset. Wat je moet doen.",
-  "body": "Het World Wide Web Consortium (W3C), de organisatie die webstandaarden zoals HTML, CSS en WebAuthn ontwikkelt, is gehackt. Dat meldt [BleepingComputer](https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/) op basis van een verklaring van W3C. De aanvaller kwam op 19 december binnen via een kritiek lek in de Nu HTML Checker, de software achter de bekende HTML-validatiedienst van W3C.\n\n## Wat heeft de aanvaller kunnen inzien?\n\nVolgens W3C had de aanvaller ongeveer 32 uur toegang. Met buitgemaakte SSH-sleutels en wachtwoorden kwam hij via back-up- en configuratiesystemen verder in het netwerk. Mogelijk zijn ingezien:\n\n- wachtwoordhashes van W3C-accounts;\n- interne databases met gegevens van leden en deelnemers;\n- e-mails van medewerkers en bestuursleden;\n- interne documenten en supporttickets;\n- broncode, systeemconfiguraties en inloggegevens voor interne communicatie.\n\nDe aanvaller doorzocht de gestolen mail op woorden over betalingen, bankzaken en crypto. Volgens W3C wijst dat op een financieel motief. De gepubliceerde standaarden zijn volgens W3C niet aangepast.\n\n## Wat heeft W3C gedaan?\n\nW3C ontdekte de inbraak op 20 december na een melding over een onbekend toegangstoken en sloot de aanvaller dezelfde dag af. Alle accountwachtwoorden zijn gereset, gelekte SSH-sleutels, tokens en sessies zijn ingetrokken en getroffen servers worden opnieuw opgebouwd. Het misbruikte lek heeft nog geen CVE-nummer.\n\nOmdat de aanvaller zocht naar facturen en betalingen, is extra alertheid op nepfacturen en betaalverzoeken die over W3C lijken te gaan verstandig. Lees in onze gids hoe je [phishing herkent](/artikel/wat-is-phishing/) en [of je wachtwoord gelekt is](/artikel/wachtwoord-gelekt-checken/).",
+  "body": "Het World Wide Web Consortium (W3C), de organisatie die webstandaarden zoals HTML, CSS en WebAuthn ontwikkelt, is gehackt. Dat meldt [BleepingComputer](https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/) op basis van een verklaring van W3C. De aanvaller kwam op 19 december binnen via een kritiek lek in de Nu HTML Checker, de software achter de bekende HTML-validatiedienst van W3C.\n\n## Wat heeft de aanvaller kunnen inzien?\n\nVolgens W3C had de aanvaller ongeveer 32 uur toegang. Met buitgemaakte SSH-sleutels en wachtwoorden kwam hij via back-up- en configuratiesystemen verder in het netwerk. Mogelijk zijn ingezien:\n\n- wachtwoordhashes van W3C-accounts;\n- interne databases met gegevens van leden en deelnemers;\n- e-mails van medewerkers en bestuursleden;\n- interne documenten en supporttickets;\n- broncode, systeemconfiguraties en inloggegevens voor interne communicatie.\n\nDe aanvaller doorzocht de gestolen mail op woorden over betalingen, bankzaken en crypto. Volgens W3C wijst dat op een financieel motief. De gepubliceerde standaarden zijn volgens W3C niet aangepast.\n\n## Wat heeft W3C gedaan?\n\nW3C ontdekte de inbraak op 20 december na een melding over een onbekend toegangstoken en sloot de aanvaller dezelfde dag af. Alle accountwachtwoorden zijn gereset, gelekte SSH-sleutels, tokens en sessies zijn ingetrokken en getroffen servers worden opnieuw opgebouwd. Een lek in Nu.Validator, de software achter de checker, staat sinds 29 december als CVE-2026-161211 op de [CISA-lijst van actief misbruikte lekken](https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog).\n\nOmdat de aanvaller zocht naar facturen en betalingen, is extra alertheid op nepfacturen en betaalverzoeken die over W3C lijken te gaan verstandig. Lees in onze gids hoe je [phishing herkent](/artikel/wat-is-phishing/) en [of je wachtwoord gelekt is](/artikel/wachtwoord-gelekt-checken/).",
   "actions": [
     "Heb je een W3C-account? Stel een nieuw wachtwoord in via de resetmail van W3C.",
     "Gebruik je datzelfde wachtwoord elders? Wijzig het daar ook.",
@@ -61,15 +61,24 @@
   "zero_day": true,
   "patch_available": false,
   "exploited": false,
-  "cves": [],
+  "cves": [
+    "CVE-2026-161211"
+  ],
   "kev": [],
   "sources": [
     {
       "name": "BleepingComputer",
       "title": "W3C resets all account passwords after hackers breach its systems",
       "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
+    },
+    {
+      "name": "CISA",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
     }
   ],
   "published": "2026-12-23T20:24:26+00:00",
-  "model": "redactie"
+  "model": "redactie",
+  "updated": "2026-12-30T14:40:00+00:00",
+  "update_note": "30 december: CISA heeft een lek in Nu.Validator (CVE-2026-161211) op de lijst van actief misbruikte lekken gezet. Draai je zelf een checker, werk die dan bij."
 }

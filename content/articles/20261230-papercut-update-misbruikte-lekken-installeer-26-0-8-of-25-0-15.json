@@ -1,0 +1,79 @@
+{
+  "id": "20261230-papercut-update-misbruikte-lekken-installeer-26-0-8-of-25-0-15",
+  "slug": "papercut-update-misbruikte-lekken-installeer-26-0-8-of-25-0-15",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "PaperCut dicht misbruikte lekken: installeer nu versie 26.0.8 of 25.0.15",
+  "tldr": "PaperCut heeft updates uitgebracht voor zeven lekken in printsoftware NG en MF. Aanvallers combineerden er vier om servers over te nemen. Twee lekken krijgen een score van 9,2 en zijn zonder in te loggen te misbruiken. Beheerders moeten direct updaten naar 26.0.8 of 25.0.15.",
+  "meta_description": "PaperCut brengt versie 26.0.8 en 25.0.15 uit voor zeven lekken in NG en MF. Vier zijn gecombineerd misbruikt bij aanvallen. Dit moet je als beheerder nu doen.",
+  "body": "PaperCut heeft beveiligingsupdates uitgebracht voor de lekken in PaperCut NG en MF die bij gerichte aanvallen zijn misbruikt. Beheerders moeten zo snel mogelijk versie 26.0.8 of 25.0.15 installeren. Dat adviseert ook het [Nationaal Cyber Security Centrum (NCSC)](https://advisories.ncsc.nl/advisory?id=NCSC-2026-0601). Vorige week [waarschuwde PaperCut al voor de aanvallen](/artikel/papercut-waarschuwt-voor-misbruikte-lekken-in-printservers-haal-ng-en-mf-van-internet/), maar toen was er nog geen oplossing.\n\n## Welke lekken zijn er gedicht?\n\nHet gaat om zeven kwetsbaarheden. Drie daarvan zijn volgens PaperCut op afstand te misbruiken zonder in te loggen. De twee zwaarste hebben een CVSS-score van 9,2:\n\n- **CVE-2026-160619** zit in een koppeling met apparaten in PaperCut MF. Een aanvaller kan hiermee code uitvoeren en de server overnemen, als hij eerst een bestand op een gevoelige plek kan plaatsen.\n- **CVE-2026-160620** zit in de manier waarop PaperCut NG en MF toegangsrechten bepalen. De software kijkt naar een vereenvoudigde vorm van de gebruikersnaam in plaats van naar het ingelogde account. Wie een naam registreert die na die bewerking gelijk is aan die van een beheerder, kan diens rechten krijgen.\n\nDat laatste lek zorgt voor verbazing onder onderzoekers, meldt [Security.NL](https://www.security.nl/posting/967986/PaperCut-lek+baart+opzien%3A+%27Gebruikersnaam+bepaalt+toegangsrechten%27). PaperCut had eerder gesproken van ingewikkelde aanvallen die met AI waren gemaakt. Volgens beveiligingsonderzoeker Kevin Beaumont past de beschrijving van dit lek daar niet bij.\n\n## Worden de lekken misbruikt?\n\nJa. PaperCut meldt een klein aantal gerichte aanvallen op servers die vanaf internet bereikbaar waren. Daarbij zijn vier lekken gecombineerd om code op de server uit te voeren. Welke vier dat zijn, heeft het bedrijf niet bekendgemaakt.\n\n## Welke versies zijn kwetsbaar?\n\nAlle versies op Windows, Linux en macOS tot en met 26.0.7 en 25.0.14 zijn kwetsbaar, net als versie 24 en ouder. Voor versie 24 en ouder had PaperCut al laten weten dat er geen oplossing komt. Daarvoor is dus een upgrade nodig.\n\nEen update haalt een aanvaller die al binnen is niet weg. Controleer daarom ook op sporen van een inbraak, zeker als de server de afgelopen weken vanaf internet bereikbaar was. Printservers zijn in het verleden vaker gebruikt als ingang voor [ransomware](/artikel/wat-is-ransomware/).",
+  "actions": [
+    "Installeer direct PaperCut NG of MF 26.0.8 of 25.0.15.",
+    "Gebruik je versie 24 of ouder? Stap over op een ondersteunde versie.",
+    "Houd de server afgesloten van internet tot de update is geïnstalleerd.",
+    "Controleer op onbekende beheerders, vreemde gebruikersnamen en gewijzigde rechten.",
+    "Zie je sporen van een inbraak? Bouw de server opnieuw op vanuit een schone back-up."
+  ],
+  "faq": [
+    {
+      "q": "Welke versie van PaperCut is veilig?",
+      "a": "Versie 26.0.8 en versie 25.0.15 bevatten de oplossingen voor de zeven lekken."
+    },
+    {
+      "q": "Komt er een update voor PaperCut versie 24?",
+      "a": "Nee, voor versie 24 en ouder komt geen oplossing. Je moet overstappen op een nieuwere versie."
+    },
+    {
+      "q": "Is updaten genoeg?",
+      "a": "Niet als een aanvaller al binnen is. Controleer de server daarom ook op onbekende accounts en andere sporen van een inbraak."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [
+      "Wereld"
+    ],
+    "doelgroep": [
+      "IT-beheerders",
+      "MKB",
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Onderwijs",
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "PaperCut update",
+    "CVE-2026-160620",
+    "CVE-2026-160619",
+    "PaperCut 26.0.8",
+    "PaperCut lek"
+  ],
+  "image_query": "office printer",
+  "image": null,
+  "severity": "kritiek",
+  "zero_day": true,
+  "patch_available": true,
+  "exploited": true,
+  "cves": [
+    "CVE-2026-160619",
+    "CVE-2026-160620"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NCSC",
+      "title": "Kwetsbaarheden verholpen in PaperCut MF/NG door PaperCut",
+      "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0601"
+    },
+    {
+      "name": "Security.NL",
+      "title": "PaperCut-lek baart opzien: 'Gebruikersnaam bepaalt toegangsrechten'",
+      "url": "https://www.security.nl/posting/967986/PaperCut-lek+baart+opzien%3A+%27Gebruikersnaam+bepaalt+toegangsrechten%27"
+    }
+  ],
+  "published": "2026-12-30T14:26:52+00:00",
+  "model": "redactie"
+}

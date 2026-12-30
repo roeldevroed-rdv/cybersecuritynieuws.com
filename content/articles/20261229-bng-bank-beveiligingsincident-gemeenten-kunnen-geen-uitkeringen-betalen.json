@@ -84,6 +84,11 @@
       "name": "Security.NL",
       "title": "Gemeenten kunnen door security-incident bij BNG geen uitkeringen uitbetalen",
       "url": "https://www.security.nl/posting/967747/Gemeenten+kunnen+door+security-incident+bij+BNG+geen+uitkeringen+uitbetalen"
+    },
+    {
+      "name": "Security.NL",
+      "title": "BNG kan door security-incident ook vandaag geen uitkeringen uitbetalen",
+      "url": "https://www.security.nl/posting/967982/BNG+kan+door+security-incident+ook+vandaag+geen+uitkeringen+uitbetalen"
     }
   ],
   "published": "2026-12-29T06:24:58+00:00",
@@ -93,6 +98,6 @@
   "linkedin_tekst": "Door een beveiligingsincident bij BNG Bank kunnen gemeenten tijdelijk geen uitkeringen of leefgeld uitbetalen.\n\nDe bank verzorgt het betalingsverkeer van veel gemeenten, zorginstellingen en woningcorporaties en heeft uit voorzorg systemen uitgezet. Onder meer Oss en Raalte melden vertraagde betalingen. Of er sprake was van ongeautoriseerde toegang, wordt nog onderzocht.\n\nAlle details:",
   "linkedin": true,
   "instagram": true,
-  "updated": "2026-12-29T14:45:00+00:00",
-  "update_note": "29 december: Mijn BNG blijft vandaag onbeschikbaar; wanneer de dienstverlening hersteld is, is nog niet bekend. Het NCSC onderzoekt of de incidenten bij meerdere banken samenhangen."
+  "updated": "2026-12-30T14:40:00+00:00",
+  "update_note": "30 december: gemeenten kunnen ook vandaag geen uitkeringen en leefgeld betalen via BNG. De bank test het herstel met afzonderlijke klanten."
 }
