@@ -45,29 +45,47 @@ def omslag(uit, label, kop, accent='', persoon=None, moment=1.0, groot=None, waa
     im.convert('RGB').save(uit, quality=90)
 
 
-def omslag_roel(uit, video, moment, groot, regels, midden=590, schaal=1.62):
-    """Vast ontwerp voor eigen video's van Roel (eigenaar 30 dec 2026): donkerblauw, logo, 1 groot geel woord of
-    getal, max. 2 korte witte regels, en onderin een echt beeld uit de opname (niet uitgeknipt).
-    video = liggende opname 1280x720, midden = x van het gezicht daarin. Kies een moment met open ogen, blik in de camera.
-    omslag_roel('omslag.jpg', 'ruw.mp4', 10.4, '2027', ['Dit moet je', 'gewoon doen'])"""
+def _masker(beeld):
+    """Uitknippen met twee gratis modellen (rembg-releases, eenmalig gedownload naar ~/.cache): isnet voor hoofd en haar,
+    human_seg alleen rechtsonder voor de mouw (die pakt elders ook de autostoel mee)."""
+    import urllib.request
+    import cv2, numpy as np, onnxruntime as ort
+    cache = Path.home() / '.cache' / 'rembg'; cache.mkdir(parents=True, exist_ok=True)
+    rgb = cv2.cvtColor(beeld, cv2.COLOR_BGR2RGB); h, w = rgb.shape[:2]; r = []
+    for naam, s, m, d in (('isnet-general-use', 1024, .5, 1.), ('u2net_human_seg', 320, np.array([.485, .456, .406]), np.array([.229, .224, .225]))):
+        f = cache / f'{naam}.onnx'
+        if not f.exists():
+            tmp = f.with_suffix('.deel'); urllib.request.urlretrieve(f'https://github.com/danielgatis/rembg/releases/download/v0.0.0/{naam}.onnx', tmp); tmp.rename(f)
+        k = ort.InferenceSession(str(f), providers=['CPUExecutionProvider'])
+        x = ((cv2.resize(rgb, (s, s), interpolation=cv2.INTER_AREA).astype(np.float32) / 255 - m) / d).transpose(2, 0, 1)[None].astype(np.float32)
+        y = k.run(None, {k.get_inputs()[0].name: x})[0][0, 0]; y = (y - y.min()) / (y.max() - y.min())
+        r.append(cv2.resize(y, (w, h), interpolation=cv2.INTER_CUBIC).clip(0, 1))
+    m = np.clip((r[0] - .5) / .4, 0, 1); z = np.zeros_like(m); z[int(h * .625):, int(w * .54):] = 1
+    m = np.maximum(m, z * np.clip((r[1] - .5) / .4, 0, 1))
+    n, l, st, _ = cv2.connectedComponentsWithStats((m > .4).astype(np.uint8))
+    m = np.where(cv2.dilate((l == 1 + np.argmax(st[1:, 4])).astype(np.uint8), np.ones((5, 5))) > 0, m, 0)
+    m = cv2.GaussianBlur(cv2.erode(m.astype(np.float32), np.ones((3, 3))), (0, 0), 1.1)
+    return Image.fromarray((m * 255).clip(0, 255).astype(np.uint8))
+
+
+def omslag_roel(uit, video, moment, label, kop, accent):
+    """Vaste omslag voor eigen video's van Roel (eigenaar 30 dec 2026): zelfde blauwe stijl als omslag(), met Roel
+    uitgeknipt. moment = seconde in de liggende opname: ogen open, blik recht in de camera; laat Roel uit 3 momenten kiezen en controleer de randen (een paar honderdsten eerder of later scheelt soms).
+    omslag_roel('omslag.jpg', 'ruw.mp4', 34.17, 'Goed voornemen', 'Bescherm je', 'data in 2027.')"""
+    import cv2
     from PIL import ImageEnhance, ImageFilter
     f = Path(tempfile.mkdtemp()) / 'p.png'
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(moment), '-i', str(video), '-frames:v', '1', '-vf', 'scale=1280:720', str(f)], check=True)
-    c = Image.new('RGBA', (W, H), (6, 16, 38, 255))
-    p = ImageEnhance.Contrast(ImageEnhance.Brightness(Image.open(f).convert('RGB')).enhance(1.08)).enhance(1.08)
-    p = p.resize((int(1280 * schaal), int(720 * schaal)), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 70, 2)).convert('RGBA')
-    m = Image.new('L', p.size, 255); d = ImageDraw.Draw(m)
-    for i in range(330): d.line([(0, i), (p.width, i)], fill=int(255 * (i / 330) ** 1.4))
-    p.putalpha(m); v = Image.new('RGBA', c.size, (0, 0, 0, 0)); v.paste(p, (int(W / 2 - midden * schaal), H - p.height + 45)); c.alpha_composite(v)
-    lg = logo_wit(); lg = lg.resize((360, int(lg.height * 360 / lg.width)), Image.LANCZOS); c.alpha_composite(lg, ((W - 360) // 2, 275))
-    d = ImageDraw.Draw(c)
-    for s in range(340, 120, -10):
-        if d.textlength(groot, font=_f(700, s)) <= 940: break
-    d.text((W / 2, 375 + (340 - s) // 2), groot, font=_f(700, s), fill=(255, 214, 51), anchor='mt')
-    for i, r in enumerate(regels[:2]):
-        g = next(g for g in range(108, 40, -4) if d.textlength(r, font=_f(700, g)) <= 940)
-        d.text((W / 2, 670 + i * 110), r, font=_f(700, g), fill=WIT, anchor='mt')
-    c.convert('RGB').save(uit, quality=91)
+    b = cv2.imread(str(f))
+    g = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_frontalface_default.xml').detectMultiScale(cv2.cvtColor(b, cv2.COLOR_BGR2GRAY), 1.1, 5, minSize=(170, 170))
+    if not len(g): raise SystemExit('Geen gezicht gevonden: kies een ander moment.')
+    x, _, w, _ = max(g, key=lambda q: q[2]); k = max(1.45, min(480 / w, 1.95))
+    omslag(f, label, kop, accent); c = Image.open(f).convert('RGBA')
+    p = ImageEnhance.Contrast(ImageEnhance.Brightness(Image.fromarray(cv2.cvtColor(b, cv2.COLOR_BGR2RGB))).enhance(1.08)).enhance(1.08).convert('RGBA')
+    p.putalpha(_masker(b)); p = p.resize((int(1280 * k), int(720 * k)), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 60, 2))
+    v = Image.new('RGBA', c.size, (0, 0, 0, 0)); v.paste(p, (int(W / 2 - (x + w / 2) * k), H - p.height + 20))
+    gl = Image.new('RGBA', c.size, WIT[:3] + (0,)); gl.putalpha(v.split()[3].point(lambda q: int(q * .7)).filter(ImageFilter.GaussianBlur(26)))
+    c.alpha_composite(gl); c.alpha_composite(v); c.convert('RGB').save(uit, quality=91)
 
 
 def plak_achteraan(video, beeld, uit, duur=0.2):
