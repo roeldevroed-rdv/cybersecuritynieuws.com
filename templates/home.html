@@ -134,6 +134,33 @@
     </aside>
   </div>
 
+  {% if videos %}
+  <section class="home-extra" aria-labelledby="vid-h">
+    <div class="section-head">
+      <h2 id="vid-h">Video's: in een halve minuut bijgepraat</h2>
+    </div>
+    <ul class="videos">
+      {% for v in videos %}
+      <li class="video">
+        <a class="video__cover" href="{{ v.instagram or v.tiktok }}" target="_blank" rel="noopener" aria-label="Bekijk de video: {{ v.titel }} (opent in nieuw tabblad)">
+          <img src="/static/img/videos/{{ v.omslag }}?v={{ asset_v }}" alt="" width="540" height="960" loading="lazy">
+          <span class="video__play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+        </a>
+        <h3 class="video__title">{{ v.titel }}</h3>
+        <p class="small video__links">{% if v.instagram %}<a href="{{ v.instagram }}" target="_blank" rel="noopener">Instagram</a>{% endif %}{% if v.instagram and v.tiktok %} · {% endif %}{% if v.tiktok %}<a href="{{ v.tiktok }}" target="_blank" rel="noopener">TikTok</a>{% endif %}</p>
+      </li>
+      {% endfor %}
+    </ul>
+    <div class="videos__volg">
+      <p><strong>Elke week nieuwe video's over hacks en oplichting.</strong> <span class="small muted">Gepresenteerd door Sophie Carter, onze AI-presentator.</span></p>
+      <div class="videos__knoppen">
+        {% if site.social.tiktok %}<a class="btn" href="{{ site.social.tiktok }}" target="_blank" rel="noopener me">Volg op TikTok</a>{% endif %}
+        {% if site.social.instagram %}<a class="btn" href="{{ site.social.instagram }}" target="_blank" rel="noopener me">Volg op Instagram</a>{% endif %}
+      </div>
+    </div>
+  </section>
+  {% endif %}
+
   {% if guides %}
   <section class="home-extra" aria-labelledby="guides-h">
     <div class="section-head">

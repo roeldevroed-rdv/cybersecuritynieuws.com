@@ -353,7 +353,10 @@ def build(config: dict) -> None:
     updates = sorted((a for a in arts if a.get("updated_dt") and a["updated_dt"] > grens
                       and a["updated_dt"] - a["dt"] > timedelta(hours=2) and a.get("update_note")),
                      key=lambda a: a["updated_dt"], reverse=True)[:5]
-    site.page("/", "home.html", hero=hero, items=items, nl_items=nl[:5], exploited=exploited_home[:5],
+    # Videoblok: de 4 nieuwste reels (content/videos.json, omslagen in static/img/videos)
+    vf = ROOT / "content" / "videos.json"
+    videos = sorted(json.loads(vf.read_text(encoding="utf-8")), key=lambda v: v["datum"], reverse=True)[:4] if vf.exists() else []
+    site.page("/", "home.html", videos=videos, hero=hero, items=items, nl_items=nl[:5], exploited=exploited_home[:5],
               more=len(rest) > 10, updates=updates)
     if len(rest) > 10:
         site.listing("/nieuws/", "Al het nieuws", arts)
