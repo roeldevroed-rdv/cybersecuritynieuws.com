@@ -52,7 +52,15 @@
     "supply chain aanval"
   ],
   "image_query": "server rack cables",
-  "image": null,
+  "image": {
+    "id": 3632935,
+    "file": "ansible-galaxy-gehackt-controleer-collections-sinds-7-december.jpg",
+    "alt": "Ansible Galaxy gehackt: controleer alle collections sinds 7 december",
+    "credit": "dmitrochenkooleg",
+    "credit_url": "https://pixabay.com/users/dmitrochenkooleg-7621173/",
+    "page_url": "https://pixabay.com/photos/server-switch-network-router-3632935/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": true,
   "patch_available": false,

@@ -52,7 +52,15 @@
     "PaperCut lek"
   ],
   "image_query": "office printer",
-  "image": null,
+  "image": {
+    "id": 232985,
+    "file": "papercut-update-misbruikte-lekken-installeer-26-0-8-of-25-0-15.jpg",
+    "alt": "PaperCut dicht misbruikte lekken: installeer nu versie 26.0.8 of 25.0.15",
+    "credit": "inkflo",
+    "credit_url": "https://pixabay.com/users/inkflo-9230/",
+    "page_url": "https://pixabay.com/photos/work-space-home-office-office-space-232985/",
+    "provider": "Pixabay"
+  },
   "severity": "kritiek",
   "zero_day": true,
   "patch_available": true,
