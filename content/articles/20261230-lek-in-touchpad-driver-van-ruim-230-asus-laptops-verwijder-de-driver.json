@@ -47,7 +47,15 @@
     "ASUS laptop kwetsbaarheid"
   ],
   "image_query": "laptop keyboard touchpad",
-  "image": null,
+  "image": {
+    "id": 1846056,
+    "file": "lek-in-touchpad-driver-van-ruim-230-asus-laptops-verwijder-de-driver.jpg",
+    "alt": "Lek in touchpad-driver van ruim 230 ASUS-laptops: verwijder de driver",
+    "credit": "Pexels",
+    "credit_url": "https://pixabay.com/users/Pexels-2286921/",
+    "page_url": "https://pixabay.com/photos/computer-laptop-connection-desk-1846056/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

@@ -48,7 +48,15 @@
     "dienstverlening offline"
   ],
   "image_query": "city hall netherlands",
-  "image": null,
+  "image": {
+    "id": 929127,
+    "file": "gemeente-tilburg-haalt-digitale-dienstverlening-tijdelijk-offline-om-cyberaanvallen.jpg",
+    "alt": "Gemeente Tilburg haalt digitale dienstverlening tijdelijk offline om cyberaanvallen",
+    "credit": "neufal54",
+    "credit_url": "https://pixabay.com/users/neufal54-54756/",
+    "page_url": "https://pixabay.com/photos/netherlands-rotterdam-historical-929127/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
