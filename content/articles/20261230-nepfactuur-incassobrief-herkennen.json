@@ -1,0 +1,98 @@
+{
+  "id": "20261230-nepfactuur-incassobrief-herkennen",
+  "slug": "nepfactuur-incassobrief-herkennen",
+  "type": "gids",
+  "topic_id": null,
+  "title": "Nepfactuur of valse aanmaning van een incassobureau? Zo herken je het",
+  "tldr": "Een nepfactuur of valse aanmaning herken je aan een rekening voor iets wat je niet hebt besteld, een afwijkend rekeningnummer en druk om snel te betalen. Betaal nooit direct: zoek het bedrijf zelf op, vergelijk het rekeningnummer met de officiële website, bel bij twijfel en check het openbare register incassodienstverlening.",
+  "meta_description": "Nepfactuur of valse aanmaning van een incassobureau? Zo herken je het, check je of een incassobureau echt is en dit doe je als je al hebt betaald.",
+  "body": "Een nepfactuur of valse aanmaning herken je aan een rekening voor iets wat je niet hebt besteld, een onbekend of afwijkend rekeningnummer en druk om snel te betalen. Betaal nooit direct: zoek het incassobureau of de leverancier zelf op, vergelijk het rekeningnummer met dat op hun officiële website en bel bij twijfel via een nummer dat je zelf hebt gevonden. Een echt incassobureau staat bovendien in het openbare register incassodienstverlening.\n\n## Hoe werkt oplichting met nepfacturen en valse aanmaningen?\n\nOplichters versturen grote aantallen mails, brieven of sms'jes die eruitzien als een rekening, een betalingsherinnering of een 'laatste aanmaning'. Soms doen ze zich voor als een bestaand incassobureau of een deurwaarder. Zo waarschuwde [Kassa](https://www.bnnvara.nl/kassa/artikelen/oplichters-sturen-overtuigende-phishingmails-namens-incassobureau-flanderijn) al voor overtuigende phishingmails namens incassobureau Flanderijn. Andere keren verzinnen ze een bedrijfsnaam die officieel klinkt.\n\nBij bedrijven werkt het vaak slimmer. Criminelen maken een bestaande factuur van een vaste leverancier na. Alles klopt, behalve het rekeningnummer, schrijft de [KVK](https://www.kvk.nl/veilig-zakendoen/controleer-je-rekening-trap-niet-in-factuurfraude/). Dat heet factuurfraude, en het komt vaker voor nu leveranciers zelf gehackt worden. Deze maand nog was er een [incident bij facturatiedienst Basware](/artikel/security-incident-bij-facturatiedienst-basware-raakt-tu-delft-europabank-en-engie/), waarbij mogelijk factuurgegevens zijn ingezien. Lees ook onze gids over [CEO- en factuurfraude](/artikel/ceo-fraude-factuurfraude-herkennen/).\n\n## Waaraan herken je een nepfactuur of valse aanmaning?\n\nLet op deze signalen:\n\n- **Je kent het product of de dienst niet.** Je hebt niets besteld, of je weet niet waar de rekening over gaat.\n- **Er is geen eerdere factuur of herinnering.** Je krijgt meteen een 'laatste aanmaning' of een dreigende brief.\n- **Druk en dreiging.** 'Betaal binnen 24 uur, anders volgt beslag' of 'uw gegevens worden doorgegeven aan de deurwaarder'.\n- **Een afwijkend rekeningnummer.** Het IBAN wijkt af van eerdere facturen of van de website van het bedrijf, of het is een buitenlands nummer.\n- **Een link of bijlage.** Je moet via een link betalen of een zip-bestand openen 'met de details'. Bijlagen kunnen [malware](/artikel/telefoon-computer-gehackt/) bevatten.\n- **Vreemde afzender of taal.** Een Gmail-adres, een net-niet-kloppende domeinnaam of opvallende taalfouten. Volgens de [Rabobank](https://www.rabobank.nl/veiligbankieren/fraude-herkennen/factuurfraude) zien nepberichten er soms juist heel professioneel uit, dus vertrouw niet alleen op de vormgeving.\n- **Je wordt gevraagd een nieuw rekeningnummer te gebruiken.** 'Wij hebben een nieuwe bank, maak voortaan over naar…' is een klassiek signaal van factuurfraude.\n\n## Hoe controleer je of een incassobureau echt is?\n\n1. **Zoek het bureau zelf op.** Klik niet op links in de mail. Zoek de naam via een zoekmachine en ga naar de officiële website.\n2. **Vergelijk het rekeningnummer.** De KVK adviseert om het rekeningnummer in de brief te vergelijken met dat op de website van het incassobureau ([KVK](https://www.kvk.nl/wetten-en-regels/zo-check-je-of-een-incassobrief-klopt/)).\n3. **Bel het bureau.** Gebruik het telefoonnummer van de officiële website, niet het nummer uit de brief of mail.\n4. **Check het register.** Elk incassobureau in Nederland moet zijn ingeschreven in het openbare register incassodienstverlening van Justis, meldt [Ondernemersplein](https://ondernemersplein.overheid.nl/wetten-en-regels/incassobureaus-en-deurwaarders/). Staat het bureau er niet in, dan is dat een groot alarmsignaal. Meer over je rechten lees je bij het [Juridisch Loket](https://www.juridischloket.nl/consument-en-geldzaken/schulden-en-incasso/incassobureau).\n5. **Deurwaarder?** Echte gerechtsdeurwaarders zijn lid van de beroepsorganisatie KBvG en staan in het register gerechtsdeurwaarders. Ze hoeven niet in het incassoregister te staan, omdat ze hun eigen register hebben.\n6. **Vraag de oorspronkelijke schuldeiser.** Bel het bedrijf waar je de schuld zou hebben, via je eigen klantgegevens of de officiële website.\n\n## Hoe ziet zo'n nepbericht eruit in de praktijk?\n\nEen verzonnen voorbeeld, zoals ze vaak rondgaan:\n\n> *LAATSTE AANMANING – Dossier 48213. Uw openstaande vordering van € 87,50 is nog niet voldaan. Betaal vandaag via onderstaande link, anders worden extra kosten in rekening gebracht en wordt uw dossier overgedragen aan de deurwaarder.*\n\nWat klopt hier niet? Er staat niet bij **wie de oorspronkelijke schuldeiser is** en **waarvoor** je zou moeten betalen. Er is geen eerdere herinnering geweest. Het bedrag is laag genoeg om 'even snel' te betalen, en de dreiging met extra kosten en een deurwaarder moet je onder druk zetten. Tot slot moet je via een link betalen in plaats van naar een rekeningnummer dat je zelf kunt controleren.\n\nEen echte incassobrief vermeldt duidelijk namens welk bedrijf het bureau incasseert, om welke factuur of welk contract het gaat, hoe het bedrag is opgebouwd en hoe je het bureau kunt bereiken. Ontbreekt dat, vraag het dan op via de officiële contactgegevens.\n\n## Wat doe je als je een nepfactuur hebt ontvangen?\n\n- **Betaal niet** en reageer niet op de mail of sms.\n- **Klik niet op links** en open geen bijlagen.\n- **Meld het bij de Fraudehelpdesk** (fraudehelpdesk.nl). Zo krijgen zij zicht op nieuwe golven van nepfacturen.\n- **Blokkeer de afzender** en verwijder het bericht.\n- **Zakelijk?** Waarschuw je collega's of je administratie, zodat niemand anders de factuur alsnog betaalt.\n\n## Wat doe je als je al hebt betaald?\n\n1. **Bel direct je bank.** Soms kan een overboeking nog worden tegengehouden of teruggehaald, maar alleen als je heel snel bent.\n2. **Doe aangifte bij de politie**, online of via 0900-8844.\n3. **Meld het bij de Fraudehelpdesk.** Zij verwijzen je zo nodig door.\n4. **Heb je op een link geklikt of inloggegevens ingevuld?** Volg dan de stappen in onze gids [phishinglink geklikt, wat nu?](/artikel/phishinglink-geklikt-wat-nu/)\n5. Lees in onze gids hoe groot de kans is dat je je [geld terugkrijgt na oplichting](/artikel/opgelicht-geld-terug/).\n\n## Hoe voorkom je factuurfraude in je bedrijf?\n\n- **Controleer elke wijziging van een rekeningnummer telefonisch**, via een nummer dat je al had.\n- **Werk met het vier-ogenprincipe**: laat betalingen boven een bepaald bedrag door twee mensen goedkeuren.\n- **Koppel facturen aan bestellingen**: betaal alleen facturen met een bekend order- of factuurnummer uit je eigen administratie.\n- **Bescherm je mailaccounts** met [tweestapsverificatie](/artikel/tweestapsverificatie/), zodat criminelen niet via een gehackte mailbox meelezen met lopende facturen.\n- **Train je medewerkers** om deze signalen te herkennen. Lees ook [wat phishing is](/artikel/wat-is-phishing/).",
+  "actions": [
+    "Betaal nooit direct een onverwachte factuur of aanmaning.",
+    "Vergelijk het rekeningnummer met de officiële website van het bedrijf.",
+    "Bel het incassobureau via een zelf opgezocht nummer.",
+    "Check of het bureau in het register incassodienstverlening staat.",
+    "Al betaald? Bel direct je bank en doe aangifte."
+  ],
+  "faq": [
+    {
+      "q": "Hoe weet ik of een incassobureau echt is?",
+      "a": "Zoek het bureau zelf op, vergelijk het rekeningnummer met de officiële website, bel via een zelf gevonden nummer en controleer of het in het register incassodienstverlening van Justis staat."
+    },
+    {
+      "q": "Moet ik een factuur betalen voor iets wat ik niet heb besteld?",
+      "a": "Nee. Betaal niet, reageer niet en meld het bij de Fraudehelpdesk. Twijfel je, neem dan zelf contact op met het bedrijf via de officiële website."
+    },
+    {
+      "q": "Wat is factuurfraude?",
+      "a": "Criminelen maken een factuur van een bekende leverancier na, met hun eigen rekeningnummer. Of ze vragen je een nieuw rekeningnummer te gebruiken."
+    },
+    {
+      "q": "Ik heb een nepfactuur betaald, wat nu?",
+      "a": "Bel direct je bank, doe aangifte bij de politie en meld het bij de Fraudehelpdesk. Hoe sneller je bent, hoe groter de kans dat het geld nog kan worden tegengehouden."
+    },
+    {
+      "q": "Is een deurwaarder ook ingeschreven in het incassoregister?",
+      "a": "Nee, gerechtsdeurwaarders hebben een eigen register en zijn lid van de KBvG. Ze hoeven niet in het incassoregister te staan."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "nepfactuur herkennen",
+    "valse aanmaning",
+    "incassobureau echt",
+    "nep incassobureau",
+    "factuurfraude",
+    "incassobrief controleren"
+  ],
+  "image_query": "invoice letter bills",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "KVK",
+      "title": "Zo check je of een incassobrief klopt",
+      "url": "https://www.kvk.nl/wetten-en-regels/zo-check-je-of-een-incassobrief-klopt/"
+    },
+    {
+      "name": "KVK",
+      "title": "Trap niet in factuurfraude",
+      "url": "https://www.kvk.nl/veilig-zakendoen/controleer-je-rekening-trap-niet-in-factuurfraude/"
+    },
+    {
+      "name": "Ondernemersplein",
+      "title": "Incassobureaus en deurwaarders",
+      "url": "https://ondernemersplein.overheid.nl/wetten-en-regels/incassobureaus-en-deurwaarders/"
+    },
+    {
+      "name": "Juridisch Loket",
+      "title": "Incassobureau",
+      "url": "https://www.juridischloket.nl/consument-en-geldzaken/schulden-en-incasso/incassobureau"
+    },
+    {
+      "name": "Kassa",
+      "title": "Oplichters sturen overtuigende phishingmails namens incassobureau Flanderijn",
+      "url": "https://www.bnnvara.nl/kassa/artikelen/oplichters-sturen-overtuigende-phishingmails-namens-incassobureau-flanderijn"
+    }
+  ],
+  "published": "2026-12-30T06:25:15+00:00",
+  "model": "redactie"
+}
