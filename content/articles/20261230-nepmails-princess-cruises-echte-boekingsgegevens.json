@@ -40,7 +40,15 @@
     "cruise"
   ],
   "image_query": "cruise ship sea",
-  "image": null,
+  "image": {
+    "id": 1578528,
+    "file": "nepmails-princess-cruises-echte-boekingsgegevens.jpg",
+    "alt": "Nepmails Princess Cruises bevatten echte boekingsgegevens van reizigers",
+    "credit": "susannp4",
+    "credit_url": "https://pixabay.com/users/susannp4-1777190/",
+    "page_url": "https://pixabay.com/photos/cruise-ship-ocean-cruise-ship-1578528/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

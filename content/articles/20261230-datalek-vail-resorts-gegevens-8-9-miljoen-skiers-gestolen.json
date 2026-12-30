@@ -44,7 +44,15 @@
     "Inception"
   ],
   "image_query": "ski lift snow mountain",
-  "image": null,
+  "image": {
+    "id": 10283521,
+    "file": "datalek-vail-resorts-gegevens-8-9-miljoen-skiers-gestolen.jpg",
+    "alt": "Datalek Vail Resorts: gegevens van 8,9 miljoen wintersporters gestolen",
+    "credit": "Gylfi",
+    "credit_url": "https://pixabay.com/users/Gylfi-28844009/",
+    "page_url": "https://pixabay.com/photos/skiing-snow-winter-nature-sports-10283521/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
