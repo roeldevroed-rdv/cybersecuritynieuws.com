@@ -47,7 +47,15 @@
     "Efteling phishing"
   ],
   "image_query": "theme park entrance",
-  "image": null,
+  "image": {
+    "id": 2432258,
+    "file": "efteling-gehackt-hackers-kopieren-gegevens-van-bezoekers-en-medewerkers.jpg",
+    "alt": "Efteling gehackt: hackers kopiëren gegevens van bezoekers en medewerkers",
+    "credit": "WolreChris",
+    "credit_url": "https://pixabay.com/users/WolreChris-564602/",
+    "page_url": "https://pixabay.com/photos/disneyland-disney-studios-2432258/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
