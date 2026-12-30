@@ -1,0 +1,83 @@
+{
+  "id": "20261230-efteling-gehackt-hackers-kopieren-gegevens-van-bezoekers-en-medewerkers",
+  "slug": "efteling-gehackt-hackers-kopieren-gegevens-van-bezoekers-en-medewerkers",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Efteling gehackt: hackers kopiëren gegevens van bezoekers en medewerkers",
+  "tldr": "Hackers zijn binnengedrongen in de computersystemen van de Efteling en hebben persoonsgegevens gekopieerd van ticketkopers, medewerkers en zakelijke gasten: naam, adres en e-mailadres. Wachtwoorden en betaalgegevens zijn volgens het park niet geraakt. Er zijn nog geen tekenen van misbruik, maar wees alert op phishing die je naam en adres gebruikt.",
+  "meta_description": "Efteling gehackt: hackers kopieerden naam, adres en e-mailadres van bezoekers en medewerkers. Wachtwoorden en betaalgegevens niet geraakt. Dit moet je doen.",
+  "body": "Hackers zijn binnengedrongen in de computersystemen van de Efteling en hebben gegevens gekopieerd van bezoekers, medewerkers en zakelijke gasten. Dat meldt het attractiepark, schrijven onder meer [NU.nl](https://www.nu.nl/economie/6421353/hackers-kopieren-gegevens-van-efteling-bezoekers-bij-data-incident.html) en [Omroep Tilburg](https://www.omroeptilburg.nl/regio/efteling-gehackt-gegevens-van-bezoekers-en-medewerkers-gestolen/).\n\n## Welke gegevens zijn gekopieerd?\n\nHet gaat om voornamen, achternamen, voorletters, adressen en e-mailadressen van mensen die een ticket kochten, van medewerkers en van uitgenodigde zakelijke gasten. Volgens de Efteling zijn **wachtwoorden, betaalgegevens en recente bestellingen en boekingen niet geraakt**. Hoeveel mensen getroffen zijn, heeft het park niet bekendgemaakt.\n\nDe Efteling ontdekte de inbraak op 21 december en maakte die op 30 december bekend. Het park wilde naar eigen zeggen eerst een volledig beeld hebben van de gelekte gegevens voordat het betrokkenen benaderde. Hoe de hackers binnenkwamen, wordt nog onderzocht. Het datalek is gemeld bij de Autoriteit Persoonsgegevens. Er zijn volgens het park nog geen aanwijzingen dat de gegevens worden misbruikt.\n\n## Waarom is dit riskant?\n\nMet een naam, adres en e-mailadres, plus de wetenschap dat iemand de Efteling heeft bezocht, kunnen oplichters heel geloofwaardige berichten sturen. Denk aan een mail over 'een terugbetaling voor je ticket', 'een gewonnen jaarabonnement' of een 'probleem met je boeking', met een link naar een nagemaakte website. Het is deze maand niet de eerste keer dat de Efteling met een hack te maken heeft: de Efteling-cadeaukaart werkte ook niet door de [hack bij Intersolve](/artikel/cyberaanval-intersolve-cadeaukaarten-van-bol-hema-en-vvv-onbruikbaar/), zo meldt [Hart van Nederland](https://www.hartvannederland.nl/advies-en-tips/waarschuwen/artikelen/efteling-gehackt-datalek-persoonsgegevens-bezoekers).\n\n## Wat moet je doen?\n\nDe Efteling waarschuwt zelf voor phishing en raadt aan niet op links te klikken of gegevens te delen als je niet zeker bent van de afzender. Krijg je een bericht over tickets, terugbetalingen of prijzen? Ga zelf naar de officiële website van de Efteling in plaats van op een link te klikken. Lees in onze gids [wat je doet na een datalek](/artikel/datalek-wat-nu/) en hoe je [phishing herkent](/artikel/wat-is-phishing/). Twijfel je of je e-mailadres in een lek zit? [Zo check je het](/artikel/wachtwoord-gelekt-checken/).",
+  "actions": [
+    "Wees alert op mails en sms'jes over Efteling-tickets, terugbetalingen of prijzen.",
+    "Klik niet op links; ga zelf naar de officiële website van de Efteling.",
+    "Deel geen gegevens als je niet zeker bent van de afzender.",
+    "Check of je e-mailadres in een datalek voorkomt."
+  ],
+  "faq": [
+    {
+      "q": "Welke gegevens zijn bij de Efteling gestolen?",
+      "a": "Voornamen, achternamen, voorletters, adressen en e-mailadressen van ticketkopers, medewerkers en zakelijke gasten."
+    },
+    {
+      "q": "Zijn mijn wachtwoord of betaalgegevens gelekt?",
+      "a": "Volgens de Efteling niet: wachtwoorden, betaalgegevens en recente bestellingen en boekingen zijn niet geraakt."
+    },
+    {
+      "q": "Wanneer is de hack ontdekt?",
+      "a": "Op 21 december; het park maakte het datalek op 30 december bekend."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Retail"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Efteling gehackt",
+    "Efteling datalek",
+    "Efteling hack bezoekers",
+    "Efteling phishing"
+  ],
+  "image_query": "theme park entrance",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NU.nl",
+      "title": "Hackers kopiëren gegevens van Efteling-bezoekers bij data-incident",
+      "url": "https://www.nu.nl/economie/6421353/hackers-kopieren-gegevens-van-efteling-bezoekers-bij-data-incident.html"
+    },
+    {
+      "name": "Omroep Tilburg",
+      "title": "Efteling gehackt, gegevens van bezoekers en medewerkers gestolen",
+      "url": "https://www.omroeptilburg.nl/regio/efteling-gehackt-gegevens-van-bezoekers-en-medewerkers-gestolen/"
+    },
+    {
+      "name": "Hart van Nederland",
+      "title": "Geen sprookje: hackers stelen gegevens van Eftelingbezoekers",
+      "url": "https://www.hartvannederland.nl/advies-en-tips/waarschuwen/artikelen/efteling-gehackt-datalek-persoonsgegevens-bezoekers"
+    }
+  ],
+  "published": "2026-12-30T12:40:02+00:00",
+  "model": "redactie",
+  "link_domeinen": [
+    "omroeptilburg.nl",
+    "hartvannederland.nl"
+  ],
+  "instagram": true,
+  "ig_title": "Efteling gehackt",
+  "ig_highlight": "gegevens bezoekers"
+}
