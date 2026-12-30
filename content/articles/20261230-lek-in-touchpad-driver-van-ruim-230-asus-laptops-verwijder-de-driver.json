@@ -1,0 +1,68 @@
+{
+  "id": "20261230-lek-in-touchpad-driver-van-ruim-230-asus-laptops-verwijder-de-driver",
+  "slug": "lek-in-touchpad-driver-van-ruim-230-asus-laptops-verwijder-de-driver",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Lek in touchpad-driver van ruim 230 ASUS-laptops: verwijder de driver",
+  "tldr": "In een touchpad-driver die met ruim 230 ASUS-laptopmodellen wordt meegeleverd zit een lek (CVE-2026-137719) waarmee een aanvaller die al toegang heeft volledige systeemrechten krijgt. De driver wordt niet meer ondersteund en krijgt geen update. ASUS raadt aan de driver niet meer te gebruiken en biedt een tool om hem te verwijderen.",
+  "meta_description": "Lek in touchpad-driver van ruim 230 ASUS-laptops geeft aanvallers SYSTEM-rechten. Geen update: ASUS raadt aan de driver met een tool te verwijderen.",
+  "body": "In een touchpad-driver die met ruim 230 laptopmodellen van ASUS wordt meegeleverd, zit een kwetsbaarheid (CVE-2026-137719). Een aanvaller die al toegang tot de laptop heeft, kan via het lek SYSTEM-rechten krijgen: de hoogste rechten op een Windows-computer. Dat meldt [Security.NL](https://www.security.nl/posting/968003/ASUS+wijzigt+advies+over+niet+gebruiken+van+laptops+met+kwetsbare+driver).\n\n## Waarom komt er geen update?\n\nDe betreffende driver is end-of-life: ASUS ondersteunt hem niet meer en brengt er dus geen beveiligingsupdate voor uit. Op 28 december adviseerde ASUS eigenaren van de betreffende laptops in eerste instantie zelfs om de laptops niet meer te gebruiken. Dat advies is inmiddels aangepast: ASUS raadt nu aan **de kwetsbare driver** niet meer te gebruiken. Daarvoor biedt het bedrijf een tool die de kwetsbare onderdelen van de driver verwijdert.\n\n## Hoe gevaarlijk is dit?\n\nHet lek is niet op afstand te misbruiken: een aanvaller moet al toegang tot de laptop hebben, bijvoorbeeld via malware of een gestolen account met beperkte rechten. Juist in die situatie is het lek gevaarlijk, want met SYSTEM-rechten kan een aanvaller beveiliging uitschakelen, wachtwoorden stelen en zich diep in het systeem nestelen. Daarom is het verstandig om de driver te verwijderen, ook als je laptop nu goed werkt. Er zijn geen meldingen dat het lek al wordt misbruikt.\n\n## Wat moet je doen?\n\nHeb je een ASUS-laptop? Kijk op de supportpagina van ASUS of jouw model in de lijst staat en gebruik de tool van ASUS om de kwetsbare driver te verwijderen. Download die tool alleen via de officiële ASUS-website, niet via een link in een mail of advertentie. Houd Windows en je andere drivers up-to-date en werk dagelijks met een gewoon gebruikersaccount in plaats van een beheerdersaccount. Twijfel je of je laptop al besmet is? Lees de signalen in onze gids [computer of telefoon gehackt](/artikel/telefoon-computer-gehackt/). Gebruik je een laptop met andere software die niet meer wordt ondersteund, lees dan ook of je [een virusscanner nodig hebt](/artikel/virusscanner-nodig/).",
+  "actions": [
+    "Controleer op de supportpagina van ASUS of jouw laptopmodel getroffen is.",
+    "Verwijder de kwetsbare driver met de tool van ASUS.",
+    "Download de tool alleen via de officiële ASUS-website.",
+    "Werk dagelijks met een gewoon gebruikersaccount, niet als beheerder."
+  ],
+  "faq": [
+    {
+      "q": "Welke ASUS-laptops zijn getroffen?",
+      "a": "Ruim 230 laptopmodellen waarmee de kwetsbare touchpad-driver wordt meegeleverd. ASUS publiceert de lijst op de eigen supportpagina."
+    },
+    {
+      "q": "Komt er een update?",
+      "a": "Nee, de driver is end-of-life. ASUS biedt een tool om de kwetsbare onderdelen te verwijderen."
+    },
+    {
+      "q": "Kan een hacker mijn laptop op afstand overnemen via dit lek?",
+      "a": "Nee, een aanvaller moet al toegang tot de laptop hebben. Het lek geeft dan wel de hoogste rechten."
+    }
+  ],
+  "category": "kwetsbaarheden",
+  "labels": {
+    "regio": [],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft"
+    ]
+  },
+  "keywords": [
+    "ASUS lek",
+    "ASUS touchpad driver",
+    "CVE-2026-137719",
+    "ASUS laptop kwetsbaarheid"
+  ],
+  "image_query": "laptop keyboard touchpad",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [
+    "CVE-2026-137719"
+  ],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "ASUS wijzigt advies over niet gebruiken van laptops met kwetsbare driver",
+      "url": "https://www.security.nl/posting/968003/ASUS+wijzigt+advies+over+niet+gebruiken+van+laptops+met+kwetsbare+driver"
+    }
+  ],
+  "published": "2026-12-30T12:24:56+00:00",
+  "model": "redactie"
+}

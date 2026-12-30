@@ -1,0 +1,67 @@
+{
+  "id": "20261230-gemeente-tilburg-haalt-digitale-dienstverlening-tijdelijk-offline-om-cyberaanvallen",
+  "slug": "gemeente-tilburg-haalt-digitale-dienstverlening-tijdelijk-offline-om-cyberaanvallen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Gemeente Tilburg haalt digitale dienstverlening tijdelijk offline om cyberaanvallen",
+  "tldr": "De gemeente Tilburg haalt tijdens de feestdagen uit voorzorg een deel van haar digitale dienstverlening offline, omdat het NCSC waarschuwt voor een verhoogd risico op cyberaanvallen. Van 31 december 18.00 uur tot 4 januari 07.00 uur werken onder meer balie-afspraken en sommige formulieren niet. Er is geen sprake van een aanval.",
+  "meta_description": "Tilburg haalt van 31 december tot 4 januari uit voorzorg digitale diensten offline na een NCSC-waarschuwing. Welke diensten en wat je als inwoner merkt.",
+  "body": "De gemeente Tilburg haalt tijdens de feestdagen uit voorzorg een deel van haar digitale dienstverlening offline. Aanleiding is een waarschuwing van het Nationaal Cyber Security Centrum (NCSC) over een verhoogd risico op cyberaanvallen, meldt [Security.NL](https://www.security.nl/posting/967980/Tilburg+haalt+dienstverlening+deels+offline+wegens+risico+op+cyberaanvallen). Er is geen sprake van een aanval op de gemeente.\n\n## Wat werkt er niet?\n\nInwoners kunnen in die periode geen balie-afspraken maken en een aantal online formulieren werkt niet. Het gaat onder meer om:\n\n- geboorteaangifte;\n- het aanvragen van een inkomstenverklaring;\n- aanvragen voor inkomensondersteunende regelingen;\n- het doorgeven van een verhuizing.\n\nDe eerste periode liep van donderdag 24 december 18.00 uur tot maandag 28 december 07.00 uur. De tweede periode is van **donderdag 31 december 18.00 uur tot maandag 4 januari 07.00 uur**.\n\n## Waarom doet Tilburg dit?\n\nHet NCSC adviseerde organisaties eerder om na te gaan welke niet-kritieke systemen tijdens de feestdagen echt aan internet gekoppeld moeten blijven. 'Verminder het aanvalsoppervlak van je organisatie tijdens de feestdagen', aldus het NCSC. Tijdens de feestdagen zijn er minder medewerkers om een aanval snel op te merken, en dat weten criminelen ook. Ook de Australische overheid riep organisaties op om niet-essentiële systemen in deze periode offline te halen.\n\nTilburg is niet de enige die maatregelen neemt. Ook Belgische banken haalden hun website en app uit voorzorg offline, terwijl in Nederland [meerdere banken storingen hebben](/artikel/storingen-bij-banken-in-nederland-en-belgie-ncsc-onderzoekt-dit-moet-je-weten/).\n\n## Wat moet je doen?\n\nWoon je in Tilburg en moet je iets regelen, zoals een geboorteaangifte of een verhuizing? Doe dat vóór 31 december 18.00 uur of na 4 januari. Pas op voor berichten die zeggen dat je 'via een andere link' toch iets bij de gemeente kunt regelen: dat is waarschijnlijk [phishing](/artikel/wat-is-phishing/). Ga altijd zelf naar de officiële website van de gemeente. Lees ook hoe je [DigiD-phishing herkent](/artikel/digid-phishing-herkennen/).",
+  "actions": [
+    "Regel gemeentezaken vóór 31 december 18.00 uur of na 4 januari.",
+    "Ga voor gemeentezaken altijd zelf naar de officiële website.",
+    "Klik niet op links die beloven dat het 'toch' kan via een andere site.",
+    "Organisatie? Overweeg niet-kritieke systemen tijdens de feestdagen offline te halen."
+  ],
+  "faq": [
+    {
+      "q": "Wanneer is de dienstverlening van Tilburg offline?",
+      "a": "Van donderdag 31 december 18.00 uur tot maandag 4 januari 07.00 uur. Eerder was dat ook van 24 tot 28 december."
+    },
+    {
+      "q": "Is Tilburg gehackt?",
+      "a": "Nee. De gemeente haalt systemen uit voorzorg offline na een waarschuwing van het NCSC."
+    },
+    {
+      "q": "Welke diensten werken niet?",
+      "a": "Onder meer balie-afspraken, geboorteaangifte, inkomstenverklaring, inkomensondersteunende regelingen en verhuizing doorgeven."
+    }
+  ],
+  "category": "overheid",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Tilburg offline",
+    "gemeente Tilburg cyberaanval",
+    "NCSC feestdagen",
+    "dienstverlening offline"
+  ],
+  "image_query": "city hall netherlands",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Tilburg haalt dienstverlening deels offline wegens risico op cyberaanvallen",
+      "url": "https://www.security.nl/posting/967980/Tilburg+haalt+dienstverlening+deels+offline+wegens+risico+op+cyberaanvallen"
+    }
+  ],
+  "published": "2026-12-30T12:24:56+00:00",
+  "model": "redactie"
+}
