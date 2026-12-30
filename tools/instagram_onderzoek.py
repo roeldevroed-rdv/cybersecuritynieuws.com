@@ -1,4 +1,4 @@
-"""Reels zoeken die ver boven de mediaan van hun eigen account scoren (1x per maand, skill ig-viral).
+"""Reels zoeken die ver boven de mediaan van hun eigen account scoren (1x per maand).
 Leest openbare cijfers via de officiele Graph API (business_discovery), alleen zakelijke accounts; plaatst niets.
 Gebruik: python3 tools/instagram_onderzoek.py [account ...]
 """
