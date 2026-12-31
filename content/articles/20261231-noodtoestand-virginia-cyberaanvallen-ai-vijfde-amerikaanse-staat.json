@@ -1,0 +1,78 @@
+{
+  "id": "20261231-noodtoestand-virginia-cyberaanvallen-ai-vijfde-amerikaanse-staat",
+  "slug": "noodtoestand-virginia-cyberaanvallen-ai-vijfde-amerikaanse-staat",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Virginia roept noodtoestand uit om cyberaanvallen, vijfde staat in een maand",
+  "tldr": "De Amerikaanse staat Virginia heeft de noodtoestand uitgeroepen na aanvallen op overheidsdiensten. Eerder deden Maryland, Missouri, Kansas en Wyoming dat al. Aanvallers werken sneller door AI. Ook Nederlandse organisaties doen er goed aan hun basis op orde te brengen.",
+  "meta_description": "Virginia roept de noodtoestand uit na cyberaanvallen met hulp van AI, als vijfde Amerikaanse staat in december. Lees wat er speelt en wat je ervan leert.",
+  "body": "De Amerikaanse staat Virginia heeft op 31 december de noodtoestand uitgeroepen vanwege aanhoudende cyberaanvallen op overheidsdiensten. Volgens gouverneur Abigail Spanberger worden die aangejaagd door kunstmatige intelligentie, [schrijft BleepingComputer](https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/). Het is de vijfde staat die dit in december doet, [meldt CBS News](https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/).\n\n## Wat betekent de noodtoestand?\n\nVoor inwoners verandert er weinig. De maatregel is vooral bedoeld om sneller te kunnen handelen. Het besluit geldt 45 dagen en maakt tot 12 miljoen dollar vrij. De Nationale Garde kan helpen en diensten mogen sneller hulp en software inkopen.\n\nAmerikaanse media noemen de sociale dienst en de natuurdienst van Virginia als doelwit. De gouverneur heeft dat niet bevestigd. Ook is niet gezegd of er gegevens van inwoners zijn gestolen.\n\n## Welke staten gingen voor?\n\nMaryland, Missouri, Kansas en Wyoming riepen eerder deze maand de noodtoestand uit. In Wyoming begonnen de problemen op 8 december. De gouverneur daar bevestigde dat er persoonsgegevens zijn buitgemaakt, [aldus The Record](https://therecord.media/wyoming-state-government-cyberattacks). Volgens die site zijn deze maand meer dan twintig staten geraakt door aanvallen waarbij AI is gebruikt.\n\n## Wat heeft AI ermee te maken?\n\nAanvallers gebruiken hulpmiddelen die zelf naar zwakke plekken zoeken en die uitproberen. The Record noemt Artex en Cairn. Die zijn gemaakt om de beveiliging van systemen te testen, maar criminelen kunnen ze ook inzetten. Zo kan een kleine groep veel meer doelen tegelijk proberen. Niet elke inbraak is aan één hulpmiddel gekoppeld.\n\nArtex kwam ook ter sprake bij de aanvallen op banken in Nederland. Lees [wat Artex is en hoe het werkt](/artikel/wat-is-artex-ai-tool-cyberaanvallen-banken/).\n\n## Kan dit ook in Nederland en België?\n\nDe techniek houdt niet op bij de grens. Wat vooral verandert, is de tijd die je hebt: tussen het bekend worden van een lek en het eerste misbruik zit steeds minder. Wie updates weken laat liggen, loopt dus meer risico dan een jaar geleden. Een [goede back-up](/artikel/back-up-maken/) blijft het vangnet als het toch misgaat.",
+  "actions": [
+    "Installeer beveiligingsupdates voor systemen die aan internet hangen zo snel mogelijk, het liefst dezelfde dag.",
+    "Maak een lijst van alles wat vanaf internet bereikbaar is en zet uit wat je niet gebruikt.",
+    "Zet tweestapsverificatie aan voor beheerders en voor toegang op afstand.",
+    "Bewaar logbestanden op een aparte plek, zodat je een inbraak kunt terugvinden.",
+    "Test of je een back-up echt kunt terugzetten."
+  ],
+  "faq": [
+    {
+      "q": "Waarom roept Virginia de noodtoestand uit?",
+      "a": "Omdat overheidsdiensten daar steeds vaker worden aangevallen. Met de noodtoestand komt er sneller geld en hulp beschikbaar, onder meer van de Nationale Garde."
+    },
+    {
+      "q": "Welke Amerikaanse staten hebben de noodtoestand uitgeroepen?",
+      "a": "In december 2026 waren dat Maryland, Missouri, Kansas, Wyoming en Virginia."
+    },
+    {
+      "q": "Zijn er gegevens gestolen in Virginia?",
+      "a": "Dat is niet bekendgemaakt. In Wyoming is wel bevestigd dat er persoonsgegevens zijn buitgemaakt."
+    }
+  ],
+  "category": "overheid",
+  "labels": {
+    "regio": [],
+    "doelgroep": [
+      "Grote organisaties",
+      "IT-beheerders"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Virginia",
+    "noodtoestand",
+    "cyberaanvallen",
+    "AI",
+    "Artex",
+    "overheid"
+  ],
+  "image_query": "server room cables",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "BleepingComputer",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
+    },
+    {
+      "name": "CBS News",
+      "title": "Virginia becomes 5th state this month to declare emergency due to escalating cyberattacks",
+      "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/"
+    },
+    {
+      "name": "The Record",
+      "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+      "url": "https://therecord.media/wyoming-state-government-cyberattacks"
+    }
+  ],
+  "published": "2026-12-31T22:26:17+00:00",
+  "model": "redactie"
+}

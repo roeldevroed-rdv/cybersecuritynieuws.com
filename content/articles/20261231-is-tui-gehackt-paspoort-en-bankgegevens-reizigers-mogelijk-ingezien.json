@@ -1,0 +1,86 @@
+{
+  "id": "20261231-is-tui-gehackt-paspoort-en-bankgegevens-reizigers-mogelijk-ingezien",
+  "slug": "is-tui-gehackt-paspoort-en-bankgegevens-reizigers-mogelijk-ingezien",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Is TUI gehackt? Paspoort- en bankgegevens van reizigers mogelijk ingezien",
+  "tldr": "TUI waarschuwt klanten in meerdere landen, ook in Nederland, dat hackers mogelijk hun paspoort- en betaalgegevens hebben ingezien. De inbraak was bij een leverancier van het boekingssysteem. Let op nepberichten over je reis en betaal nooit via een link in een appje.",
+  "meta_description": "TUI waarschuwt ook Nederlandse klanten voor een datalek. Paspoort- en betaalgegevens zijn mogelijk ingezien. Lees wat er is gelekt en wat je nu moet doen.",
+  "body": "TUI waarschuwt klanten in meerdere landen voor een datalek. Hackers hebben mogelijk paspoort- en bankgegevens ingezien van passagiers van de luchtvaartmaatschappijen van TUI. Ook Nederlandse klanten kregen uit voorzorg bericht, [meldt het ANP via het Reformatorisch Dagblad](https://www.rd.nl/a/tui-waarschuwt-klanten-voor-datalek-bij-luchtvaartmaatschappij).\n\n## Is TUI zelf gehackt?\n\nVoor zover bekend niet rechtstreeks. De indringers kwamen binnen via een extern bedrijf dat het reserveringssysteem voor vluchten ondersteunt. Volgens Britse media hadden zij tussen 6 en 11 december toegang. TUI zegt dat die toegang inmiddels is afgesloten.\n\n## Welke gegevens zijn mogelijk ingezien?\n\nVolgens TUI kan het gaan om:\n\n- contactgegevens en boekingsgegevens;\n- in sommige gevallen **beperkte betaalgegevens**;\n- in sommige gevallen gegevens van je **reisdocument**, zoals het nummer, de geldigheidsdatum en je geboortedatum.\n\nHoeveel mensen zijn geraakt, is nog niet bekend. Een woordvoerder verwacht dat het in het Verenigd Koninkrijk om meer mensen gaat dan hier, omdat die markt groter is. TUI zegt de autoriteiten te hebben ingelicht en onderzoek te laten doen.\n\n## Moet ik een nieuw paspoort aanvragen?\n\nAlleen een uitgelekt nummer is meestal geen reden om meteen een nieuw paspoort te kopen. Je paspoort blijft gewoon geldig. Wees wel zuinig met wat je daarna nog deelt: met een kopie van je paspoort erbij kan een oplichter veel meer dan met alleen een nummer. Moet je toch een kopie sturen, [maak dan een veilige kopie](/artikel/veilige-kopie-identiteitsbewijs/).\n\n## Waarom zijn reizigers een geliefd doelwit?\n\nWie weet waar en wanneer je op vakantie gaat, kan een heel geloofwaardig bericht sturen. Dat bleek in oktober al bij een eerder datalek bij TUI in België. Reizigers kregen toen [nepberichten via WhatsApp en e-mail](https://www.luchtvaartnieuws.nl/nieuws/categorie/2/airlines/datalek-bij-tui-in-belgie-reizigers-krijgen-betaalverzoeken) met hun naam, hotel en reisdata erin. Of die berichten uit dat lek kwamen, is niet bevestigd, en er is geen verband gemeld met het nieuwe incident.\n\nVerwacht dus berichten als 'je boeking wordt geannuleerd', 'betaal nog een restbedrag' of 'bevestig je paspoortgegevens'. Lees ook hoe je een [vals bericht herkent](/artikel/sms-phishing-smishing/) en [wat je doet na een datalek](/artikel/datalek-wat-nu/).",
+  "actions": [
+    "Krijg je een bericht over je TUI-reis? Open zelf de app of website van TUI en controleer je boeking daar.",
+    "Betaal nooit via een link in een appje, sms of mail, ook niet als je naam en reisdata kloppen.",
+    "Bekijk je bank- en creditcardafschriften vanaf 6 december. Zie je iets vreemds, bel dan direct je bank.",
+    "Stuur niemand een kopie van je paspoort omdat een onverwacht bericht erom vraagt.",
+    "Heb je toch betaald of gegevens ingevuld? Bel je bank en doe aangifte bij de politie."
+  ],
+  "faq": [
+    {
+      "q": "Zijn Nederlandse klanten van TUI getroffen?",
+      "a": "Mogelijk. TUI heeft Nederlandse klanten uit voorzorg gewaarschuwd, maar heeft niet bekendgemaakt om hoeveel mensen het gaat."
+    },
+    {
+      "q": "Zijn mijn bankgegevens gestolen bij TUI?",
+      "a": "Dat staat niet vast. TUI zegt dat in sommige gevallen beperkte betaalgegevens kunnen zijn ingezien. Controleer daarom je afschriften op onbekende betalingen."
+    },
+    {
+      "q": "Kan mijn vakantie bij TUI gewoon doorgaan?",
+      "a": "Er is niets gemeld over geannuleerde reizen door dit datalek. Krijg je daar toch bericht over, controleer het dan in de app of op de website van TUI."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "TUI",
+    "datalek",
+    "paspoortgegevens",
+    "bankgegevens",
+    "vakantie",
+    "phishing"
+  ],
+  "image_query": "suitcase airport",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Reformatorisch Dagblad / ANP",
+      "title": "TUI waarschuwt klanten voor datalek bij luchtvaartmaatschappij",
+      "url": "https://www.rd.nl/a/tui-waarschuwt-klanten-voor-datalek-bij-luchtvaartmaatschappij"
+    },
+    {
+      "name": "Hart van Nederland",
+      "title": "TUI waarschuwt Nederlandse klanten voor mogelijk datalek",
+      "url": "https://www.hartvannederland.nl/advies-en-tips/waarschuwen/artikelen/tui-waarschuwt-nederlandse-klanten-mogelijk-datalek"
+    },
+    {
+      "name": "Gazette News",
+      "title": "TUI hit by cyber attack as Stansted holidaymakers warned",
+      "url": "https://www.gazette-news.co.uk/news/26858550.tui-hit-cyber-attack-stansted-holidaymakers-warned/"
+    },
+    {
+      "name": "Luchtvaartnieuws",
+      "title": "Datalek bij TUI in België: reizigers krijgen betaalverzoeken",
+      "url": "https://www.luchtvaartnieuws.nl/nieuws/categorie/2/airlines/datalek-bij-tui-in-belgie-reizigers-krijgen-betaalverzoeken"
+    }
+  ],
+  "published": "2026-12-31T22:26:17+00:00",
+  "model": "redactie",
+  "ig_title": "Datalek bij TUI: ook Nederlanders gewaarschuwd",
+  "ig_highlight": "Datalek bij TUI",
+  "instagram": true
+}
