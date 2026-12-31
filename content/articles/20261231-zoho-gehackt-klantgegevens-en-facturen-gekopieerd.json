@@ -1,0 +1,71 @@
+{
+  "id": "20261231-zoho-gehackt-klantgegevens-en-facturen-gekopieerd",
+  "slug": "zoho-gehackt-klantgegevens-en-facturen-gekopieerd",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Zoho gehackt: gegevens en facturen van klanten gekopieerd",
+  "tldr": "Aanvallers hebben bij softwarebedrijf Zoho klantgegevens gekopieerd, zoals namen, telefoonnummers en facturen. Ze kwamen binnen door twee medewerkers te misleiden. Wachtwoorden en gegevens in de programma's zelf zijn volgens Zoho niet geraakt. Let op nepfacturen.",
+  "meta_description": "Hackers kopieerden bij Zoho gegevens van klanten: namen, telefoonnummers, contracten en facturen. Lees wat er is gelekt en hoe je nepfacturen herkent.",
+  "body": "Gebruikt jouw bedrijf software van Zoho, zoals Zoho CRM, Books of Mail? Let dan op vreemde facturen en telefoontjes. Aanvallers hebben gegevens van klanten gekopieerd, meldt het bedrijf. Dat schrijft [The Hacker News](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html).\n\n## Hoe kwamen de aanvallers binnen?\n\nZe braken geen software open, maar **misleidden twee medewerkers** en namen hun werkaccounts over. Met een van die accounts kopieerden ze gegevens uit het systeem waarin Zoho zijn klanten bijhoudt. Hoe de medewerkers precies zijn misleid en wanneer dat was, vertelt Zoho niet. De toegang is volgens het bedrijf inmiddels afgesloten.\n\n## Welke gegevens zijn gelekt?\n\nVolgens de melding van Zoho kan het gaan om, [schrijft The Tribune](https://www.tribuneindia.com/news/business/zoho-flags-security-breach-involving-customer-records-passwords-application-data-unaffected):\n\n- namen, functies, e-mailadressen en telefoonnummers;\n- gegevens van het bedrijf;\n- abonnementen, contracten, betalingen en facturen;\n- contact met de verkoop en de klantenservice.\n\n**Niet gelekt** zijn volgens Zoho wachtwoorden, nummers van betaalkaarten en bankrekeningen, en de gegevens die klanten zelf in de programma's van Zoho bewaren. Hoeveel klanten zijn getroffen, is niet bekend. Zoho licht hen zelf in.\n\n## Waarom is dit toch gevaarlijk?\n\nOmdat een oplichter nu precies weet wat je bij Zoho afneemt, wat je betaalt en wanneer je contract afloopt. Daarmee kan hij een factuur of telefoontje maken dat helemaal klopt, op één ding na: het rekeningnummer. Zoho waarschuwt zelf dat iemand zich als het bedrijf kan voordoen.\n\nSpreek daarom in je bedrijf af dat een nieuw rekeningnummer altijd telefonisch wordt gecontroleerd, via een nummer dat je al had. In onze gids over [factuurfraude](/artikel/ceo-fraude-factuurfraude-herkennen/) lees je hoe je dat regelt. Krijg je een rekening die je niet vertrouwt, kijk dan hoe je een [nepfactuur herkent](/artikel/nepfactuur-incassobrief-herkennen/).",
+  "actions": [
+    "Waarschuw collega's die facturen betalen of contact hebben met Zoho.",
+    "Controleer een nieuw rekeningnummer altijd door zelf te bellen naar een nummer dat je al had.",
+    "Log alleen in via de site van Zoho zelf, niet via een link in een mail.",
+    "Zet tweestapsverificatie aan voor alle Zoho-accounts.",
+    "Geef geen codes door aan iemand die belt namens de klantenservice."
+  ],
+  "faq": [
+    {
+      "q": "Moet ik mijn Zoho-wachtwoord veranderen?",
+      "a": "Volgens Zoho zijn er geen wachtwoorden gelekt, dus het hoeft niet. Zet wel tweestapsverificatie aan als je dat nog niet had."
+    },
+    {
+      "q": "Zijn de gegevens in mijn Zoho CRM gelekt?",
+      "a": "Volgens Zoho niet. Het gaat om de administratie die Zoho over zijn eigen klanten bijhoudt."
+    },
+    {
+      "q": "Hoe weet ik of mijn bedrijf is getroffen?",
+      "a": "Zoho licht klanten die mogelijk zijn getroffen zelf in. Hoeveel dat er zijn, is niet bekendgemaakt."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [],
+    "doelgroep": [
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Zoho",
+    "datalek",
+    "Zoho CRM",
+    "social engineering",
+    "factuurfraude"
+  ],
+  "image_query": "invoice paperwork desk calculator",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Hacker News",
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+    },
+    {
+      "name": "The Tribune",
+      "title": "Zoho flags security breach involving customer records",
+      "url": "https://www.tribuneindia.com/news/business/zoho-flags-security-breach-involving-customer-records-passwords-application-data-unaffected"
+    }
+  ],
+  "published": "2026-12-31T08:25:56+00:00",
+  "model": "redactie"
+}

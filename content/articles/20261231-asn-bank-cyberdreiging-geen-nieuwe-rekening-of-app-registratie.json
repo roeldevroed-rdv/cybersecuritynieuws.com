@@ -1,0 +1,74 @@
+{
+  "id": "20261231-asn-bank-cyberdreiging-geen-nieuwe-rekening-of-app-registratie",
+  "slug": "asn-bank-cyberdreiging-geen-nieuwe-rekening-of-app-registratie",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "ASN Bank stopt met nieuwe klanten door cyberdreiging: dit merk je ervan",
+  "tldr": "Bij ASN Bank kun je tijdelijk geen rekening openen of verzekering afsluiten. Ook de app op een nieuwe telefoon instellen lukt nu niet. Het is uit voorzorg: volgens de bank is er niemand binnengedrongen. Bestaande klanten kunnen gewoon betalen. Verwijder de app nu niet.",
+  "meta_description": "ASN Bank laat door cyberdreiging tijdelijk geen nieuwe klanten toe. Ook de app opnieuw instellen kan niet. Lees wat je nog wel kunt en waar je op moet letten.",
+  "body": "ASN Bank neemt tijdelijk geen nieuwe klanten aan. Een rekening openen of een verzekering afsluiten kan niet, vanwege 'de aanhoudende dreiging van cybercriminaliteit', [meldt Security.NL](https://www.security.nl/posting/968131/ASN+Bank+laat+nieuwe+klanten+wegens+cyberdreiging+geen+rekening+openen). Ben je al klant, dan kun je gewoon blijven betalen en geld overmaken.\n\n## Wat kun je nu niet bij ASN Bank?\n\n- een nieuwe rekening openen;\n- een nieuwe verzekering afsluiten;\n- de app voor het eerst instellen op een telefoon;\n- een nieuwe browsercode aanmaken.\n\nDe laatste twee zijn ook voor **bestaande klanten** van belang. Kreeg je met kerst een nieuwe telefoon? Houd je oude dan nog even, want daar blijft de app op staan. **Verwijder de app niet**, want je kunt hem nu misschien niet opnieuw instellen. Een hypotheek aanvragen kan volgens de [NOS](https://nos.nl/l/2645947) nog wel.\n\n## Is ASN Bank gehackt?\n\nNee, voor zover bekend niet. De bank zegt dat aanvallers niet zijn binnengekomen en noemt de maatregel preventief. Een woordvoerder vergelijkt het met een ophaalbrug die uit voorzorg omhooggaat. Er is volgens ASN ook geen direct verband met de [problemen bij andere banken](/artikel/storingen-bij-banken-in-nederland-en-belgie-ncsc-onderzoekt-dit-moet-je-weten/).\n\nDat juist nieuwe klanten worden tegengehouden, is logisch. Het Nationaal Cyber Security Centrum (NCSC) [waarschuwde gisteren](/artikel/ncsc-aanvallen-op-banken-kunnen-ook-andere-sectoren-treffen/) dat aanvallers zich voordoen als nieuwe klant om zo een bank binnen te komen.\n\n## Hoelang duurt het?\n\nDat weet de bank nog niet. Er is ook geen datum bekend waarop je de app weer opnieuw kunt instellen.\n\nLet intussen op nepberichten. Een sms met 'stel je ASN-app opnieuw in' klinkt nu heel geloofwaardig, maar ASN laat dat zelf op dit moment juist niet toe. Zo herken je een [nepmail van je bank](/artikel/nepmail-bank-herkennen/).",
+  "actions": [
+    "Verwijder de app van ASN Bank niet en wis je oude telefoon nog niet.",
+    "Klik niet op berichten over je app opnieuw instellen of je rekening bevestigen.",
+    "Kijk voor nieuws alleen op de site van ASN Bank zelf.",
+    "Bel bij twijfel de bank via het nummer op je bankpas."
+  ],
+  "faq": [
+    {
+      "q": "Kan ik nog geld overmaken bij ASN Bank?",
+      "a": "Ja. Bestaande klanten kunnen hun rekening blijven gebruiken en geld overmaken."
+    },
+    {
+      "q": "Is mijn geld bij ASN Bank veilig?",
+      "a": "Volgens de bank is er voor zover bekend niemand binnengedrongen. De maatregel is uit voorzorg genomen."
+    },
+    {
+      "q": "Kan ik de ASN-app op een nieuwe telefoon zetten?",
+      "a": "Op dit moment niet. Nieuwe registraties van de app zijn tijdelijk uitgezet. Gebruik zo lang je oude telefoon."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "ASN Bank",
+    "cyberdreiging",
+    "rekening openen",
+    "ASN app",
+    "NCSC"
+  ],
+  "image_query": "bank card smartphone payment",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "ASN Bank laat nieuwe klanten wegens cyberdreiging geen rekening openen",
+      "url": "https://www.security.nl/posting/968131/ASN+Bank+laat+nieuwe+klanten+wegens+cyberdreiging+geen+rekening+openen"
+    },
+    {
+      "name": "NOS",
+      "title": "Tijdelijk geen nieuwe rekening, verzekering bij ASN Bank om cybercriminaliteit",
+      "url": "https://nos.nl/l/2645947"
+    }
+  ],
+  "published": "2026-12-31T08:25:56+00:00",
+  "model": "redactie",
+  "linkedin_tekst": "ASN Bank haalt de ophaalbrug op: nieuwe klanten komen er tijdelijk niet in.\n\nDoor de aanhoudende cyberdreiging kun je geen rekening openen en ook de app niet op een nieuwe telefoon instellen. Volgens de bank is er niemand binnengedrongen en is het uit voorzorg. Bestaande klanten kunnen gewoon betalen.\n\nTip: verwijder je bankapp nu niet. Alle details:",
+  "linkedin": true
+}
