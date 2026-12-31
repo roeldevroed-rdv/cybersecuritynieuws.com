@@ -48,7 +48,15 @@
     "gehackt"
   ],
   "image_query": "job application resume desk",
-  "image": null,
+  "image": {
+    "id": 1756268,
+    "file": "is-odido-opnieuw-gehackt-datalek-sollicitanten-ubeeo.jpg",
+    "alt": "Is Odido opnieuw gehackt? Datalek raakt sollicitanten",
+    "credit": "loufre",
+    "credit_url": "https://pixabay.com/users/loufre-2697555/",
+    "page_url": "https://pixabay.com/photos/motivation-application-write-to-1756268/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
