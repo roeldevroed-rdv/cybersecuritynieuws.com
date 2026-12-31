@@ -1,0 +1,84 @@
+{
+  "id": "20261231-meta-bril-verboden-zalando-pearle-marktplaats-stoppen-verkoop",
+  "slug": "meta-bril-verboden-zalando-pearle-marktplaats-stoppen-verkoop",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Meta-bril verboden: ook Zalando, Pearle en Marktplaats stoppen met verkoop",
+  "tldr": "Je kunt de camerabril van Meta op steeds minder plekken kopen. Na het verkoopverbod van de rechter stoppen ook Zalando, Pearle, GrandOptical, de Bijenkorf en Marktplaats. De bril schendt volgens de rechter de privacy van mensen die ongemerkt worden gefilmd. Meta gaat in beroep.",
+  "meta_description": "Meta-bril verboden in Nederland: ook Zalando, Pearle en Marktplaats stoppen met de verkoop. Lees wat de rechter besloot en wat je doet als je er een hebt.",
+  "body": "De camerabril van Meta verdwijnt in Nederland uit de winkels. Zalando, Pearle, GrandOptical, de Bijenkorf en Marktplaats stoppen met de verkoop, [meldt Security.NL](https://www.security.nl/posting/968211/Zalando%2C+Pearle+en+Marktplaats+stoppen+met+verkoop+Meta-camerabril). Hans Anders en Wehkamp deden dat al eerder. Aanleiding is de uitspraak van de rechtbank Amsterdam, die de verkoop op 24 december [verbood](https://www.security.nl/posting/967362/Rechtbank+verbiedt+verkoop+van+Meta-camerabril+in+Nederland).\n\n## Waarom is de Meta-bril verboden?\n\nIn het montuur zit een kleine camera, waarmee iemand je kan filmen zonder dat je het merkt. Volgens de rechter leidt dat tot grootschalige inbreuk op de privacy van anderen. Gebruikers blijven zelf verantwoordelijk voor wat ze filmen, maar Meta had de bril niet zo mogen aanbieden, zonder goede bescherming voor anderen.\n\nDe zaak was aangespannen door Offlimits, The Firewall en de Consumentenbond.\n\n## Wat moet Meta nu doen?\n\n- **Stoppen met verkopen** in Nederland.\n- **Geen beelden meer verwerken** van mensen die in Nederland wonen, en die ook niet gebruiken om AI te trainen.\n- **Aanpassingen laten zien.** Volgens de Consumentenbond moet Meta uiterlijk 17 januari [duidelijk maken hoe de bril aan de privacywet gaat voldoen](https://www.security.nl/posting/967509/Consumentenbond).\n\nDoet Meta dat niet, dan kost het vanaf 18 januari 100.000 euro per dag, met een maximum van 10 miljoen euro. Meta is het niet eens met de uitspraak en gaat in beroep, [schrijft Dutch IT Channel](https://www.dutchitchannel.nl/news/768537/zalando-en-marktplaats-staken-verkoop-van-meta-bril).\n\n## Mag ik mijn Meta-bril nog gebruiken?\n\nHet verbod geldt voor Meta, niet voor mensen die de bril al hebben. Je bent wel zelf verantwoordelijk als je anderen ongevraagd filmt. Doorverkopen via Marktplaats kan niet meer: ook tweedehands exemplaren worden daar geweerd.\n\n## Hoe weet ik of iemand mij filmt?\n\nDat is juist het probleem: het valt nauwelijks op. Twijfel je, vraag er dan gerust naar. Sta je zonder toestemming op beelden online, dan kun je het platform vragen om die te verwijderen.\n\nMeta ligt vaker onder vuur om privacy. Zo raadt de Consumentenbond ook [AI-agent Muse in WhatsApp](/artikel/consumentenbond-waarschuwt-voor-meta-ai-agent-muse-in-whatsapp/) af, en lieten onderzoekers zien [wat WhatsApp over je gesprekken kan bijhouden](/artikel/whatsapp-metadata-onderzoek-wat-weet-whatsapp-over-je-gesprekken/).",
+  "actions": [
+    "Heb je zo'n bril? Vertel het mensen voordat je filmt, en zet hem af op plekken als een kleedkamer of toilet.",
+    "Upload geen beelden van anderen zonder hun toestemming.",
+    "Denk je dat iemand je filmt? Vraag ernaar en vraag om het te verwijderen.",
+    "Staan er beelden van je online? Meld ze bij het platform en vraag om ze te verwijderen.",
+    "Koop geen Meta-bril via een onbekende webshop die nog wel 'op voorraad' heeft."
+  ],
+  "faq": [
+    {
+      "q": "Is de Meta-bril verboden in Nederland?",
+      "a": "De verkoop is verboden door de rechtbank Amsterdam. Het verbod is opgelegd aan Meta. De bril bezitten is niet verboden."
+    },
+    {
+      "q": "Kan ik mijn Meta-bril nog verkopen op Marktplaats?",
+      "a": "Nee. Marktplaats staat de verkoop van nieuwe en tweedehands Meta-brillen niet meer toe en haalt advertenties weg."
+    },
+    {
+      "q": "Is de uitspraak definitief?",
+      "a": "Nee. Het was een kort geding en Meta gaat in beroep. Tot een nieuwe uitspraak geldt het verbod."
+    }
+  ],
+  "category": "overheid",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Retail"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Meta-bril",
+    "camerabril",
+    "privacy",
+    "AVG",
+    "Marktplaats",
+    "Zalando"
+  ],
+  "image_query": "glasses on table",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Zalando, Pearle en Marktplaats stoppen met verkoop Meta-camerabril",
+      "url": "https://www.security.nl/posting/968211/Zalando%2C+Pearle+en+Marktplaats+stoppen+met+verkoop+Meta-camerabril"
+    },
+    {
+      "name": "Security.NL",
+      "title": "Rechtbank verbiedt verkoop van Meta-camerabril in Nederland",
+      "url": "https://www.security.nl/posting/967362/Rechtbank+verbiedt+verkoop+van+Meta-camerabril+in+Nederland"
+    },
+    {
+      "name": "Security.NL",
+      "title": "Consumentenbond: Verbod Meta-camerabril fantastisch nieuws voor samenleving",
+      "url": "https://www.security.nl/posting/967509/Consumentenbond"
+    },
+    {
+      "name": "Dutch IT Channel",
+      "title": "Zalando en Marktplaats staken verkoop van Meta-bril",
+      "url": "https://www.dutchitchannel.nl/news/768537/zalando-en-marktplaats-staken-verkoop-van-meta-bril"
+    }
+  ],
+  "published": "2026-12-31T14:25:29+00:00",
+  "model": "redactie"
+}
