@@ -1,0 +1,71 @@
+{
+  "id": "20261231-datalek-bastion-hotels-nummers-van-paspoorten-en-rijbewijzen-gestolen",
+  "slug": "datalek-bastion-hotels-nummers-van-paspoorten-en-rijbewijzen-gestolen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalek Bastion Hotels: nummers van paspoorten en rijbewijzen gestolen",
+  "tldr": "Bij Bastion Hotels zijn gegevens van gasten gestolen, zoals namen, telefoonnummers en boekingen. Van een klein deel is ook het nummer van een paspoort, identiteitskaart of rijbewijs buitgemaakt. Gasten krijgen al nepberichten via WhatsApp. Betaal niets via zo'n bericht.",
+  "meta_description": "Datalek bij Bastion Hotels: gegevens van gasten gestolen, soms ook paspoortnummers. Gasten krijgen nepberichten via WhatsApp. Lees wat je nu moet doen.",
+  "body": "Heb je een kamer geboekt bij Bastion Hotels? Pas dan op voor berichten over je boeking. Bij de hotelketen zijn in de nacht van 22 op 23 december gegevens van gasten gestolen, [meldt Security.NL](https://www.security.nl/posting/967647/Bastion+Hotels+getroffen+door+datalek%3A+paspoortnummers+gasten+gestolen). Meerdere gasten kregen daarna nepberichten.\n\n## Welke gegevens zijn gestolen?\n\nHet gaat volgens het hotel om:\n\n- namen, e-mailadressen en telefoonnummers;\n- boekingsnummers en de data van het verblijf;\n- prijzen, en of en hoe er is betaald.\n\nBij een 'klein deel' van de gasten is ook het **nummer van een paspoort, identiteitskaart of rijbewijs** gestolen. Zij krijgen daarover persoonlijk bericht. Creditcardnummers, rekeningnummers en burgerservicenummers zijn volgens Bastion niet gelekt. Om hoeveel gasten het gaat en hoe de hackers binnenkwamen, vertelt het hotel niet. In maart had de keten ook al een datalek.\n\n## Hoe herken je de nepberichten?\n\nDe berichten komen onder meer via WhatsApp, waarschuwt [Opgelicht?!](https://opgelicht.avrotros.nl/nieuws/cyberincident-bij-bastion-hotels-gasten-ontvangen-phishingberichten-via-whatsapp-20736). Omdat de dieven je boeking kennen, kunnen je naam, je hotel en je datum gewoon kloppen. Dat maakt ze zo geloofwaardig. Eerder zagen we hetzelfde na het [lek bij hotelsoftware Lighthouse](/artikel/datalek-hotelsoftware-lighthouse-gasten-krijgen-nep-betaalverzoeken/).\n\nLet vooral op de vraag om **te betalen of je kaartgegevens in te vullen**, meestal met haast erbij: anders vervalt je kamer. Bel dan het hotel zelf, via het nummer op de officiële site.\n\n## Wat kan iemand met je paspoortnummer?\n\nMet alleen het nummer kan een oplichter weinig. Samen met je naam en geboortedatum wordt het wel makkelijker om zich als jou voor te doen, of om jou te laten geloven dat hij van een bank of overheid is. Lees in onze gids over [identiteitsfraude](/artikel/identiteitsfraude-wat-te-doen/) waar je op let en waar je het meldt. Een volgende keer kun je ook een [veilige kopie van je identiteitsbewijs](/artikel/veilige-kopie-identiteitsbewijs/) geven.",
+  "actions": [
+    "Betaal niets en vul geen kaartgegevens in via een link in een appje, sms of mail over je boeking.",
+    "Bel bij twijfel het hotel via het nummer op de officiële website.",
+    "Gebruikte je bij Bastion een wachtwoord dat je vaker gebruikt? Verander het ook op andere sites.",
+    "Kreeg je bericht dat je documentnummer is gestolen? Let dan extra op post en rekeningen die je niet kent.",
+    "Toch betaald? Bel direct je bank."
+  ],
+  "faq": [
+    {
+      "q": "Is mijn creditcardnummer gelekt bij Bastion Hotels?",
+      "a": "Volgens het hotel niet. Creditcard- en rekeningnummers en burgerservicenummers zijn niet buitgemaakt."
+    },
+    {
+      "q": "Moet ik een nieuw paspoort aanvragen?",
+      "a": "Alleen voor een gelekt nummer is dat meestal niet nodig. Wacht het bericht van het hotel af en vraag bij twijfel je gemeente om advies."
+    },
+    {
+      "q": "Hoeveel gasten zijn getroffen?",
+      "a": "Dat heeft Bastion Hotels niet bekendgemaakt."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "Bastion Hotels",
+    "datalek",
+    "paspoortnummer",
+    "phishing",
+    "WhatsApp"
+  ],
+  "image_query": "hotel room key",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Bastion Hotels getroffen door datalek: paspoortnummers gasten gestolen",
+      "url": "https://www.security.nl/posting/967647/Bastion+Hotels+getroffen+door+datalek%3A+paspoortnummers+gasten+gestolen"
+    },
+    {
+      "name": "Opgelicht?!",
+      "title": "Cyberincident bij Bastion Hotels: gasten ontvangen phishingberichten via WhatsApp",
+      "url": "https://opgelicht.avrotros.nl/nieuws/cyberincident-bij-bastion-hotels-gasten-ontvangen-phishingberichten-via-whatsapp-20736"
+    }
+  ],
+  "published": "2026-12-31T06:26:43+00:00",
+  "model": "redactie"
+}
