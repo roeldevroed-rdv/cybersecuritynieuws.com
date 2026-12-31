@@ -61,7 +61,15 @@
     "ongewenste telefoontjes"
   ],
   "image_query": "smartphone incoming call table",
-  "image": null,
+  "image": {
+    "id": 791450,
+    "file": "onbekend-nummer-spam-telefoontjes-blokkeren.jpg",
+    "alt": "Gebeld door een onbekend nummer? Zo stop je spam-telefoontjes",
+    "credit": "olkbp",
+    "credit_url": "https://pixabay.com/users/olkbp-1013994/",
+    "page_url": "https://pixabay.com/photos/iphone-iphone-6-iphone-6-plus-apple-791450/",
+    "provider": "Pixabay"
+  },
   "severity": "laag",
   "zero_day": false,
   "patch_available": false,

@@ -48,7 +48,15 @@
     "NCSC"
   ],
   "image_query": "bank card smartphone payment",
-  "image": null,
+  "image": {
+    "id": 1682327,
+    "file": "asn-bank-cyberdreiging-geen-nieuwe-rekening-of-app-registratie.jpg",
+    "alt": "ASN Bank stopt met nieuwe klanten door cyberdreiging: dit merk je ervan",
+    "credit": "Fermabloxxx",
+    "credit_url": "https://pixabay.com/users/Fermabloxxx-3342933/",
+    "page_url": "https://pixabay.com/photos/notebook-phone-table-layout-mac-1682327/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

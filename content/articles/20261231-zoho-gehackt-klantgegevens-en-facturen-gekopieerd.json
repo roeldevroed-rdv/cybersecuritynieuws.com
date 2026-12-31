@@ -47,7 +47,15 @@
     "factuurfraude"
   ],
   "image_query": "invoice paperwork desk calculator",
-  "image": null,
+  "image": {
+    "id": 1044172,
+    "file": "zoho-gehackt-klantgegevens-en-facturen-gekopieerd.jpg",
+    "alt": "Zoho gehackt: gegevens en facturen van klanten gekopieerd",
+    "credit": "stevepb",
+    "credit_url": "https://pixabay.com/users/stevepb-282134/",
+    "page_url": "https://pixabay.com/photos/calculator-calculation-insurance-1044172/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

@@ -74,5 +74,14 @@
   "ig_highlight": "Let op",
   "linkedin_tekst": "Ooit gesolliciteerd bij de NS? Dan kunnen hackers je gegevens hebben gezien.\n\nHet gaat om tienduizenden sollicitanten en geïnteresseerden. De hackers kwamen niet binnen bij de NS zelf, maar bij Ubeeo, de leverancier van het sollicitatiesysteem. Welke gegevens zijn ingezien, is nog niet bekend.\n\nWeten jullie welke gegevens van sollicitanten bij jullie leveranciers staan? Alle details:",
   "linkedin": true,
-  "instagram": false
+  "instagram": false,
+  "image": {
+    "id": 2785932,
+    "file": "datalek-ns-gegevens-van-tienduizenden-sollicitanten-ingezien.jpg",
+    "alt": "Datalek NS: hackers zien gegevens van tienduizenden sollicitanten in",
+    "credit": "Goumbik",
+    "credit_url": "https://pixabay.com/users/Goumbik-3752482/",
+    "page_url": "https://pixabay.com/photos/chart-graph-finance-financial-data-2785932/",
+    "provider": "Pixabay"
+  }
 }
