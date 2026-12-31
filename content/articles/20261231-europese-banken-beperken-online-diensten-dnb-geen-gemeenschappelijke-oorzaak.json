@@ -1,0 +1,74 @@
+{
+  "id": "20261231-europese-banken-beperken-online-diensten-dnb-geen-gemeenschappelijke-oorzaak",
+  "slug": "europese-banken-beperken-online-diensten-dnb-geen-gemeenschappelijke-oorzaak",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Zeker 18 Europese banken beperken online diensten, DNB ziet geen gezamenlijke oorzaak",
+  "tldr": "In zes Europese landen hebben zeker 18 banken de afgelopen twee weken hun online diensten beperkt, soms na een aanval en soms uit voorzorg. De Nederlandsche Bank ziet bij de Nederlandse incidenten vooralsnog geen gemeenschappelijke oorzaak, maar denkt wel dat AI een rol speelt.",
+  "meta_description": "Zeker 18 banken in zes Europese landen beperken hun online diensten. DNB ziet vooralsnog geen gezamenlijke oorzaak. Lees wat dit voor jouw geld betekent.",
+  "body": "De problemen bij banken spelen niet alleen in Nederland en België. Zeker 18 banken in zes Europese landen hebben de afgelopen twee weken hun online diensten beperkt, [meldt The Record](https://therecord.media/european-banks-shut-online-services-amid-ai-fears). Sommige deden dat na een inbraak, andere uit voorzorg. De Nederlandsche Bank (DNB) heeft bij de incidenten in Nederland vooralsnog geen gemeenschappelijke oorzaak vastgesteld, [schrijft Security.NL](https://www.security.nl/posting/968208/DNB%3A+cyberincidenten+bij+banken+hebben+verschillende+oorzaken).\n\n## Wat zegt DNB over de oorzaak?\n\nVoor zover bekend hebben de incidenten bij Nederlandse banken verschillende oorzaken. Wel lijkt AI volgens DNB een rol te spelen, omdat aanvallers daarmee snel kunnen toeslaan en zwakke plekken kunnen uitbuiten.\n\nDiensten tijdelijk offline halen kan volgens de toezichthouder een passende voorzorgsmaatregel zijn. DNB heeft contact met de getroffen banken, de Europese Centrale Bank (ECB), het ministerie van Financiën en de AFM. In ons overzicht lees je [welke banken in Nederland en België problemen hebben](/artikel/storingen-bij-banken-in-nederland-en-belgie-ncsc-onderzoekt-dit-moet-je-weten/).\n\n## Wat gebeurt er in andere landen?\n\n- **Italië:** een aanval op CSE, dat de systemen van 223 banken beheert, blokkeerde rond kerst online diensten voor zo'n vijf miljoen klanten. Volgens CSE zijn er geen gegevens of geld gestolen.\n- **Malta:** Bank of Valletta, de grootste bank van het land, bevestigt een incident waarbij klantinformatie is geraakt. Verdachte betalingen zijn niet gevonden.\n- **Duitsland:** bij Hanseatic Bank zijn persoonsgegevens van een beperkt aantal klanten geraakt, via een externe leverancier.\n- **Frankrijk:** zakenbank Qonto beperkte diensten na een aanval op softwaremaker Cegid.\n\nGeen enkele autoriteit heeft de storingen in Europa tot nu toe aan elkaar gekoppeld.\n\n## Neemt het aantal aanvallen op banken toe?\n\nJa. Banken meldden dit jaar 90 cyberincidenten bij de ECB, twee keer zoveel als in dezelfde periode vorig jaar, zei ECB-toezichthouder Anneli Tuominen volgens The Record. Ongeveer 40 procent van de grote incidenten begint bij een leverancier.\n\n## Is mijn geld veilig?\n\nEen bank die offline is, betekent niet dat je geld weg is. Dat benadrukt ook de Nederlandse Vereniging van Banken. Het grootste risico voor jou zijn oplichters die de onrust gebruiken. Lees hoe je een [nepmail van je bank herkent](/artikel/nepmail-bank-herkennen/) en [wat je doet bij een storing](/artikel/storing-bank-wat-te-doen/).",
+  "actions": [
+    "Kijk voor nieuws over je bank alleen op de officiële website of in de app.",
+    "Klik niet op links in berichten over een storing, ook niet als je bank echt problemen heeft.",
+    "Maak nooit geld over naar een 'veilige rekening'. Je bank vraagt daar niet om.",
+    "Houd wat contant geld in huis, zoals DNB adviseert."
+  ],
+  "faq": [
+    {
+      "q": "Hebben de storingen bij banken dezelfde oorzaak?",
+      "a": "Voor zover nu bekend niet. DNB heeft bij de Nederlandse incidenten vooralsnog geen gemeenschappelijke oorzaak vastgesteld. Het onderzoek loopt nog."
+    },
+    {
+      "q": "Komen de aanvallen op banken door AI?",
+      "a": "DNB zegt dat de mogelijkheden van AI een rol lijken te spelen, omdat aanvallers sneller kunnen werken. Dat AI de oorzaak van alle incidenten is, staat niet vast."
+    },
+    {
+      "q": "Ben ik mijn geld kwijt als mijn bank offline is?",
+      "a": "Nee. Dat je even niet kunt inloggen, betekent niet dat je geld weg is. Neem bij twijfel zelf contact op met je bank."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "banken",
+    "DNB",
+    "storing",
+    "cyberaanval",
+    "AI"
+  ],
+  "image_query": "bank building facade",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Record",
+      "title": "European banks shut off online services as cyberattacks surge",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+    },
+    {
+      "name": "Security.NL",
+      "title": "DNB: cyberincidenten bij banken hebben verschillende oorzaken",
+      "url": "https://www.security.nl/posting/968208/DNB%3A+cyberincidenten+bij+banken+hebben+verschillende+oorzaken"
+    }
+  ],
+  "published": "2026-12-31T12:26:29+00:00",
+  "model": "redactie"
+}

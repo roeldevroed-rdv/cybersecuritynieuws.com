@@ -1,0 +1,78 @@
+{
+  "id": "20261231-vs-noemt-versleuteling-die-weg-moet-p-256-ed25519-dsa",
+  "slug": "vs-noemt-versleuteling-die-weg-moet-p-256-ed25519-dsa",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "VS noemt versleuteling die weg moet: DSA meteen, P-256 en Ed25519 na 2027",
+  "tldr": "De Amerikaanse diensten NSA, CISA en NIST noemen nu welke versleuteling organisaties moeten vervangen, na wiskundige ontdekkingen met AI. DSA en verouderde Diffie-Hellman-groepen moeten meteen weg. Voor P-256 en Ed25519 is er tijd tot eind 2027. Thuisgebruikers hoeven alleen hun updates te installeren.",
+  "meta_description": "NSA, CISA en NIST noemen de versleuteling die weg moet: DSA direct, P-256 en Ed25519 uiterlijk eind 2027. Lees wat dit voor jouw organisatie betekent.",
+  "body": "Organisaties moeten verschillende veelgebruikte vormen van versleuteling sneller vervangen dan gepland. Dat zeggen de Amerikaanse diensten NSA, CISA en NIST in een [gezamenlijke verklaring](https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography), [meldt Security.NL](https://www.security.nl/posting/968146/VS+roept+op+tot+uitfaseren+van+encryptie-algoritmes+wegens+AI-ontdekkingen). Aanleiding zijn wiskundige ontdekkingen door AI-bedrijven. Begin december waarschuwden de diensten al in algemene zin, nu noemen ze de namen.\n\n## Welke versleuteling moet weg?\n\n**Meteen vervangen**, omdat het risico hier het grootst is:\n\n- DSA (Digital Signature Algorithm);\n- verouderde Diffie-Hellman-groepen;\n- cryptografie op basis van 'pairings', een bijzondere vorm van elliptische krommen.\n\nLukt vervangen niet direct, dan raden de diensten extra beveiligingsmaatregelen aan.\n\n**Versneld uitfaseren:** elliptische krommen zoals P-256 en Ed25519. Die worden op grote schaal gebruikt, onder meer voor websites, SSH-sleutels en digitale handtekeningen. NIST raadt ze per direct af en staat ze na 31 december 2027 niet meer toe voor nieuwe beveiliging, blijkt uit berichten over het nieuwe tijdschema. Bestaande handtekeningen controleren mag daarna nog wel. [CyberInsider](https://cyberinsider.com/nist-accelerates-post-quantum-cryptography-transition/) noemt 2028 als ingangsjaar, wat op hetzelfde neerkomt.\n\n## Is mijn versleuteling nu gekraakt?\n\nDaar zijn geen aanwijzingen voor. 'Afgeraden' betekent niet dat iemand je verbindingen vandaag kan lezen. OpenAI en Anthropic, die de [zwakke plekken vonden](/artikel/openai-en-anthropic-ai-modellen-vonden-zwakke-plekken-in-internetversleuteling/), zeiden eerder dat er geen directe dreiging voor het publiek is.\n\n## Geldt dit ook in Nederland en België?\n\nDe regels van NIST gelden voor de Amerikaanse overheid, niet automatisch voor bedrijven hier. Toch krijg je ermee te maken, omdat veel software en apparatuur deze standaarden volgt. Chrome kondigde al aan dat het vanaf maart [geen certificaten meer vertrouwt van uitgevers met P-256-sleutels](/artikel/chrome-vertrouwt-vanaf-maart-geen-certificaten-van-p-256-ca-sleutels-meer/). En het NCSC adviseert organisaties om zich [voor te bereiden op kwantumveilige versleuteling](/artikel/ncsc-bereid-je-voor-op-kwantumcomputers-die-huidige-versleuteling-kraken/).\n\n## Wat komt ervoor in de plaats?\n\nDe diensten wijzen op nieuwe, kwantumveilige standaarden: ML-KEM voor het uitwisselen van sleutels, en ML-DSA en SLH-DSA voor digitale handtekeningen.",
+  "actions": [
+    "Breng in kaart waar je DSA, Diffie-Hellman, P-256 en Ed25519 gebruikt, bijvoorbeeld in VPN's, SSH en certificaten.",
+    "Vervang DSA en verouderde Diffie-Hellman-groepen als eerste.",
+    "Vraag leveranciers wanneer ze ML-KEM en ML-DSA ondersteunen.",
+    "Zet kwantumveilige versleuteling in je eisen bij nieuwe aankopen.",
+    "Thuisgebruiker? Installeer je updates, dan krijg je nieuwe versleuteling vanzelf."
+  ],
+  "faq": [
+    {
+      "q": "Is P-256 nog veilig?",
+      "a": "Er is geen bericht dat P-256 in de praktijk is gekraakt. NIST raadt het wel af en staat het na 2027 niet meer toe voor nieuwe beveiliging. Begin dus met plannen."
+    },
+    {
+      "q": "Moet ik mijn Ed25519-SSH-sleutels nu vervangen?",
+      "a": "Niet halsoverkop. Breng eerst in kaart waar je ze gebruikt en volg wanneer je software kwantumveilige sleutels ondersteunt. DSA-sleutels moet je wel meteen vervangen."
+    },
+    {
+      "q": "Moet ik als thuisgebruiker iets doen?",
+      "a": "Alleen je apparaten, browser en apps bijwerken. De makers daarvan regelen de overstap naar nieuwe versleuteling."
+    }
+  ],
+  "category": "overheid",
+  "labels": {
+    "regio": [],
+    "doelgroep": [
+      "IT-beheerders",
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "versleuteling",
+    "P-256",
+    "Ed25519",
+    "NIST",
+    "NSA",
+    "post-quantum"
+  ],
+  "image_query": "padlock keyboard encryption",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "VS roept op tot uitfaseren van encryptie-algoritmes wegens AI-ontdekkingen",
+      "url": "https://www.security.nl/posting/968146/VS+roept+op+tot+uitfaseren+van+encryptie-algoritmes+wegens+AI-ontdekkingen"
+    },
+    {
+      "name": "NIST",
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+    },
+    {
+      "name": "CyberInsider",
+      "title": "US deprecates P-256 and Ed25519 cryptography over AI security risks",
+      "url": "https://cyberinsider.com/nist-accelerates-post-quantum-cryptography-transition/"
+    }
+  ],
+  "published": "2026-12-31T12:26:29+00:00",
+  "model": "redactie"
+}
