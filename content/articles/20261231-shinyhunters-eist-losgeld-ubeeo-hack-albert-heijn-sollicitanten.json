@@ -53,7 +53,15 @@
     "sollicitanten"
   ],
   "image_query": "job interview desk resume",
-  "image": null,
+  "image": {
+    "id": 2580867,
+    "file": "shinyhunters-eist-losgeld-ubeeo-hack-albert-heijn-sollicitanten.jpg",
+    "alt": "ShinyHunters eist losgeld na Ubeeo-hack, ook Albert Heijn getroffen",
+    "credit": "5138153",
+    "credit_url": "https://pixabay.com/users/5138153-5138153/",
+    "page_url": "https://pixabay.com/photos/application-curriculum-vitae-2580867/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
