@@ -1,0 +1,72 @@
+{
+  "id": "20261231-cyberaanval-kost-supermarktketen-woolworths-600-miljoen-euro-omzet",
+  "slug": "cyberaanval-kost-supermarktketen-woolworths-600-miljoen-euro-omzet",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Wat kost een cyberaanval? Supermarkt Woolworths mist 600 miljoen euro omzet",
+  "tldr": "De Australische supermarktketen Woolworths liep door een cyberaanval zo'n 600 miljoen euro omzet mis, vlak voor kerst. Online bestellen kan pas eind januari weer voor iedereen. Albert Heijn maakte in oktober iets vergelijkbaars mee. Ook kleine bedrijven kunnen hiervan leren.",
+  "meta_description": "Een cyberaanval kostte supermarktketen Woolworths zo'n 600 miljoen euro omzet. Lees waarom herstel weken duurt en hoe je je eigen bedrijf voorbereidt.",
+  "body": "Een cyberaanval op de grootste supermarktketen van Australië heeft het bedrijf 1 miljard Australische dollar aan omzet gekost, omgerekend zo'n 600 miljoen euro. Dat [meldt de NOS](https://nos.nl/l/2646010). De aanval op Woolworths kwam begin december, vlak voor de drukste weken van het jaar.\n\n## Wat ging er mis bij Woolworths?\n\nCriminelen kwamen meerdere keren in de systemen. Woolworths haalde daarna zijn website offline. De gevolgen waren groot:\n\n- Klanten kunnen al weken geen boodschappen online bestellen.\n- Medewerkers in distributiecentra moesten de voorraad met de hand bijhouden.\n- De bevoorrading van winkels raakte verstoord.\n\nEerder werd al bekend dat er [gegevens van miljoenen klanten zijn gestolen](/artikel/woolworths-datalek-gegevens-van-tot-14-miljoen-australiers-buitgemaakt/).\n\n## Hoe lang duurt het herstel?\n\nLanger dan veel mensen denken. Woolworths verwacht dat pas eind januari alle klanten weer online kunnen bestellen. Tussen januari en maart moeten alle systemen weer werken. Dat is dus een tot vier maanden na de aanval.\n\n## Kan dit ook in Nederland gebeuren?\n\nHet is al gebeurd. Albert Heijn werd in oktober hard geraakt door een cyberaanval, met lege schappen en onbereikbare websites en apps als gevolg. Moederbedrijf Ahold Delhaize liep daardoor naar eigen zeggen 200 tot 250 miljoen euro omzet mis, aldus de NOS. Deze week bleek ook dat gegevens van sollicitanten van Albert Heijn zijn gelekt, via de [hack bij Ubeeo](/artikel/shinyhunters-eist-losgeld-ubeeo-hack-albert-heijn-sollicitanten/).\n\n## Wat betekent dit voor een klein bedrijf?\n\nDe bedragen zijn anders, maar het probleem is hetzelfde: kun je nog verkopen, leveren en factureren als je computers een week uitvallen? Een grote keten kan zo'n klap meestal opvangen. Voor een klein bedrijf ligt dat een stuk lastiger.\n\nDe basis is niet ingewikkeld. Zorg voor een [goede back-up](/artikel/back-up-maken/) die niet aan je netwerk hangt en test of je hem kunt terugzetten. Zet daarnaast op papier wie je belt en hoe je doorwerkt als alles plat ligt.\n\n## Wat merk je als klant?\n\nBij zo'n aanval kunnen ook klantgegevens worden gestolen. Krijg je daarna een mail over een terugbetaling of een spaaractie, wees dan voorzichtig. Lees [wat je doet na een datalek](/artikel/datalek-wat-nu/).",
+  "actions": [
+    "Ondernemer? Maak een back-up die losstaat van je netwerk en test of terugzetten lukt.",
+    "Schrijf op papier hoe je bestellingen en betalingen verwerkt als je systemen uitvallen.",
+    "Zet tweestapsverificatie aan op alle zakelijke accounts, te beginnen bij mail en beheerders.",
+    "Bewaar telefoonnummers van je IT-leverancier, bank en verzekeraar ook buiten je computer.",
+    "Klant? Klik niet op links in berichten over een hack of terugbetaling."
+  ],
+  "faq": [
+    {
+      "q": "Hoeveel kost een cyberaanval een bedrijf?",
+      "a": "Dat verschilt enorm. Woolworths liep zo'n 600 miljoen euro omzet mis en Ahold Delhaize 200 tot 250 miljoen euro. Voor kleinere bedrijven zijn vooral de dagen of weken stilstand duur."
+    },
+    {
+      "q": "Is Albert Heijn ook gehackt?",
+      "a": "Ja, Albert Heijn werd in oktober 2026 geraakt door een cyberaanval. Dat leidde tot lege schappen en onbereikbare websites en apps."
+    },
+    {
+      "q": "Hoe lang duurt herstel na een cyberaanval?",
+      "a": "Bij grote bedrijven vaak weken tot maanden. Woolworths verwacht dat alle systemen pas tussen januari en maart weer werken."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [],
+    "doelgroep": [
+      "MKB",
+      "Grote organisaties"
+    ],
+    "sector": [
+      "Retail"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Woolworths",
+    "cyberaanval",
+    "kosten",
+    "Albert Heijn",
+    "supermarkt"
+  ],
+  "image_query": "supermarket shelves",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NOS",
+      "title": "Australische supermarktketen loopt honderden miljoenen aan omzet mis door hack",
+      "url": "https://nos.nl/l/2646010"
+    },
+    {
+      "name": "NU.nl",
+      "title": "Australische supermarktketen loopt honderden miljoenen mis door hack",
+      "url": "https://www.nu.nl/economie/6421434/australische-supermarktketen-loopt-honderden-miljoenen-mis-door-hack.html"
+    }
+  ],
+  "published": "2026-12-31T20:24:46+00:00",
+  "model": "redactie"
+}

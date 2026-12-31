@@ -6,7 +6,7 @@
   "title": "Kritiek lek in HaloPSA actief misbruikt: MSP's moeten direct patchen",
   "tldr": "Aanvallers misbruiken een kritiek lek (CVE-2026-160777, 'Halo2Shell') in HaloPSA, software die IT-dienstverleners gebruiken voor tickets, facturatie en klantcontact. Zonder in te loggen kan een aanvaller de server overnemen en mogelijk doorstoten naar klanten. Halo haalde gehoste omgevingen offline en bracht een patch uit. Wie zelf host, moet direct updaten.",
   "meta_description": "Kritiek lek Halo2Shell (CVE-2026-160777) in HaloPSA actief misbruikt. IT-dienstverleners moeten direct patchen: via de server kunnen aanvallers bij klanten.",
-  "body": "Softwarebedrijf Halo waarschuwt dat aanvallers actief misbruik maken van een kritieke kwetsbaarheid in HaloPSA. Dat meldt [Security.NL](https://www.security.nl/posting/967876/Halo+waarschuwt+voor+misbruik+van+lek+in+software+voor+it-dienstverleners). HaloPSA is een ticket- en automatiseringsplatform dat managed serviceproviders (MSP's) en IT-dienstverleners gebruiken voor klantenservice, facturatie en communicatie met klanten.\n\n## Wat is er aan de hand?\n\nHet lek, CVE-2026-160777, werd op 27 december door een onderzoeker openbaar gemaakt onder de naam Halo2Shell. Volgens het NCSC zit het in de API voor tickets. Een aanvaller kan het zonder in te loggen op afstand misbruiken om code uit te voeren op de onderliggende Windows-server, mogelijk met de hoogste rechten (SYSTEM). Daarmee neemt hij HaloPSA volledig over.\n\nHalo besloot uit voorzorg alle HaloPSA-omgevingen die het zelf voor klanten host offline te halen. Inmiddels is er een beveiligingsupdate. Organisaties die HaloPSA zelf hosten, moeten die zo snel mogelijk installeren.\n\n## Waarom is dit zo gevaarlijk?\n\nHaloPSA bevat veel gevoelige informatie: klantgegevens, facturen en inloggegevens voor gekoppelde systemen zoals Microsoft 365, betaalsystemen en RMM-tools waarmee MSP's computers op afstand beheren. Ook kan het platform vanaf een vertrouwd adres mail sturen naar alle klanten. Volgens securitybedrijf Huntress kan een gehackte HaloPSA-server aanvallers zo toegang geven tot de omgevingen van alle klanten van een IT-dienstverlener. Eén lek kan dus tientallen bedrijven tegelijk raken, net als eerder dit jaar bij [ransomware via softwareleveranciers](/artikel/wat-is-ransomware/).\n\n## Wat moet je doen?\n\nBen je IT-dienstverlener met een eigen HaloPSA-server? Installeer de patch direct en controleer op sporen van inbraak, zoals onbekende accounts of verdachte API-aanroepen. Kun je nog niet patchen, haal de server dan van internet. Vervang na een vermoedelijke inbraak alle opgeslagen wachtwoorden en sleutels van gekoppelde systemen. Ben je klant van een MSP? Vraag je dienstverlener of hij HaloPSA gebruikt en of de update is geïnstalleerd, en wees alert op onverwachte mails, ook als die van je eigen IT-partij lijken te komen. Lees hoe je [factuurfraude herkent](/artikel/ceo-fraude-factuurfraude-herkennen/).",
+  "body": "**Update 31 december:** ook het Amerikaanse CISA bevestigt nu dat dit lek (CVE-2026-160777) wordt misbruikt, en [zette het op de lijst met actief misbruikte kwetsbaarheden](https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog). Amerikaanse overheidsdiensten moeten het uiterlijk 3 januari hebben verholpen. Controleer na het updaten ook op sporen van een inbraak.\n\nSoftwarebedrijf Halo waarschuwt dat aanvallers actief misbruik maken van een kritieke kwetsbaarheid in HaloPSA. Dat meldt [Security.NL](https://www.security.nl/posting/967876/Halo+waarschuwt+voor+misbruik+van+lek+in+software+voor+it-dienstverleners). HaloPSA is een ticket- en automatiseringsplatform dat managed serviceproviders (MSP's) en IT-dienstverleners gebruiken voor klantenservice, facturatie en communicatie met klanten.\n\n## Wat is er aan de hand?\n\nHet lek, CVE-2026-160777, werd op 27 december door een onderzoeker openbaar gemaakt onder de naam Halo2Shell. Volgens het NCSC zit het in de API voor tickets. Een aanvaller kan het zonder in te loggen op afstand misbruiken om code uit te voeren op de onderliggende Windows-server, mogelijk met de hoogste rechten (SYSTEM). Daarmee neemt hij HaloPSA volledig over.\n\nHalo besloot uit voorzorg alle HaloPSA-omgevingen die het zelf voor klanten host offline te halen. Inmiddels is er een beveiligingsupdate. Organisaties die HaloPSA zelf hosten, moeten die zo snel mogelijk installeren.\n\n## Waarom is dit zo gevaarlijk?\n\nHaloPSA bevat veel gevoelige informatie: klantgegevens, facturen en inloggegevens voor gekoppelde systemen zoals Microsoft 365, betaalsystemen en RMM-tools waarmee MSP's computers op afstand beheren. Ook kan het platform vanaf een vertrouwd adres mail sturen naar alle klanten. Volgens securitybedrijf Huntress kan een gehackte HaloPSA-server aanvallers zo toegang geven tot de omgevingen van alle klanten van een IT-dienstverlener. Eén lek kan dus tientallen bedrijven tegelijk raken, net als eerder dit jaar bij [ransomware via softwareleveranciers](/artikel/wat-is-ransomware/).\n\n## Wat moet je doen?\n\nBen je IT-dienstverlener met een eigen HaloPSA-server? Installeer de patch direct en controleer op sporen van inbraak, zoals onbekende accounts of verdachte API-aanroepen. Kun je nog niet patchen, haal de server dan van internet. Vervang na een vermoedelijke inbraak alle opgeslagen wachtwoorden en sleutels van gekoppelde systemen. Ben je klant van een MSP? Vraag je dienstverlener of hij HaloPSA gebruikt en of de update is geïnstalleerd, en wees alert op onverwachte mails, ook als die van je eigen IT-partij lijken te komen. Lees hoe je [factuurfraude herkent](/artikel/ceo-fraude-factuurfraude-herkennen/).",
   "actions": [
     "Installeer direct de beveiligingsupdate van HaloPSA als je de software zelf host.",
     "Haal de server van internet als patchen nog niet kan.",
@@ -64,14 +64,26 @@
   "cves": [
     "CVE-2026-160777"
   ],
-  "kev": [],
+  "kev": [
+    {
+      "cve": "CVE-2026-160777",
+      "product": "HaloPSA"
+    }
+  ],
   "sources": [
     {
       "name": "Security.NL",
       "title": "Halo waarschuwt voor misbruik van lek in software voor it-dienstverleners",
       "url": "https://www.security.nl/posting/967876/Halo+waarschuwt+voor+misbruik+van+lek+in+software+voor+it-dienstverleners"
+    },
+    {
+      "name": "CISA",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
     }
   ],
   "published": "2026-12-29T16:24:59+00:00",
-  "model": "redactie"
+  "model": "redactie",
+  "updated": "2026-12-31T20:35:00+00:00",
+  "update_note": "31 december: CISA bevestigt het misbruik en geeft Amerikaanse overheidsdiensten tot 3 januari om het lek te verhelpen."
 }
