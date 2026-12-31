@@ -49,7 +49,15 @@
     "klantgegevens"
   ],
   "image_query": "gold bars coins",
-  "image": null,
+  "image": {
+    "id": 8218390,
+    "file": "datalek-goudwisselkantoor-adressen-en-bestellingen-van-klanten-gelekt.jpg",
+    "alt": "Datalek Goudwisselkantoor: adressen en bestellingen van klanten ingezien",
+    "credit": "soofiatailor",
+    "credit_url": "https://pixabay.com/users/soofiatailor-39101626/",
+    "page_url": "https://pixabay.com/photos/gold-coins-bullions-gold-bars-8218390/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

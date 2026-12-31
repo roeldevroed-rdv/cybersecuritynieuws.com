@@ -50,7 +50,15 @@
     "sollicitanten"
   ],
   "image_query": "resume documents desk",
-  "image": null,
+  "image": {
+    "id": 2785979,
+    "file": "datalek-ubeeo-ook-sollicitanten-waterschap-rivierenland-en-zuidwester-getroffen.jpg",
+    "alt": "Datalek Ubeeo groeit: ook sollicitanten van waterschap en zorginstelling geraakt",
+    "credit": "Goumbik",
+    "credit_url": "https://pixabay.com/users/Goumbik-3752482/",
+    "page_url": "https://pixabay.com/photos/chart-graph-finance-financial-data-2785979/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

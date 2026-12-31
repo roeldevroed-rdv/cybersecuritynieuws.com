@@ -46,7 +46,15 @@
     "versleuteling"
   ],
   "image_query": "smartphone chat message",
-  "image": null,
+  "image": {
+    "id": 5551318,
+    "file": "whatsapp-metadata-onderzoek-wat-weet-whatsapp-over-je-gesprekken.jpg",
+    "alt": "Onderzoek: wat WhatsApp over je gesprekken kan bijhouden zonder mee te lezen",
+    "credit": "truyentranhmoi123",
+    "credit_url": "https://pixabay.com/users/truyentranhmoi123-18205159/",
+    "page_url": "https://pixabay.com/photos/smartphone-phone-iphone-5551318/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
