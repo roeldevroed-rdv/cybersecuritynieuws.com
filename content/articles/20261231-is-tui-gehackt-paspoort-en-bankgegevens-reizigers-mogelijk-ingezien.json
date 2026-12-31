@@ -49,7 +49,15 @@
     "phishing"
   ],
   "image_query": "suitcase airport",
-  "image": null,
+  "image": {
+    "id": 1822133,
+    "file": "is-tui-gehackt-paspoort-en-bankgegevens-reizigers-mogelijk-ingezien.jpg",
+    "alt": "Is TUI gehackt? Paspoort- en bankgegevens van reizigers mogelijk ingezien",
+    "credit": "ClickerHappy",
+    "credit_url": "https://pixabay.com/users/ClickerHappy-324082/",
+    "page_url": "https://pixabay.com/photos/airport-terminal-man-travel-1822133/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
