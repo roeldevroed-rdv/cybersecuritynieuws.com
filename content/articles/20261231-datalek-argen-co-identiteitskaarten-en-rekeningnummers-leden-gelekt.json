@@ -51,7 +51,15 @@
     "rijksregisternummer"
   ],
   "image_query": "document folders archive",
-  "image": null,
+  "image": {
+    "id": 1850170,
+    "file": "datalek-argen-co-identiteitskaarten-en-rekeningnummers-leden-gelekt.jpg",
+    "alt": "Datalek Argen-Co: kopieën van identiteitskaarten stonden open op internet",
+    "credit": "Pexels",
+    "credit_url": "https://pixabay.com/users/Pexels-2286921/",
+    "page_url": "https://pixabay.com/photos/archive-boxes-shelf-folders-1850170/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

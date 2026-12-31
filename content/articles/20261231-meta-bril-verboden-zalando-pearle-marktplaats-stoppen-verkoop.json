@@ -80,5 +80,13 @@
   ],
   "published": "2026-12-31T14:25:29+00:00",
   "model": "redactie",
-  "image": null
+  "image": {
+    "id": 2818949,
+    "file": "meta-bril-verboden-zalando-pearle-marktplaats-stoppen-verkoop.jpg",
+    "alt": "Meta-bril verboden: ook Zalando, Pearle en Marktplaats stoppen met verkoop",
+    "credit": "No-longer-here",
+    "credit_url": "https://pixabay.com/users/No-longer-here-19203/",
+    "page_url": "https://pixabay.com/photos/books-old-vintage-grunge-pile-2818949/",
+    "provider": "Pixabay"
+  }
 }

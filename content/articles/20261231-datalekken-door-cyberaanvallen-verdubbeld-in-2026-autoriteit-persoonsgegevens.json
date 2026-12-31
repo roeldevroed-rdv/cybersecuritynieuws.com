@@ -48,7 +48,15 @@
     "AI"
   ],
   "image_query": "data analysis laptop charts",
-  "image": null,
+  "image": {
+    "id": 2722107,
+    "file": "datalekken-door-cyberaanvallen-verdubbeld-in-2026-autoriteit-persoonsgegevens.jpg",
+    "alt": "Datalekken door cyberaanvallen verdubbeld in 2026: meer dan 5000 meldingen",
+    "credit": "nattanan23",
+    "credit_url": "https://pixabay.com/users/nattanan23-6312362/",
+    "page_url": "https://pixabay.com/photos/hand-type-keyboard-money-finance-2722107/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,

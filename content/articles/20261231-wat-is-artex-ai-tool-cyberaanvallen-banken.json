@@ -50,7 +50,15 @@
     "NCSC"
   ],
   "image_query": "artificial intelligence circuit network",
-  "image": null,
+  "image": {
+    "id": 7772914,
+    "file": "wat-is-artex-ai-tool-cyberaanvallen-banken.jpg",
+    "alt": "Wat is Artex? De AI-tool achter de aanvallen op banken uitgelegd",
+    "credit": "flutie8211",
+    "credit_url": "https://pixabay.com/users/flutie8211-17475707/",
+    "page_url": "https://pixabay.com/photos/technology-circuit-board-head-7772914/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
