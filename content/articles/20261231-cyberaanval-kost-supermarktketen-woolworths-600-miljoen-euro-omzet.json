@@ -48,7 +48,15 @@
     "supermarkt"
   ],
   "image_query": "supermarket shelves",
-  "image": null,
+  "image": {
+    "id": 949913,
+    "file": "cyberaanval-kost-supermarktketen-woolworths-600-miljoen-euro-omzet.jpg",
+    "alt": "Wat kost een cyberaanval? Supermarkt Woolworths mist 600 miljoen euro omzet",
+    "credit": "ElasticComputeFarm",
+    "credit_url": "https://pixabay.com/users/ElasticComputeFarm-1865639/",
+    "page_url": "https://pixabay.com/photos/supermarket-stalls-coolers-market-949913/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
