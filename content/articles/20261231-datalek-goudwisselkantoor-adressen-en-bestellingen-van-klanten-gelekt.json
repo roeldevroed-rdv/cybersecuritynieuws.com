@@ -1,0 +1,78 @@
+{
+  "id": "20261231-datalek-goudwisselkantoor-adressen-en-bestellingen-van-klanten-gelekt",
+  "slug": "datalek-goudwisselkantoor-adressen-en-bestellingen-van-klanten-gelekt",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalek Goudwisselkantoor: adressen en bestellingen van klanten ingezien",
+  "tldr": "Aanvallers konden bij gegevens van tienduizenden klanten van het Goudwisselkantoor in Nederland, België en Duitsland. Het gaat om namen en adressen, en soms ook om wat iemand kocht en voor hoeveel geld. Let daarom niet alleen op nepmails, maar ook op wie er aan de deur staat.",
+  "meta_description": "Datalek bij het Goudwisselkantoor: namen, adressen en soms aankopen van tienduizenden klanten ingezien. Lees wat het risico is en wat je nu kunt doen.",
+  "body": "Heb je goud gekocht bij het Goudwisselkantoor? Dan kunnen criminelen weten waar je woont en wat je hebt gekocht. Aanvallers hadden toegang tot gegevens van tienduizenden klanten in Nederland, België en Duitsland, [meldt Security.NL](https://www.security.nl/posting/968134/Datalek+Goudwisselkantoor+raakt+gegevens+van+tienduizenden+klanten) op basis van [RTL Nieuws](https://www.rtl.nl/nieuws/binnenland/artikel/5673270/datalek-bij-goudwisselkantoor-adres-en-transactiegegevens-gelekt).\n\n## Welke gegevens zijn ingezien?\n\nVolgens het bedrijf gaat het onder meer om:\n\n- namen;\n- adresgegevens;\n- in een aantal gevallen bestelgegevens: welke producten iemand kocht en voor welk bedrag.\n\nOp de eigen website schreef het Goudwisselkantoor eerder dat nog niet duidelijk was welke gegevens precies zijn geraakt. Wat voor aanval het was, vertelt het bedrijf niet. Klanten die zijn getroffen, krijgen een e-mail.\n\n## Waarom is dit lek extra vervelend?\n\nBij de meeste datalekken is het grootste gevaar een nepmail. Hier komt er iets bij: wie een adres én een aankoopbedrag heeft, kan inschatten waar goud in huis ligt. Het Goudwisselkantoor waarschuwt klanten zelf dat de gegevens misbruikt kunnen worden voor andere vormen van criminaliteit.\n\nDat risico is niet verzonnen. In november koppelde de politie [meerdere geweldsincidenten in Amsterdam en Den Haag](https://www.security.nl/posting/962282/Politie%3A+geweldsincidenten+in+Nederland+te+linken+aan+datalek+Revolut) aan een datalek bij de bank Revolut. Dat zoiets nu ook bij klanten van het Goudwisselkantoor is gebeurd, is niet gemeld.\n\n## Hoe herken je misbruik?\n\nOplichters kunnen zich voordoen als het Goudwisselkantoor, je bank of zelfs de politie. Ze noemen dan je naam, adres en aankoop om je vertrouwen te winnen. Een bekende truc: iemand belt dat je goud of geld thuis niet veilig is en dat een 'agent' het komt ophalen. Daar trappen mensen vaker in als de gegevens kloppen. De echte politie en je bank halen nooit waardevolle spullen bij je op. Lees ook hoe je een [nepbankmedewerker aan de telefoon](/artikel/nep-bankmedewerker-telefoonfraude/) herkent en [wat je kunt doen na een datalek](/artikel/datalek-wat-nu/).",
+  "actions": [
+    "Doe niet zomaar open voor iemand die je niet verwacht, ook niet als die je naam en aankoop kent.",
+    "Geef nooit goud, geld of een pinpas mee aan iemand die zegt van de politie of de bank te zijn. Hang op en bel zelf 0900-8844.",
+    "Bewaar je waardevolle spullen thuis? Denk na over een veiligere plek, zoals een kluis buitenshuis.",
+    "Vertel aan de telefoon of via mail nooit wat je in huis hebt.",
+    "Staat er iemand aan de deur en voel je je bedreigd? Bel 112."
+  ],
+  "faq": [
+    {
+      "q": "Is het Goudwisselkantoor gehackt?",
+      "a": "Het bedrijf spreekt van een IT-beveiligingsincident waarbij ook een datalek is ontstaan. Aanvallers hadden toegang tot klantgegevens. Wat voor aanval het was, is niet bekendgemaakt."
+    },
+    {
+      "q": "Hoe weet ik of mijn gegevens zijn gelekt?",
+      "a": "Getroffen klanten krijgen een e-mail van het Goudwisselkantoor. Twijfel je of die mail echt is, neem dan zelf contact op via de website van het bedrijf."
+    },
+    {
+      "q": "Weten criminelen nu dat ik goud in huis heb?",
+      "a": "Dat kan, als ook je bestelgegevens zijn ingezien. Daarin staat wat je kocht en voor welk bedrag. Of iemand die gegevens ook echt misbruikt, is niet bekend."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland",
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Retail"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Goudwisselkantoor",
+    "datalek",
+    "goud",
+    "klantgegevens"
+  ],
+  "image_query": "gold bars coins",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "Datalek Goudwisselkantoor raakt gegevens van tienduizenden klanten",
+      "url": "https://www.security.nl/posting/968134/Datalek+Goudwisselkantoor+raakt+gegevens+van+tienduizenden+klanten"
+    },
+    {
+      "name": "RTL Nieuws",
+      "title": "Datalek bij Goudwisselkantoor: adres- en transactiegegevens gelekt",
+      "url": "https://www.rtl.nl/nieuws/binnenland/artikel/5673270/datalek-bij-goudwisselkantoor-adres-en-transactiegegevens-gelekt"
+    },
+    {
+      "name": "Security.NL",
+      "title": "Politie: geweldsincidenten in Nederland te linken aan datalek Revolut",
+      "url": "https://www.security.nl/posting/962282/Politie%3A+geweldsincidenten+in+Nederland+te+linken+aan+datalek+Revolut"
+    }
+  ],
+  "published": "2026-12-31T10:26:12+00:00",
+  "model": "redactie"
+}

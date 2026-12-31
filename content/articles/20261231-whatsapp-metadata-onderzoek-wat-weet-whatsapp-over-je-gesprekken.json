@@ -1,0 +1,75 @@
+{
+  "id": "20261231-whatsapp-metadata-onderzoek-wat-weet-whatsapp-over-je-gesprekken",
+  "slug": "whatsapp-metadata-onderzoek-wat-weet-whatsapp-over-je-gesprekken",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Onderzoek: wat WhatsApp over je gesprekken kan bijhouden zonder mee te lezen",
+  "tldr": "WhatsApp kan je berichten niet lezen, maar de app kan wel veel bijhouden over hoe je chat. Dat concluderen onderzoekers die de Mac-versie uitplozen. Of die uitgebreide gegevens ook echt naar Meta gaan, hebben ze volgens berichten over het onderzoek niet aangetoond.",
+  "meta_description": "WhatsApp leest je berichten niet, maar kan wel bijhouden met wie, wanneer en hoe je chat. Lees wat onderzoekers vonden en wat nog niet bewezen is.",
+  "body": "De inhoud van je WhatsApp-berichten is versleuteld: alleen jij en de ander kunnen die lezen. Toch valt er veel over je gesprekken te zeggen zonder één bericht te openen. Beveiligingsbedrijf Symbolic Software onderzocht WhatsApp voor de Mac en vond een uitgebreide lijst met gegevens die de app per chat kan vastleggen, [meldt Security.NL](https://www.security.nl/posting/968161/%27WhatsApp+ondermijnt+end-to-end+encryptie+met+verzamelen+van+metdata%27).\n\n## Wat kan WhatsApp bijhouden?\n\nVolgens de onderzoekers gaat het onder meer om:\n\n- hoeveel berichten jullie elkaar sturen en wanneer je ze leest;\n- hoelang je een groepschat open hebt zonder iets te sturen;\n- hoe vaak je een spraakbericht pauzeert of opnieuw afspeelt;\n- hoe hard je praat in een spraakbericht en hoeveel achtergrondgeluid er is;\n- of je een screenshot probeert te maken van een foto die maar één keer te bekijken is;\n- hoeveel berichten geblokkeerde contacten sturen.\n\nDit soort gegevens heet **metadata**. Je kunt het vergelijken met een envelop: de brief blijft dicht, maar je ziet wel wie schrijft, aan wie en hoe vaak. Samen geeft dat een beeld van je relaties.\n\n## Gaan deze gegevens ook naar Meta?\n\nDat is niet bewezen. De onderzoekers keken naar wat de app kán vastleggen. Volgens [Sulat](https://news.sulat.com/2026/12/31/whatsapp-metadata-logging/), dat het [onderzoek](https://symbolic.software/blog/2026-12-30-whatsapp/) besprak, staat de uitgebreide lijst per gesprek standaard uit en laat Symbolic niet zien dat die naar Meta wordt gestuurd. Andere media schrijven dat er wel analysegegevens naar Meta gaan. Het onderzoek gaat bovendien alleen over de Mac-versie. Of het op je telefoon ook zo werkt, is niet onderzocht. Een reactie van WhatsApp hebben we niet gevonden.\n\n## Moet je nu stoppen met WhatsApp?\n\nNee, daar is door dit onderzoek geen reden voor. De versleuteling is niet gekraakt. Wel is het goed om te weten dat 'versleuteld' iets anders is dan 'niemand weet iets van je'. Wil je dat een app zo min mogelijk bijhoudt, dan is een alternatief zoals Signal het bekijken waard.\n\nVoor de meeste mensen is het gevaar groter dat iemand hun account overneemt. Lees daarom ook wat je doet als je [WhatsApp is gehackt](/artikel/whatsapp-gehackt/), en waarom de Consumentenbond [waarschuwt voor Muse in WhatsApp](/artikel/consumentenbond-waarschuwt-voor-meta-ai-agent-muse-in-whatsapp/).",
+  "actions": [
+    "Kijk bij Instellingen > Privacy wie je foto, status en 'laatst gezien' kan zien.",
+    "Zet tweestapsverificatie aan via Instellingen > Account.",
+    "Controleer bij Gekoppelde apparaten of er niets tussen staat dat je niet kent.",
+    "Deel heel gevoelige zaken liever persoonlijk of via een app die weinig gegevens bewaart."
+  ],
+  "faq": [
+    {
+      "q": "Kan WhatsApp mijn berichten lezen?",
+      "a": "Nee. Berichten zijn end-to-end versleuteld, en de onderzoekers vonden geen gat in die versleuteling. Een bericht dat je zelf deelt met een AI-functie van Meta is een uitzondering."
+    },
+    {
+      "q": "Wat is metadata?",
+      "a": "Gegevens over je gesprek, niet de inhoud ervan. Bijvoorbeeld met wie je chat, hoe laat en hoe vaak."
+    },
+    {
+      "q": "Kan ik uitzetten dat WhatsApp metadata bijhoudt?",
+      "a": "Er is geen knop om dat helemaal uit te zetten. Wel kun je bij Privacy beperken wat andere gebruikers van je zien."
+    }
+  ],
+  "category": "overheid",
+  "labels": {
+    "regio": [],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": [
+      "Apple"
+    ]
+  },
+  "keywords": [
+    "WhatsApp",
+    "metadata",
+    "privacy",
+    "Meta",
+    "versleuteling"
+  ],
+  "image_query": "smartphone chat message",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "WhatsApp ondermijnt end-to-end encryptie met verzamelen van metadata",
+      "url": "https://www.security.nl/posting/968161/%27WhatsApp+ondermijnt+end-to-end+encryptie+met+verzamelen+van+metdata%27"
+    },
+    {
+      "name": "Symbolic Software",
+      "title": "WhatsApp's Metadata Collection Undermines End-To-End Encryption",
+      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/"
+    },
+    {
+      "name": "Sulat",
+      "title": "What WhatsApp's Mac app can log about your chats",
+      "url": "https://news.sulat.com/2026/12/31/whatsapp-metadata-logging/"
+    }
+  ],
+  "published": "2026-12-31T10:26:12+00:00",
+  "model": "redactie"
+}
