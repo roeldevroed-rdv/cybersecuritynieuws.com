@@ -45,7 +45,15 @@
     "datalek"
   ],
   "image_query": "railway tracks station",
-  "image": null,
+  "image": {
+    "id": 619082,
+    "file": "datalek-ns-gegevens-van-tienduizenden-sollicitanten-ingezien.jpg",
+    "alt": "Datalek NS: hackers zien gegevens van tienduizenden sollicitanten in",
+    "credit": "Didgeman",
+    "credit_url": "https://pixabay.com/users/Didgeman-153208/",
+    "page_url": "https://pixabay.com/photos/train-tracks-train-station-railroad-619082/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

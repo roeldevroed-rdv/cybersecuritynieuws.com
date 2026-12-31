@@ -47,7 +47,15 @@
     "WhatsApp"
   ],
   "image_query": "hotel room key",
-  "image": null,
+  "image": {
+    "id": 65044,
+    "file": "datalek-bastion-hotels-nummers-van-paspoorten-en-rijbewijzen-gestolen.jpg",
+    "alt": "Datalek Bastion Hotels: nummers van paspoorten en rijbewijzen gestolen",
+    "credit": "Hans",
+    "credit_url": "https://pixabay.com/users/Hans-2/",
+    "page_url": "https://pixabay.com/photos/hotel-key-key-counter-reception-65044/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

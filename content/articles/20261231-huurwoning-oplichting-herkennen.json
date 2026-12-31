@@ -56,7 +56,15 @@
     "kamer oplichting"
   ],
   "image_query": "house keys apartment door",
-  "image": null,
+  "image": {
+    "id": 4516177,
+    "file": "huurwoning-oplichting-herkennen.jpg",
+    "alt": "Oplichting met een huurwoning herkennen: zo trap je er niet in",
+    "credit": "Schluesseldienst",
+    "credit_url": "https://pixabay.com/users/Schluesseldienst-13794927/",
+    "page_url": "https://pixabay.com/photos/house-key-house-keys-property-4516177/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
