@@ -49,7 +49,15 @@
     "post-quantum"
   ],
   "image_query": "padlock keyboard encryption",
-  "image": null,
+  "image": {
+    "id": 2688920,
+    "file": "vs-noemt-versleuteling-die-weg-moet-p-256-ed25519-dsa.jpg",
+    "alt": "VS noemt versleuteling die weg moet: DSA meteen, P-256 en Ed25519 na 2027",
+    "credit": "geralt",
+    "credit_url": "https://pixabay.com/users/geralt-9301/",
+    "page_url": "https://pixabay.com/photos/castle-keyboard-padlock-security-2688920/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

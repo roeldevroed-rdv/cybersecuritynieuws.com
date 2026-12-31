@@ -50,7 +50,15 @@
     "AI"
   ],
   "image_query": "bank building facade",
-  "image": null,
+  "image": {
+    "id": 371288,
+    "file": "europese-banken-beperken-online-diensten-dnb-geen-gemeenschappelijke-oorzaak.jpg",
+    "alt": "Zeker 18 Europese banken beperken online diensten, DNB ziet geen gezamenlijke oorzaak",
+    "credit": "hslergr1",
+    "credit_url": "https://pixabay.com/users/hslergr1-284612/",
+    "page_url": "https://pixabay.com/photos/national-bank-swiss-national-bank-371288/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
