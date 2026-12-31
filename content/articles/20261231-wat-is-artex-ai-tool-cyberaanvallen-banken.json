@@ -1,0 +1,74 @@
+{
+  "id": "20261231-wat-is-artex-ai-tool-cyberaanvallen-banken",
+  "slug": "wat-is-artex-ai-tool-cyberaanvallen-banken",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Wat is Artex? De AI-tool achter de aanvallen op banken uitgelegd",
+  "tldr": "Artex is software die met AI zelfstandig zwakke plekken in systemen zoekt. Het was bedoeld voor beveiligers, maar criminelen gebruiken het om aan te vallen. Volgens het NCSC gebeurt dat nu ook bij Nederlandse banken. De meeste van die aanvallen mislukken.",
+  "meta_description": "Wat is Artex? Met deze AI-tool vallen hackers nu ook Nederlandse banken aan. Lees in gewone taal hoe het werkt, wie het maakte en wat jij kunt doen.",
+  "body": "Artex is een programma dat met AI zelfstandig zoekt naar zwakke plekken in computersystemen, netwerken en websites. Volgens het Nationaal Cyber Security Centrum (NCSC) gebruiken aanvallers onder meer deze tool bij de aanvallen op Nederlandse banken, [meldt de NOS](https://nos.nl/l/2646015).\n\n## Hoe werkt Artex?\n\nJe kunt het zien als een regisseur, legt Auke Zwaan van beveiligingsbedrijf Black Swan Cyber Defense uit aan de NOS. Iemand geeft in gewone taal een opdracht, en Artex stuurt daarna een groep AI-agents aan die het werk doen. Achter de schermen draait een taalmodel, vergelijkbaar met een chatbot.\n\nDat maakt twee dingen anders dan vroeger:\n\n- **Snelheid.** Er zijn wel honderd agents tegelijk bezig. Een bedrijf kan daar met de hand niet tegenop.\n- **Minder kennis nodig.** Ook iemand zonder veel technische ervaring kan een aanval starten.\n\n## Wie heeft Artex gemaakt?\n\nDe Chinese onderzoeker Puhua Li zette de software in juli 2026 online, volgens The Wall Street Journal. Bedrijven konden er hun eigen lekken mee vinden voordat criminelen dat deden. Twee maanden later werd Artex al misbruikt, onder meer om gegevens van tienduizenden klanten van Zuid-Koreaanse banken te stelen.\n\nIn oktober haalde Li de software offline. Dat hielp weinig, want er zijn talloze kopieën in omloop. Ook [Chinese en Noord-Koreaanse hackersgroepen](/artikel/microsoft-chinese-en-noord-koreaanse-hackers-gebruiken-ai-tool-artex/) gebruiken Artex, volgens Microsoft.\n\n## Zijn de aanvallen op banken gelukt?\n\nMeestal niet. Het NCSC noemt ze vooral verkennend: aanvallers kijken waar ze binnen zouden kunnen komen. Sommige banken hebben uit voorzorg diensten uitgezet. In ons overzicht staat [welke banken problemen hebben](/artikel/storingen-bij-banken-in-nederland-en-belgie-ncsc-onderzoekt-dit-moet-je-weten/).\n\n## Kunnen ook andere bedrijven worden aangevallen?\n\nJa. Het NCSC verwacht dat dit soort aanvallen op korte termijn [ook andere sectoren treft](https://www.security.nl/posting/968050/NCSC+verwacht+grootschalige+cyberaanvallen%2C+geeft+beveiligingstips). Bedrijven moeten volgens Zwaan beginnen bij de basis: updates installeren en niet meer aan internet hangen dan nodig is. Voor organisaties met een klantportaal gaf het NCSC [extra beveiligingstips](/artikel/ncsc-aanvallen-op-banken-kunnen-ook-andere-sectoren-treffen/).\n\n## Moet ik me als gewone gebruiker zorgen maken?\n\nArtex richt zich op systemen van organisaties, niet op jouw telefoon. Je merkt het vooral als een dienst plat ligt of als je gegevens bij een bedrijf worden gestolen. Dan komen oplichters met [nepmails van je bank](/artikel/nepmail-bank-herkennen/).",
+  "actions": [
+    "Installeer updates zodra ze er zijn, thuis en op het werk.",
+    "Gebruik voor elk account een ander wachtwoord en zet tweestapsverificatie aan.",
+    "Bedrijf? Controleer welke systemen via internet bereikbaar zijn en sluit af wat niet nodig is.",
+    "Bedrijf? Let op veel nieuwe accounts of inlogpogingen in korte tijd."
+  ],
+  "faq": [
+    {
+      "q": "Wat is Artex in het kort?",
+      "a": "Software die AI-agents aanstuurt om zelfstandig zwakke plekken in systemen te zoeken. Bedoeld voor beveiligers, maar ook gebruikt door criminelen."
+    },
+    {
+      "q": "Is Artex verboden?",
+      "a": "Beveiligers mogen zulke software gebruiken als een organisatie daar toestemming voor geeft. Zonder toestemming inbreken in een systeem is strafbaar, ook als AI het werk doet."
+    },
+    {
+      "q": "Zit Artex achter alle storingen bij banken?",
+      "a": "Dat staat niet vast. Het NCSC zegt dat aanvallers AI-tools zoals Artex gebruiken. DNB heeft nog geen gemeenschappelijke oorzaak voor de incidenten vastgesteld."
+    }
+  ],
+  "category": "ai",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB",
+      "IT-beheerders"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Artex",
+    "AI",
+    "cyberaanval",
+    "banken",
+    "NCSC"
+  ],
+  "image_query": "artificial intelligence circuit network",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NOS",
+      "title": "Hoe werkt AI-tool Artex bij de cyberaanvallen op banken? En nog drie vragen",
+      "url": "https://nos.nl/l/2646015"
+    },
+    {
+      "name": "Security.NL",
+      "title": "NCSC verwacht grootschalige cyberaanvallen, geeft beveiligingstips",
+      "url": "https://www.security.nl/posting/968050/NCSC+verwacht+grootschalige+cyberaanvallen%2C+geeft+beveiligingstips"
+    }
+  ],
+  "published": "2026-12-31T16:25:45+00:00",
+  "model": "redactie"
+}

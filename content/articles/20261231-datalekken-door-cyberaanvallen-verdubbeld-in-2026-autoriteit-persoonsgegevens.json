@@ -1,0 +1,67 @@
+{
+  "id": "20261231-datalekken-door-cyberaanvallen-verdubbeld-in-2026-autoriteit-persoonsgegevens",
+  "slug": "datalekken-door-cyberaanvallen-verdubbeld-in-2026-autoriteit-persoonsgegevens",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalekken door cyberaanvallen verdubbeld in 2026: meer dan 5000 meldingen",
+  "tldr": "De Autoriteit Persoonsgegevens kreeg in 2026 meer dan 5000 meldingen van datalekken door cyberaanvallen, tegen zo'n 2500 een jaar eerder. Het is een eerste schatting. In veel gevallen speelt AI volgens de toezichthouder een rol. De kans is dus groot dat ook jouw gegevens ergens zijn gelekt.",
+  "meta_description": "Datalekken door cyberaanvallen zijn in 2026 verdubbeld: de AP kreeg ruim 5000 meldingen. Lees hoe dat komt en hoe je checkt of jouw gegevens gelekt zijn.",
+  "body": "Het aantal datalekken door cyberaanvallen in Nederland is in 2026 verdubbeld. De Autoriteit Persoonsgegevens (AP) kreeg meer dan 5000 meldingen, tegen zo'n 2500 in 2025. Dat blijkt uit een eerste grove analyse, [meldt de NOS](https://nos.nl/l/2645989).\n\n## Hoe zeker is dat cijfer?\n\nHet is nog een schatting. De precieze cijfers volgen over een maand of twee en kunnen hoger uitvallen. \"De vraag is nu hoeveel meer\", zegt een woordvoerder.\n\nHet gaat alleen om lekken door een cyberaanval. Een brief die bij de verkeerde persoon wordt bezorgd is ook een datalek, maar telt hier niet mee.\n\n## Waarom zijn er zoveel meer datalekken?\n\nDat is volgens de AP nog niet met zekerheid te zeggen. Wel speelt AI in veel gevallen een rol, omdat een aanval daarmee veel makkelijker is uit te voeren. Vooral de laatste maand ging het hard: medio december telde de AP [ruim 500 van zulke datalekken in één week](/artikel/autoriteit-persoonsgegevens-ruim-500-datalekken-door-cyberaanvallen-in-een-week/). Een voorbeeld van zo'n AI-tool is [Artex](/artikel/wat-is-artex-ai-tool-cyberaanvallen-banken/).\n\n## Welke grote datalekken waren er in 2026?\n\nBij Odido werden in februari gegevens van ruim zes miljoen mensen gestolen. In december volgden onder meer de NS, het Goudwisselkantoor en de Efteling. In ons jaaroverzicht staan de [grootste hacks en datalekken van 2026](/artikel/grootste-hacks-datalekken-2026/).\n\n## Zijn mijn gegevens ook gelekt?\n\nDie kans is groot. Je kunt zelf [controleren of je e-mailadres of wachtwoord is gelekt](/artikel/wachtwoord-gelekt-checken/), maar niet elk lek staat in zo'n database. Ga er daarom maar vanuit dat oplichters je naam, e-mailadres en telefoonnummer kunnen hebben.\n\nDat klinkt vervelend, maar je kunt er iets mee: een bericht waarin je gegevens kloppen, is dus nog geen bewijs dat het echt is. Lees ook [wat je doet na een datalek](/artikel/datalek-wat-nu/).\n\n## Wat moeten bedrijven doen?\n\nDe AP riep organisaties eerder op om niet meer gegevens te verzamelen dan nodig en ze niet langer te bewaren dan nodig. Wat je niet hebt, kan ook niet worden gestolen. Een ernstig datalek moet je binnen 72 uur bij de AP melden.",
+  "actions": [
+    "Controleer of je e-mailadres in bekende datalekken voorkomt.",
+    "Gebruik voor elk account een ander wachtwoord, bijvoorbeeld met een wachtwoordmanager.",
+    "Zet tweestapsverificatie aan, te beginnen bij je e-mail.",
+    "Verwijder accounts bij webshops en apps die je niet meer gebruikt.",
+    "Vertrouw een bericht niet alleen omdat je naam of klantnummer klopt."
+  ],
+  "faq": [
+    {
+      "q": "Hoeveel datalekken waren er in 2026?",
+      "a": "De AP kreeg meer dan 5000 meldingen van datalekken door cyberaanvallen. Dat is een eerste schatting. Datalekken met een andere oorzaak, zoals een verkeerd bezorgde brief, zitten daar niet bij."
+    },
+    {
+      "q": "Komt de stijging door AI?",
+      "a": "Dat is niet zeker. De AP ziet wel dat AI in veel gevallen een rol speelt, omdat aanvallen er makkelijker door worden."
+    },
+    {
+      "q": "Hoe weet ik of mijn gegevens zijn gelekt?",
+      "a": "Een organisatie moet je informeren als een lek waarschijnlijk een hoog risico voor je is. Daarnaast kun je zelf je e-mailadres controleren."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "datalekken",
+    "Autoriteit Persoonsgegevens",
+    "2026",
+    "cijfers",
+    "AI"
+  ],
+  "image_query": "data analysis laptop charts",
+  "image": null,
+  "severity": "info",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NOS",
+      "title": "Dit jaar twee keer zoveel datalekken door cyberaanvallen gemeld",
+      "url": "https://nos.nl/l/2645989"
+    }
+  ],
+  "published": "2026-12-31T16:25:45+00:00",
+  "model": "redactie"
+}

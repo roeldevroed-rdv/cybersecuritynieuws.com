@@ -1,0 +1,75 @@
+{
+  "id": "20261231-datalek-argen-co-identiteitskaarten-en-rekeningnummers-leden-gelekt",
+  "slug": "datalek-argen-co-identiteitskaarten-en-rekeningnummers-leden-gelekt",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalek Argen-Co: kopieën van identiteitskaarten stonden open op internet",
+  "tldr": "Documenten van tienduizenden leden van Argen-Co, de coöperatie achter Argenta, waren via internet te bekijken en te downloaden. Het gaat onder meer om kopieën van identiteitskaarten, rijksregisternummers en rekeningnummers. Er is geen bewijs van misbruik, maar Argen-Co kan het niet uitsluiten.",
+  "meta_description": "Datalek bij Argen-Co: identiteitskaarten en rekeningnummers van leden stonden open op internet. Lees of jij risico loopt en wat je nu het beste kunt doen.",
+  "body": "Ben je lid van Argen-Co, de coöperatie die aandeelhouder is van de Belgische bank Argenta? Dan konden vreemden mogelijk bij jouw documenten. Door een verkeerd ingestelde opslagplek stonden gegevens van tienduizenden leden open op internet, melden [La DH](https://www.dhnet.be/actu/belgique/2026/12/31/incident-de-securite-chez-argen-co-les-donnees-personnelles-de-milliers-de-clients-pouvaient-etre-consultes-72BY454OWNER7B4RA3P2XCIUVA/) en [L'Avenir](https://www.lavenir.net/actu/belgique/2026/12/31/cyberattaques-incident-de-cybersecurite-chez-argen-co-actionnaire-de-la-banque-argenta-MPXZE7VDU5ADJL3NJRTQYM5MII/).\n\n## Welke gegevens stonden open?\n\nVolgens de berichtgeving gaat het om:\n\n- naam, adres en geboortedatum;\n- rekeningnummer;\n- kopieën van identiteitskaarten, met rijksregisternummer en handtekening;\n- in sommige dossiers ook fiscale attesten, zorgvolmachten en overlijdensakten.\n\n## Is Argen-Co gehackt?\n\nDaar is geen bewijs voor. Een externe beveiligingsexpert ontdekte dat de documenten te bekijken en te downloaden waren, en waarschuwde Argen-Co op 29 december. De toegang is daarna afgesloten. Volgens Argen-Co is er geen aanwijzing dat criminelen de gegevens hebben ingezien, maar helemaal uitsluiten kan de coöperatie dat niet.\n\n## Heeft dit te maken met de aanval op Argenta?\n\nDat is niet gemeld. Eerder deze maand haalde Argenta zelf de [website offline na een cyberaanval](/artikel/argenta-haalt-website-offline-na-cyberaanval-gegevens-uit-3000-contactformulieren-gestolen/), waarbij gegevens uit contactformulieren werden gestolen. Het lek bij Argen-Co gaat om ledendossiers en is een ander incident. Heb je alleen een rekening bij Argenta en ben je geen lid van Argen-Co, dan is er niets gemeld over jouw gegevens.\n\n## Wat kunnen criminelen hiermee?\n\nEen kopie van je identiteitskaart met je handtekening is waardevol voor identiteitsfraude. Iemand kan bijvoorbeeld proberen op jouw naam een contract af te sluiten. Met je rekeningnummer en geboortedatum klinkt ook een telefoontje van 'de bank' ineens heel echt. Je bank vraagt nooit om je pincode of om een code uit je kaartlezer door te geven.\n\nVorige week werd ook al bekend dat [identiteitskaartgegevens van 292.000 Belgen zijn gestolen bij bpost](/artikel/bpost-gegevens-identiteitskaart-292000-belgen-gestolen-bij-hack/). Lees daarom wat je doet bij [identiteitsfraude](/artikel/identiteitsfraude-wat-te-doen/) en hoe je een [veilige kopie van je identiteitsbewijs](/artikel/veilige-kopie-identiteitsbewijs/) maakt.",
+  "actions": [
+    "Ben je lid van Argen-Co? Volg de berichten op de officiële website en klik niet op links in mails hierover.",
+    "Controleer je rekening de komende maanden op afschrijvingen die je niet kent.",
+    "Belt iemand namens Argenta of Argen-Co? Hang op en bel zelf terug via het nummer op de website.",
+    "Stuur verdachte mails door naar verdacht@safeonweb.be.",
+    "Krijg je post over een contract dat je niet kent? Reageer meteen en doe aangifte bij de politie."
+  ],
+  "faq": [
+    {
+      "q": "Wat is Argen-Co?",
+      "a": "Argen-Co is een coöperatie met tienduizenden leden en aandeelhouder van de Belgische bank Argenta."
+    },
+    {
+      "q": "Zijn klanten van Argenta ook geraakt?",
+      "a": "Het gaat om dossiers van leden van Argen-Co. Over gegevens van Argenta-klanten die geen lid zijn, is bij dit incident niets gemeld."
+    },
+    {
+      "q": "Zijn mijn gegevens misbruikt?",
+      "a": "Argen-Co heeft daar geen aanwijzingen voor, maar kan het niet uitsluiten. Let daarom extra op verdachte telefoontjes, mails en afschrijvingen."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Argen-Co",
+    "Argenta",
+    "datalek",
+    "identiteitskaart",
+    "rijksregisternummer"
+  ],
+  "image_query": "document folders archive",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "La DH",
+      "title": "Incident de sécurité chez Argen-Co: les données personnelles de milliers de clients pouvaient être consultées",
+      "url": "https://www.dhnet.be/actu/belgique/2026/12/31/incident-de-securite-chez-argen-co-les-donnees-personnelles-de-milliers-de-clients-pouvaient-etre-consultes-72BY454OWNER7B4RA3P2XCIUVA/"
+    },
+    {
+      "name": "L'Avenir",
+      "title": "Incident de cybersécurité chez Argen-Co, actionnaire de la banque Argenta",
+      "url": "https://www.lavenir.net/actu/belgique/2026/12/31/cyberattaques-incident-de-cybersecurite-chez-argen-co-actionnaire-de-la-banque-argenta-MPXZE7VDU5ADJL3NJRTQYM5MII/"
+    }
+  ],
+  "published": "2026-12-31T16:25:45+00:00",
+  "model": "redactie"
+}

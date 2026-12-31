@@ -49,16 +49,7 @@
     "Marktplaats",
     "Zalando"
   ],
-  "image_query": "glasses on table",
-  "image": {
-    "id": 3535049,
-    "file": "meta-bril-verboden-zalando-pearle-marktplaats-stoppen-verkoop.jpg",
-    "alt": "Meta-bril verboden: ook Zalando, Pearle en Marktplaats stoppen met verkoop",
-    "credit": "Mihail_hukuna",
-    "credit_url": "https://pixabay.com/users/Mihail_hukuna-6620069/",
-    "page_url": "https://pixabay.com/photos/whiskey-drink-alcohol-bottle-bar-3535049/",
-    "provider": "Pixabay"
-  },
+  "image_query": "eyeglasses",
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
@@ -88,5 +79,6 @@
     }
   ],
   "published": "2026-12-31T14:25:29+00:00",
-  "model": "redactie"
+  "model": "redactie",
+  "image": null
 }
