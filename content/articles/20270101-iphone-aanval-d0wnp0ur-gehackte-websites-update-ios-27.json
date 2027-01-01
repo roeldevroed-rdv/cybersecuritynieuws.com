@@ -49,16 +49,8 @@
     "CVE-2026-132519",
     "iPhone update"
   ],
-  "image_query": "iphone smartphone",
-  "image": {
-    "id": 5275916,
-    "file": "iphone-aanval-d0wnp0ur-gehackte-websites-update-ios-27.jpg",
-    "alt": "iPhone-aanval d0wnp0ur via gehackte websites: update je iPhone",
-    "credit": "viarami",
-    "credit_url": "https://pixabay.com/users/viarami-13458823/",
-    "page_url": "https://pixabay.com/photos/corona-covid19-covid-app-iphone-5275916/",
-    "provider": "Pixabay"
-  },
+  "image_query": "smartphone apps screen",
+  "image": null,
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,
