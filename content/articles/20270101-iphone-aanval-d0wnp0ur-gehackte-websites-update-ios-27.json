@@ -50,7 +50,15 @@
     "iPhone update"
   ],
   "image_query": "smartphone apps screen",
-  "image": null,
+  "image": {
+    "id": 605439,
+    "file": "iphone-aanval-d0wnp0ur-gehackte-websites-update-ios-27.jpg",
+    "alt": "iPhone-aanval d0wnp0ur via gehackte websites: update je iPhone",
+    "credit": "Firmbee",
+    "credit_url": "https://pixabay.com/users/Firmbee-663163/",
+    "page_url": "https://pixabay.com/photos/samsung-phone-music-play-earphones-605439/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": true,
