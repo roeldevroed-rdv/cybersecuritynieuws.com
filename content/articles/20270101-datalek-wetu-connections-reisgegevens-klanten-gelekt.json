@@ -47,7 +47,15 @@
     "vakantie"
   ],
   "image_query": "travel map compass",
-  "image": null,
+  "image": {
+    "id": 2946959,
+    "file": "datalek-wetu-connections-reisgegevens-klanten-gelekt.jpg",
+    "alt": "Datalek bij Wetu: reisgegevens van klanten van Connections gelekt",
+    "credit": "Ylanite",
+    "credit_url": "https://pixabay.com/users/Ylanite-2218222/",
+    "page_url": "https://pixabay.com/photos/compass-map-direction-degrees-2946959/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
