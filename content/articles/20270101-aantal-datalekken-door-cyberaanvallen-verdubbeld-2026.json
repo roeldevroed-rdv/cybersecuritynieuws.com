@@ -48,7 +48,15 @@
     "datalek melden"
   ],
   "image_query": "filing cabinet archive",
-  "image": null,
+  "image": {
+    "id": 1834406,
+    "file": "aantal-datalekken-door-cyberaanvallen-verdubbeld-2026.jpg",
+    "alt": "Aantal datalekken door cyberaanvallen in 2026 verdubbeld naar 5.000",
+    "credit": "Pexels",
+    "credit_url": "https://pixabay.com/users/Pexels-2286921/",
+    "page_url": "https://pixabay.com/photos/boxes-drawers-mailboxes-1834406/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

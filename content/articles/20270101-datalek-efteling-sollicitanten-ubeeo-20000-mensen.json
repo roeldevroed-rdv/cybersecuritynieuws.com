@@ -48,7 +48,15 @@
     "ShinyHunters"
   ],
   "image_query": "roller coaster",
-  "image": null,
+  "image": {
+    "id": 8551651,
+    "file": "datalek-efteling-sollicitanten-ubeeo-20000-mensen.jpg",
+    "alt": "Opnieuw datalek Efteling: gegevens van 20.000 sollicitanten en medewerkers",
+    "credit": "ignartonosbg",
+    "credit_url": "https://pixabay.com/users/ignartonosbg-21428489/",
+    "page_url": "https://pixabay.com/photos/roller-coaster-theme-park-8551651/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

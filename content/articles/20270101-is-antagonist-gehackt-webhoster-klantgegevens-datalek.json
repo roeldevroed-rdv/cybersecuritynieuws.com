@@ -50,7 +50,15 @@
     "Enschede"
   ],
   "image_query": "server rack data center",
-  "image": null,
+  "image": {
+    "id": 5015525,
+    "file": "is-antagonist-gehackt-webhoster-klantgegevens-datalek.jpg",
+    "alt": "Is Antagonist gehackt? Webhoster meldt inbraak en mogelijk datalek",
+    "credit": "ananitit",
+    "credit_url": "https://pixabay.com/users/ananitit-15941811/",
+    "page_url": "https://pixabay.com/photos/switch-pc-computer-circuit-5015525/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
