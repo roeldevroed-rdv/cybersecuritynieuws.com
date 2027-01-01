@@ -49,7 +49,15 @@
     "bank"
   ],
   "image_query": "savings coins jar",
-  "image": null,
+  "image": {
+    "id": 2724241,
+    "file": "is-rabobank-gehackt-spaarrekening-openen-kan-niet-cyberdreiging.jpg",
+    "alt": "Is Rabobank gehackt? Spaarrekening openen of sluiten kan tijdelijk niet",
+    "credit": "nattanan23",
+    "credit_url": "https://pixabay.com/users/nattanan23-6312362/",
+    "page_url": "https://pixabay.com/photos/money-coin-investment-business-2724241/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
