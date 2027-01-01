@@ -48,7 +48,15 @@
     "AI-chatbot"
   ],
   "image_query": "chat bubbles",
-  "image": null,
+  "image": {
+    "id": 1014411,
+    "file": "anthropic-deelde-titels-claude-chats-met-sift.jpg",
+    "alt": "Anthropic deelde ruim twee jaar titels van Claude-chats met ander bedrijf",
+    "credit": "stux",
+    "credit_url": "https://pixabay.com/users/stux-12364/",
+    "page_url": "https://pixabay.com/photos/balloon-talk-paper-opinion-cut-out-1014411/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

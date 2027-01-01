@@ -49,7 +49,15 @@
     "GitHub Actions"
   ],
   "image_query": "source code screen",
-  "image": null,
+  "image": {
+    "id": 1857236,
+    "file": "nuclei-templates-kwaadaardige-code-projectdiscovery-ai-agents.jpg",
+    "alt": "Nuclei-scanner verspreidde kwaadaardige code door eigen AI-agents",
+    "credit": "3844328",
+    "credit_url": "https://pixabay.com/users/3844328-3844328/",
+    "page_url": "https://pixabay.com/photos/programming-computer-environment-1857236/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
