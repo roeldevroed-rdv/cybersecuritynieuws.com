@@ -1,0 +1,74 @@
+{
+  "id": "20270101-foxit-gehackt-microsoft-entra-sleutels-intrekken",
+  "slug": "foxit-gehackt-microsoft-entra-sleutels-intrekken",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Foxit gehackt: trek sleutels voor Microsoft Entra nu in",
+  "tldr": "Pdf-softwaremaker Foxit is gehackt. Aanvallers kwamen via de Admin Console bij instellingen en sleutels van klanten, en logden daarmee in bij Microsoft Entra-omgevingen. Gebruikt je organisatie Foxit met Microsoft-inlog, trek dan direct de gekoppelde sleutel in.",
+  "meta_description": "Foxit is gehackt via de Admin Console. Aanvallers kregen sleutels voor Microsoft Entra in handen. Lees of je geraakt bent en hoe je de sleutel intrekt.",
+  "body": "Foxit, bekend van pdf-software, bevestigt dat het is aangevallen. De aanvallers misbruikten een fout in de Foxit Admin Console en kregen zo toegang tot instellingen en inloggegevens van bepaalde klanten, [schrijft The Hacker News](https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html). Daarmee is volgens berichten ook ingelogd bij Microsoft-omgevingen van klanten.\n\n## Ben ik getroffen door de hack bij Foxit?\n\nHet gaat om organisaties die Foxit hebben gekoppeld aan Microsoft Entra ID, zodat medewerkers met hun werkaccount kunnen inloggen of gebruikers automatisch worden overgenomen. Gebruik je alleen de gratis of losse pdf-lezer thuis, zonder zo'n koppeling, dan gaat deze waarschuwing niet over jou.\n\n## Wat is er precies buitgemaakt?\n\nBij een koppeling met Entra hoort een geheime sleutel, een 'client secret'. Wie die heeft, kan zich voordoen als de Foxit-app. Hoever een aanvaller daarmee komt, hangt af van de rechten die de app heeft gekregen. In het ergste geval kan die bij gegevens in de Microsoft-omgeving.\n\nDe fout zelf maakte het mogelijk om van de ene klantomgeving in de andere te kijken. Over de begindatum verschillen de berichten: genoemd worden eind november en eind december.\n\n## Is updaten genoeg?\n\nNee. De reparatie van Foxit sluit het lek, maar maakt gestolen sleutels niet ongeldig. Dat moet je zelf doen. [Foxit adviseert volgens berichten](https://ourcloudnetwork.com/foxit-breach-exposed-microsoft-entra-id-client-secrets/) om de sleutel in te trekken en pas een nieuwe te maken als het bedrijf laat weten dat dit veilig kan. Inloggen bij Foxit via Microsoft werkt in de tussentijd mogelijk niet. Dat is vervelend, maar minder erg dan een open deur.\n\n## Hoe trek je de sleutel in?\n\n1. Open het beheercentrum van Microsoft Entra en ga naar de app-registraties.\n2. Zoek de app die voor Foxit is gemaakt.\n3. Open 'Certificates & secrets' en verwijder de sleutel, ook oude die niet meer worden gebruikt.\n4. Zet de synchronisatie van gebruikers met Foxit voorlopig uit.\n5. Bekijk de aanmeldlogboeken van de app vanaf eind november en let op onbekende adressen.\n\nZie je iets verdachts, behandel het dan als een inbraak en schakel hulp in. Zijn er persoonsgegevens geraakt, dan moet je mogelijk een datalek melden. Dit incident lijkt op andere aanvallen waarbij [een leverancier de ingang is](/artikel/datalek-serrala-ook-ayvens-interpolis-en-athlon-getroffen/): je eigen beveiliging kan in orde zijn en toch word je geraakt.",
+  "actions": [
+    "Controleer of Foxit in je organisatie is gekoppeld aan Microsoft Entra ID.",
+    "Trek de client secret van de Foxit-app in, ook oude sleutels.",
+    "Maak pas een nieuwe sleutel aan als Foxit meldt dat dit veilig is.",
+    "Bekijk de aanmeldlogboeken van de app vanaf eind november op vreemde activiteit.",
+    "Loop ook andere gekoppelde apps na en haal rechten weg die niet nodig zijn."
+  ],
+  "faq": [
+    {
+      "q": "Is Foxit PDF Reader nog veilig om te gebruiken?",
+      "a": "De gemelde hack gaat over de Admin Console en de koppeling met klantomgevingen, niet over de losse pdf-lezer. Houd de software wel altijd bijgewerkt."
+    },
+    {
+      "q": "Helpt het om Foxit bij te werken?",
+      "a": "Niet genoeg. Een update maakt sleutels die al zijn gestolen niet ongeldig. Je moet ze zelf intrekken in Microsoft Entra."
+    },
+    {
+      "q": "Wat is een client secret?",
+      "a": "Een geheime sleutel waarmee een app zich aanmeldt bij Microsoft. Wie hem heeft, kan zich voordoen als die app."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [],
+    "doelgroep": [
+      "IT-beheerders",
+      "MKB",
+      "Grote organisaties"
+    ],
+    "sector": [],
+    "technologie": [
+      "Microsoft",
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Foxit",
+    "Microsoft Entra",
+    "client secret",
+    "hack",
+    "Admin Console"
+  ],
+  "image_query": "keys on desk",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Hacker News",
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+    },
+    {
+      "name": "Our Cloud Network",
+      "title": "Foxit breach exposed Microsoft Entra ID client secrets",
+      "url": "https://ourcloudnetwork.com/foxit-breach-exposed-microsoft-entra-id-client-secrets/"
+    }
+  ],
+  "published": "2027-01-01T08:25:49+00:00",
+  "model": "redactie"
+}

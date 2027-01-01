@@ -1,0 +1,72 @@
+{
+  "id": "20270101-zapier-datalek-klantgegevens-api-sleutels-wat-moet-je-doen",
+  "slug": "zapier-datalek-klantgegevens-api-sleutels-wat-moet-je-doen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalek bij Zapier: klantgegevens en mogelijk API-sleutels ingezien",
+  "tldr": "Bij automatiseringsdienst Zapier kon een indringer maandenlang klantgegevens en instellingen opvragen. Sleutels en wachtwoorden die je zelf in een stap hebt getypt, zijn mogelijk ingezien. Vervang die meteen. Koppelingen via de normale inlogknop worden niet als risico genoemd.",
+  "meta_description": "Zapier meldt een datalek: klantgegevens en mogelijk API-sleutels zijn ingezien. Lees welke sleutels je moet vervangen en hoe je Zapier veilig gebruikt.",
+  "body": "Zapier, een dienst waarmee bedrijven programma's aan elkaar koppelen, meldt een datalek. Iemand gebruikte het account van een medewerker om in een intern analyseprogramma te komen. Daar zijn tussen 30 maart en 27 juli 2026 klantgegevens en instellingen van automatiseringen opgevraagd, [meldt The Hacker News](https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html). Zapier maakte dat op 31 december bekend.\n\n## Welke gegevens zijn ingezien bij Zapier?\n\nHet gaat om klantgegevens en om de instellingen van zogeheten Zaps, de automatiseringen die je zelf maakt. Het grootste risico zit in geheimen die je daar zelf in hebt getypt, [schrijft Cyber Security News](https://cybersecuritynews.com/zapier-data-breach/):\n\n- API-sleutels en toegangstokens in een Webhooks-stap;\n- wachtwoorden of sleutels in een stukje code;\n- sleutels die in een webadres staan.\n\nOok Zaps die op pauze staan of zijn verwijderd, kunnen erbij zitten. De gegevens die door een Zap heen gaan, zoals bestellingen of berichten, zijn volgens Zapier niet ingezien. Er is ook niet ingelogd op accounts van klanten.\n\n## Moet ik al mijn koppelingen vernieuwen?\n\nWaarschijnlijk niet. Koppelingen die je maakte via de gewone inlogknop van een app worden in de berichten niet als risico genoemd. Die staan op een andere, versleutelde plek. Heb je ergens zelf een sleutel geplakt, ga er dan van uit dat iemand hem kan hebben.\n\n## Hoe vervang je een API-sleutel?\n\n1. Zoek in al je Zaps naar stappen met Webhooks of code en schrijf op welke sleutels erin staan.\n2. Maak bij de dienst van die sleutel een nieuwe aan.\n3. Zet de nieuwe in Zapier, het liefst via een koppeling en niet als losse tekst.\n4. Trek de oude sleutel in. Zonder deze stap blijft hij gewoon werken.\n5. Kijk in de logboeken van die dienst of er sinds eind maart iets vreemds is gebeurd.\n\n## Wat kun je hiervan leren?\n\nEen sleutel is net zo gevoelig als een wachtwoord. Plak hem dus niet in een tekstveld, notitie of chat, maar bewaar hem op een plek die ervoor bedoeld is, zoals een [wachtwoordmanager](/artikel/wachtwoordmanager/). Let de komende tijd ook op mails die van Zapier lijken te komen. Het bedrijf zegt nooit via mail, telefoon of chat om wachtwoorden of sleutels te vragen.",
+  "actions": [
+    "Zoek in je Zaps naar sleutels en wachtwoorden die als gewone tekst zijn ingevuld.",
+    "Vervang die sleutels bij de dienst zelf en trek de oude in.",
+    "Controleer de logboeken van die diensten vanaf 30 maart 2026.",
+    "Zet tweestapsverificatie aan op je Zapier-account.",
+    "Klik niet op links in mails over dit datalek, maar log zelf in bij Zapier."
+  ],
+  "faq": [
+    {
+      "q": "Is mijn Zapier-wachtwoord gestolen?",
+      "a": "Zapier zegt dat er niet is ingelogd op accounts van klanten. Welke klantgegevens precies zijn ingezien, wordt nog onderzocht. Een nieuw wachtwoord en tweestapsverificatie zijn verstandig."
+    },
+    {
+      "q": "Welke sleutels moet ik vervangen?",
+      "a": "Alle sleutels, tokens en wachtwoorden die je zelf in een stap hebt getypt, zoals bij Webhooks of code. Ook die in gepauzeerde of verwijderde Zaps."
+    },
+    {
+      "q": "Wat is Zapier?",
+      "a": "Een online dienst waarmee je programma's aan elkaar koppelt, bijvoorbeeld om nieuwe klanten uit een formulier automatisch in je administratie te zetten."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [],
+    "doelgroep": [
+      "MKB",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Zapier",
+    "datalek",
+    "API-sleutel",
+    "automatisering",
+    "mkb"
+  ],
+  "image_query": "gears machine",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Hacker News",
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+    },
+    {
+      "name": "Cyber Security News",
+      "title": "Zapier Confirms Data Breach Affecting Customer Records and Automation Configurations",
+      "url": "https://cybersecuritynews.com/zapier-data-breach/"
+    }
+  ],
+  "published": "2027-01-01T08:25:49+00:00",
+  "model": "redactie"
+}
