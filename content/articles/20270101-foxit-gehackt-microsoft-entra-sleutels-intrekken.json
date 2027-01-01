@@ -49,16 +49,8 @@
     "hack",
     "Admin Console"
   ],
-  "image_query": "keys on desk",
-  "image": {
-    "id": 1170657,
-    "file": "foxit-gehackt-microsoft-entra-sleutels-intrekken.jpg",
-    "alt": "Foxit gehackt: trek sleutels voor Microsoft Entra nu in",
-    "credit": "Cheerfully_lost",
-    "credit_url": "https://pixabay.com/users/Cheerfully_lost-920941/",
-    "page_url": "https://pixabay.com/photos/typewriter-vintage-write-letters-1170657/",
-    "provider": "Pixabay"
-  },
+  "image_query": "padlock laptop",
+  "image": null,
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

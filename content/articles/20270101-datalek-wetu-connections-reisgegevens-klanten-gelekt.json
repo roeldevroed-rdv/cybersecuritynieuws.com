@@ -1,0 +1,76 @@
+{
+  "id": "20270101-datalek-wetu-connections-reisgegevens-klanten-gelekt",
+  "slug": "datalek-wetu-connections-reisgegevens-klanten-gelekt",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalek bij Wetu: reisgegevens van klanten van Connections gelekt",
+  "tldr": "Bij Wetu, software voor reisschema's, zijn wereldwijd naar schatting 350.000 tot 400.000 gegevens van reizigers gedownload. Ook klanten van de Belgische reisorganisatie Connections zijn gewaarschuwd. Hun reis gaat gewoon door, maar let op berichten over een extra betaling.",
+  "meta_description": "Datalek bij Wetu treft klanten van reisorganisatie Connections. Namen, e-mailadressen en reisdata zijn mogelijk gelekt. Lees wat je als reiziger moet doen.",
+  "body": "Bij Wetu, een bedrijf dat software maakt voor reisschema's, zijn gegevens van reizigers gestolen. Wetu schat dat het wereldwijd om 350.000 tot 400.000 gegevens gaat, staat in de [updates van het bedrijf zelf](https://knowledge.wetu.com/wetu-security-incident-updates). In België heeft reisorganisatie Connections klanten gewaarschuwd, [meldt VRT NWS](https://vrt.be/vrtnws/nl/liveblog/datalek-bij-partnerbedrijven-van-connections-en-tui-fly-ook-kla~1797748508936).\n\n## Welke gegevens zijn gelekt bij Connections?\n\nVolgens Connections gaat het mogelijk om je naam, je e-mailadres en gegevens over je reis. In een reisschema staat vaak precies waar en wanneer je ergens bent: je vluchten, je hotels en je data. Hoeveel klanten van Connections zijn geraakt, is niet bekend.\n\n## Zijn er ook paspoortgegevens gestolen?\n\nDaar heeft Wetu geen aanwijzingen voor bij de vaste velden voor paspoort, geboortedatum, medische gegevens en betaalkaarten. Maar het bedrijf sluit niet uit dat zulke gegevens in losse notities of bijlagen stonden. Heb je ooit een kopie van je paspoort naar je reisbureau gestuurd, dan kun je navragen wat ermee is gedaan.\n\n## Gaat mijn reis nog door?\n\nJa. Connections zegt dat het lek geen gevolgen heeft voor boekingen, omdat het systeem van Wetu losstaat van het boekingssysteem. Krijg je toch een bericht dat je reis wordt geannuleerd of dat je opnieuw moet betalen, dan is de kans groot dat het nep is.\n\n## Heeft dit te maken met het datalek bij TUI?\n\nDat is niet bevestigd. TUI meldt rond dezelfde tijd ook een [datalek via een leverancier](/artikel/is-tui-gehackt-paspoort-en-bankgegevens-reizigers-mogelijk-ingezien/), maar heeft niet gezegd dat het om Wetu gaat. Het laat wel zien hoe kwetsbaar reisgegevens zijn: één leverancier werkt vaak voor tientallen reisbedrijven.\n\n## Wat kan een oplichter met je reisschema?\n\nHeel veel. Een bericht als 'Uw transfer op 14 februari is niet betaald' klinkt echt als de datum klopt. Ook weten criminelen zo wanneer je huis leegstaat, al is er niets gemeld over inbraken. In onze gids lees je hoe je [oplichting rond je vakantie herkent](/artikel/vakantie-boeken-oplichting-herkennen/).",
+  "actions": [
+    "Controleer berichten over je reis altijd in je eigen boeking of bel je reisbureau.",
+    "Betaal nooit via een link in een mail of appje, ook niet als je reisdata kloppen.",
+    "Vraag je reisbureau of er een kopie van je paspoort in je dossier stond.",
+    "Stuur verdachte berichten in België door naar verdacht@safeonweb.be.",
+    "Toch betaald? Bel meteen je bank, en in België ook Card Stop: 078 170 170."
+  ],
+  "faq": [
+    {
+      "q": "Wat is Wetu?",
+      "a": "Een softwarebedrijf waarmee reisorganisaties digitale reisschema's maken voor hun klanten. Veel reizigers kennen de naam niet, omdat ze alleen met hun reisbureau te maken hebben."
+    },
+    {
+      "q": "Zijn klanten van Connections getroffen?",
+      "a": "Ja, mogelijk. Connections heeft klanten gewaarschuwd dat namen, e-mailadressen en reisgegevens kunnen zijn gelekt."
+    },
+    {
+      "q": "Moet ik mijn reis opnieuw boeken?",
+      "a": "Nee. Volgens Connections blijven alle boekingen gewoon geldig."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "België"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "Wetu",
+    "Connections",
+    "datalek",
+    "reisgegevens",
+    "vakantie"
+  ],
+  "image_query": "travel map compass",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Wetu",
+      "title": "Wetu security incident updates",
+      "url": "https://knowledge.wetu.com/wetu-security-incident-updates"
+    },
+    {
+      "name": "VRT NWS",
+      "title": "Datalek bij partnerbedrijven van Connections en TUI fly",
+      "url": "https://vrt.be/vrtnws/nl/liveblog/datalek-bij-partnerbedrijven-van-connections-en-tui-fly-ook-kla~1797748508936"
+    },
+    {
+      "name": "Travel Focus",
+      "title": "Datalek bij reisplatform Wetu: zo check je of jouw reisgegevens zijn gelekt",
+      "url": "https://travelfocus.nl/2026/12/datalek-wetu-reisgegevens-gelekt-controleren/"
+    }
+  ],
+  "published": "2027-01-01T10:26:08+00:00",
+  "model": "redactie"
+}
