@@ -48,16 +48,8 @@
     "Artex",
     "overheid"
   ],
-  "image_query": "server room cables",
-  "image": {
-    "id": 4546141,
-    "file": "noodtoestand-virginia-cyberaanvallen-ai-vijfde-amerikaanse-staat.jpg",
-    "alt": "Virginia roept noodtoestand uit om cyberaanvallen, vijfde staat in een maand",
-    "credit": "foolhouse",
-    "credit_url": "https://pixabay.com/users/foolhouse-9394342/",
-    "page_url": "https://pixabay.com/photos/bridge-cable-stayed-bridge-pillars-4546141/",
-    "provider": "Pixabay"
-  },
+  "image_query": "data center",
+  "image": null,
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

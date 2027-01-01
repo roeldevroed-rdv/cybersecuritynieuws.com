@@ -1,0 +1,74 @@
+{
+  "id": "20270101-is-nibc-gehackt-bank-haalt-website-offline-cyberdreiging",
+  "slug": "is-nibc-gehackt-bank-haalt-website-offline-cyberdreiging",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Is NIBC gehackt? Bank haalt nu ook website offline om cyberdreiging",
+  "tldr": "NIBC heeft op oudejaarsavond uit voorzorg ook zijn website offline gehaald. Spaarders konden al niet inloggen. De bank spreekt van aanhoudende cyberactiviteit, maar meldt geen hack en geen verdwenen geld. Klik niet op berichten die zeggen dat je je rekening moet herstellen.",
+  "meta_description": "NIBC haalt na de spaarrekeningen ook de website offline vanwege cyberdreiging. Is de bank gehackt en is je spaargeld veilig? Dit weten we en dit doe je.",
+  "body": "NIBC heeft donderdagavond zijn website offline gehaald vanwege 'aanhoudende cyberactiviteiten'. De bank neemt daarmee naar eigen zeggen het zekere voor het onzekere, [meldt de NOS](https://nos.nl/l/2646033). De spaarrekeningen waren al sinds woensdag niet te bereiken. Volgens [NU.nl](https://www.nu.nl/tech/6421499/nibc-bank-haalt-website-tijdelijk-uit-de-lucht-om-cyberdreiging.html) lijken de problemen daarmee groter te worden.\n\n## Is NIBC gehackt?\n\nDat heeft de bank niet gemeld. NIBC noemt het afsluiten een voorzorgsmaatregel en zegt dat het onderzoek nog loopt. Daarom wil de bank er weinig over kwijt. Er is dus ook niet gezegd dat een inbraak is uitgesloten. Zodra er meer bekend is, passen we dit bericht aan.\n\n## Is mijn spaargeld bij NIBC veilig?\n\nEr is niets gemeld over verdwenen spaargeld. Dat je er niet bij kunt, betekent niet dat het weg is. NIBC heeft ongeveer 329.000 klanten met een spaarrekening. Zij kunnen nu niet inloggen en dus ook geen geld opnemen. Wanneer dat weer kan, is niet bekend.\n\nHeb je het geld snel nodig, bijvoorbeeld voor een rekening? Neem dan contact op met degene die je moet betalen en vraag om uitstel. In onze gids lees je [wat je doet bij een storing bij je bank](/artikel/storing-bank-wat-te-doen/).\n\n## Welke banken hebben nog meer problemen?\n\n- **Ayvens Bank:** was de afgelopen dagen op verschillende momenten slecht of niet bereikbaar.\n- **BNG Bank:** de bank van de meeste gemeenten, heeft zeker tot maandag problemen.\n- **ASN Bank:** neemt tijdelijk geen nieuwe klanten aan.\n\nVolgens het NCSC voeren hackers met hulp van AI op grote schaal aanvallen uit op banken. Ze proberen bijvoorbeeld nieuwe accounts te openen om de systemen te verkennen. Een [overzicht per bank](/artikel/storingen-bij-banken-in-nederland-en-belgie-ncsc-onderzoekt-dit-moet-je-weten/) houden we apart bij.\n\n## Waarom is dit een kans voor oplichters?\n\nOmdat de website niet werkt, kun je een bericht minder makkelijk controleren. Een mail met 'bevestig je gegevens om weer te kunnen sparen' klinkt dan logisch. NIBC vraagt je niet om via een link je rekening te herstellen of geld naar een 'veilige' rekening over te maken. Lees hoe je een [nepmail van je bank herkent](/artikel/nepmail-bank-herkennen/).",
+  "actions": [
+    "Wacht rustig af en probeer niet steeds opnieuw in te loggen.",
+    "Klik niet op links in mails, sms'jes of appjes over je spaarrekening bij NIBC.",
+    "Hang op als iemand namens de bank belt en vraagt om geld over te maken of codes door te geven.",
+    "Typ het adres van de bank zelf in en gebruik geen zoekresultaat of advertentie.",
+    "Toch gegevens ingevuld? Bel direct de bank waar je betaalrekening loopt en doe aangifte."
+  ],
+  "faq": [
+    {
+      "q": "Is NIBC gehackt?",
+      "a": "Dat is niet bevestigd. NIBC heeft de website en de spaaromgeving uit voorzorg offline gehaald vanwege aanhoudende cyberactiviteit en doet nog onderzoek."
+    },
+    {
+      "q": "Wanneer kan ik weer bij mijn spaargeld?",
+      "a": "Dat is niet bekend. NIBC zegt met experts aan een oplossing te werken en klanten opnieuw te informeren als er nieuws is."
+    },
+    {
+      "q": "Is mijn geld bij NIBC weg?",
+      "a": "Daar is niets over gemeld. Je kunt alleen tijdelijk niet bij je spaarrekening."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "NIBC",
+    "NIBC gehackt",
+    "bank",
+    "cyberaanval",
+    "spaarrekening",
+    "storing"
+  ],
+  "image_query": "piggy bank coins",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NOS",
+      "title": "Bank NIBC haalt website offline vanwege 'aanhoudende cyberactiviteit'",
+      "url": "https://nos.nl/l/2646033"
+    },
+    {
+      "name": "NU.nl",
+      "title": "NIBC Bank haalt website tijdelijk uit de lucht om cyberdreiging",
+      "url": "https://www.nu.nl/tech/6421499/nibc-bank-haalt-website-tijdelijk-uit-de-lucht-om-cyberdreiging.html"
+    }
+  ],
+  "published": "2027-01-01T06:26:03+00:00",
+  "model": "redactie"
+}

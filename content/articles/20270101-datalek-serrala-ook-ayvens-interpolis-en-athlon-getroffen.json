@@ -1,0 +1,79 @@
+{
+  "id": "20270101-datalek-serrala-ook-ayvens-interpolis-en-athlon-getroffen",
+  "slug": "datalek-serrala-ook-ayvens-interpolis-en-athlon-getroffen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Datalek Serrala groter: ook Ayvens, Interpolis en leasebedrijf Athlon",
+  "tldr": "Het datalek bij betaalverwerker Serrala raakt meer bedrijven. Ook klanten van Ayvens, Interpolis en leasebedrijf Athlon krijgen bericht. Bij Athlon gaat het mogelijk ook om bekeuringen. Vertrouw een betaalverzoek niet, ook niet als het bedrag of kenmerk klopt.",
+  "meta_description": "Ook Ayvens, Interpolis en Athlon zijn getroffen door het datalek bij Serrala. Lees welke gegevens zijn ingezien en hoe je een vals betaalverzoek herkent.",
+  "body": "Het datalek bij Serrala is groter dan eerst bekend was. Ook Ayvens, verzekeraar Interpolis en autoleasebedrijf Athlon laten klanten weten dat zij geraakt zijn, [schrijft Tweakers](https://tweakers.net/nieuws/256046/ook-ayvens-een-verzekeraar-en-leasebedrijf-zijn-slachtoffer-van-serrala-datalek.html). Serrala verstuurt voor bedrijven betaalverzoeken en bevestigingen van betalingen.\n\n## Wat is er bij Serrala gebeurd?\n\nOnbevoegden kwamen in de nacht van 23 december in het systeem van Serrala. Eerder werd al duidelijk dat gegevens van [honderdduizenden verzekerden van Achmea, Menzis en DELA](/artikel/datalek-serrala-betaalgegevens-achmea-menzis-dela-verzekerden/) zijn ingezien. Interpolis is een merk van Achmea.\n\nHet lek is volgens de verzekeraars gedicht. Hoeveel klanten van Ayvens en Athlon zijn geraakt, staat niet in het bericht van Tweakers.\n\n## Welke gegevens zijn ingezien?\n\nBij de verzekeraars ging het volgens de [NOS](https://nos.nl/l/2645329) om:\n\n- je e-mailadres;\n- het bedrag dat je betaalde;\n- kenmerken zoals een relatie- of polisnummer;\n- de omschrijving van de betaling.\n\nEr zijn geen aanwijzingen dat bankrekeningnummers of creditcardgegevens zijn ingezien. Of bij de nieuwe bedrijven precies hetzelfde is gelekt, kan per bedrijf verschillen.\n\n## Waarom zijn bekeuringen bij Athlon gevoelig?\n\nAthlon verwerkt ook verkeersboetes van leaserijders. Door het lek kan zo'n bekeuring mogelijk via het e-mailadres aan een persoon worden gekoppeld. Dat is vervelend voor je privacy, en het geeft oplichters een goed verhaal: een mail over een openstaande boete ziet er dan heel echt uit.\n\n## Hoe herken je een vals betaalverzoek?\n\nNormaal is een kloppend bedrag of polisnummer een goed teken. Na dit lek niet meer, want juist die gegevens zijn ingezien. Kijk daarom niet naar wat er in het bericht staat, maar controleer het langs een andere weg. Log zelf in bij je verzekeraar of leasebedrijf en kijk of er echt iets openstaat. Meer signalen vind je in onze gids over [nep-betaalverzoeken](/artikel/nep-betaalverzoek-tikkie-fraude/).\n\nAyvens had de afgelopen dagen ook last van [storingen bij de bank](/artikel/storingen-bij-banken-in-nederland-en-belgie-ncsc-onderzoekt-dit-moet-je-weten/). Er is niet gemeld dat die iets met dit datalek te maken hebben.",
+  "actions": [
+    "Betaal niet via een link in een mail, maar log zelf in bij je verzekeraar, bank of leasebedrijf.",
+    "Krijg je een mail over een boete? Controleer die bij je leasebedrijf of op de website van het CJIB.",
+    "Laat je niet geruststellen door een bedrag of polisnummer dat klopt.",
+    "Bel bij twijfel het bedrijf op een nummer dat je zelf opzoekt.",
+    "Al betaald aan een oplichter? Bel meteen je bank en doe aangifte."
+  ],
+  "faq": [
+    {
+      "q": "Welke bedrijven zijn getroffen door het datalek bij Serrala?",
+      "a": "Bekend zijn Achmea met onder meer Zilveren Kruis, Centraal Beheer, FBTO en Interpolis, daarnaast Menzis, DELA, Ayvens en Athlon."
+    },
+    {
+      "q": "Zijn mijn bankgegevens gelekt?",
+      "a": "Daar zijn volgens Serrala geen aanwijzingen voor. Het gaat vooral om e-mailadressen en gegevens over betalingen."
+    },
+    {
+      "q": "Hoe weet ik of ik getroffen ben?",
+      "a": "Bedrijven informeren hun klanten zelf. Krijg je zo'n mail, klik dan niet op links maar ga zelf naar de website van het bedrijf."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Serrala",
+    "Athlon",
+    "Ayvens",
+    "Interpolis",
+    "datalek",
+    "betaalverzoek"
+  ],
+  "image_query": "car keys dashboard",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Tweakers",
+      "title": "Ook Ayvens, een verzekeraar en leasebedrijf zijn slachtoffer van Serrala-datalek",
+      "url": "https://tweakers.net/nieuws/256046/ook-ayvens-een-verzekeraar-en-leasebedrijf-zijn-slachtoffer-van-serrala-datalek.html"
+    },
+    {
+      "name": "NOS",
+      "title": "Betaalgegevens verzekerden ingezien na hack bij Serrala",
+      "url": "https://nos.nl/l/2645329"
+    },
+    {
+      "name": "HCC",
+      "title": "Groot datalek treft honderdduizenden Nederlanders",
+      "url": "https://hcc.nl/hcc-digitaalveilig-alerts/hcc-digitaalveilig-alert-jouw-betaalgegevens-in-handen-van-criminelen-groot-datalek-treft-honderdduizenden-nederlanders"
+    }
+  ],
+  "published": "2027-01-01T06:26:03+00:00",
+  "model": "redactie"
+}
