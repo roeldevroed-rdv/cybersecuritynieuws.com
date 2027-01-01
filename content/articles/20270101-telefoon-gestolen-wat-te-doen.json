@@ -63,7 +63,15 @@
     "gsm gestolen"
   ],
   "image_query": "smartphone lock screen",
-  "image": null,
+  "image": {
+    "id": 916401,
+    "file": "telefoon-gestolen-wat-te-doen.jpg",
+    "alt": "Telefoon gestolen: wat te doen? Dit regel je in het eerste uur",
+    "credit": "fancycrave1",
+    "credit_url": "https://pixabay.com/users/fancycrave1-1115284/",
+    "page_url": "https://pixabay.com/photos/phone-device-tablet-mobile-916401/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

@@ -48,7 +48,15 @@
     "mkb"
   ],
   "image_query": "gears machine",
-  "image": null,
+  "image": {
+    "id": 1452987,
+    "file": "zapier-datalek-klantgegevens-api-sleutels-wat-moet-je-doen.jpg",
+    "alt": "Datalek bij Zapier: klantgegevens en mogelijk API-sleutels ingezien",
+    "credit": "Pavlofox",
+    "credit_url": "https://pixabay.com/users/Pavlofox-514753/",
+    "page_url": "https://pixabay.com/photos/macro-cogwheel-gear-engine-vintage-1452987/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
