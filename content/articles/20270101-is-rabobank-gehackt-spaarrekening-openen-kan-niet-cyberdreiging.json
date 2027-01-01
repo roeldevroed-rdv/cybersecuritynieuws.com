@@ -1,0 +1,86 @@
+{
+  "id": "20270101-is-rabobank-gehackt-spaarrekening-openen-kan-niet-cyberdreiging",
+  "slug": "is-rabobank-gehackt-spaarrekening-openen-kan-niet-cyberdreiging",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Is Rabobank gehackt? Spaarrekening openen of sluiten kan tijdelijk niet",
+  "tldr": "Bij Rabobank kun je tijdelijk geen spaarrekening openen, aanpassen of sluiten. De bank doet dat uit voorzorg vanwege de cyberdreiging en meldt geen hack. Geld opnemen en sparen kan gewoon. Krijg je een bericht dat je iets moet herstellen, dan is het nep.",
+  "meta_description": "Rabobank laat klanten tijdelijk geen spaarrekening openen of sluiten door cyberdreiging. Is de bank gehackt en kun je nog bij je geld? Dit weten we nu.",
+  "body": "Klanten van Rabobank kunnen tijdelijk geen spaarrekening openen, aanpassen of sluiten. De bank noemt het een voorzorgsmaatregel vanwege 'aanhoudende dreigingen', [meldt de NOS](https://nos.nl/l/2646070). Het geldt voor nieuwe en bestaande klanten, [schrijft Tweakers](https://tweakers.net/nieuws/256056/rabobank-klanten-kunnen-om-cyberdreiging-geen-spaarrekeningen-openen-of-sluiten.html).\n\n## Is Rabobank gehackt?\n\nDaar is niets over gemeld. Rabobank spreekt van voorzorg en geeft verder weinig uitleg. De maatregel lijkt op die van [ASN Bank](/artikel/asn-bank-cyberdreiging-geen-nieuwe-rekening-of-app-registratie/), dat sinds gisteren geen nieuwe klanten aanneemt. Rabobank is wel de grootste bank tot nu toe die iets uitzet.\n\n## Kan ik nog bij mijn geld?\n\nJa. Dit werkt volgens de bank gewoon:\n\n- geld opnemen van je spaarrekening;\n- geld naar je spaarrekening overmaken;\n- de andere diensten van de bank.\n\nAlleen iets veranderen aan je spaarrekening zelf kan niet. Wilde je er vandaag een openen of opzeggen, dan moet je wachten. Hoelang het duurt, is niet bekend.\n\n## Waarom zetten banken juist dit uit?\n\nHet Nationaal Cyber Security Centrum zag dat aanvallers met hulp van AI op grote schaal nieuwe accounts proberen aan te maken. Zo verkennen ze de systemen van een bank. Door het openen van rekeningen tijdelijk te stoppen, haalt een bank die ingang weg. Rabobank heeft niet gezegd of dat hier de precieze reden is.\n\n## Welke banken hebben nog meer maatregelen genomen?\n\nNIBC is het hardst geraakt: daar is ook de [website offline](/artikel/is-nibc-gehackt-bank-haalt-website-offline-cyberdreiging/) en kunnen spaarders niet inloggen. Bij BNG, de bank van veel gemeenten, zijn er nog problemen. Bij Ayvens kunnen klanten weer inloggen. De actuele stand staat in ons [overzicht per bank](/artikel/storingen-bij-banken-in-nederland-en-belgie-ncsc-onderzoekt-dit-moet-je-weten/).\n\n## Waar moet je nu op letten?\n\nOp oplichters. Miljoenen mensen zijn klant bij Rabobank, dus een valse mail raakt altijd wel iemand die net iets met zijn spaarrekening wilde. Verwacht berichten als 'uw spaarrekening is geblokkeerd' of 'zet uw geld veilig'. Een bank vraagt je nooit om geld naar een 'veilige rekening' over te maken. Hoe zo'n gesprek gaat, lees je in onze gids over [de nep-bankmedewerker](/artikel/nep-bankmedewerker-telefoonfraude/).",
+  "actions": [
+    "Je hoeft niets te doen: je geld staat er nog en je kunt het opnemen.",
+    "Klik niet op links in berichten over je spaarrekening. Open zelf de app van je bank.",
+    "Hang op als iemand namens de bank vraagt om geld over te maken of een code door te geven.",
+    "Wilde je een spaarrekening openen? Wacht even en volg het nieuws op de website van Rabobank.",
+    "Toch iets ingevuld of overgemaakt? Bel meteen je bank op het nummer achter op je pas."
+  ],
+  "faq": [
+    {
+      "q": "Is Rabobank gehackt?",
+      "a": "Dat is niet gemeld. Rabobank heeft uit voorzorg een paar functies rond spaarrekeningen uitgezet vanwege de cyberdreiging bij banken."
+    },
+    {
+      "q": "Kan ik nog geld van mijn spaarrekening halen bij Rabobank?",
+      "a": "Ja. Geld opnemen en inleggen werkt gewoon. Alleen openen, aanpassen en sluiten van een spaarrekening kan tijdelijk niet."
+    },
+    {
+      "q": "Hoelang duurt de maatregel bij Rabobank?",
+      "a": "Dat heeft de bank niet bekendgemaakt."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Financieel"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "Rabobank",
+    "Rabobank gehackt",
+    "spaarrekening",
+    "cyberdreiging",
+    "bank"
+  ],
+  "image_query": "savings coins jar",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "NOS",
+      "title": "Ook maatregelen Rabobank om cyberdreiging, tijdelijk geen spaarrekening openen of aanpassen",
+      "url": "https://nos.nl/l/2646070"
+    },
+    {
+      "name": "Tweakers",
+      "title": "Rabobank-klanten kunnen om cyberdreiging geen spaarrekeningen openen of sluiten",
+      "url": "https://tweakers.net/nieuws/256056/rabobank-klanten-kunnen-om-cyberdreiging-geen-spaarrekeningen-openen-of-sluiten.html"
+    },
+    {
+      "name": "NU.nl",
+      "title": "Rabobank laat klanten nu geen spaarrekening openen vanwege cyberdreiging",
+      "url": "https://www.nu.nl/economie/6421523/rabobank-laat-klanten-nu-geen-spaarrekening-openen-vanwege-cyberdreiging.html"
+    },
+    {
+      "name": "Dutch IT Channel",
+      "title": "Rabobank blokkeert tijdelijk openen en sluiten van spaarrekeningen",
+      "url": "https://www.dutchitchannel.nl/news/768650/rabobank-blokkeert-tijdelijk-openen-en-sluiten-van-spaarrekeningen"
+    }
+  ],
+  "published": "2027-01-01T14:25:24+00:00",
+  "model": "redactie",
+  "ig_title": "Rabobank zet spaarfuncties uit om cyberdreiging",
+  "ig_highlight": "Rabobank",
+  "instagram": true
+}

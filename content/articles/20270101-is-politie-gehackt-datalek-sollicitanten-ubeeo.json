@@ -6,7 +6,7 @@
   "title": "Is de politie gehackt? Solliciteren kan niet na datalek bij Ubeeo",
   "tldr": "De politie zelf is niet gehackt, maar het bedrijf achter het sollicitatiesysteem wel. Solliciteren bij de politie kan daarom zeker tot in de eerste week van januari niet. Welke gegevens van sollicitanten zijn buitgemaakt, is nog niet bekend. Wees alert op nepberichten.",
   "meta_description": "De politie heeft het sollicitatiesysteem stilgelegd na de hack bij Ubeeo. Lees of jouw gegevens gevaar lopen en wat je doet als je hebt gesolliciteerd.",
-  "body": "Solliciteren bij de politie kan voorlopig niet. Het systeem dat de politie daarvoor gebruikt, is van Ubeeo, en dat bedrijf is gehackt. Uit voorzorg zijn alle koppelingen uitgezet tot in ieder geval de eerste week van januari, [meldt Security.NL](https://www.security.nl/posting/968302/Politie+getroffen+door+datalek%2C+stopt+tijdelijk+met+verwerken+van+sollicitaties) op basis van een [verklaring van de politie](https://www.politie.nl/nieuws/2026/december/31/00-cyberincident-bij-politieleverancier.html).\n\n## Is de politie zelf gehackt?\n\nNee, dat is niet gemeld. De inbraak was bij Ubeeo, een bedrijf uit Rotterdam dat sollicitatiesystemen levert. Over de eigen systemen van de politie, zoals aangiftes of opsporing, staat niets in de berichten. Het gaat om mensen die bij de politie wilden werken of binnen de politie een andere baan zochten.\n\n## Welke gegevens van sollicitanten zijn gestolen?\n\nDat is nog niet duidelijk. De politie onderzoekt hoeveel gegevens het zijn en van wie. In zo'n systeem staan volgens de [NOS](https://nos.nl/l/2646025) onder meer sollicitaties, cv's, contracten en afwijzingen. Daarin staat vaak je adres, telefoonnummer, opleiding en werkverleden.\n\n## Waarom is dit bij de politie extra gevoelig?\n\nWie bij de politie werkt of wil werken, loopt daar meestal niet mee te koop. Een lijst met namen en adressen kan in verkeerde handen vervelender zijn dan bij een gewone werkgever. Of zulke gegevens echt zijn gestolen, is niet bevestigd.\n\n## Wie zijn er nog meer geraakt?\n\nDe hackers noemen zich ShinyHunters en eisen losgeld. Ook Albert Heijn, de NS, de KVK en de Rechtspraak horen bij de getroffen organisaties. De [volledige lijst en de eis van de hackers](/artikel/shinyhunters-eist-losgeld-ubeeo-hack-albert-heijn-sollicitanten/) lees je in ons eerdere bericht.\n\n## Hoe herken je misbruik van deze gegevens?\n\nVerwacht berichten die over je sollicitatie gaan. Iemand belt bijvoorbeeld namens de politie en vraagt om een kopie van je paspoort 'voor de screening'. Of je krijgt een mail dat je opnieuw moet inloggen om je sollicitatie af te ronden. Omdat het systeem nu stilligt, is zo'n bericht op dit moment extra verdacht. Meer voorbeelden staan in onze gids over [nepvacatures](/artikel/nepvacature-herkennen/).",
+  "body": "**Update 1 januari, 15:40:** de politie is een onderzoek gestart naar de hack bij Ubeeo, [meldt de NOS](https://nos.nl/l/2646080).\n\nSolliciteren bij de politie kan voorlopig niet. Het systeem dat de politie daarvoor gebruikt, is van Ubeeo, en dat bedrijf is gehackt. Uit voorzorg zijn alle koppelingen uitgezet tot in ieder geval de eerste week van januari, [meldt Security.NL](https://www.security.nl/posting/968302/Politie+getroffen+door+datalek%2C+stopt+tijdelijk+met+verwerken+van+sollicitaties) op basis van een [verklaring van de politie](https://www.politie.nl/nieuws/2026/december/31/00-cyberincident-bij-politieleverancier.html).\n\n## Is de politie zelf gehackt?\n\nNee, dat is niet gemeld. De inbraak was bij Ubeeo, een bedrijf uit Rotterdam dat sollicitatiesystemen levert. Over de eigen systemen van de politie, zoals aangiftes of opsporing, staat niets in de berichten. Het gaat om mensen die bij de politie wilden werken of binnen de politie een andere baan zochten.\n\n## Welke gegevens van sollicitanten zijn gestolen?\n\nDat is nog niet duidelijk. De politie onderzoekt hoeveel gegevens het zijn en van wie. In zo'n systeem staan volgens de [NOS](https://nos.nl/l/2646025) onder meer sollicitaties, cv's, contracten en afwijzingen. Daarin staat vaak je adres, telefoonnummer, opleiding en werkverleden.\n\n## Waarom is dit bij de politie extra gevoelig?\n\nWie bij de politie werkt of wil werken, loopt daar meestal niet mee te koop. Een lijst met namen en adressen kan in verkeerde handen vervelender zijn dan bij een gewone werkgever. Of zulke gegevens echt zijn gestolen, is niet bevestigd.\n\n## Wie zijn er nog meer geraakt?\n\nDe hackers noemen zich ShinyHunters en eisen losgeld. Ook Albert Heijn, de NS, de KVK en de Rechtspraak horen bij de getroffen organisaties. De [volledige lijst en de eis van de hackers](/artikel/shinyhunters-eist-losgeld-ubeeo-hack-albert-heijn-sollicitanten/) lees je in ons eerdere bericht.\n\n## Hoe herken je misbruik van deze gegevens?\n\nVerwacht berichten die over je sollicitatie gaan. Iemand belt bijvoorbeeld namens de politie en vraagt om een kopie van je paspoort 'voor de screening'. Of je krijgt een mail dat je opnieuw moet inloggen om je sollicitatie af te ronden. Omdat het systeem nu stilligt, is zo'n bericht op dit moment extra verdacht. Meer voorbeelden staan in onze gids over [nepvacatures](/artikel/nepvacature-herkennen/).",
   "actions": [
     "Heb je bij de politie gesolliciteerd? Wacht op bericht en houd de website van de politie in de gaten.",
     "Stuur geen kopie van je identiteitsbewijs als iemand er per telefoon of mail om vraagt.",
@@ -48,16 +48,8 @@
     "sollicitanten",
     "ShinyHunters"
   ],
-  "image_query": "police car blue light",
-  "image": {
-    "id": 2672366,
-    "file": "is-politie-gehackt-datalek-sollicitanten-ubeeo.jpg",
-    "alt": "Is de politie gehackt? Solliciteren kan niet na datalek bij Ubeeo",
-    "credit": "Alexas_Fotos",
-    "credit_url": "https://pixabay.com/users/Alexas_Fotos-686414/",
-    "page_url": "https://pixabay.com/photos/police-car-police-blue-light-toy-2672366/",
-    "provider": "Pixabay"
-  },
+  "image_query": "police lights night",
+  "image": null,
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
@@ -84,8 +76,15 @@
       "name": "Nieuws.nl",
       "title": "Politie sluit sollicitatiesysteem na datalek bij Ubeeo",
       "url": "https://eindhoven.nieuws.nl/algemeen/politie-sluit-sollicitatiesysteem-na-omvangrijk-datalek-bij-softwareleverancier"
+    },
+    {
+      "name": "NOS",
+      "title": "Hack bij sollicitatieplatform treft ook politie: opsporingsonderzoek gestart",
+      "url": "https://nos.nl/l/2646080"
     }
   ],
   "published": "2027-01-01T10:26:08+00:00",
-  "model": "redactie"
+  "model": "redactie",
+  "updated": "2027-01-01T14:40:00+00:00",
+  "update_note": "1 januari: de politie is een onderzoek gestart naar de hack bij Ubeeo."
 }
