@@ -52,7 +52,15 @@
     "iPhone"
   ],
   "image_query": "iphone macbook",
-  "image": null,
+  "image": {
+    "id": 1704341,
+    "file": "spyware-ultramob-stond-zes-maanden-in-apple-app-store-als-mysupport.jpg",
+    "alt": "Spyware UltraMob stond zes maanden in Apples App Store als app 'MySupport'",
+    "credit": "pineapplesupplyco",
+    "credit_url": "https://pixabay.com/users/pineapplesupplyco-3119825/",
+    "page_url": "https://pixabay.com/photos/pineapple-laptop-desk-wood-table-1704341/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,
