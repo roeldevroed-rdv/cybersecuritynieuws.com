@@ -49,14 +49,14 @@
     "CVE-2026-132519",
     "iPhone update"
   ],
-  "image_query": "smartphone apps screen",
+  "image_query": "iphone macbook",
   "image": {
-    "id": 605439,
+    "id": 2567571,
     "file": "iphone-aanval-d0wnp0ur-gehackte-websites-update-ios-27.jpg",
-    "alt": "iPhone-aanval d0wnp0ur via gehackte websites: update je iPhone",
-    "credit": "Firmbee",
-    "credit_url": "https://pixabay.com/users/Firmbee-663163/",
-    "page_url": "https://pixabay.com/photos/samsung-phone-music-play-earphones-605439/",
+    "alt": "Apple dicht honderden lekken in iPhone en Mac: update naar iOS 27.3 en macOS 26.7.4",
+    "credit": "StockSnap",
+    "credit_url": "https://pixabay.com/users/StockSnap-894430/",
+    "page_url": "https://pixabay.com/photos/mobile-phone-iphone-apple-2567571/",
     "provider": "Pixabay"
   },
   "severity": "hoog",
