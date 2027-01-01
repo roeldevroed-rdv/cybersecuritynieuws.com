@@ -48,16 +48,8 @@
     "sollicitanten",
     "ShinyHunters"
   ],
-  "image_query": "police lights night",
-  "image": {
-    "id": 4645195,
-    "file": "is-politie-gehackt-datalek-sollicitanten-ubeeo.jpg",
-    "alt": "Is de politie gehackt? Solliciteren kan niet na datalek bij Ubeeo",
-    "credit": "fugas3",
-    "credit_url": "https://pixabay.com/users/fugas3-3519930/",
-    "page_url": "https://pixabay.com/photos/police-intervention-strong-4645195/",
-    "provider": "Pixabay"
-  },
+  "image_query": "job application form",
+  "image": null,
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

@@ -1,0 +1,77 @@
+{
+  "id": "20270101-datalek-efteling-sollicitanten-ubeeo-20000-mensen",
+  "slug": "datalek-efteling-sollicitanten-ubeeo-20000-mensen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Opnieuw datalek Efteling: gegevens van 20.000 sollicitanten en medewerkers",
+  "tldr": "De Efteling meldt een tweede datalek in korte tijd. Via sollicitatieplatform Ubeeo zijn gegevens van zo'n 20.000 mensen ingezien, vooral sollicitanten uit 2025 en 2026. Solliciteerde je daar, wees dan extra alert op telefoontjes en berichten over werk.",
+  "meta_description": "Solliciteerde je bij de Efteling in 2025 of 2026? Via Ubeeo zijn gegevens van zo'n 20.000 mensen ingezien. Lees welke gegevens en wat je nu kunt doen.",
+  "body": "Heb je in 2025 of 2026 gesolliciteerd bij de Efteling, dan kunnen hackers je gegevens hebben. Het gaat om ongeveer 20.000 mensen, [meldt Omroep Brabant](https://www.omroepbrabant.nl/nieuws/6041744/gegevens-van-sollicitanten-van-efteling-gehackt-wees-alert-op-berichten). De hackers kwamen niet binnen bij het park zelf, maar bij Ubeeo, de leverancier van het sollicitatiesysteem.\n\n## Welke gegevens zijn gelekt?\n\nHet gaat mogelijk om:\n\n- naam en adres;\n- e-mailadres en telefoonnummer;\n- geboortedatum.\n\nOok medewerkers van de Efteling die met het systeem werkten, zijn geraakt. De Efteling heeft de verbinding met Ubeeo verbroken, het lek gemeld bij de Autoriteit Persoonsgegevens en waarschuwt de betrokkenen.\n\n## Is dit hetzelfde als de eerdere hack bij de Efteling?\n\nNee. Op 30 december werd bekend dat hackers in de [systemen van de Efteling zelf](/artikel/efteling-gehackt-hackers-kopieren-gegevens-van-bezoekers-en-medewerkers/) waren geweest. Toen ging het om bezoekers, medewerkers en zakelijke gasten. Dit lek zit bij een ander bedrijf. Het kan wel dat je in allebei voorkomt, bijvoorbeeld als je een kaartje kocht en er ook solliciteerde.\n\nVolgens pretparksite [Looopings](https://www.looopings.nl/weblog/35485/Efteling-voor-de-vierde-keer-in-een-maand-getroffen-door-hack-nu-zijn-sollicitanten-de-dupe.html) is het al de vierde keer in een maand dat de Efteling met een hack te maken krijgt.\n\n## Wie zit er achter de hack bij Ubeeo?\n\nEen groep die zich ShinyHunters noemt, zegt de gegevens te hebben en [eist losgeld](/artikel/shinyhunters-eist-losgeld-ubeeo-hack-albert-heijn-sollicitanten/). Of het echt om die bekende groep gaat, staat niet vast. De politie onderzoekt de zaak. Ook sollicitanten van onder meer de NS, Odido en Albert Heijn zijn getroffen.\n\n## Waar moet je op letten als je hebt gesolliciteerd?\n\nEen oplichter weet nu misschien waar je solliciteerde, en dat maakt een nepbericht geloofwaardig. Let op bij:\n\n- een telefoontje over een baan, waarbij je snel een kopie van je identiteitsbewijs moet sturen;\n- een verzoek om alvast te betalen voor werkkleding, een cursus of een VOG;\n- een appje van een 'recruiter' met een link om je gegevens aan te vullen.\n\nBel in zulke gevallen zelf met het bedrijf. Wat je nog meer kunt doen, staat in onze gids [datalek: wat nu?](/artikel/datalek-wat-nu/).",
+  "actions": [
+    "Solliciteerde je bij de Efteling? Kijk of je een bericht van het park hebt gekregen.",
+    "Stuur geen kopie van je identiteitsbewijs na een onverwacht telefoontje over werk.",
+    "Betaal nooit vooraf voor een baan, cursus of werkkleding.",
+    "Twijfel je? Bel de werkgever via het nummer op de officiële website."
+  ],
+  "faq": [
+    {
+      "q": "Is de Efteling weer gehackt?",
+      "a": "Dit keer niet het park zelf. De hackers kwamen binnen bij Ubeeo, het bedrijf achter het sollicitatiesysteem."
+    },
+    {
+      "q": "Zijn mijn gegevens gelekt als ik alleen een kaartje kocht?",
+      "a": "Niet door dit lek, dat gaat over sollicitanten en medewerkers. Bij de eerdere hack op de Efteling zelf zijn wel gegevens van bezoekers gekopieerd."
+    },
+    {
+      "q": "Kan ik mijn gegevens laten verwijderen?",
+      "a": "Je kunt de Efteling vragen je sollicitatiegegevens te wissen. Wat al is gekopieerd, krijg je daarmee niet terug."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Efteling",
+    "datalek Efteling",
+    "Ubeeo",
+    "sollicitanten",
+    "ShinyHunters"
+  ],
+  "image_query": "roller coaster",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Omroep Brabant",
+      "title": "Gegevens van sollicitanten van Efteling gehackt: 'Wees alert op berichten'",
+      "url": "https://www.omroepbrabant.nl/nieuws/6041744/gegevens-van-sollicitanten-van-efteling-gehackt-wees-alert-op-berichten"
+    },
+    {
+      "name": "Looopings",
+      "title": "Efteling voor de vierde keer in één maand getroffen door hack",
+      "url": "https://www.looopings.nl/weblog/35485/Efteling-voor-de-vierde-keer-in-een-maand-getroffen-door-hack-nu-zijn-sollicitanten-de-dupe.html"
+    },
+    {
+      "name": "Security.NL",
+      "title": "ShinyHunters achter hack Ubeeo?",
+      "url": "https://www.security.nl/posting/968330/ShinyHunters+achter+hack+Ubeeo%3F"
+    }
+  ],
+  "published": "2027-01-01T16:25:51+00:00",
+  "model": "redactie"
+}

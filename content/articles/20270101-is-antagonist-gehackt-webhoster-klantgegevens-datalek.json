@@ -1,0 +1,79 @@
+{
+  "id": "20270101-is-antagonist-gehackt-webhoster-klantgegevens-datalek",
+  "slug": "is-antagonist-gehackt-webhoster-klantgegevens-datalek",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Is Antagonist gehackt? Webhoster meldt inbraak en mogelijk datalek",
+  "tldr": "Webhoster Antagonist uit Enschede is op 30 december gehackt. Websites en mail lagen uren plat en de aanvaller kon klantgegevens bekijken. Meestal gaat het om accountnamen en domeinnamen. Wees alert op nepmails: Antagonist vraagt nooit om je wachtwoord.",
+  "meta_description": "Webhoster Antagonist is gehackt. Lees welke klantgegevens zijn ingezien, of je website risico loopt en wat je als klant nu het beste kunt controleren.",
+  "body": "Ja, webhoster Antagonist uit Enschede is op woensdag 30 december gehackt. Een onbevoegde kreeg toegang tot servers en kon gegevens van klanten bekijken, [meldt Oost](https://www.oost.nl/nieuws/3736411/datalek-bij-enschedese-webhoster-antagonist-klantgegevens-mogelijk-buitgemaakt). Of die gegevens ook zijn gekopieerd, wordt nog onderzocht.\n\n## Wat is er gebeurd?\n\nAntagonist zag rond het middaguur verdachte activiteit op een server en haalde die offline. Later die middag ging uit voorzorg ook de rest van het platform plat. Daardoor waren websites en e-mail van klanten ruim vier uur onbereikbaar, op sommige servers langer. Rond 18.00 uur draaide alles weer, [schrijft Het Landelijk Nieuws](https://www.hetlandelijknieuws.nl/nieuws/datalek-webhoster-antagonist-cyberaanval-websites-mail-plat-phishing-waarschuwing).\n\nEen instelling op de server hielp de aanvaller om meer rechten te krijgen. Die is volgens het bedrijf aangepast.\n\n## Welke gegevens zijn ingezien?\n\nDat verschilt per klant:\n\n- **Bij de meeste getroffen klanten:** de accountnaam en domeinnamen.\n- **Bij een beperkte groep:** ook e-mailadressen, gebruikersnamen, beveiligd opgeslagen wachtwoorden en bestanden van de website.\n\nHoeveel klanten het zijn, heeft Antagonist niet gezegd.\n\n## Loopt mijn website gevaar?\n\nEr zijn geen berichten dat websites van klanten na de aanval zijn misbruikt. Toch is controleren verstandig als je bij de beperkte groep hoort. In websitebestanden staat vaak het wachtwoord van de database, en bij WordPress ook geheime sleutels. Wie die heeft, kan later proberen binnen te komen.\n\nHeb je een webwinkel of een contactformulier, dan staan er misschien ook gegevens van jouw klanten op de server. Zijn die ingezien, dan kan het zijn dat je zelf een melding moet doen bij de Autoriteit Persoonsgegevens. Dat moet binnen 72 uur nadat je het weet. Vraag Antagonist daarom wat er precies van jou is bekeken.\n\n## Hoe herken je nepmails van Antagonist?\n\nHet bedrijf vraagt nooit om je wachtwoord, en in de mails over dit incident staat geen link om het te wijzigen. Krijg je toch zo'n link, dan is het oplichting. Ga altijd zelf naar de website en log daar in. Meer signalen staan in onze gids over [phishing](/artikel/wat-is-phishing/).",
+  "actions": [
+    "Lees de mail van Antagonist en kijk welke gegevens van jou zijn ingezien.",
+    "Wijzig het wachtwoord van je hostingaccount en zet tweestapsverificatie aan.",
+    "Zijn je websitebestanden ingezien? Vervang het databasewachtwoord en de sleutels van je site.",
+    "Controleer je website op onbekende beheerders en nieuwe bestanden.",
+    "Staan er klantgegevens op je site? Zoek uit of je het datalek zelf moet melden."
+  ],
+  "faq": [
+    {
+      "q": "Is Antagonist gehackt?",
+      "a": "Ja. Op 30 december 2026 kreeg een onbevoegde toegang tot servers van het bedrijf en kon klantgegevens bekijken."
+    },
+    {
+      "q": "Moet ik mijn wachtwoord wijzigen?",
+      "a": "Dat is verstandig, ook al waren de wachtwoorden beveiligd opgeslagen. Ga zelf naar de website van Antagonist en klik niet op een link in een mail."
+    },
+    {
+      "q": "Werken websites en e-mail bij Antagonist weer?",
+      "a": "Ja. Volgens de berichten waren alle servers op 30 december rond 18.00 uur weer gestart."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "MKB",
+      "IT-beheerders"
+    ],
+    "sector": [],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Antagonist",
+    "Antagonist gehackt",
+    "webhosting",
+    "datalek",
+    "Enschede"
+  ],
+  "image_query": "server rack data center",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Oost",
+      "title": "Datalek bij Enschedese webhoster Antagonist: klantgegevens mogelijk buitgemaakt",
+      "url": "https://www.oost.nl/nieuws/3736411/datalek-bij-enschedese-webhoster-antagonist-klantgegevens-mogelijk-buitgemaakt"
+    },
+    {
+      "name": "Het Landelijk Nieuws",
+      "title": "Cyberaanval op webhoster Antagonist: websites en mail urenlang plat",
+      "url": "https://www.hetlandelijknieuws.nl/nieuws/datalek-webhoster-antagonist-cyberaanval-websites-mail-plat-phishing-waarschuwing"
+    },
+    {
+      "name": "DatalekRadar",
+      "title": "Datalek Antagonist",
+      "url": "https://datalekradar.nl/datalek/Antagonist"
+    }
+  ],
+  "published": "2027-01-01T16:25:51+00:00",
+  "model": "redactie"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "20270101-aantal-datalekken-door-cyberaanvallen-verdubbeld-2026",
+  "slug": "aantal-datalekken-door-cyberaanvallen-verdubbeld-2026",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Aantal datalekken door cyberaanvallen in 2026 verdubbeld naar 5.000",
+  "tldr": "In 2026 zijn in Nederland ongeveer 5.000 datalekken door cyberaanvallen gemeld, twee keer zoveel als een jaar eerder. Volgens de Autoriteit Persoonsgegevens speelt AI een rol. Ga ervan uit dat ook jouw gegevens ergens zijn gelekt en bescherm je accounts.",
+  "meta_description": "In 2026 zijn zo'n 5.000 datalekken door cyberaanvallen gemeld, twee keer zoveel als in 2025. Lees hoe dat komt en hoe je jezelf of je bedrijf beschermt.",
+  "body": "Het aantal gemelde datalekken door cyberaanvallen is in Nederland in een jaar verdubbeld. In 2025 waren het er zo'n 2.500, in 2026 ongeveer 5.000. Dat zegt de Autoriteit Persoonsgegevens (AP), [schrijft Security.NL](https://www.security.nl/posting/968301/AP+ziet+aantal+gemelde+datalekken+door+cyberaanvallen+verdubbelen+naar+5_000).\n\n## Hoe zeker is dit cijfer?\n\nHet is een eerste, grove telling. Het echte aantal kan hoger uitvallen, [meldt Tweakers](https://tweakers.net/nieuws/256058/ap-in-2026-zeker-twee-keer-zoveel-datalekken-door-cyberaanvallen-als-in-2025.html). Het gaat alleen om lekken door een aanval, dus niet om een brief die bij de verkeerde persoon is bezorgd.\n\nEén melding kan bovendien over heel veel mensen gaan. Bij de [hack van Ubeeo](/artikel/shinyhunters-eist-losgeld-ubeeo-hack-albert-heijn-sollicitanten/) kwamen in één keer gegevens van sollicitanten van verschillende grote werkgevers in verkeerde handen.\n\n## Waarom zijn er zoveel meer datalekken?\n\nDe precieze oorzaak is nog niet duidelijk, maar volgens de AP speelt AI een rol. Met AI-programma's kunnen aanvallers sneller en op grotere schaal zoeken naar zwakke plekken. In december kreeg de toezichthouder in één week meer dan 500 meldingen.\n\nOok banken merken de druk. [Rabobank](/artikel/is-rabobank-gehackt-spaarrekening-openen-kan-niet-cyberdreiging/) zette vandaag uit voorzorg een paar functies uit.\n\n## Wat betekent dit voor jou?\n\nDat je er beter van uit kunt gaan dat je naam, e-mailadres en telefoonnummer ergens bekend zijn. Dat is vervelend, maar geen ramp als je twee dingen goed regelt:\n\n- **Je accounts.** Gebruik overal een ander wachtwoord en zet tweestapsverificatie aan. Of je wachtwoord al is gelekt, kun je [zelf controleren](/artikel/wachtwoord-gelekt-checken/).\n- **Je reactie op berichten.** Een mail met je juiste naam en adres is geen bewijs dat hij echt is.\n\n## Wat moeten bedrijven doen?\n\nDe AP roept organisaties op om hun basisbeveiliging na te lopen en vooraf te bedenken wat ze doen bij een aanval. Bewaar ook niet meer gegevens dan nodig: wat je niet hebt, kan niet lekken. Een datalek met risico voor mensen moet je binnen 72 uur melden.",
+  "actions": [
+    "Gebruik voor elk account een ander wachtwoord, het makkelijkst met een wachtwoordmanager.",
+    "Zet tweestapsverificatie aan, om te beginnen bij je e-mail.",
+    "Vertrouw een bericht niet alleen omdat je gegevens erin kloppen.",
+    "Heb je een bedrijf? Verwijder gegevens die je niet meer nodig hebt.",
+    "Leg vast wie er bij een datalek belt, meldt en klanten informeert."
+  ],
+  "faq": [
+    {
+      "q": "Hoeveel datalekken waren er in 2026 in Nederland?",
+      "a": "Ongeveer 5.000 gemelde datalekken kwamen door een cyberaanval. In 2025 waren dat er zo'n 2.500. Het is een voorlopige telling van de Autoriteit Persoonsgegevens."
+    },
+    {
+      "q": "Komt de stijging door AI?",
+      "a": "AI speelt volgens de AP een rol, maar de precieze oorzaak is nog niet vastgesteld."
+    },
+    {
+      "q": "Wanneer moet een bedrijf een datalek melden?",
+      "a": "Binnen 72 uur na ontdekking bij de Autoriteit Persoonsgegevens, tenzij het onwaarschijnlijk is dat mensen er last van krijgen."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "datalekken 2026",
+    "Autoriteit Persoonsgegevens",
+    "cyberaanvallen",
+    "AI",
+    "datalek melden"
+  ],
+  "image_query": "filing cabinet archive",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "AP ziet aantal gemelde datalekken door cyberaanvallen verdubbelen naar 5.000",
+      "url": "https://www.security.nl/posting/968301/AP+ziet+aantal+gemelde+datalekken+door+cyberaanvallen+verdubbelen+naar+5_000"
+    },
+    {
+      "name": "NOS",
+      "title": "Dit jaar twee keer zoveel datalekken door cyberaanvallen gemeld",
+      "url": "https://nos.nl/artikel/2645989-dit-jaar-twee-keer-zoveel-datalekken-door-cyberaanvallen-gemeld"
+    },
+    {
+      "name": "Tweakers",
+      "title": "AP: In 2026 zeker twee keer zoveel datalekken door cyberaanvallen als in 2025",
+      "url": "https://tweakers.net/nieuws/256058/ap-in-2026-zeker-twee-keer-zoveel-datalekken-door-cyberaanvallen-als-in-2025.html"
+    }
+  ],
+  "published": "2027-01-01T16:25:51+00:00",
+  "model": "redactie"
+}
