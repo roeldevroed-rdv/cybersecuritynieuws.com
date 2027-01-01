@@ -1,0 +1,77 @@
+{
+  "id": "20270101-anthropic-deelde-titels-claude-chats-met-sift",
+  "slug": "anthropic-deelde-titels-claude-chats-met-sift",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Anthropic deelde ruim twee jaar titels van Claude-chats met ander bedrijf",
+  "tldr": "Anthropic, de maker van AI-chatbot Claude, stuurde van juni 2024 tot december 2026 titels van chats naar fraudebestrijder Sift. Volgens het bedrijf was dat niet de bedoeling. Volledige gesprekken zijn niet gedeeld, maar een titel kan wel privé-informatie bevatten.",
+  "meta_description": "Anthropic stuurde ruim twee jaar titels van Claude-chats naar fraudebestrijder Sift. Lees wat er is gedeeld, wie het raakt en wat je zelf kunt doen.",
+  "body": "Anthropic, het bedrijf achter de AI-chatbot Claude, heeft ruim twee jaar lang titels van chats gedeeld met een ander bedrijf. Het ging naar Sift, dat nepaccounts en fraude opspoort. Volgens Anthropic gebeurde dat onbedoeld, [meldt The Hacker News](https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html).\n\n## Welke gegevens zijn gedeeld?\n\nVolgens het bedrijf gaat het om:\n\n- titels van chats, projecten en zogeheten artifacts;\n- adressen van bezochte pagina's, waar soms een vraag van de gebruiker in stond;\n- in een klein aantal gevallen locatiegegevens van een telefoon.\n\nDe gesprekken zelf zijn niet gedeeld, [schrijft ook Forbes](https://www.forbes.com/sites/joetoscano1/2027/01/01/anthropic-says-it-sent-chat-titles-other-data-to-fraud-vendor-sift/). Toch is een titel niet onschuldig. Die wordt automatisch gemaakt en kan letterlijk overnemen wat je vroeg, zoals 'Brief aan mijn huisarts over depressie' of de naam van een klant.\n\n## Wie is hierdoor geraakt?\n\nIedereen die Claude gebruikte via de website of de app voor de computer, tussen juni 2024 en december 2026. Dat geldt voor alle abonnementen, ook zakelijke. Diensten die bedrijven rechtstreeks via de API gebruiken, vallen er volgens Anthropic buiten.\n\n## Wat doet Anthropic nu?\n\nHet delen is volgens Anthropic gestopt, of wordt voor alle gebruikers gestopt. Sift is bezig de gegevens te verwijderen. Het bedrijf heeft excuses gemaakt en zegt alle leveranciers opnieuw te controleren. Het kwam aan het licht nadat een onderzoeker erover had gemeld.\n\nVolgens Anthropic gebruikt Sift de titels niet om zijn modellen te trainen. Een openbare bevestiging daarvan door Sift zelf is in de berichten niet te vinden.\n\n## Wat kun je beter niet in een AI-chatbot zetten?\n\nDit speelt niet alleen bij Claude. Wat je in een chatbot typt, staat op de computers van een ander bedrijf, en dat bedrijf werkt weer met leveranciers. Houd daarom deze dingen eruit:\n\n- wachtwoorden, codes en je burgerservicenummer;\n- medische gegevens met je naam erbij;\n- namen en gegevens van klanten of collega's;\n- kopieën van je identiteitsbewijs.\n\nGebruik je AI op je werk, vraag dan welke programma's zijn toegestaan. Hoe ver zo'n AI-dienst kan meekijken, zagen we eerder bij [de AI-agent Muse in WhatsApp](/artikel/consumentenbond-waarschuwt-voor-meta-ai-agent-muse-in-whatsapp/).",
+  "actions": [
+    "Bekijk je chatgeschiedenis en verwijder gesprekken met gevoelige informatie.",
+    "Zet geen wachtwoorden, medische gegevens of klantgegevens in een AI-chatbot.",
+    "Gebruik een verzonnen naam als je hulp vraagt bij een persoonlijk probleem.",
+    "Gebruik je Claude zakelijk? Laat nagaan of er persoonsgegevens in titels stonden.",
+    "Bekijk de privacy-instellingen van elke AI-dienst die je gebruikt."
+  ],
+  "faq": [
+    {
+      "q": "Zijn mijn gesprekken met Claude gelekt?",
+      "a": "Volgens Anthropic zijn volledige gesprekken niet gedeeld. Het gaat om titels, pagina-adressen en soms locatiegegevens. In een titel of adres kan wel een deel van je vraag staan."
+    },
+    {
+      "q": "Is dit een hack?",
+      "a": "Nee. Anthropic stuurde de gegevens zelf naar een leverancier, naar eigen zeggen zonder dat dat de bedoeling was."
+    },
+    {
+      "q": "Wat is Sift?",
+      "a": "Een bedrijf dat andere bedrijven helpt om nepaccounts en fraude te herkennen."
+    }
+  ],
+  "category": "ai",
+  "labels": {
+    "regio": [],
+    "doelgroep": [
+      "Thuisgebruiker",
+      "MKB"
+    ],
+    "sector": [],
+    "technologie": [
+      "Cloud"
+    ]
+  },
+  "keywords": [
+    "Anthropic",
+    "Claude",
+    "Sift",
+    "privacy",
+    "AI-chatbot"
+  ],
+  "image_query": "chat bubbles",
+  "image": null,
+  "severity": "middel",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "The Hacker News",
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+    },
+    {
+      "name": "Forbes",
+      "title": "Anthropic Says It Sent Chat Titles, Other Data To Fraud Vendor Sift",
+      "url": "https://www.forbes.com/sites/joetoscano1/2027/01/01/anthropic-says-it-sent-chat-titles-other-data-to-fraud-vendor-sift/"
+    },
+    {
+      "name": "Cyber Security News",
+      "title": "Anthropic Admits Claude Shared Private Chat Titles With Outside Company for Over Two Years",
+      "url": "https://cybersecuritynews.com/claude-shared-private-chat-titles/"
+    }
+  ],
+  "published": "2027-01-01T12:25:02+00:00",
+  "model": "redactie"
+}
