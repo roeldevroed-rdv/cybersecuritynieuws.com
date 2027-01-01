@@ -50,7 +50,15 @@
     "storing"
   ],
   "image_query": "piggy bank coins",
-  "image": null,
+  "image": {
+    "id": 970340,
+    "file": "is-nibc-gehackt-bank-haalt-website-offline-cyberdreiging.jpg",
+    "alt": "Is NIBC gehackt? Bank haalt nu ook website offline om cyberdreiging",
+    "credit": "ClickerHappy",
+    "credit_url": "https://pixabay.com/users/ClickerHappy-324082/",
+    "page_url": "https://pixabay.com/photos/piggy-bank-money-savings-financial-970340/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

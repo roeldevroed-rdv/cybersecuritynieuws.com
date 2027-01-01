@@ -56,7 +56,15 @@
     "veilig vakantie boeken"
   ],
   "image_query": "beach house holiday",
-  "image": null,
+  "image": {
+    "id": 9706056,
+    "file": "vakantie-boeken-oplichting-herkennen.jpg",
+    "alt": "Oplichting bij vakantie boeken herkennen: zo boek je veilig",
+    "credit": "Christina9999",
+    "credit_url": "https://pixabay.com/users/Christina9999-42003618/",
+    "page_url": "https://pixabay.com/photos/house-beach-beach-house-nature-sea-9706056/",
+    "provider": "Pixabay"
+  },
   "severity": "middel",
   "zero_day": false,
   "patch_available": false,

@@ -50,7 +50,15 @@
     "betaalverzoek"
   ],
   "image_query": "car keys dashboard",
-  "image": null,
+  "image": {
+    "id": 2653311,
+    "file": "datalek-serrala-ook-ayvens-interpolis-en-athlon-getroffen.jpg",
+    "alt": "Datalek Serrala groter: ook Ayvens, Interpolis en leasebedrijf Athlon",
+    "credit": "Jan2575",
+    "credit_url": "https://pixabay.com/users/Jan2575-2765102/",
+    "page_url": "https://pixabay.com/photos/car-key-inner-space-leather-car-2653311/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
