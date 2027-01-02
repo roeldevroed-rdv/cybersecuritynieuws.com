@@ -49,7 +49,15 @@
     "cyberaanval"
   ],
   "image_query": "apartment building",
-  "image": null,
+  "image": {
+    "id": 1845884,
+    "file": "is-woningnet-gehackt-mijn-dak-offline-cyberaanvallen.jpg",
+    "alt": "Is WoningNet gehackt? Mijn DAK offline na meerdere cyberaanvallen",
+    "credit": "Pexels",
+    "credit_url": "https://pixabay.com/users/Pexels-2286921/",
+    "page_url": "https://pixabay.com/photos/apartments-architecture-balconies-1845884/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

@@ -56,7 +56,15 @@
     "oplichting ouderen"
   ],
   "image_query": "front door house",
-  "image": null,
+  "image": {
+    "id": 2606818,
+    "file": "nepagent-aan-de-deur-herkennen.jpg",
+    "alt": "Nepagent aan de deur of telefoon: zo herken je hem en dit doe je",
+    "credit": "StockSnap",
+    "credit_url": "https://pixabay.com/users/StockSnap-894430/",
+    "page_url": "https://pixabay.com/photos/house-home-door-sidewalk-2606818/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,
