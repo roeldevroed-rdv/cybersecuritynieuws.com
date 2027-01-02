@@ -1,0 +1,78 @@
+{
+  "id": "20270102-is-woningnet-gehackt-mijn-dak-offline-cyberaanvallen",
+  "slug": "is-woningnet-gehackt-mijn-dak-offline-cyberaanvallen",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Is WoningNet gehackt? Mijn DAK offline na meerdere cyberaanvallen",
+  "tldr": "WoningNet heeft Mijn DAK offline gehaald na verdachte activiteiten en meerdere cyberaanvallen. Reageren op huurwoningen kan daar nu niet. Er is niets gemeld over gelekte gegevens. Betaal niet voor een woning via een bericht dat zogenaamd van WoningNet komt.",
+  "meta_description": "WoningNet haalde Mijn DAK offline na meerdere cyberaanvallen. Lees of er gegevens zijn gelekt, wat het betekent voor je inschrijving en waar je op let.",
+  "body": "Zoek je een sociale huurwoning via Mijn DAK, dan kom je nu niet verder dan een tijdelijke pagina. WoningNet heeft de website offline gehaald vanwege 'verdachte activiteiten en meerdere cyberaanvallen', [meldt Security.NL](https://www.security.nl/posting/968377/WoningNet+haalt+website+wegens+meerdere+cyberaanvallen+offline). Inschrijven en reageren op woningen kan daar voorlopig niet.\n\n## Is WoningNet gehackt?\n\nDat is niet bevestigd. WoningNet zegt dat er aanvallen waren en dat de site uit voorzorg is uitgezet. Of iemand echt is binnengekomen, staat er niet bij. Ook over gelekte gegevens is niets gemeld.\n\nDat kan nog veranderen als het onderzoek verder is. In een account voor woningzoekenden staan vaak je adres, inkomen en gezinssituatie, dus het is goed om het nieuws te volgen.\n\n## In welke regio's werkt het niet?\n\nMijn DAK is onder meer offline voor woningzoekenden in de regio [Amsterdam](https://www.at5.nl/artikelen/241943/woningnet-amsterdam-offline-cyberaanvallen) en in [Utrecht](https://www.rtvutrecht.nl/nieuws/4138444/mijn-dak-voorlopig-offline-vanwege-cyberaanvallen). Woon je ergens anders, kijk dan op de website waar jij normaal reageert.\n\n## Verlies ik mijn inschrijftijd of een woning?\n\nDaarover heeft WoningNet in de berichten nog niets gezegd. Had je net gereageerd of liep er een reactietermijn af, schrijf dan op om welke woning het ging en wanneer je reageerde. Is de site er weer, controleer dan meteen of je reactie er nog staat. Heb je al een afspraak voor een bezichtiging, neem dan zelf contact op met de woningcorporatie.\n\n## Waar moet je nu op letten?\n\nOplichters weten dat veel mensen dringend een woning zoeken. Verwacht dus nepberichten als 'bevestig je inschrijving' of 'betaal om je plek te behouden'. Klik daar niet op en vul je DigiD nergens in via een link. Hoe je een vals aanbod herkent, lees je in onze gids over [oplichting met huurwoningen](/artikel/huurwoning-oplichting-herkennen/).\n\nWoningNet is niet de enige die uit voorzorg iets uitzet. Deze week deden ook [Rabobank](/artikel/is-rabobank-gehackt-spaarrekening-openen-kan-niet-cyberdreiging/) en NIBC dat.",
+  "actions": [
+    "Noteer op welke woningen je hebt gereageerd en wanneer.",
+    "Typ het adres van de website zelf in en klik niet op links in mails of appjes.",
+    "Betaal nooit om je inschrijving of plek op de lijst te behouden.",
+    "Heb je haast of een afspraak? Bel de woningcorporatie zelf.",
+    "Controleer je gegevens en reacties zodra de site weer werkt."
+  ],
+  "faq": [
+    {
+      "q": "Is WoningNet gehackt?",
+      "a": "Dat is niet bevestigd. WoningNet meldt verdachte activiteiten en meerdere cyberaanvallen, en heeft Mijn DAK daarom uit voorzorg offline gehaald."
+    },
+    {
+      "q": "Zijn mijn gegevens bij WoningNet gelekt?",
+      "a": "Daar is op dit moment niets over gemeld. Blijf alert op berichten die om je gegevens of een betaling vragen."
+    },
+    {
+      "q": "Wanneer werkt Mijn DAK weer?",
+      "a": "Dat is nog niet bekend. WoningNet zegt de dienst zo snel en veilig mogelijk te willen herstellen."
+    }
+  ],
+  "category": "aanvallen",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [
+      "Overheid"
+    ],
+    "technologie": []
+  },
+  "keywords": [
+    "WoningNet",
+    "WoningNet gehackt",
+    "Mijn DAK",
+    "huurwoning",
+    "cyberaanval"
+  ],
+  "image_query": "apartment building",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Security.NL",
+      "title": "WoningNet haalt website wegens meerdere cyberaanvallen offline",
+      "url": "https://www.security.nl/posting/968377/WoningNet+haalt+website+wegens+meerdere+cyberaanvallen+offline"
+    },
+    {
+      "name": "RTV Utrecht",
+      "title": "'Mijn Dak' voorlopig offline vanwege cyberaanvallen",
+      "url": "https://www.rtvutrecht.nl/nieuws/4138444/mijn-dak-voorlopig-offline-vanwege-cyberaanvallen"
+    },
+    {
+      "name": "AT5",
+      "title": "Woningnet uit voorzorg offline na 'verdachte activiteiten' en 'cyberaanvallen'",
+      "url": "https://www.at5.nl/artikelen/241943/woningnet-amsterdam-offline-cyberaanvallen"
+    }
+  ],
+  "published": "2027-01-02T08:25:19+00:00",
+  "model": "redactie"
+}
