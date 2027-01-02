@@ -59,7 +59,15 @@
     "automatisch downloaden uitzetten"
   ],
   "image_query": "padlock smartphone",
-  "image": null,
+  "image": {
+    "id": 3246979,
+    "file": "whatsapp-veilig-instellen.jpg",
+    "alt": "WhatsApp veilig instellen: 8 instellingen tegen oplichters",
+    "credit": "TheDigitalArtist",
+    "credit_url": "https://pixabay.com/users/TheDigitalArtist-202249/",
+    "page_url": "https://pixabay.com/photos/regulation-gdpr-data-protection-3246979/",
+    "provider": "Pixabay"
+  },
   "severity": "info",
   "zero_day": false,
   "patch_available": false,

@@ -50,7 +50,15 @@
     "WhatsApp gehackt"
   ],
   "image_query": "ballet shoes",
-  "image": null,
+  "image": {
+    "id": 7731738,
+    "file": "whatsapp-ghost-pairing-stem-op-mijn-dochter-oplichting.jpg",
+    "alt": "WhatsApp-oplichting 'stem op mijn dochter': zo leest een ander met je mee",
+    "credit": "Familyschaffner",
+    "credit_url": "https://pixabay.com/users/Familyschaffner-168046/",
+    "page_url": "https://pixabay.com/photos/dancers-ballerina-ballet-learning-7731738/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,

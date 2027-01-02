@@ -46,7 +46,15 @@
     "ledendatabase"
   ],
   "image_query": "golf ball green",
-  "image": null,
+  "image": {
+    "id": 1284011,
+    "file": "datalek-ngf-golfbond-gegevens-golfers.jpg",
+    "alt": "Golfbond NGF gehackt: gegevens van golfers uit ledendatabase gelekt",
+    "credit": "Pexels",
+    "credit_url": "https://pixabay.com/users/Pexels-2286921/",
+    "page_url": "https://pixabay.com/photos/golf-golf-ball-golfing-hole-1284011/",
+    "provider": "Pixabay"
+  },
   "severity": "hoog",
   "zero_day": false,
   "patch_available": false,
