@@ -1,0 +1,80 @@
+{
+  "id": "20270102-datalek-ngf-golfbond-gegevens-golfers",
+  "slug": "datalek-ngf-golfbond-gegevens-golfers",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "Golfbond NGF gehackt: gegevens van golfers uit ledendatabase gelekt",
+  "tldr": "Aanvallers hebben gegevens gedownload uit de ledendatabase van golfbond NGF, zoals naam, adres en geboortedatum. Wachtwoorden en bankgegevens zijn volgens de NGF niet gelekt. Golf je, wees dan alert op mails namens de NGF, GOLF.NL of je club.",
+  "meta_description": "Golfbond NGF is gehackt en gegevens uit de ledendatabase zijn gelekt. Lees welke gegevens van golfers het zijn, wat er nog niet werkt en wat je kunt doen.",
+  "body": "De Nederlandse golfbond NGF is gehackt. Onbevoegden hebben gegevens uit de ledendatabase gedownload, [meldt Nieuws.nl](https://nieuws.nl/sport/koninklijke-nederlandse-golffederatie-getroffen-door-cyberaanval). De bond ontdekte de aanval op 30 december en maakte op 1 januari bekend dat het inderdaad om een datalek gaat.\n\n## Welke gegevens van golfers zijn gelekt?\n\nVolgens [Dagblad010](https://dagblad010.nl/Sport/golfbond-getroffen-door-cyberaanval-persoonsgegevens-buitgemaakt) gaat het onder meer om:\n\n- naam, adres en geboortedatum;\n- e-mailadres en telefoonnummer;\n- het GolfServiceNummer en je handicap.\n\nWachtwoorden, bankgegevens en burgerservicenummers zijn volgens de NGF niet gelekt. Hoeveel golfers zijn getroffen, heeft de bond niet gezegd. Ook in Caddie, het portaal voor golfclubs, was er een beveiligingsincident, staat in het bericht van de bond dat op [Security.NL](https://www.security.nl/posting/968372/Nederlandse+Golf+Federatie+getroffen+door+Datalek) is overgenomen.\n\n## Hoe weet ik of mijn gegevens erbij zitten?\n\nDe NGF heeft alle betrokkenen een e-mail gestuurd. Niets gekregen, maar wil je het zeker weten? Dan kun je volgens de bond mailen naar incidenten@ngf.nl. Typ dat adres zelf over en gebruik geen link uit een mail.\n\n## Werkt de GOLF.NL-app nog?\n\nNiet zoals je gewend bent. De NGF heeft uit voorzorg de koppelingen met de software van golfclubs uitgezet. Daardoor worden bijvoorbeeld qualifying scores tijdelijk niet uitgewisseld. Wanneer dat weer kan, is niet bekend. De bond laat het onderzoeken en heeft het lek gemeld bij de Autoriteit Persoonsgegevens.\n\n## Waar moet je als golfer op letten?\n\nOplichters weten nu misschien dat je golft, hoe je heet en zelfs wat je handicap is. Daarmee kunnen ze een heel geloofwaardige mail maken, bijvoorbeeld over je contributie, een 'nieuwe' golfpas of een startersaanbieding. Betaal nooit via een link in zo'n bericht, maar regel het via de website van je club.\n\nDe golfbond is niet de enige: het aantal datalekken door cyberaanvallen [verdubbelde in 2026](/artikel/aantal-datalekken-door-cyberaanvallen-verdubbeld-2026/). Wat je na een lek het beste kunt doen, staat in onze gids [datalek: wat nu?](/artikel/datalek-wat-nu/).",
+  "actions": [
+    "Kijk of je een e-mail van de NGF hebt gekregen, ook in je spammap.",
+    "Klik niet op betaallinks in mails over je contributie of golfpas.",
+    "Betaal alleen via de website van je eigen golfclub.",
+    "Krijg je een telefoontje namens de golfbond? Hang op en bel zelf terug."
+  ],
+  "faq": [
+    {
+      "q": "Is mijn wachtwoord van GOLF.NL gelekt?",
+      "a": "Volgens de NGF zijn er geen wachtwoorden gelekt. Gebruik je hetzelfde wachtwoord op meer plekken, dan is wijzigen altijd verstandig."
+    },
+    {
+      "q": "Zijn er bankgegevens van golfers gelekt?",
+      "a": "Nee, volgens de NGF niet. Ook burgerservicenummers zijn niet gelekt."
+    },
+    {
+      "q": "Waarom wordt mijn score niet verwerkt?",
+      "a": "De NGF heeft de koppelingen met clubsoftware uit voorzorg uitgezet. Daardoor worden scores tijdelijk niet uitgewisseld."
+    }
+  ],
+  "category": "datalekken",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": []
+  },
+  "keywords": [
+    "NGF",
+    "datalek NGF",
+    "golfbond gehackt",
+    "GOLF.NL",
+    "ledendatabase"
+  ],
+  "image_query": "golf ball green",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "Nieuws.nl",
+      "title": "NGF getroffen door cyberaanval: persoonsgegevens gelekt",
+      "url": "https://nieuws.nl/sport/koninklijke-nederlandse-golffederatie-getroffen-door-cyberaanval"
+    },
+    {
+      "name": "Dagblad010",
+      "title": "Golfbond getroffen door cyberaanval, persoonsgegevens buitgemaakt",
+      "url": "https://dagblad010.nl/Sport/golfbond-getroffen-door-cyberaanval-persoonsgegevens-buitgemaakt"
+    },
+    {
+      "name": "Security.NL",
+      "title": "Nederlandse Golf Federatie getroffen door Datalek",
+      "url": "https://www.security.nl/posting/968372/Nederlandse+Golf+Federatie+getroffen+door+Datalek"
+    },
+    {
+      "name": "NGF",
+      "title": "Cyberaanval",
+      "url": "https://www.ngf.nl/over-de-ngf/nieuws/2026/dec/cyber-aanval"
+    }
+  ],
+  "published": "2027-01-02T06:26:30+00:00",
+  "model": "redactie"
+}

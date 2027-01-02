@@ -1,0 +1,84 @@
+{
+  "id": "20270102-whatsapp-ghost-pairing-stem-op-mijn-dochter-oplichting",
+  "slug": "whatsapp-ghost-pairing-stem-op-mijn-dochter-oplichting",
+  "type": "nieuws",
+  "topic_id": null,
+  "title": "WhatsApp-oplichting 'stem op mijn dochter': zo leest een ander met je mee",
+  "tldr": "Krijg je een appje van een bekende met de vraag om op een kind te stemmen, vul dan nooit een code in. Met die code koppel je WhatsApp aan de computer van een oplichter. Controleer nu je gekoppelde apparaten en log alles uit wat je niet herkent.",
+  "meta_description": "Een appje met 'stem op mijn dochter' kan je WhatsApp kosten. Lees hoe ghost pairing werkt, hoe je controleert of iemand meeleest en wat je dan doet.",
+  "body": "Een vriendin appt of je op haar dochter wilt stemmen, want die kan gratis danslessen winnen. Je klikt, vult je telefoonnummer en een code in, en klaar. Alleen heb je niet gestemd: je hebt een oplichter toegang gegeven tot je WhatsApp. De Fraudehelpdesk krijgt er veel meldingen over, [schrijft Welingelichte Kringen](https://www.welingelichtekringen.nl/tech/whatsapp-stemverzoek-oplichters-meelezen).\n\nVeel mensen zoeken er vandaag op. Misdaadjournalist Kees van der Spek vertelde bij RTL Boulevard dat ook zijn eigen zoon slachtoffer werd van WhatsApp-oplichting.\n\n## Hoe werkt ghost pairing?\n\nWhatsApp kun je ook op een computer gebruiken. Daarvoor koppel je dat apparaat met een code. Oplichters misbruiken precies die functie, [legt iCulture uit](https://www.iculture.nl/nieuws/whatsapp-ghost-pairing-oplichting-danseres/):\n\n1. Je krijgt een appje van iemand die je kent. Het account van die persoon is zelf al gekaapt.\n2. De link gaat naar een nagemaakte stemsite, waar je je telefoonnummer invult.\n3. Je krijgt een code te zien die je in WhatsApp moet invoeren.\n4. Daarmee keur je de computer van de oplichter goed.\n\nHet gemene is dat je zelf niets merkt. Je wordt niet uitgelogd en WhatsApp werkt gewoon door. Ondertussen kan de ander meelezen en uit jouw naam om geld vragen.\n\n## Hoe controleer je of er iemand meeleest?\n\nDat kost een halve minuut:\n\n1. Open WhatsApp en ga naar **Instellingen**. Op nieuwere iPhones heet dat tabblad **Jij**.\n2. Tik op **Gekoppelde apparaten**.\n3. Staat er een apparaat dat je niet kent? Tik erop en kies **Uitloggen**.\n\nGebruik je WhatsApp nooit op een computer, dan hoort die lijst leeg te zijn.\n\n## Wat doe je als je de code hebt ingevuld?\n\nLog eerst het onbekende apparaat uit. Bel daarna de mensen met wie je veel appt en vertel dat ze geen geld moeten overmaken. Is er al betaald, bel dan meteen de bank. Kun je helemaal niet meer inloggen, volg dan de stappen in onze gids [WhatsApp gehackt](/artikel/whatsapp-gehackt/).\n\n## Hoe voorkom je dit?\n\nOnthoud één regel: **een code van WhatsApp vul je alleen in als je zelf een apparaat wilt koppelen**. Een stemming, prijsvraag of petitie heeft die code nooit nodig. Twijfel je over een appje, bel de afzender dan even. Welke instellingen je verder aanzet, lees je in [WhatsApp veilig instellen](/artikel/whatsapp-veilig-instellen/).",
+  "actions": [
+    "Kijk nu bij Gekoppelde apparaten en log onbekende apparaten uit.",
+    "Vul nooit een WhatsApp-code in op een website of omdat iemand erom vraagt.",
+    "Bel de bekende die je het stemverzoek stuurde, want dat account is waarschijnlijk gekaapt.",
+    "Zet tweestapsverificatie aan in WhatsApp.",
+    "Geld overgemaakt? Bel direct je bank en doe aangifte."
+  ],
+  "faq": [
+    {
+      "q": "Wat is ghost pairing?",
+      "a": "Een truc waarbij je ongemerkt het apparaat van een oplichter aan jouw WhatsApp koppelt. Die kan daarna meelezen en berichten sturen uit jouw naam."
+    },
+    {
+      "q": "Merk ik het als iemand meeleest in mijn WhatsApp?",
+      "a": "Vaak niet, want je wordt niet uitgelogd. Kijk daarom bij Gekoppelde apparaten in de instellingen."
+    },
+    {
+      "q": "Is alleen op de link klikken gevaarlijk?",
+      "a": "Het gevaar zit vooral in het invullen van je nummer en de code. Heb je alleen geklikt, sluit de pagina dan en controleer voor de zekerheid je gekoppelde apparaten."
+    }
+  ],
+  "category": "phishing",
+  "labels": {
+    "regio": [
+      "Nederland"
+    ],
+    "doelgroep": [
+      "Thuisgebruiker"
+    ],
+    "sector": [],
+    "technologie": [
+      "Android",
+      "Apple"
+    ]
+  },
+  "keywords": [
+    "WhatsApp oplichting",
+    "ghost pairing",
+    "stem op mijn dochter",
+    "gekoppelde apparaten",
+    "WhatsApp gehackt"
+  ],
+  "image_query": "ballet shoes",
+  "image": null,
+  "severity": "hoog",
+  "zero_day": false,
+  "patch_available": false,
+  "exploited": false,
+  "cves": [],
+  "kev": [],
+  "sources": [
+    {
+      "name": "iCulture",
+      "title": "Ghost pairing in WhatsApp: nieuwe oplichting met ballerina",
+      "url": "https://www.iculture.nl/nieuws/whatsapp-ghost-pairing-oplichting-danseres/"
+    },
+    {
+      "name": "Welingelichte Kringen",
+      "title": "Stemverzoek in WhatsApp? Zo werkt ghost pairing",
+      "url": "https://www.welingelichtekringen.nl/tech/whatsapp-stemverzoek-oplichters-meelezen"
+    },
+    {
+      "name": "MAX Meldpunt",
+      "title": "Nieuwe WhatsApp-hack: 'Ik kreeg het pas door toen het te laat was'",
+      "url": "https://www.maxmeldpunt.nl/oplichting/nieuwe-whatsapp-hack-ik-kreeg-het-pas-door-toen-het-te-laat-was/"
+    },
+    {
+      "name": "KPN",
+      "title": "Kijkt er iemand met je mee? Over ghost pairing",
+      "url": "https://www.kpn.com/beleef/blog/wat-is-ghost-pairing"
+    }
+  ],
+  "published": "2027-01-02T06:26:30+00:00",
+  "model": "redactie"
+}
